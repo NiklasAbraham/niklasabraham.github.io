@@ -2,9 +2,9 @@
 """Thumbnails of the blog index: one 1200x800 WebP per post -> assets/blog-thumbs/<slug>.webp.
 Art, not charts: no text, drawn from the same data files the posts use.
 
-    python3 bin/thumbs/build.py
+    python3 bin/thumbs/build.py [name ...]     (only the named thumbnails, e.g. paperify)
 """
-import json, pathlib, re
+import json, pathlib, re, sys
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
@@ -135,6 +135,37 @@ def oil():
         if hot: ax.add_patch(plt.Circle((x, y), r * 1.55, fc="none", ec=INK, lw=0.9, ls=(0, (3, 3)), zorder=6))
     save(fig, "oil-market")
 
-for fn in (energy, food, budget, ai, oil):
-    fn()
+def paperify():
+    """A web page on the left, a typeset PDF page on the right, a small blue chip between them (the one model):
+    the article's bars are re-set into two columns. No text, site palette."""
+    from matplotlib.patches import FancyBboxPatch
+    fig, ax = canvas("#f4f6fb")
+    box = lambda x, y, w, h, fc, ec="none", r=10, lw=1.4, z=2: ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle=f"round,pad=0,rounding_size={r}", fc=fc, ec=ec, lw=lw, zorder=z))
+    # the web page, in a browser window
+    box(70, 130, 440, 540, "#ffffff", "#cdd5e2", r=16, lw=2)
+    for i, c in enumerate(("#d9dee9", "#d9dee9", "#d9dee9")): ax.add_patch(plt.Circle((104 + i * 26, 168), 8, fc=c, zorder=3))
+    box(100, 200, 380, 36, "#f1f3f8", r=18)
+    box(100, 262, 300, 26, INK, r=6)                                  # headline
+    for k, w in enumerate((380, 370, 380, 300)): box(100, 312 + k * 22, w, 9, "#cdd5e2", r=4)
+    box(100, 418, 380, 118, "#e8eefb", "#9fb7e6", r=8)                # a figure
+    ax.add_patch(plt.Circle((440, 440), 8, fc=TEAL, zorder=4)); ax.plot([112, 190, 250, 330, 410], [520, 480, 500, 456, 470], color=BLUE, lw=3, zorder=4)
+    for k, w in enumerate((380, 340, 380, 360, 220)): box(100, 560 + k * 20, w, 9, "#cdd5e2", r=4)
+    # the arrow, and the model as a chip on it
+    for k in range(3): ax.add_patch(Polygon([(540 + k * 34, 372), (568 + k * 34, 400), (540 + k * 34, 428), (550 + k * 34, 400)], closed=True, fc=INK, alpha=0.25 + 0.25 * k, zorder=3))
+    box(660, 370, 84, 60, BLUE, r=14, z=5)
+    for k in range(3): box(676 + k * 20, 388 + (k % 2) * 8, 12, 22 - (k % 2) * 8, "#ffffff", r=3, z=6)
+    # the PDF page: title between rules, two columns, a figure with its caption
+    ax.add_patch(Rectangle((772, 142), 360, 520, fc="#dfe5f1", zorder=1)); box(762, 132, 360, 520, "#ffffff", "#cdd5e2", r=4, lw=2)
+    ax.plot([792, 1092], [176, 176], color=INK, lw=3, zorder=3); box(842, 192, 200, 22, INK, r=5); ax.plot([792, 1092], [236, 236], color=INK, lw=1.2, zorder=3)
+    for col, x0 in enumerate((792, 948)):
+        for k in range(12): box(x0, 262 + k * 17, 144 - (46 if (k == 11) else 0), 7, "#cdd5e2", r=3)
+    box(792, 482, 144, 84, "#e8eefb", "#9fb7e6", r=6); ax.plot([802, 840, 870, 900, 926], [550, 518, 534, 506, 514], color=BLUE, lw=2.4, zorder=4)
+    for k, w in enumerate((140, 96)): box(792, 576 + k * 14, w, 6, BLUE if k == 0 else "#cdd5e2", r=3)
+    for k in range(6): box(948, 482 + k * 17, 144 - (46 if k == 5 else 0), 7, "#cdd5e2", r=3)
+    save(fig, "paperify")
+
+
+ALL = {f.__name__: f for f in (energy, food, budget, ai, oil, paperify)}
+for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify"]):
+    ALL[name]()
 print(sorted(p.name for p in OUT.iterdir()))

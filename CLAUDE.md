@@ -95,3 +95,8 @@ Niklas wanted the physics-first post *and* the biology with 3D, so section 00 "T
 ## Irrawaddy rice boat post
 
 `_posts/2026-11-07-irrawaddy-rice-boat.md` (`/blog/2026/irrawaddy-rice-boat/`): a Burmese laung-zat from a Pitt Rivers model photo, part by part. Procedural three.js model in `assets/js/boat-model.js` (two rigs: six sails after Talbot Kelly 1908 is the default, one 130 ft yard after Yule 1858; sweeps out for "coming down"), figures in `assets/js/boat-figs.js` (`rb.html kind=boat|river`), refs `_data/rice_boat_article/refs.yml`, dev preview and notes in `bin/rice_boat/`. Report: `~/code/ConceptsPlots/070_research/html_reports/130_irrawaddy_rice_boat/`.
+
+## Paperify post
+
+`_posts/2026-11-26-paperify.md` (`/blog/2026/paperify/`): a PDF maker that runs in the reader's browser (what runs where, which step is a model, a network audit, three things that broke). Figures: two inline-SVG cards (`.concept.bx.pp`), an audit card, screenshots of the live tool in `assets/paperify-article/`; styles `_sass/_paperify_article.scss`. Source tags `{% include pp-ref.html k=… %}` from `_data/paperify_article/refs.yml` (status opened / own / used / snippet; "own" is a project test described in the post's "The numbers" table and in `bin/paperify_article/README.md`). The tool is `~/code/friction-browser` (repo `friction-project-hub`, folder `browser/`), live at paperify.folaint.de; if a number in the post changes there (page counts, timings, model size), re-run the named test and fix the text. The post names no third person from the project and reproduces no figure of another author's page.
+

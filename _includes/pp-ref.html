@@ -1,0 +1,2 @@
+{%- comment -%} A source tag: {% include pp-ref.html k="florence2" %} (entries in _data/paperify_article/refs.yml). {%- endcomment -%}
+{%- assign r = site.data.paperify_article.refs | where: "key", include.k | first -%}<sup class="ai-ref"><a href="#r-{{ include.k }}" title="{{ r.title | escape }}">[{{ r.short | default: include.k }}]</a></sup>

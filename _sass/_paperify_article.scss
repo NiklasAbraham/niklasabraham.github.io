@@ -1,0 +1,34 @@
+// Paperify long read (/blog/2026/paperify/): static figures (two drawings, an audit table, screenshots of the tool).
+// Frame and caption are the budget article's (.concept.bx, .bx-note); reference tags reuse .ai-ref / .ai-refs.
+
+.ai-refs .st.own { border-color: #138374; color: #138374; } .ai-refs .st.used { border-color: #6b7280; color: #6b7280; }
+
+.concept.pp { .bx-stage { padding: 0.5rem 0.7rem 0.4rem; } }
+.pp-svg { display: block; width: 100%; height: auto; background: #fff;
+  text { font-family: 'Inter', system-ui, sans-serif; fill: #04204b; font-size: 13px; }
+  .pp-h { font-weight: 700; font-size: 14px; }
+  .pp-m { fill: #6b7280; font-size: 11.5px; }
+  .pp-tag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 10px; letter-spacing: 0.06em; text-transform: uppercase; font-weight: 600; }
+  .pp-w { fill: #fff; } }
+
+// the audit rows (host, requests, megabytes) and container peaks
+.pp-audit { display: grid; gap: 0.2rem; padding: 0.3rem 0.1rem 0.4rem; font-size: 0.84rem;
+  h4 { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.08em; text-transform: uppercase; color: #6b7280; margin: 0.7rem 0 0.2rem; font-weight: 600; }
+  h4:first-child { margin-top: 0.2rem; } }
+.pp-arow { display: grid; grid-template-columns: minmax(8rem, 15rem) 1fr 7.5rem; align-items: center; gap: 0.7rem; min-height: 28px;
+  .nm { font-size: 0.8rem; line-height: 1.25; overflow-wrap: anywhere; }
+  .bar { height: 14px; background: #f1f3f8; border-radius: 3px; overflow: hidden; i { display: block; height: 100%; border-radius: 3px; } }
+  .v { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.7rem; color: #04204b; text-align: right; white-space: nowrap; } }
+@media (max-width: 640px) { .pp-arow { grid-template-columns: 1fr 5.5rem; .bar { grid-column: 1 / -1; grid-row: 2; } } }
+
+// screenshots of the tool
+.pp-shot { margin: 1.4rem 0; img { display: block; width: 100%; height: auto; border: 1px solid var(--global-card-border); border-radius: 10px; background: #fff; }
+  figcaption { font-size: 0.78rem; color: #6b7280; padding-top: 0.5rem; line-height: 1.5; }
+  &.narrow img { max-width: 620px; margin: 0 auto; } }
+
+// the table of numbers
+.pp-tbl { width: 100%; border-collapse: collapse; font-size: 0.82rem; margin: 1rem 0 1.3rem;
+  th { text-align: left; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.64rem; letter-spacing: 0.07em; text-transform: uppercase; color: #6b7280; font-weight: 600; padding: 0.35rem 0.6rem; border-bottom: 2px solid #04204b; }
+  td { padding: 0.45rem 0.6rem; border-bottom: 1px solid #e3e8f0; vertical-align: top; line-height: 1.45; }
+  td:first-child { white-space: nowrap; font-weight: 600; font-variant-numeric: tabular-nums; } }
+@media (max-width: 640px) { .pp-tbl { display: block; overflow-x: auto; } }
