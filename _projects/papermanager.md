@@ -408,6 +408,7 @@ Heroes A, B, C, D kept for later; the page shows hero E only.
       <ul class="pm-list">
         <li><strong>Graph tool.</strong> Papers, people, topics and projects as a graph, with a query panel for your own Cypher. Results show as a graph and as a table.</li>
         <li><strong>MCP server.</strong> About 50 tools for Claude Desktop and Claude Code: search, read, tag, upload PDFs, merge duplicates, check a list of cited DOIs against the library in one call, and ask which new feed papers belong to a project.</li>
+        <li><strong>Project wiki.</strong> Each project can get an LLM-written, linked wiki of its papers that stays up to date, is read by <code>@project:</code> chats and exports to Obsidian. Contributed by <a href="https://github.com/JoniNo31">Jonathan Notter</a>.</li>
         <li><strong>Feed by project.</strong> Every new paper in the optional feed shows how close it is to your whole library and to the projects it fits best, and the feed can be ranked by one project. Claude can ask the same through <code>feed_for_project</code> and <code>feed_projects</code>.</li>
         <li><strong>Find papers.</strong> Literature search across arXiv, Semantic Scholar and PubMed, with author tracking and related-paper suggestions in the same place.</li>
         <li><strong>Clean data.</strong> Duplicate detection and a merge manager, so citation stubs and uploaded PDFs resolve to one paper.</li>
@@ -587,6 +588,22 @@ https://github.com/NiklasAbraham/PaperManager/blob/main/DEPLOY.md</code></pre>
         is not mistaken for the author. A <strong>duplicate finder</strong> groups people listed
         more than once ("C. P. Robert" and "Christian P. Robert") and merges them, keeping the
         other spellings as aliases.
+      </p>
+    </li>
+    <li>
+      <p class="pm-contrib-who">
+        <a href="https://github.com/JoniNo31">Jonathan Notter</a>
+        <span>· <a href="{{ repo }}/pull/37">pull request #37</a>, December 2026</span>
+      </p>
+      <h3>Project wiki</h3>
+      <p>
+        Every project can get its own wiki, after Andrej Karpathy's "LLM wiki" idea. The model
+        compiles the project's papers into linked markdown pages (an overview, one page per key
+        concept, an index and a log) that cite the papers, and works new papers in as they are
+        added. Chat answers and reports can be saved into it with <strong>→ wiki</strong>, hand
+        edits are kept when the model updates a page later, and <strong>Undo last change</strong>
+        restores the previous version. <code>@project:</code> chats read the wiki as compiled
+        context, and it downloads as an Obsidian vault.
       </p>
     </li>
   </ul>
