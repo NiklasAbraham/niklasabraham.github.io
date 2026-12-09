@@ -407,7 +407,8 @@ Heroes A, B, C, D kept for later; the page shows hero E only.
       <div class="pm-feature-body">
       <ul class="pm-list">
         <li><strong>Graph tool.</strong> Papers, people, topics and projects as a graph, with a query panel for your own Cypher. Results show as a graph and as a table.</li>
-        <li><strong>MCP server.</strong> 42 tools for Claude Desktop and Claude Code: search, read, tag, upload PDFs, merge duplicates, check a list of cited DOIs against the library in one call.</li>
+        <li><strong>MCP server.</strong> About 50 tools for Claude Desktop and Claude Code: search, read, tag, upload PDFs, merge duplicates, check a list of cited DOIs against the library in one call, and ask which new feed papers belong to a project.</li>
+        <li><strong>Feed by project.</strong> Every new paper in the optional feed shows how close it is to your whole library and to the projects it fits best, and the feed can be ranked by one project. Claude can ask the same through <code>feed_for_project</code> and <code>feed_projects</code>.</li>
         <li><strong>Find papers.</strong> Literature search across arXiv, Semantic Scholar and PubMed, with author tracking and related-paper suggestions in the same place.</li>
         <li><strong>Clean data.</strong> Duplicate detection and a merge manager, so citation stubs and uploaded PDFs resolve to one paper.</li>
       </ul>
