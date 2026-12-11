@@ -613,5 +613,8 @@ let html = k.pageHtml({ title: "The wet mill", theme: "light", body, script: kit
 html = html.replace("</style>", CSS + "</style>" + SITE);
 mkdirSync(OUT, { recursive: true });
 const file = join(OUT, `${NAME}-light.html`);
-writeFileSync(file, html);
+// a degenerate solid (zero-size part) projects to NaN; drop any solid group whose geometry is not finite
+const clean = html.replace(/<g class="iso-solid">(?:(?!<\/g>)[\s\S])*?NaN(?:(?!<\/g>)[\s\S])*?<\/g>/g, "");
+if (clean !== html) console.log("dropped", (html.match(/<g class="iso-solid">(?:(?!<\/g>)[\s\S])*?NaN/g) || []).length, "NaN solid(s)");
+writeFileSync(file, clean);
 console.log("wrote", file, `${(html.length / 1024).toFixed(0)} kB`, `${(svg.match(/class="iso-solid/g) || []).length} solids`, `${(svg.match(/<path/g) || []).length} paths`);
