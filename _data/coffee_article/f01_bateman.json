@@ -1,0 +1,31 @@
+{
+ "label": "Caffeine in the body after several cups",
+ "type": "formula",
+ "spec": {
+  "type": "formula",
+  "title": "Caffeine in the body: the Bateman function, summed over cups",
+  "main_latex": "A(t) = \\sum_i D\\,\\frac{k_a}{k_a - k}\\left(e^{-k\\,(t - t_i)} - e^{-k_a (t - t_i)}\\right), \\qquad k = \\frac{\\ln 2}{t_{1/2}}",
+  "steps": [
+   {
+    "latex": "t_i,\\; D",
+    "explanation": "The times of the cups and the caffeine in each, in milligrams. Only cups already drunk (t > t_i) count."
+   },
+   {
+    "latex": "k_a \\approx 4\\ \\text{h}^{-1}",
+    "explanation": "Absorption from the gut, first order: each hour the gut passes on the same fraction of what it still holds. With this rate a cup peaks in the blood about 50 minutes after it is drunk, inside the 30 to 60 minutes reported."
+   },
+   {
+    "latex": "k = \\frac{\\ln 2}{t_{1/2}}, \\quad t_{1/2} \\approx 5\\ \\text{h}",
+    "explanation": "Elimination by the liver (CYP1A2), also first order. The half-life is about 5 hours on average, 3 in smokers, about 10 with oral contraceptives, up to 15 late in pregnancy."
+   },
+   {
+    "latex": "\\frac{k_a}{k_a-k}\\left(e^{-kt}-e^{-k_a t}\\right)",
+    "explanation": "One cup: the difference of two exponentials. The fast one (absorption) dies out within an hour or two, after which only the slow decay is left."
+   },
+   {
+    "latex": "A(23{:}00) = 57\\ \\text{mg} \\;(t_{1/2} = 5\\ \\text{h}), \\qquad 125\\ \\text{mg} \\;(t_{1/2} = 10\\ \\text{h})",
+    "explanation": "Three cups of 95 mg at 7:30, 10:30 and 14:00: at bedtime more than half a cup is still in the body, or more than a whole cup with a ten-hour half-life. Dividing by the volume of distribution, 0.6 L/kg × 70 kg = 42 L, and the molar mass, 194.19 g/mol, gives the concentration in plasma: one cup peaks near 10 µM."
+   }
+  ]
+ }
+}

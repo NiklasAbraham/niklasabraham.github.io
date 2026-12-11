@@ -1,0 +1,2 @@
+{%- comment -%} A source tag: {% include cf-ref.html k="ico-cmr" %} renders [ICO CMR] linking to the entry in the reference list (_data/coffee_article/refs.yml). {%- endcomment -%}
+{%- assign r = site.data.coffee_article.refs | where: "key", include.k | first -%}<sup class="oil-ref cf-ref"><a href="#r-{{ include.k }}" title="{{ r.title | escape }}">[{{ r.short | default: include.k }}]</a></sup>

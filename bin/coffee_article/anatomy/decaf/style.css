@@ -1,0 +1,43 @@
+/* page inside an iframe: no margins, the card fills the width */
+body{margin:0}
+.iso-page{width:100%!important;max-width:720px;margin:0 auto!important}
+.iso-figure{margin:0}
+.dc-stage{--bean:#8a9a5b;--co2:#8a93a6;--water:#0b4fc0;--caf:#c8a165;--warm:#b4552f;outline:none;touch-action:pan-y;cursor:ew-resize}
+.dc-stage:focus-visible{box-shadow:0 0 0 1px var(--anatomy-mid)}
+.iso-plate-corner[data-corner="readout"]{left:0;white-space:normal;text-align:right;line-height:1.45}
+/* the bean bed seen through the cut in the extractor */
+.dc-bed{fill:color-mix(in srgb,var(--bean) 42%,#1d1a14)}
+.dc-bean ellipse{fill:var(--bean);stroke:color-mix(in srgb,var(--bean) 55%,#000);stroke-width:.4}
+.dc-bean[data-layer="0"] ellipse{fill:color-mix(in srgb,var(--bean) 72%,#000)}
+.dc-crease{fill:none;stroke:color-mix(in srgb,var(--bean) 45%,#000);stroke-width:.45;stroke-linecap:round}
+.dc-cavity{fill:#3a3631}
+/* wall layers at the cut: cladding, mineral-wool insulation, steel */
+.dc-clad{fill:var(--anatomy-shade-1)}
+.dc-insul{fill:#ece5cf}
+.dc-steel{fill:var(--anatomy-shade-0)}
+.dc-steel[data-face="sill"],.dc-clad[data-face="sill"],.dc-insul[data-face="sill"]{filter:brightness(1.04)}
+/* the washer: water over random packing */
+.dc-water{fill:color-mix(in srgb,var(--water) 12%,#f4f4f1)}
+.dc-ring{fill:none;stroke:#9a9aa0;stroke-width:.5}
+/* caffeine-water tank sight glass */
+.dc-glass{fill:#f1f3f5}
+.dc-cafwater{fill:color-mix(in srgb,var(--caf) 80%,#fff)}
+/* streams: pipes tinted by what they carry */
+.it[data-flow] .tb-body{fill:color-mix(in srgb,var(--c) 22%,var(--anatomy-paper))}
+.it[data-flow] .tb-shine{fill:color-mix(in srgb,var(--c) 10%,#fff)}
+.it[data-flow="co2"]{--c:var(--co2)}
+.it[data-flow="water"]{--c:var(--water)}
+.it[data-flow="caf"]{--c:var(--caf)}
+.it[data-flow="heat"]{--c:var(--warm)}
+/* moving dots (offset set by the page) */
+.dc-dots{fill:none;stroke-width:1.7;stroke-linecap:round;stroke-dasharray:0 7}
+.it[data-flow="co2"] .dc-dots{stroke:#6c768d}
+.it[data-flow="water"] .dc-dots{stroke:color-mix(in srgb,var(--water) 70%,#fff)}
+.it[data-flow="caf"] .dc-dots{stroke:color-mix(in srgb,var(--caf) 60%,#5a3a1a)}
+.dc-rise{fill:none;stroke:#eef0f5;stroke-width:1.5;stroke-linecap:round;stroke-dasharray:0 6}
+.dc-wswin .dc-rise,.dc-water~.dc-rise{stroke:#7a8399}
+.dc-fall{fill:none;stroke:color-mix(in srgb,var(--water) 75%,#fff);stroke-width:1.2;stroke-linecap:round;stroke-dasharray:2 5}
+.dc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+@media (max-width:560px){.iso-plate{padding-bottom:74px!important}.dc-stage{overflow:hidden}.dc-stage .iso-svg{width:116%;max-width:none;margin:0 0 0 -8%}}
+.iso-plate-corner[data-corner="hint"]{top:17px;bottom:auto!important}
+@media (max-width:560px){.iso-plate-corner[data-corner="hint"]{top:auto;bottom:auto!important;position:static;display:none}}

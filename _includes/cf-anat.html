@@ -1,0 +1,7 @@
+{%- comment -%} An isometric drawing of the coffee long read, a standalone light page in an iframe inside the site's figure card: name= (roaster|decaf|espresso|wetmill), title=, caption=, h= (initial height px). The page posts its height ({cfFig, h}, listener in coffee-figs.js). {%- endcomment -%}
+{%- assign src = '/assets/coffee-article/anatomy/' | append: include.name | append: '-light.html' | relative_url -%}
+<figure class="concept bx cf-anat" data-anat="{{ include.name }}">
+<header><span class="concept-kind">Drawing</span><span class="concept-title">{{ include.title }}</span></header>
+<iframe src="{{ src }}" title="{{ include.title | escape }}" loading="lazy" style="height:{{ include.h | default: 560 }}px" scrolling="no"></iframe>
+<figcaption>{{ include.caption }}</figcaption>
+</figure>

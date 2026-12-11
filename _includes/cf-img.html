@@ -1,0 +1,5 @@
+{%- comment -%} A generated photograph of the coffee long read: name= (assets/coffee-article/img/<name>.webp), alt=, caption=. Every image is made with FLUX (an image model) and says so. {%- endcomment -%}
+<figure class="cf-img{% if include.wide %} cf-wide{% endif %}">
+<img src="{{ '/assets/coffee-article/img/' | append: include.name | append: '.webp' | relative_url }}" srcset="{{ '/assets/coffee-article/img/' | append: include.name | append: '-sm.webp' | relative_url }} 680w, {{ '/assets/coffee-article/img/' | append: include.name | append: '.webp' | relative_url }} 1360w" sizes="(max-width: 760px) 100vw, 760px" alt="{{ include.alt | escape }}" loading="lazy" width="1360" height="768">
+<figcaption>{{ include.caption }} <span class="cf-gen">Generated image (FLUX), not a photograph.</span></figcaption>
+</figure>

@@ -1,0 +1,27 @@
+{
+ "label": "First-order decaffeination",
+ "type": "formula",
+ "spec": {
+  "type": "formula",
+  "title": "How long a decaffeination batch takes",
+  "main_latex": "c(t) = c_0\\, e^{-kt} \\quad\\Rightarrow\\quad t_\\text{lim} = \\frac{1}{k}\\ln\\frac{c_0}{c_\\text{lim}}",
+  "steps": [
+   {
+    "latex": "c_0 \\approx 1.2\\,\\%",
+    "explanation": "Caffeine in arabica at the start, per cent of dry matter."
+   },
+   {
+    "latex": "\\frac{dc}{dt} = -k\\,c",
+    "explanation": "First order: the rate at which caffeine leaves is proportional to what is left, because it is driven by the difference in concentration between bean and solvent, and the solvent is kept nearly caffeine-free (washed by water, carbon or fresh solvent)."
+   },
+   {
+    "latex": "k = \\frac{\\ln 50}{10\\ \\text{h}} \\approx 0.39\\ \\text{h}^{-1}",
+    "explanation": "An illustrative rate, chosen so that 98 per cent is gone after 10 hours, a typical batch time. Real extraction curves slow down at the end, as caffeine deep in the bean has a longer way out."
+   },
+   {
+    "latex": "t_\\text{lim} = \\frac{\\ln(1.2/0.1)}{0.39} \\approx 6.4\\ \\text{h}",
+    "explanation": "Time to reach the 0.1 per cent limit for decaffeinated roasted coffee: about six and a half hours. Each further halving of the residue costs another ln 2 / k ≈ 1.8 hours, which is why 'caffeine-free' is a matter of cost, not of possibility."
+   }
+  ]
+ }
+}

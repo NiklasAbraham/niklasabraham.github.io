@@ -1,0 +1,110 @@
+/* roaster figure: page styles (light only, the site's look) */
+body{margin:0;background:#fff}
+.iso-page{width:100%!important;max-width:720px;margin:0 auto!important}
+.iso-figure{margin:0}
+.iso-plate{padding:40px 18px 64px}
+.iso-plate-corner[data-corner="hint"]{top:0;bottom:auto!important;left:auto;right:0}
+.iso-plate-corner[data-corner="title"]{display:none}
+.iso-plate-corner[data-corner="readout"]{left:0;white-space:normal;text-align:left;line-height:1.45;font-size:11px;font-variant-numeric:tabular-nums}
+.rs-stage{--ink:#04204b;--blue:#0b4fc0;--warm:#b4552f;--bean:#8a9a5b;--bean-tray:#6d4522;outline:none;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+.rs-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* art and part labels */
+.rs-art{position:relative}
+.rs-art>svg{display:block;width:100%;height:auto}
+.rs-over{position:absolute;inset:0;pointer-events:none}
+.rs-lab{position:absolute;font-size:10.5px;line-height:1;color:#57575a;white-space:nowrap;background:color-mix(in srgb,#fbfbfa 78%,transparent);padding:1px 3px;border-radius:2px}
+.rs-lab-r{transform:translate(4px,-50%)}
+.rs-lab-l{transform:translate(calc(-100% - 4px),-50%)}
+.rs-lab-c{transform:translate(-50%,-50%)}
+
+/* the roast curve (the slider) */
+.rs-curve{position:relative;margin:6px 0 0;padding:0 0 4px;cursor:ew-resize;touch-action:none;outline:none;user-select:none;-webkit-user-select:none}
+.rs-curve:focus-visible{outline:1px solid var(--ink);outline-offset:3px}
+.rs-curve-plot{position:relative;height:118px;border-top:1px solid #e5e5e2;border-bottom:1px solid #d9d9dc}
+.rs-curve-svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rs-band{fill:transparent;transition:fill .4s}
+.rs-band-drying{fill:color-mix(in srgb,#8a9a5b 7%,transparent)}
+.rs-band-maillard{fill:color-mix(in srgb,#c8a165 10%,transparent)}
+.rs-band-fc{fill:color-mix(in srgb,#8b5a2b 14%,transparent)}
+.rs-band-dev{fill:color-mix(in srgb,#8b5a2b 9%,transparent)}
+.rs-band-cool{fill:color-mix(in srgb,#0b4fc0 5%,transparent)}
+.rs-grid{stroke:#ececea;stroke-width:1;vector-effect:non-scaling-stroke}
+.rs-bt{fill:none;stroke:#000;stroke-width:1.6;vector-effect:non-scaling-stroke;stroke-linejoin:round}
+.rs-et{fill:none;stroke:color-mix(in srgb,var(--warm) 65%,#fff);stroke-width:1.2;vector-effect:non-scaling-stroke}
+.rs-sc{stroke:#8a8a8f;stroke-width:1;stroke-dasharray:4 4;vector-effect:non-scaling-stroke}
+.rs-sc-label{position:absolute;transform:translate(-100%,-130%);font-size:10px;color:#8a8a8f;white-space:nowrap;padding-right:2px}
+.rs-et-label,.rs-bt-label{position:absolute;font-size:10px;white-space:nowrap}
+.rs-et-label{transform:translate(-50%,-150%);color:var(--warm)}
+.rs-bt-label{transform:translate(6px,10%);color:#26262a}
+.rs-mark{position:absolute;width:0;height:0}
+.rs-mark i{position:absolute;left:-2.5px;top:-2.5px;width:5px;height:5px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px #26262a}
+.rs-mark b{position:absolute;font-weight:400;font-size:10px;color:#3a3a3e;white-space:nowrap;background:color-mix(in srgb,#fbfbfa 80%,transparent);padding:0 2px}
+.rs-mark-below b{left:-6px;top:6px}
+.rs-mark-above b{right:6px;bottom:3px}
+.rs-mark-right b{left:7px;top:-6px}
+.rs-ytick{position:absolute;right:2px;transform:translateY(-50%);font-size:9.5px;color:#a0a0a4}
+.rs-cursor{position:absolute;top:0;bottom:0;width:0}
+.rs-cursor i{position:absolute;top:0;bottom:0;left:-.5px;width:1px;background:var(--ink)}
+.rs-dot{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--bean);box-shadow:0 0 0 1.5px #fff,0 0 0 2.5px var(--ink)}
+.rs-pnames{position:relative;height:16px;margin-top:3px}
+.rs-pname{position:absolute;transform:translateX(-50%);font-size:10.5px;color:#8c8c90;white-space:nowrap;transition:color .3s}
+.rs-pname-fc{display:none}
+.rs-stage[data-phase="drying"] .rs-pname-drying,.rs-stage[data-phase="maillard"] .rs-pname-maillard,.rs-stage[data-phase="fc"] .rs-pname-fc,.rs-stage[data-phase="dev"] .rs-pname-dev,.rs-stage[data-phase="cool"] .rs-pname-cool{color:var(--ink);font-weight:600}
+.rs-axis{position:relative;height:13px}
+.rs-tick{position:absolute;transform:translateX(-50%);font-size:9.5px;color:#a0a0a4;font-variant-numeric:tabular-nums}
+.rs-axis-unit{position:absolute;right:0;font-size:9.5px;color:#a0a0a4}
+
+@media (max-width:560px){
+  .iso-plate{padding:38px 8px 92px}
+  .rs-art{margin:0 -4px}
+  .rs-lab{font-size:9px;padding:0 2px}
+  .rs-lab-wide{display:none}
+  .rs-curve-plot{height:104px}
+  .rs-mark b,.rs-sc-label,.rs-et-label,.rs-bt-label{font-size:8.5px}
+  .rs-mark-below b{left:-4px}
+  .rs-pname{font-size:9px}
+  .rs-wide,.rs-axis-unit{display:none}
+}
+
+/* ---- SVG: housing cut faces, drum interior ---- */
+.rs-insul{fill:color-mix(in srgb,#c8a165 18%,#fff);stroke:var(--anatomy-faint);stroke-width:.4}
+.rs-drum{--anatomy-shade-0:#d2d1cc;--anatomy-shade-1:#dbdad5;--anatomy-shade-2:#e4e3de;--anatomy-shade-3:#ecebe7}
+.rs-in.iso-shade[data-shade="0"]{fill:#cfcec9}.rs-in.iso-shade[data-shade="1"]{fill:#d8d7d2}.rs-in.iso-shade[data-shade="2"]{fill:#e1e0db}.rs-in.iso-shade[data-shade="3"]{fill:#e9e8e4}
+.rs-cut{fill:#fff;stroke:var(--anatomy-mid);stroke-width:.5}
+.rs-paddle{fill:#b3b2ab;stroke:var(--anatomy-mid);stroke-width:.45;stroke-linejoin:round}
+.rs-bed-top{fill:color-mix(in srgb,var(--bean) 72%,#fff);stroke:color-mix(in srgb,var(--bean) 70%,#000);stroke-width:.45;stroke-linejoin:round}
+.rs-bed-cut{fill:color-mix(in srgb,var(--bean) 55%,#fff);stroke:color-mix(in srgb,var(--bean) 60%,#000);stroke-width:.5}
+.rs-bean{fill:var(--bean);stroke:color-mix(in srgb,var(--bean) 55%,#000);stroke-width:.35}
+.rs-bean-cut{fill:color-mix(in srgb,var(--bean) 80%,#fff)}
+.rs-bean-tray{fill:var(--bean-tray);stroke:color-mix(in srgb,var(--bean-tray) 55%,#000)}
+.rs-bean-fill{fill:color-mix(in srgb,var(--bean) 75%,#fff)}
+.rs-tray-bed{fill:color-mix(in srgb,var(--bean-tray) 60%,#fff)}
+.rs-pop{fill:none;stroke:var(--ink);stroke-width:.7;stroke-linecap:round}
+.rs-cavity{fill:#d6d5d0}
+.rs-floor{fill:#e9e8e4;stroke:var(--anatomy-lo);stroke-width:.4}
+.rs-arm-top{fill:#fff;stroke:var(--anatomy-mid);stroke-width:.45;stroke-linejoin:round}
+.rs-arm-side{fill:#dcdcd9;stroke:var(--anatomy-mid);stroke-width:.45;stroke-linejoin:round}
+.rs-glass{fill:color-mix(in srgb,var(--bean) 45%,#eef3fa)}
+.rs-glass-shine{fill:none;stroke:#fff;stroke-width:1;stroke-linecap:round}
+.rs-mouth{fill:#5a4c40}
+.rs-mouth-beans{fill:var(--bean)}
+.rs-lcd-bg{fill:#26303a}
+.rs-lcd{fill:#9fe0b8;font-family:var(--anatomy-mono);font-variant-numeric:tabular-nums}
+
+/* flames: a blue gas flame with a small warm core; height follows the burner setting */
+.rs-flame{animation:rs-flick 1.1s ease-in-out infinite alternate}
+.rs-flame-o{fill:color-mix(in srgb,#0b4fc0 30%,#fff);transform:scaleY(var(--gas,1));transition:transform .5s}
+.rs-flame-i{fill:color-mix(in srgb,#b4552f 55%,#fff);transform:scale(.5,calc(var(--gas,1) * .55));transition:transform .5s}
+@keyframes rs-flick{0%{opacity:.85}100%{opacity:1}}
+[data-live="flames"]{transition:opacity .5s}
+
+/* wisps: steam off the tray, CO2 and smoke out of the stack */
+.rs-wisp{fill:#c4ccd8;opacity:0;animation:rs-rise 3.3s linear infinite}
+.rs-wisp-co2{fill:#8a93a6}
+@keyframes rs-rise{0%{transform:translateY(0) scale(.6);opacity:0}25%{opacity:var(--a,0)}100%{transform:translateY(-26px) scale(1.5);opacity:0}}
+.rs-wisp{transform-box:fill-box;transform-origin:center;filter:blur(1.6px)}
+.rs-probe .iso-fill,.rs-probe .iso-top,.rs-probe .iso-shade{fill:#9a9a9e}
+
+.rs-stage:not([data-run]) *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.rs-stage *{animation:none!important}}

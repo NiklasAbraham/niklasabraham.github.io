@@ -1,0 +1,27 @@
+{
+ "label": "Competitive occupancy of a receptor",
+ "type": "formula",
+ "spec": {
+  "type": "formula",
+  "title": "Two ligands, one site: how much of the receptor adenosine still reaches",
+  "main_latex": "f_A = \\frac{[A]/K_A}{1 + [A]/K_A + [C]/K_C}",
+  "steps": [
+   {
+    "latex": "[A],\\ [C]",
+    "explanation": "The free concentrations of adenosine and caffeine near the receptor."
+   },
+   {
+    "latex": "K_A,\\ K_C",
+    "explanation": "Their dissociation constants: the concentration at which each alone would occupy half the receptors. For caffeine at the human A2A receptor K_C is about 2.4 µM, at A1 about 12 µM."
+   },
+   {
+    "latex": "1 + [A]/K_A + [C]/K_C",
+    "explanation": "At equilibrium a receptor is empty, holds adenosine or holds caffeine, in proportion to 1, [A]/K_A and [C]/K_C. Only one ligand fits at a time: that is what competitive means."
+   },
+   {
+    "latex": "[A] = K_A:\\quad f_A = \\tfrac{1}{2} \\;\\to\\; \\tfrac{1}{1 + 1 + 5/2.4} \\approx 0.25",
+    "explanation": "Suppose adenosine sits at its own K_A, so that it fills half the receptors. Add 5 µM caffeine, the plasma level of a cup or two: adenosine's share falls to a quarter. The fatigue signal is halved, not switched off, and more adenosine (a longer day) wins some receptors back."
+   }
+  ]
+ }
+}

@@ -17,3 +17,7 @@ bin/food_article/cache/
 bin/ai_article/cache/
 bin/diffusion_gallery/preview/
 bin/oil_article/cache/shots/
+
+# coffee post: raw FLUX candidates and anatomy screenshots (regenerable)
+bin/coffee_article/images/raw/
+bin/coffee_article/anatomy/*/shots/
