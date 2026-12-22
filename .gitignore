@@ -21,3 +21,6 @@ bin/oil_article/cache/shots/
 # coffee post: raw FLUX candidates and anatomy screenshots (regenerable)
 bin/coffee_article/images/raw/
 bin/coffee_article/anatomy/*/shots/
+bin/tbm_article/dev/main.css
+bin/tbm_article/cache/
+bin/tbm_article/dev/post.md

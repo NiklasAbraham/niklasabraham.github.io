@@ -1,0 +1,3 @@
+{%- comment -%} A source tag: {% include tbm-ref.html k="key" %}; entries in _data/tbm_article/refs_tech.yml and refs_biz.yml {%- endcomment -%}
+{%- assign all = site.data.tbm_article.refs_tech | concat: site.data.tbm_article.refs_biz -%}
+{%- assign r = all | where: "key", include.k | first -%}<sup class="oil-ref tb-ref"><a href="#r-{{ include.k }}" title="{{ r.title | escape }}">[{{ r.short | default: include.k }}]</a></sup>

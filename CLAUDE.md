@@ -100,3 +100,8 @@ Niklas wanted the physics-first post *and* the biology with 3D, so section 00 "T
 
 `_posts/2026-11-26-paperify.md` (`/blog/2026/paperify/`): a PDF maker that runs in the reader's browser (what runs where, which step is a model, a network audit, three things that broke). Figures: two inline-SVG cards (`.concept.bx.pp`), an audit card, screenshots of the live tool in `assets/paperify-article/`; styles `_sass/_paperify_article.scss`. Source tags `{% include pp-ref.html k=… %}` from `_data/paperify_article/refs.yml` (status opened / own / used / snippet; "own" is a project test described in the post's "The numbers" table and in `bin/paperify_article/README.md`). The tool is `~/code/friction-browser` (repo `friction-project-hub`, folder `browser/`), live at paperify.folaint.de; if a number in the post changes there (page counts, timings, model size), re-run the named test and fix the text. The post names no third person from the project and reproduces no figure of another author's page.
 
+
+## Tunnel-boring-machine post
+`_posts/2026-12-22-tunnel-boring-machine.md` is generated: edit `bin/tbm_article/prose/*.md` and run `python3 bin/tbm_article/assemble.py --publish`
+(README there). Figures are `{% include tbm.html kind="d3|phys|biz:<name>" %}`; the parametric machine is `assets/js/tbm-model.js`, business data
+`assets/tbm-article/biz.json` (built by `build_biz.py`), sources `_data/tbm_article/refs_*.yml`. Quick render of this post alone: `bin/tbm_article/dev/preview.sh 4011`.

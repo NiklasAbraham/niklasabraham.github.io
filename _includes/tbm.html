@@ -1,0 +1,2 @@
+{%- comment -%} An interactive figure of the tunnel-boring-machine long read: kind= "d3:machine" | "phys:…" | "biz:…" (module:figure, see assets/js/tbm-figs.js), title=, caption=, wide=1 to break out of the text column, ratio= reserves height before it loads {%- endcomment -%}
+<figure data-tb="{{ include.kind }}" data-title="{{ include.title | escape }}" data-caption="{{ include.caption | escape }}"{% if include.wide %} class="tb-wide"{% endif %} id="{{ include.id | default: include.kind | replace: ':', '-' }}"></figure>

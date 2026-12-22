@@ -1,0 +1,7 @@
+// Business figures of the TBM long read (assets/js/tbm-biz.js)
+.tz-svg { display: block; width: 100%; height: auto; }
+.tz-hot { cursor: pointer; outline: none; &:focus-visible { stroke: #04204b; stroke-width: 2px; } }
+.tz-read { min-height: 3.2em; padding: 0.45rem 0.1rem 0; border-top: 1px solid #e3e8f0; margin-top: 0.4rem; .oil-ref { vertical-align: baseline; } }
+.tz-src { font-size: 0.72rem; color: #6b7280; a { color: inherit; text-decoration: underline; text-underline-offset: 2px; } }
+.tz-map { overflow-x: auto; }
+@media (max-width: 640px) { .tz-read { min-height: 5em; } .tz-map svg { width: 700px; max-width: none; } }

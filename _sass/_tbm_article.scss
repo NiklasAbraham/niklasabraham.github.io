@@ -1,0 +1,34 @@
+// Tunnel-boring-machine long read (/blog/2026/tunnel-boring-machine/). Frame, controls and chips are the budget
+// article's (.concept.bx, .bx-*); source tags reuse .oil-ref / .oil-refs. 3D figure styles in _tbm_3d.scss, business in _tbm_biz.scss.
+.concept.tb { .bx-stage { padding: 0.5rem 0.7rem 0.6rem; } .bx-legend { display: block; } }
+.tb-t { font-family: 'Inter', system-ui, sans-serif; }
+.tb-param { display: inline-flex; align-items: center; gap: 0.45rem; margin: 0; }
+.tb-out { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.74rem; font-weight: 600; min-width: 4.6em; color: #04204b; }
+.tb-read { font-family: 'Inter', system-ui, sans-serif; font-size: 0.84rem; line-height: 1.55; color: var(--global-text-color-light); b { color: var(--global-text-color); font-weight: 600; } }
+@media (min-width: 1100px) {
+  .tb-wide {
+    margin-left: calc(-1 * clamp(0px, calc((100vw - 1300px) / 2), 220px));
+    margin-right: calc(-1 * clamp(0px, calc((100vw - 1300px) / 2 + 215px), 220px));
+  }
+}
+.tb-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; margin: 1rem 0 1.4rem;
+  th, td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid #e3e8f0; vertical-align: top; }
+  th { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: #6b7280; font-weight: 500; } }
+@media (max-width: 640px) { .tb-table { font-size: 0.76rem; display: block; overflow-x: auto; } .tb-param { width: 100%; .bx-range { flex: 1; } .bx-lbl { min-width: 7.5em; } } }
+.concept.tb .bx-ctrl { flex-direction: column; align-items: stretch; gap: 0.45rem; }
+.tb-row { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; align-items: center; }
+.tb-draw svg { display: block; width: 100%; height: auto; }
+.tb-halo { paint-order: stroke; stroke: #fff; stroke-width: 3.5px; stroke-linejoin: round; }
+.tb-key { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; font-size: 0.76rem; color: var(--global-text-color-light); margin-bottom: 0.35rem;
+  span { display: inline-flex; align-items: center; gap: 0.35rem; } i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; } }
+.tb-pre { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.tb-prow { display: grid; grid-template-columns: 12.5rem 1fr; gap: 0.5rem; align-items: center; padding: 0.22rem 0; .bx-seg { flex-wrap: wrap; justify-self: start; } }
+.tb-scroll { overflow-x: auto; }
+.tb-gt { width: 100%; border-collapse: collapse; margin: 0.7rem 0 0.2rem; font-size: 0.82rem; display: table;
+  th { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.62rem; font-weight: 500; letter-spacing: 0.04em; text-transform: uppercase; color: #6b7280; text-align: left; vertical-align: bottom; }
+  th, td { padding: 0.34rem 0.45rem; border: 0; border-bottom: 1px solid #e3e8f0; } td.m { font-size: 1.05rem; line-height: 1; } small { color: #8a93a6; } tr.best td { background: rgba(19, 131, 116, 0.07); } }
+@media (max-width: 640px) { .tb-prow { grid-template-columns: 1fr; gap: 0.15rem; .bx-seg button { padding: 0.24rem 0.42rem; font-size: 0.68rem; } } .tb-gt { min-width: 560px; } .tb-row { gap: 0.35rem; } }
+// not yet drawn: keeps its number and its room, so that nothing jumps when it loads
+article.da figure[data-tb]:not(.concept) { counter-increment: figno; min-height: 560px; }
+@media (max-width: 640px) { .tb-table th, .tb-table td { min-width: 7.5rem; } }
+.tb-hero { margin: 1.6rem 0 1.8rem; img { width: 100%; height: auto; display: block; border: 1px solid #e3e8f0; border-radius: 10px; background: #fff; } figcaption { font-size: 0.8rem; color: var(--global-text-color-light); margin-top: 0.5rem; } }

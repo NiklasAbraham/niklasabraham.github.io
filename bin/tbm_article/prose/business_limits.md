@@ -1,0 +1,7 @@
+- **Prices of machines are rare and not alike.** Some include transport, spare parts or crews, and most do not say. The two Chinese dots are ranges from one market report.
+- **Market shares are claims.** Makers and state media publish them, and no neutral count was found. Counts of Chinese output differ by up to a fifth for the same year.
+- **The customs data are an upper bound.** The code also covers coal cutters, and parts travel under other codes.
+- **Two figures are models of mine.** The drill and blast side of the break-even figure and all terms in the cash figure are chosen, not measured.
+- **The reason why China held the machines is not documented.** The article reports what the German ambassador said.
+- **Costs per kilometre** are from the Transit Costs Project (CC BY-NC 4.0). The choice of lines and the medians are mine, some countries have only three or four lines, and recent projects are often still estimates.
+- **Profits of contractors and of parts suppliers** were not found. What the article says about them is a judgement and is worded as one.
