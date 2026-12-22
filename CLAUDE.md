@@ -10,6 +10,9 @@ al-folio Jekyll site, self-hosted on niklas-abraham.de. Deploy from this folder 
   slide-like figures. Figures are the light `.concept.bx` cards of the food and AI posts (white stage, ink #04204b,
   blue #0b4fc0, warm #b4552f, teal #138374), at text width, set inside the prose with the caption under the card.
   Niklas rejected the reel look of the oil post on 26 Oct 2026 ("clean, fact-based, like the others").
+- **The post is about the subject, not about what prompted it.** No opener, section, note or caption about the reel, video or
+  post Niklas sent (no "I saw a short video", no claim-by-claim check) unless he asks for one; keep the facts worth keeping in the
+  normal sections. Niklas, 22 Dec 2026, on the tunnel-boring-machine post.
 - **The blog index is newest first.** Do not set `pinned: true` on a post unless Niklas asks for it.
 
 - **No stat-tile row at the top.** No grid of headline numbers ("2,925 TWh / 59.8 % / 89 EUR/MWh …")
@@ -104,4 +107,6 @@ Niklas wanted the physics-first post *and* the biology with 3D, so section 00 "T
 ## Tunnel-boring-machine post
 `_posts/2026-12-22-tunnel-boring-machine.md` is generated: edit `bin/tbm_article/prose/*.md` and run `python3 bin/tbm_article/assemble.py --publish`
 (README there). Figures are `{% include tbm.html kind="d3|phys|biz:<name>" %}`; the parametric machine is `assets/js/tbm-model.js`, business data
-`assets/tbm-article/biz.json` (built by `build_biz.py`), sources `_data/tbm_article/refs_*.yml`. Quick render of this post alone: `bin/tbm_article/dev/preview.sh 4011`.
+`assets/tbm-article/biz.json` (built by `build_biz.py`), sources `_data/tbm_article/refs_*.yml`. The static imports between the
+`tbm-*.js` modules carry `?v=N` (nginx caches JS for 7 days): raise N when an imported module changes. Very long reads can set
+`data-rail="parts"` on the article for the calmer contents rail (one row per part, short names in `data-rail` on each `h2`). Quick render of this post alone: `bin/tbm_article/dev/preview.sh 4011`.

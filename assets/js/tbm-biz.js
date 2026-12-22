@@ -1,9 +1,9 @@
 // Business figures of the tunnel-boring-machine long read. Data: assets/tbm-article/biz.json (bin/tbm_article/build_biz.py);
 // every row there carries its source keys, shown as links in the line under each chart.
-import { INK, BLUE, WARM, TEAL, MUTED, RULE, GOLD, REDUCED, h, S, T, fmt, frame, seg, setSeg, chip, param, scale, ticks, axisX, axisY, svgBox, load, ASSETS, WORLD } from './tbm-ui.js';
+import { INK, BLUE, WARM, TEAL, MUTED, RULE, GOLD, REDUCED, h, S, T, fmt, frame, seg, setSeg, chip, param, scale, ticks, axisX, axisY, svgBox, load, ASSETS, WORLD } from './tbm-ui.js?v=2';
 
 let NAMES = {};
-const data = () => load(ASSETS + 'biz.json').then((d) => { NAMES = d.refs; return d; });
+const data = () => load(ASSETS + 'biz.json' + new URL(import.meta.url).search).then((d) => { NAMES = d.refs; return d; });
 const LAND = { DE: BLUE, CN: WARM, JP: TEAL, US: INK, FR: GOLD };
 const LANDN = { DE: 'Germany', CN: 'China', JP: 'Japan', US: 'United States', FR: 'France' };
 const src = (keys) => keys?.length ? ` <span class="tz-src">Source: ${keys.map((k) => `<a href="#r-${k}">${NAMES[k] || k}</a>`).join(', ')}</span>` : '';
@@ -153,6 +153,7 @@ async function records(root) {
 }
 
 // 7 ---- cost of underground transit lines per kilometre
+const years = (a, b) => { const A = +a > 0, B = +b > 0; return A && B ? `, ${a} to ${b}` : A ? `, begun ${a}` : B ? `, opened ${b}` : ''; }; // the data set leaves some years out
 async function kmcost(root) {
   const { ctrl, stage } = frame(root, 'chart'), d = await data(); let mode = 'med';
   ctrl.append(row(h('span', { class: 'bx-lbl' }, 'Order'), seg([['med', 'Median cost'], ['n', 'Number of lines']], mode, (v) => { mode = v; ch.go(); })));
@@ -160,7 +161,7 @@ async function kmcost(root) {
     axisX(g, x, ph ? [100, 300, 1000, 3000] : [50, 100, 200, 500, 1000, 2000, 5000], 14, H - 44, (v) => '$' + (v >= 1000 ? fmt(v / 1000, 0) + 'bn' : v + 'm'), 'per kilometre, dollars of 2023 at purchasing power');
     L.forEach((c, i) => { const y = 28 + i * rh, q = S('g', {}); q.append(S('rect', { x: 0, y: y - 11, width: W, height: rh, fill: 'transparent' }), T(x0 - 8, y + 4, ph && c.n.length > 13 ? c.n.replace('United Kingdom', 'UK').replace('United States', 'US') : c.n, { s: 12, a: 'end', w: ['China', 'Germany', 'United States'].includes(c.n) ? 700 : 400 }));
       hot(q, () => { const a = c.rows[0], b = c.rows.at(-1); ch.say(`<b>${c.n}</b>: ${c.rows.length} lines, median $${fmt(c.med)} million a kilometre. Cheapest: ${a[2]} at ${fmt(a[0])}. Dearest: ${b[2]} at ${fmt(b[0])}.${src(c.src)}`); }); g.append(q);
-      c.rows.forEach((r) => g.append(hot(S('circle', { cx: x(r[0]), cy: y, r: Math.max(2.4, Math.min(6, Math.sqrt(r[1]))), fill: BLUE, 'fill-opacity': c.rows.length > 60 ? 0.13 : 0.3 }), () => ch.say(`<b>${r[2]}</b> (${c.n}, ${r[3]} to ${r[4]}): ${fmt(r[1], 1)} km at $${fmt(r[0])} million a kilometre.${src(c.src)}`))));
+      c.rows.forEach((r) => g.append(hot(S('circle', { cx: x(r[0]), cy: y, r: Math.max(2.4, Math.min(6, Math.sqrt(r[1]))), fill: BLUE, 'fill-opacity': c.rows.length > 60 ? 0.13 : 0.3 }), () => ch.say(`<b>${r[2]}</b> (${c.n}${years(r[3], r[4])}): ${fmt(r[1], 1)} km at $${fmt(r[0])} million a kilometre.${src(c.src)}`))));
       g.append(S('line', { x1: x(c.med), x2: x(c.med), y1: y - 9, y2: y + 9, stroke: WARM, 'stroke-width': 3 }), T(x1 + 8, y + 4, fmt(c.med), { s: 12, c: WARM, w: 600 })); });
     g.append(T(x1 + 8, 12, 'median', { s: 11, c: WARM })); return g; });
   ch.say('Each dot is a line or a phase, its size grows with length. Point at or tap a dot or a country.');

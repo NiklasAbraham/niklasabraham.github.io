@@ -32,12 +32,31 @@ export function disc({ d = 432, T = 19, S = 80, p = 6, ucs = 100, bts = 8, psi =
   const F = P * phi * r * T / (1 + psi) / 1000;
   return { F, Fn: F * Math.cos(phi / 2), Fr: F * Math.sin(phi / 2), P, phi };
 }
-// A rock machine: n face cutters at spacing S, lever arm 0.59 R (mean radius of an evenly tracked face with a denser gauge)
-export function rockTbm({ D = 9.4, S = 80, p = 6, ucs = 100, bts = 8, d = 432, T = 19, vg = 2.5, n }) {
-  const f = disc({ d, T, S, p, ucs, bts }), N = n || Math.round(D / 2 * 1000 / S), rpm = vg * 60 / (Math.PI * D);
-  const thrust = N * f.Fn, torque = N * f.Fr * 0.59 * D / 2, kW = torque * rpm * 2 * Math.PI / 60, A = Math.PI * D * D / 4;
-  const v = p * rpm; // mm/min
-  return { ...f, N, rpm, thrust, torque, kW, v, mh: v * 60 / 1000, se: kW / 1000 / (A * v / 1000 / 60) }; // MJ/m3
+// Why a wheel is cheap to pull: the rock's push is spread over the contact arc phi and passes through the free axle at phi/2, so Fr/Fn = tan(phi/2) ~ sqrt(p/d)
+export const rolling = (p, d) => Math.tan(Math.acos((d / 2 - p) / (d / 2)) / 2);
+// Reach of a tensile crack round a pressurised pocket of radius a in an elastic body: hoop stress P (a/x)^2 falls to the tensile strength at x (order of magnitude)
+export const crackReach = (P, bts, a) => a * Math.sqrt(P / bts);
+// Rate limit of the head from the speed limit of a disc (m/min): rpm = vL / (pi D). Rostami & Chang 2017, eq. 1
+export const rpmMax = (vL, D) => vL / (Math.PI * D);
+
+// The whole rock head, one cutter per track. Flat face with spacing S, then a rounded gauge (radius 500 mm, tilt up to 65 deg, ten cutters, tracks 57 mm apart).
+// A tilted cutter goes in by p cos a and gives cos a of its force to the thrust. mm, MPa, kN, kNm, kW.
+export function head({ D = 9.4, S = 80, p = 6, ucs = 100, bts = 8, d = 432, T = 19, rpm = 5, Rg = 500, amax = 65, ng = 10 }) {
+  const R = D * 500, am = amax * rad, Rf = R - Rg * Math.sin(am), nf = Math.max(1, Math.round(Rf / S)), s = Rf / nf, c = [];
+  for (let i = 0; i < nf; i++) c.push({ r: (i + 0.5) * s, a: 0, s });
+  for (let j = 1; j <= ng; j++) c.push({ r: Rf + Rg * Math.sin(am * j / ng), a: am * j / ng, s: Rg * am / ng });
+  let F = 0, M = 0;
+  for (const k of c) { const f = disc({ d, T, S: k.s, p: p * Math.cos(k.a), ucs, bts }); k.Fn = f.Fn; k.Fr = f.Fr; k.r /= 1000; F += k.Fn * Math.cos(k.a); M += k.Fr * k.r; k.F = F; k.M = M; k.v = 2 * Math.PI * k.r * rpm / 60; }
+  const A = Math.PI * D * D / 4, kW = M * 2 * Math.PI * rpm / 60;
+  return { c, N: c.length, thrust: F, torque: M, kW, A, mh: p * rpm * 0.06, ...energy({ F, M, p, A }), rim: c[c.length - 1].v, spin: c[c.length - 1].v * 60 / (Math.PI * d / 1000), roll: 2 * Math.PI * R / p / 1000 };
+}
+// Work per cubic metre of rock, MJ/m3 (= MPa): turning 2 pi M / (p A) and pushing F / A. F kN, M kNm, p mm per turn, A m2 (Zhou et al. 2023, eqs. 15-19)
+export const energy = ({ F, M, p, A }) => ({ seTurn: 2 * Math.PI * M / (p * A), sePush: F / A / 1000, se: 2 * Math.PI * M / (p * A) + F / A / 1000 });
+
+// Torque of an earth pressure head in soil, main parts after Farrokh et al. 2025, fig. 2 (kNm): peeling, tips dragging, front, back, rim, openings.
+export function softTorque({ R = 4.6, p = 13, qu = 1000, mu = 0.1, tip = 9811, P = 207, open = 0.33, W = 0.7, tau = 20.7 }) {
+  const disk = 2 * Math.PI / 3 * R ** 3; // integral of 2 pi r^2 dr: the lever arm is already in it, hence D cubed
+  return { peel: qu * p / 1000 * R * R / 2, tips: mu * tip * R / 2, front: disk * mu * P * (1 - open), back: disk * mu * P * (1 - open) / 2, rim: 2 * Math.PI * R * R * W * mu * P, openings: disk * tau * open };
 }
 
 // Settlement trough (Peck, Gauss): volume loss VL in %, axis depth z0, i = K z0

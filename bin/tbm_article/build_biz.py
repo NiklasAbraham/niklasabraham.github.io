@@ -123,7 +123,7 @@ SLIPS = [
 
 # --- India: machines in the news, one row per project ------------------------------------------------------------------------------
 INDIA = [
- dict(n='Delhi Airport Express', y=2008, d=6.6, k=4, mk='hk', where='Two pairs; the two of the reel dug package C1', src=['tt-delhi', 'cw-delhi', 'hk-delhi']),
+ dict(n='Delhi Airport Express', y=2008, d=6.6, k=4, mk='hk', where='Two pairs; one pair dug package C1', src=['tt-delhi', 'cw-delhi', 'hk-delhi']),
  dict(n='Mumbai Coastal Road South', y=2021, d=12.19, k=1, mk='cn', where='Mavala, a Chinese slurry machine, bored both tubes', src=['mrg-gmlr']),
  dict(n='Goregaon to Mulund road', y=2026, d=14.42, k=2, mk='terratec', where='Assembly of the first began in March 2026', src=['mrg-gmlr']),
  dict(n='Mumbai to Ahmedabad railway', y=2026, d=13.6, k=3, mk='hk', where='Built in Guangzhou, held at Chinese customs, first one started in July 2026', src=['pib', 'swa-hsr', 'bt-2025']),

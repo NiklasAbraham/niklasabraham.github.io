@@ -7,17 +7,40 @@ R = Path(__file__).resolve().parents[2]; P = R / 'bin/tbm_article/prose'
 POST = R / ('_posts/2026-12-22-tunnel-boring-machine.md' if '--publish' in sys.argv else 'bin/tbm_article/dev/post.md')  # a draft until it is ready: the live site is built from the working tree
 rd = lambda n: (P / n).read_text() if (P / n).exists() else ''
 head, tech, biz, limits, bl = rd('head.md'), rd('tech.md'), rd('business.md'), rd('limits.md'), rd('business_limits.md').strip()
-# the section on the reel stands first, whichever file it is written in
-reel = rd('reel.md')
-body = '\n\n'.join(x.strip() for x in (reel, tech, biz, limits.replace('@@BIZLIMITS@@', bl)) if x.strip())
-n = 0; toc = []; parts = []
-def num(m):
-    global n; n += 1; toc.append((m[1], m[2])); return f'<h2 id="{m[1]}"><span class="num">{n:02d}</span>{m[2]}</h2>'
-body = re.sub(r'<h2 id="([^"]+)"><span class="num">\d+</span>(.*?)</h2>', num, body)
-nav = '<nav class="da-toc" markdown="0">\n<span class="lbl">Contents</span>\n<ol>\n' + '\n'.join(f'<li><a href="#{i}">{re.sub("<[^>]+>", "", t)}</a></li>' for i, t in toc) + '\n</ol>\n</nav>'
+body = '\n\n'.join(x.strip() for x in (tech, biz, limits.replace('@@BIZLIMITS@@', bl)) if x.strip())
+# short names for the contents rail (da-guide.js, data-rail="parts"); a section without one keeps its full title
+SHORT = {'hole': 'Why a hole closes', 'machine': 'Taken apart', 'types': 'Four machine types', 'ground': 'Which for which ground',
+         'head': 'The cutterhead', 'disc': 'Breaking rock', 'drive': 'Drive and bearing', 'face': 'Holding the face', 'screw': 'You drive',
+         'thrust': 'Thrust', 'ring': 'Building a ring', 'settle': 'Settlement above', 'cycle': 'A day underground',
+         'people': 'People at the face', 'launch': 'Start and arrival', 'wrong': 'When it goes wrong', 'makers': 'The makers',
+         'history': 'Who went broke', 'china': 'How China overtook', 'order': 'How an order pays', 'price': 'Price of a machine',
+         'bill': "Share of the bill", 'blast': 'Machine or dynamite', 'perkm': 'Cost per kilometre', 'risk': 'Who pays surprises',
+         'trade': 'Trade war', 'india': 'India', 'boringco': 'The Boring Company', 'earn': 'Who earns', 'limits': 'What is unknown',
+         'sources': 'Sources'}
+ROMAN = ['I', 'II', 'III', 'IV', 'V', 'VI']
+n = 0; p = 0; toc = []; groups = []
+def walk(m):
+    global n, p
+    if m['part'] is not None:  # parts are numbered here, whatever the prose file says
+        label = m['label']
+        if label.startswith('Part '): label = 'Part ' + ROMAN[p]; p += 1
+        groups.append((m['part'], []))
+        return f'<p class="da-part">{label}<strong>{m["part"]}</strong></p>'
+    n += 1; toc.append((m['id'], m['title']))
+    if not groups: groups.append(('', []))
+    groups[-1][1].append((n, m['id'], m['title']))
+    rail = SHORT.get(m['id'])
+    attr = f' data-rail="{rail}"' if rail else ''
+    return f'<h2 id="{m["id"]}"{attr}><span class="num">{n:02d}</span>{m["title"]}</h2>'
+body = re.sub(r'<p class="da-part">(?P<label>[^<]*)<strong>(?P<part>[^<]*)</strong></p>|<h2 id="(?P<id>[^"]+)"><span class="num">\d+</span>(?P<title>.*?)</h2>', walk, body)
+# one contents box for narrow screens, grouped by part (from 1200 px the rail replaces it)
+def box(name, items):
+    lis = ''.join(f'<li value="{k}"><a href="#{i}">{re.sub("<[^>]+>", "", t)}</a></li>\n' for k, i, t in items)
+    return f'<span class="grp">{name}</span>\n<ol>\n{lis}</ol>\n'
+nav = '<nav class="da-toc tb-toc" markdown="0">\n<span class="lbl">Contents</span>\n' + ''.join(box(*g) for g in groups if g[1]) + '</nav>'
 figs = re.findall(r'include tbm\.html kind="([^"]+)"', body); d3 = [f for f in figs if f.startswith('d3:')]
 words = len(re.sub(r'\{%.*?%\}|<[^>]+>', ' ', body).split()); read = round((words / 230 + 1.5 * len(figs)) / 5) * 5
-out = head.replace('@@READ@@', str(read)).replace('@@FIGS@@', str(len(figs))).replace('@@D3@@', str(len(d3))).replace('@@PARTS@@', rd('parts.md').strip()).replace('@@TOC@@', nav) + body + '\n'
+out = head.replace('@@READ@@', str(read)).replace('@@FIGS@@', str(len(figs))).replace('@@D3@@', str(len(d3))).replace('@@TOC@@', nav) + body + '\n'
 err = []
 keys = set(); 
 for f in ('refs_tech.yml', 'refs_biz.yml'):

@@ -83,7 +83,7 @@ Volume explains the price. To see what else is in it, look at what a buyer order
 
 <h2 id="order"><span class="num">00</span>An order is a project</h2>
 
-Nobody buys a tunnel boring machine from a catalogue. A city, a railway or a road agency lets a contract for a tunnel. Three or four groups of builders bid, and each has asked the makers for a price beforehand. The winner orders the machine, often within weeks, because everything else waits for it. The usual delivery time for the large ones is **8 to 14 months** {% include tbm-ref.html k="hk-ar24" %}. In that time the maker designs it around the ground report, buys the bearing and the motors, welds the shield, puts everything together in the hall, runs it in front of the customer (the "factory acceptance test" of the reel), takes it apart again and ships it in many loads.
+Nobody buys a tunnel boring machine from a catalogue. A city, a railway or a road agency lets a contract for a tunnel. Three or four groups of builders bid, and each has asked the makers for a price beforehand. The winner orders the machine, often within weeks, because everything else waits for it. The usual delivery time for the large ones is **8 to 14 months** {% include tbm-ref.html k="hk-ar24" %}. In that time the maker designs it around the ground report, buys the bearing and the motors, welds the shield, puts everything together in the hall, runs it in front of the customer (the factory acceptance test), takes it apart again and ships it in many loads.
 
 The buyer is a **contractor**, a building company, and it wants the machine for one job. The final owner of the tunnel usually never owns the machine. There are exceptions: the transport agency of San José bought its 16.4 metre machine itself and paid the maker at milestones of design, production, delivery and assembly {% include tbm-ref.html k="vta" %}.
 
@@ -195,13 +195,17 @@ The ground is an old risk. The new one is a border.
 
 <h2 id="trade"><span class="num">00</span>A machine becomes a weapon of trade</h2>
 
+In 2024 this stopped being theory. Herrenknecht had built three 13.6 metre machines in Guangzhou for the high-speed railway from Mumbai to Ahmedabad {% include tbm-ref.html k="swa-hsr" %}. Two of them were due by October 2024, and they stayed at Chinese customs {% include tbm-ref.html k="swa-hsr" %}. China gave no official reason. Germany's ambassador confirmed that at least three machines were blocked and said it was "for political reasons" {% include tbm-ref.html k="bt-2025" %}. Indian and Chinese soldiers had fought in the Galwan valley in 2020, and India had restricted Chinese companies since.
+
+Two of the machines were unloaded in Mumbai on 23 March 2026, about seventeen months late {% include tbm-ref.html k="swa-hsr" %}. The first began to dig on 5 July 2026 and the second on 18 July, on a stretch of which seven kilometres run under a creek of the sea {% include tbm-ref.html k="pib" %}. A German machine had become a lever in a quarrel between two other countries because of the address of its factory.
+
 {% include tbm.html kind="biz:flows" title="Where China's machines go, <em>2014 to 2025</em>" caption="Chinese exports under customs code 843031 in millions of US dollars. The code covers self-propelled tunnelling machinery and also coal and rock cutters, so the values are an upper bound for complete tunnel boring machines, and parts travel under other codes. Hong Kong and Singapore are partly points of transit. Press play, tap a year, a circle or a country. On a phone the map can be pushed sideways. Data: UN Comtrade." wide=1 %}
 
 China's exports under the customs code of tunnelling machines rose from $317m in 2021 to $794m in 2025 {% include tbm-ref.html k="comtrade" %}. One large project can lift a country to the top for a year. Italy was first in 2024 with $284m, Australia in 2025 with $180m. The values are small for a strategic industry. The weight lies elsewhere: without these machines a buyer's metro, railway or water tunnel stops.
 
 The tonnage says something about price as well. The machines of 2025 weighed 102,267 tonnes, which makes about **7.8 dollars a kilogram** {% include tbm-ref.html k="est-biz" %}. A tunnel machine is sold by weight for little more than good machined steel. The value lies in having it at the right time and in the right width.
 
-On 19 October 2026 China's trade ministry and customs announced export controls, in force since 18 November {% include tbm-ref.html k="mofcom50" %}. The text is short and precise. It covers:
+Two years later the quiet delay became a written rule. On 19 October 2026 China's trade ministry and customs announced export controls, in force since 18 November {% include tbm-ref.html k="mofcom50" %}. The text is short and precise. It covers:
 
 - every full-face tunnel boring machine, for soil and for rock;
 - parts made for them: cutterheads, screw conveyors, segment erectors, main drives;
@@ -212,7 +216,7 @@ Exports to "sensitive countries and regions in dispute with China" need a licenc
 The clause on remanufacturing deserves a second look after what we saw about the second life of machines. A country that already owns Chinese machines can now be cut off from the knowledge to rebuild them. And the rule reaches the German maker as well, since its largest machines for Asia come from Guangzhou. Herrenknecht had 662 of its people in China in 2024 {% include tbm-ref.html k="hk-ar24" %}. When Germany's foreign minister visited the plant in December 2025, the company called itself "the last Western manufacturer of tunnel boring technology" {% include tbm-ref.html k="hk-nansha" %}. Robbins of Ohio would object. But the sentence shows how the company wants to be seen in Berlin: as an industry worth protecting.
 
 {: .da-bridge}
-No country feels this more than the one in the reel.
+No country feels this more than India.
 
 <h2 id="india"><span class="num">00</span>India, the customer everybody wants</h2>
 
@@ -220,11 +224,11 @@ No country feels this more than the one in the reel.
 
 India puts its programme of tunnels at 2.5 to 3 trillion rupees over ten years {% include tbm-ref.html k="systra" %}, some 30 billion dollars. More than 70 machines are at work in twelve cities {% include tbm-ref.html k="swa-hsr" %}. And **no company owned by Indians builds one** {% include tbm-ref.html k="systra" %}. The buyers choose between Herrenknecht, Terratec, CRCHI, STEC, Komatsu and Robbins.
 
-In the circles above the reel's machines can be found again. The four small ones top left dug the Airport Express. The three of 13.6 metres sat in China. The two of 15.62 metres, the largest India has ordered, were built in Chennai. Between 6.6 and 15.62 metres the area of the face grows more than fivefold. That is the step India took in less than twenty years.
+The circles above show the step. The four small ones top left dug Delhi's Airport Express. The three of 13.6 metres are the ones that were held in China. The two of 15.62 metres, the largest India has ordered, were built in Chennai. Between 6.6 and 15.62 metres the area of the face grows more than fivefold. That is the step India took in less than twenty years.
 
 {% include tbm.html kind="biz:imports" title="What India <em>imports</em>" caption="Indian imports under customs code 843031, in millions of US dollars, by country of dispatch. The code also covers coal cutters, and complete machines often cross a border in parts under other codes, so read the shape and not the level. Data: UN Comtrade, as reported by India." %}
 
-The customs statistics carry a trace of the dispute. India's imports under this code from China fell from $94m in 2022 to $36m in 2023 and **$10m in 2024**, the year of the train ride, and returned to $41m in 2025 {% include tbm-ref.html k="comtrade" %}. The dip fits the story of machines held at customs. It proves nothing, since orders come in waves.
+The customs statistics carry a trace of the dispute. India's imports under this code from China fell from $94m in 2022 to $36m in 2023 and **$10m in 2024**, the year the three railway machines were held, and returned to $41m in 2025 {% include tbm-ref.html k="comtrade" %}. The dip fits the story of machines held at customs. It proves nothing, since orders come in waves.
 
 What does a country do in this place? Three answers are being tried.
 
@@ -234,7 +238,7 @@ What does a country do in this place? Three answers are being tried.
 
 **Pay for it.** A subsidy of $1.2bn for construction machinery is under discussion {% include tbm-ref.html k="systra" %}, and imported machines carry a duty of seven per cent since 2021 {% include tbm-ref.html k="swa-hsr" %}.
 
-The advice of the engineers is to work from the outside in: first cutters, screws, erectors and shields, then gearboxes and drives, and the main bearing last {% include tbm-ref.html k="systra" %}. Damage to the seals of the main bearing stopped the machine in Seattle {% include tbm-ref.html k="enr-sr99" %}. So the answer to the last question of the reel is: **if a German company builds in India, you are buying Indian steel and labour, a German design, and core parts from Europe.** You have bought away the Chinese customs office. You have not bought independence.
+The advice of the engineers is to work from the outside in: first cutters, screws, erectors and shields, then gearboxes and drives, and the main bearing last {% include tbm-ref.html k="systra" %}. Damage to the seals of the main bearing stopped the machine in Seattle {% include tbm-ref.html k="enr-sr99" %}. So the answer to whether it still counts as buying German when the machine is built in India is: **if a German company builds in India, you are buying Indian steel and labour, a German design, and core parts from Europe.** You have bought away the Chinese customs office. You have not bought independence.
 
 {: .da-bridge}
 One company claims that all of this will soon be obsolete.

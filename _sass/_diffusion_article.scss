@@ -252,6 +252,33 @@ html[data-theme='dark'] .concept-drawing .da-svgstage { background: var(--global
       svg { max-height: none; width: 1900px; } } }
 }
 body.da-zoom-open { overflow: hidden; }
+// data-rail="parts": one row per part, only the part being read is unfolded, larger type in ink (very long reads)
+#da-rail.rail-parts {
+  font-size: 0.88rem; line-height: 1.4;
+  .tsub { display: none; }
+  .tbrand { margin-bottom: 1.1rem; }
+  .tlabel { display: none; }
+  .rgroup { border-top: 1px solid var(--global-card-border); }
+  button.rpart { display: flex; align-items: center; gap: 0.6rem; width: 100%; margin: 0; padding: 0.7rem 0; border: 0; background: none; cursor: pointer;
+    text-align: left; font: inherit; font-weight: 650; color: var(--global-text-color);
+    span { flex: 0 0 auto; display: none; }
+    &:after { content: "+"; margin-left: auto; font-weight: 400; color: var(--global-text-color-light); } }
+  .rgroup.open button.rpart:after { content: "\2212"; }
+  .rgroup.here button.rpart { color: #0b4fc0; }
+  .rlist { display: none; padding: 0 0 0.6rem; }
+  .rgroup.open .rlist { display: block; }
+  nav a { display: flex; margin: 0; padding: 0.3rem 0.5rem 0.3rem 0.6rem; border-radius: 6px;
+    .tn { flex-basis: 1.3rem; }
+    &.on { background: rgba(11, 79, 192, 0.09); &:before { display: none; } } }
+}
+
+#da-rail.rail-parts nav a, #da-rail.rail-parts nav a:hover { color: var(--global-text-color) !important; }
+#da-rail.rail-parts nav a .tn { color: var(--global-text-color-light) !important; }
+@media (max-width: 1199.98px) { #da-rail.rail-parts { padding-top: 3.6rem; } }   // room for the Contents button
+
+// the tunnel long read's contents box, grouped by part
+.da .da-toc.tb-toc { .grp { display: block; margin-top: 0.9rem; font-weight: 650; } ol { margin-top: 0.2rem; } }
+
 // the theme colours every <a> and its spans; the rail's links stay in the text colours
 #da-rail nav a { color: var(--global-text-color-light) !important; }
 #da-rail nav a:hover, #da-rail nav a.on { color: var(--global-text-color) !important; }

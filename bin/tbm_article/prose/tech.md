@@ -36,7 +36,7 @@ That is one machine. There are several families, and the ground decides between 
 
 **The double shield** is a gripper machine inside a telescope. The rear shield clamps itself to the rock, the front shield bores, and **meanwhile** the segments are set in the tail. Boring and building at the same time is what makes it fast. If the rock is too weak to clamp to, it closes the telescope and pushes off its own ring like a normal shield {% include tbm-ref.html k="daub-sel" %}.
 
-**The earth pressure balance machine**, EPB, is for clay, silt and fine sand. It uses the soil itself as the support. The chamber behind the cutterhead stays full of the soil just dug, kneaded into a paste, and a screw conveyor lets out only as much as comes in. The pressure falls along the screw, by friction, from the pressure of the chamber to that of the tunnel {% include tbm-ref.html k="daub-sel" %}. This is the standard machine for metros, and the kind the reel shows.
+**The earth pressure balance machine**, EPB, is for clay, silt and fine sand. It uses the soil itself as the support. The chamber behind the cutterhead stays full of the soil just dug, kneaded into a paste, and a screw conveyor lets out only as much as comes in. The pressure falls along the screw, by friction, from the pressure of the chamber to that of the tunnel {% include tbm-ref.html k="daub-sel" %}. This is the standard machine for metros.
 
 **The slurry machine** is for gravel and sand under water, and for very large diameters. The chamber is full of bentonite, a clay suspension. It seals the face with a skin of clay particles, presses on it, and carries the cuttings away through a pipe to a separation plant at the surface. In the version Herrenknecht calls Mixshield an air cushion behind a submerged wall sets the pressure {% include tbm-ref.html k="hk-mix" %}: air is springy, so a burst of water or a stopped pump moves the pressure only a little.
 
@@ -64,16 +64,36 @@ The disc at the front has to do contradictory things. It must be open, to let th
 
 {% include tbm.html kind="d3:cutterhead" title="Design <em>a cutterhead</em>" caption="Pick a ground or set the values yourself. The circles are the tracks the tools draw on the face in one turn. In soft ground, scrapers on wide-open spokes peel the soil; in rock, discs on a nearly closed plate crush it. Schematic model of this article." wide=1 %}
 
-A tool at radius $$r$$ travels $$2\pi r$$ per turn, so the outermost ones, the **gauge cutters**, run fastest, wear fastest and decide the diameter of the hole. The rotation is limited by their speed. *Sissi*, one of the Gotthard machines, turned at up to 6 revolutions a minute with a 9.43 metre head {% include tbm-ref.html k="hk-sissi" %}, which gives 3 metres a second at the rim {% include tbm-ref.html k="est-tech" %}. A head twice as wide must turn half as fast. That is why a big machine does not advance as fast as a small one even in the same rock.
+**How fast may it turn?** A tool at radius $$r$$ travels $$2\pi r$$ per turn, so the outermost ones, the **gauge cutters**, run fastest. In rock each tool is a wheel on its own small bearing, and that bearing sets the limit: about 2.75 metres a second for a 17-inch disc, 3.3 for a 19-inch one {% include tbm-ref.html k="rostami2017" %}. At its limit a 17-inch disc spins 122 times a minute while it carries up to 25 tonnes {% include tbm-ref.html k="est-tech" %}. For a head of diameter $$D$$ the limit $$v_L$$ means
+
+$$
+n_{\max} = \frac{v_L}{\pi D}
+$$
+
+*Sissi*, one of the Gotthard machines, had a 9.43 metre head and turned at 6 revolutions a minute {% include tbm-ref.html k="hk-sissi" %}. That is 3.0 metres a second at the rim, between the two limits {% include tbm-ref.html k="est-tech" %}. A head twice as wide must turn half as fast, and at the same depth of cut per turn it advances half as fast. The rock it removes per hour still doubles, because the face is four times as large.
 
 {: .da-bridge}
 In soil a tool is a blade. In rock it is something stranger: a wheel that cuts without an edge.
 
 <h2 id="disc"><span class="num">00</span>How a wheel breaks granite</h2>
 
-A disc cutter is a steel ring about 43 to 50 centimetres across (the trade says 17 to 20 inches) with a blunt rim about two centimetres wide, free to roll on its own bearing. Nothing drives it. The head presses it on the rock and carries it round. Under the rim the rock is crushed to powder; the powder, squeezed, pushes sideways; cracks run out from it, nearly parallel to the surface. When a crack from one track meets the crack from the next track, a flat **chip** as long as a hand springs off. The disc breaks rock in tension, where rock is ten to twenty times weaker than in compression.
+A disc cutter is a steel ring 43 to 50 centimetres across (the trade says 17 to 20 inches) with a blunt rim about two centimetres wide, free to roll on its own bearing. Nothing drives it. The head presses it on the rock and carries it round.
 
-{% include tbm.html kind="phys:disc" title="Discs, cracks and <em>the force they need</em>" caption="Left: three neighbouring tracks in section, penetration exaggerated by about half. Right: normal force on one cutter by the Rostami (CSM) equation as printed in Zhou et al. (2023), for a 432 mm disc with a 19 mm rim. Rock strengths are typical values. Whether the cracks meet is decided here by a rule of thumb (spacing 6 to 20 times the penetration), not by a fracture calculation." wide=1 %}
+**Crushing.** At 5 millimetres of penetration the rim touches the rock over 47 by 19 millimetres, less than a matchbox. The model below puts 213 kilonewtons on that patch, the weight of 22 tonnes, or 240 MPa on average {% include tbm-ref.html k="est-tech" %}. That is more than granite can bear, but the rock around the patch holds it in place, so it cannot fly apart. It turns into a pocket of hard-pressed powder.
+
+**Cracking.** The pocket now acts like a fluid under pressure. It pushes outwards, and the rock around it is stretched along the circumference, as the wall of a pressurised pipe is. In an elastic body this tension falls with the square of the distance:
+
+$$
+\sigma_\theta(x) \approx P\left(\frac{a}{x}\right)^2 \quad\Rightarrow\quad x_{\text{crack}} \approx a\sqrt{\frac{P}{\sigma_t}}
+$$
+
+Rock is about ten to twenty times weaker in tension than in compression. With $$P$$ = 240 MPa, a pocket of radius $$a$$ = 9.5 millimetres (half the rim) and a tensile strength $$\sigma_t$$ of 10 MPa, the tension beats the rock out to about 47 millimetres {% include tbm-ref.html k="est-tech" %}. This is an estimate of size and no more, but the idea is the standard one: a crushed zone under nearly equal pressure from all sides, and tensile cracks that start at its edge {% include tbm-ref.html k="gong2006" %}.
+
+**Chipping.** Some cracks go down and are wasted. Others run sideways, nearly parallel to the surface. When one of them meets the groove of the neighbouring track, a flat **chip** as long as a hand springs off. The estimate gives a crack about half of the 75 to 100 millimetres that designers leave between tracks {% include tbm-ref.html k="rostami2017" %}, so cracks from both sides can meet.
+
+{% include tbm.html kind="phys:disc" title="Discs, cracks and <em>the force they need</em>" caption="Top left: the wheel from the side. The push on the axle and the drag are the two parts of one force, which comes from the contact arc and passes through the axle. Top right: the same wheel seen along its track, between the grooves its neighbours have cut. Below: push on one disc by the Rostami (CSM) equation as printed in Zhou et al. (2023), for a 432 mm disc with a 19 mm rim. Rock strengths are typical values. Whether the cracks meet is decided here by a rule of thumb (spacing 6 to 20 times the penetration), not by a fracture calculation." wide=1 %}
+
+**Spacing.** The useful measure is the **specific energy**, the work spent per cubic metre of rock. Tracks too close together grind to powder what could have come off as a chip. Tracks too far apart leave a ridge, because the cracks end before they meet. In between lies a minimum, typically at a spacing of 10 to 20 times the penetration; values from 6 to 40 have been reported {% include tbm-ref.html k="rostami2017" %}. In one set of laboratory cuts in granite of 174 MPa it lay near 10 {% include tbm-ref.html k="gong2006" %}. The spacing is welded into the head, so the driver looks for the minimum with the only thing left, the penetration.
 
 The force on one cutter follows from the pressure in the crushed zone:
 
@@ -81,14 +101,41 @@ $$
 F = P^0\,\varphi\,r\,T, \qquad P^0 = 2.12\,\sqrt[3]{\frac{S\,\sigma_c^2\,\sigma_t}{\varphi\sqrt{r\,T}}}, \qquad \cos\varphi = \frac{r-p}{r}
 $$
 
-Here $$r$$ is the radius of the disc, $$T$$ the width of its rim, $$S$$ the spacing of the tracks, $$p$$ the penetration per turn, and $$\sigma_c$$ and $$\sigma_t$$ the compressive and tensile strength of the rock {% include tbm-ref.html k="zhou2023" %}. Press twice as hard and you get far more than twice the penetration: the curve in the figure is steep at first and flattens. Boring gently is a waste, so a rock machine always works close to what its bearings can carry.
+Here $$r$$ is the radius of the disc, $$T$$ the width of its rim, $$\varphi$$ the angle of the contact arc, $$S$$ the spacing of the tracks, $$p$$ the penetration per turn, and $$\sigma_c$$ and $$\sigma_t$$ the compressive and tensile strength of the rock {% include tbm-ref.html k="zhou2023" %}. Twice the penetration needs only a quarter more force, once the rock chips at all. Below a critical force it does not: the disc makes powder and gets nowhere {% include tbm-ref.html k="gong2006" %}. So a rock machine works close to what its discs can carry, about 250 kilonewtons for 17 inches and 310 for 19 {% include tbm-ref.html k="rostami2017" %}.
 
-How good is the formula? The paper I took it from tested it on a 6.98 metre machine under Qingdao, in granite of 62.5 MPa. The full calculation, cutter by cutter, gave 7,575 kN and 1,726 kNm; the machine measured 7,005 kN and 1,598 kNm {% include tbm-ref.html k="zhou2023" %}. My shortcut in the figure treats all 46 cutters as equal and evenly spaced, and gives 5,931 kN and 1,467 kNm for the same case, 15 and 8 per cent too low {% include tbm-ref.html k="est-tech" %}. Take the figure as right to within a fifth.
+**Why a wheel.** The rock pushes back along the contact arc, which lies in front of the axle. A free wheel can take no torque, so the sum of these pushes must pass through the axle, tilted backwards by half the arc angle. Its two parts are the **normal force** $$F_n$$, which the thrust jacks supply, and the **rolling force** $$F_r$$, which the motors supply:
 
-For scale: each of Sissi's 66 discs was pressed on the rock with up to 26 tonnes {% include tbm-ref.html k="hk-sissi" %}, the weight of a loaded lorry on a contact patch smaller than a matchbox.
+$$
+\frac{F_r}{F_n} = \tan\frac{\varphi}{2} \approx \sqrt{\frac{p}{d}}
+$$
+
+With 5 millimetres of penetration and a disc of 432 the ratio is 0.11: 213 kilonewtons of push, 23 of pull {% include tbm-ref.html k="est-tech" %}. The strength of the rock has dropped out; only geometry is left. A third force acts sideways, irregularly, and is largest when a chip breaks {% include tbm-ref.html k="gong2006" %}. It does no work, but the ring and the bearing feel it.
 
 {: .da-bridge}
-Pressing is one half of the work; the other half is turning the head against all those wheels, or against a chamber full of mud.
+One wheel is understood. A head carries sixty, each on its own circle, and the machine has to be designed for the sum.
+
+<h2 id="sum"><span class="num">00</span>Adding up the tracks</h2>
+
+All cutters move forward together, so all bite about equally deep and need about the same force. The thrust is then the force on one of them times their number. For the torque each rolling force counts with its lever arm, and the power follows from the speed:
+
+$$
+F = \sum_i F_{n,i}, \qquad M = \sum_i r_i\,F_{r,i}, \qquad P = 2\pi n\,M
+$$
+
+{% include tbm.html kind="phys:head" title="Sixty wheels, <em>one sum</em>" caption="The head from the front, turning in real time. The tail behind each disc is the way it has rolled in the last half second; the gold arrow is the drag on the chosen disc, the dark line its lever arm. Tap a disc or a point in the plots. Force on each disc by the Rostami equation as in the figure before; one disc per track, 80 mm apart on the flat face, closer and tilted at the rounded edge. Speed and load limits after Rostami and Chang (2017). The positions of the discs on their circles are drawn, not taken from a real head." wide=1 %}
+
+For a 9.4 metre head in granite, 5 millimetres deep, the sum is 12.6 meganewtons of thrust, 3.3 meganewton metres of torque and 1.9 megawatts {% include tbm-ref.html k="est-tech" %}. *Sissi*, a machine of that size with 66 discs, was built for 2,500 tonnes (24.5 meganewtons), more than 6 meganewton metres and 3.5 megawatts {% include tbm-ref.html k="hk-sissi" %}. The model asks for about half, which leaves room for harder rock and blunt discs. The torque curve in the figure bends upwards: the outer half of the radius supplies three quarters of it.
+
+**How good is this?** On a 6.98 metre machine under Qingdao, in granite of 62.5 MPa, the discs were measured to need 7,005 kN and 1,598 kNm. The paper that prints the formula calculated 7,575 and 1,726 {% include tbm-ref.html k="zhou2023" %}; my head, with its own guess of the layout, gives 5,720 and 1,256, a fifth too low {% include tbm-ref.html k="est-tech" %}. Another record is less kind. An 8.5 metre machine in Chinese granite of 95 MPa, cutting 7 millimetres deep, ran with 2,600 kNm and 17,900 kN {% include tbm-ref.html k="liu2024" %}. The model has 2,360 for the torque, but only half of the thrust {% include tbm-ref.html k="est-tech" %}. Part of the gap must be friction of the machine itself, which the jacks also have to overcome, and rings that are no longer sharp.
+
+**Where the energy goes.** In Qingdao a cubic metre of rock cost 40.6 megajoules {% include tbm-ref.html k="zhou2023" %}. The push, although it is the larger force by far, moves only 6.5 millimetres per turn, and did less than half a per cent of that work. Turning did the rest {% include tbm-ref.html k="est-tech" %}. Now compare with the strength, for a megajoule per cubic metre is the same unit as a megapascal: 40.6 against 62.5. In the 8.5 metre record eleven of twelve sections lie between 31 and 45 megajoules, at strengths from 35 to 95 MPa {% include tbm-ref.html k="liu2024" %}. Per cubic metre, a good head spends roughly half of the rock's compressive strength, more in weak rock.
+
+That is a great deal. A cube of the Qingdao granite, pressed until it breaks, has stored only 0.07 megajoules per cubic metre, $$\sigma_c^2/2E$$ {% include tbm-ref.html k="est-tech" %}. The new surfaces of the chips cost almost nothing either: in a laboratory scratch test on dolomite, the work up to one chip was 0.72 joules and the crack that freed it took about a thousandth of a joule. Most of the work went into powder and flakes; an older estimate quoted there gives new surfaces 2 to 3 per cent of the energy in hard rock, and heat most of the rest {% include tbm-ref.html k="zhang2022" %}. If all 40.6 megajoules stay in the muck, it leaves the face about 19 degrees warmer {% include tbm-ref.html k="est-tech" %}. Large chips are therefore the sign of a head that works well: **the powder is what costs.**
+
+**Wear.** A disc 4 metres from the centre, cutting 7 millimetres a turn, rolls 3.6 kilometres for every metre of tunnel {% include tbm-ref.html k="est-tech" %}. One 8.53 metre machine in north-eastern China used up 1,479 discs on 3,614 metres of granite and gneiss, one every two and a half metres. With better steel on the most heavily loaded positions it used 543 on the next 3,710 {% include tbm-ref.html k="smading2017" %}. The outer ones go first. In the 8.5 metre record each gauge position needed 50 new rings, each position on the flat face 15 {% include tbm-ref.html k="liu2024" %}. Three things add up there. They roll the longest way. They plough through the pile of broken rock at the bottom of the face {% include tbm-ref.html k="rostami2017" %}. And they define the diameter of the hole: a face ring may lose 35 millimetres before it is changed, the last gauge rings only 12 {% include tbm-ref.html k="liu2024" %}.
+
+{: .da-bridge}
+All of this torque has to come through one bearing. In soft ground there are few wheels to turn, and still the torque is larger.
 
 <h2 id="drive"><span class="num">00</span>The drive and its bearing</h2>
 
@@ -96,17 +143,19 @@ Pressing is one half of the work; the other half is turning the head against all
 
 The head is carried by one bearing, and everything the machine does passes through it: the thrust forward, the weight of the head downward, the tilt when one side of the face is harder than the other. It is a **three-row roller bearing**. One row takes the thrust, one the pull backwards, one the radial load. The maker Rothe Erde, whose bearings sit in more than 2,000 machines, supplies them from under 2 to nearly 10 metres across in one piece, and in segments up to 18 metres {% include tbm-ref.html k="rothe" %}. SKF calls it the most critical bearing of the machine, always a custom design. Several lip seals in a row, with grease pumped between them, keep mud and water out for the whole length of the drive, because a machine that has started has no reverse gear {% include tbm-ref.html k="skf" %}.
 
-The torque it must pass grows with the **cube** of the diameter: friction acts on an area, which grows with the square, at a lever arm that grows with the diameter once more. Engineers write
+**A soft-ground head is a different machine.** Its scrapers peel the soil off like a plane, and that is the cheap part. For a 9.4 metre earth pressure machine in Mashhad, engineers broke a torque of about 10,600 kNm into its parts. Breaking the soil itself took 138 of them. The tips of the tools, dragged over the face under load, took 2,300. Most of the rest is mud rubbing on steel: on the front of the plate 2,830, on its back 1,410, on its rim 1,930, and 1,390 where the soil in the openings shears against the soil outside {% include tbm-ref.html k="farrokh2025" %}. The head is a large friction brake that happens to dig.
+
+Friction explains the scaling. A pressure $$\sigma$$ and a friction coefficient $$\mu$$ on a full disc give
 
 $$
-T = \alpha\,D^3
+M = \int_0^{D/2} \mu\sigma\; r\; 2\pi r\,dr = \frac{\pi}{12}\,\mu\sigma\,D^3
 $$
 
-and compare machines by $$\alpha$$.
+one power of $$D$$ for the lever arm and two for the area. Engineers write $$M = \alpha D^3$$ and compare soft-ground machines by $$\alpha$$. A rock head follows another law. The number of its discs grows with $$D$$ and their lever arm with $$D$$, so its torque grows only with the **square**. Since it must also turn more slowly, its power grows just with $$D$$. Gotthard's 9.58 metre machines {% include tbm-ref.html k="hk-gotthard" %} and the 8.5 metre machine in China {% include tbm-ref.html k="liu2024" %} both have 93 kNm per square metre of $$D^2$$ {% include tbm-ref.html k="est-tech" %}.
 
 {% include tbm.html kind="phys:torque" title="Torque against <em>diameter</em>" caption="Fourteen machine types from Herrenknecht's project pages, and the curve for a coefficient you choose. Tap a point for its numbers. Data: Herrenknecht reference pages (Crossrail, HS2, Doha, Follo Line, Gotthard, Tuen Mun–Chek Lap Kok). One maker's machines only, because other makers publish few such figures." %}
 
-The two earth pressure machines of about seven metres show how wide the spread is. Crossrail's had 9,800 kNm {% include tbm-ref.html k="hk-crossrail" %}, Doha's 4,769 {% include tbm-ref.html k="hk-doha" %}: coefficients of 28 and 14. The owner of the first was afraid of getting stuck. The largest machine ever built, 17.63 metres for Hong Kong, has 27,722 kNm {% include tbm-ref.html k="hk-tmclk" %}, a coefficient of only 5. It is a slurry machine and stirs a liquid.
+The friction depends on the mud, and the mud can be changed. The two tunnels in Mashhad were driven by identical machines. In coarse soil at 1.3 bar the head needed 7,900 to 8,700 kNm, in fine soil at 0.3 bar 2,500 to 2,900 {% include tbm-ref.html k="farrokh2025" %}. Foam works on the same term: it lowers $$\mu$$. What an owner installs is a judgement about how bad it can get. Crossrail's machines of about seven metres had 9,800 kNm {% include tbm-ref.html k="hk-crossrail" %}, Doha's of the same size 4,769 {% include tbm-ref.html k="hk-doha" %}: coefficients of 28 and 14. The largest machine ever built, 17.63 metres for Hong Kong, has 27,722 kNm {% include tbm-ref.html k="hk-tmclk" %}, a coefficient of only 5. It is a slurry machine and stirs a liquid.
 
 {: .da-bridge}
 Next comes what makes a closed machine different from a drill: it has to hold the ground up while it digs.

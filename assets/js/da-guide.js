@@ -3,6 +3,8 @@
 //  - a contents rail on the left, built from the article's own part and section headings, in the
 //    style of the thesis slide decks; it marks the section you are in and, above the contents,
 //    where that section sits in the model (the same stations as the route strips in the text);
+//  - with data-rail="parts" on the article, a calmer rail for very long reads: one row per part, only the part you
+//    are in is unfolded, and headings may give a short name in data-rail;
 //  - a menu button that opens the rail as an overlay on narrower screens;
 //  - click-to-enlarge for every figure, render and drawing.
 (function () {
@@ -38,23 +40,31 @@
   const rail = document.createElement('aside');
   rail.id = 'da-rail';
   rail.setAttribute('aria-label', 'Contents');
+  const byParts = art.dataset.rail === 'parts';
+  if (byParts) rail.className = 'rail-parts';
   let html = '<div class="rprog"><span></span></div>'
     + `<div class="tbrand">${art.dataset.brand || 'Diffusion denoisers'}</div><div class="tsub">${art.dataset.brandSub || 'from the noise up · a long read'}</div>`
     + (art.dataset.stations === 'off' ? '' : '<div class="tlabel">Where you are in the model</div><ol class="rmini">'
     + STATIONS.map(([k, t, s]) => `<li data-st="${k}"><b>${t}</b><i>${s}</i></li>`).join('') + '</ol>')
     + '<div class="tlabel">Contents</div><nav>';
+  let inGroup = false;
   heads.forEach((h) => {
     if (h.classList.contains('da-part')) {
       const strong = h.querySelector('strong');
       const part = h.childNodes[0] ? h.childNodes[0].textContent.trim() : '';
-      html += `<div class="rpart"><span>${part}</span>${strong ? strong.textContent : ''}</div>`;
+      const name = strong ? strong.textContent : '';
+      if (byParts) {
+        html += (inGroup ? '</div></div>' : '')
+          + `<div class="rgroup"><button type="button" class="rpart" aria-expanded="false"><span>${part}</span>${name}</button><div class="rlist">`;
+        inGroup = true;
+      } else html += `<div class="rpart"><span>${part}</span>${name}</div>`;
     } else {
       const num = h.querySelector('.num');
-      const title = [...h.childNodes].filter((n) => !(n.classList && n.classList.contains('num'))).map((n) => n.textContent).join('').trim();
+      const title = (byParts && h.dataset.rail) || [...h.childNodes].filter((n) => !(n.classList && n.classList.contains('num'))).map((n) => n.textContent).join('').trim();
       html += `<a href="#${h.id}" data-id="${h.id}"><span class="tn">${num ? num.textContent : ''}</span><span>${title}</span></a>`;
     }
   });
-  html += '</nav>';
+  html += (inGroup ? '</div></div>' : '') + '</nav>';
   if (LI) html += `<div class="tfoot">Found a mistake? <a href="${LI}" target="_blank" rel="noopener">Message me on LinkedIn</a>.</div>`;
   rail.innerHTML = html;
   document.body.appendChild(rail);
@@ -88,6 +98,9 @@
   const minis = [...rail.querySelectorAll('.rmini li')];
   const prog = rail.querySelector('.rprog span');
   const h2s = heads.filter((h) => h.tagName === 'H2');
+  const groups = [...rail.querySelectorAll('.rgroup')];
+  const unfold = (g, on) => { g.classList.toggle('open', on); g.firstChild.setAttribute('aria-expanded', on ? 'true' : 'false'); };
+  groups.forEach((g) => g.firstChild.addEventListener('click', () => unfold(g, !g.classList.contains('open'))));
   let current = null;
   const spy = () => {
     const y = 140;
@@ -99,6 +112,7 @@
     if (!cur || cur === current) return;
     current = cur;
     links.forEach((a) => a.classList.toggle('on', a.dataset.id === cur.id));
+    groups.forEach((g) => { const here = !!g.querySelector('a.on'); g.classList.toggle('here', here); unfold(g, here); });
     const st = AT[cur.id] || [];
     minis.forEach((li) => li.classList.toggle('on', st.includes(li.dataset.st)));
     const on = rail.querySelector('nav a.on');

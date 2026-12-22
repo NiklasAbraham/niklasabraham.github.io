@@ -93,12 +93,36 @@ export const CUT = { value: 0 };
 const NOISE = `
 float h31(vec3 p){ p=fract(p*.3183099+.1); p*=17.; return fract(p.x*p.y*p.z*(p.x+p.y+p.z)); }
 float vn(vec3 x){ vec3 i=floor(x), f=fract(x); f=f*f*(3.-2.*f); return mix(mix(mix(h31(i),h31(i+vec3(1,0,0)),f.x),mix(h31(i+vec3(0,1,0)),h31(i+vec3(1,1,0)),f.x),f.y),mix(mix(h31(i+vec3(0,0,1)),h31(i+vec3(1,0,1)),f.x),mix(h31(i+vec3(0,1,1)),h31(i+vec3(1,1,1)),f.x),f.y),f.z); }`;
-function makeMat(name, uni) {
+// Clipping planes live in the shader as two uniforms (one compiled variant with them, one without), so that opening the machine or moving a
+// plane never compiles anything: three.js counts its own planes into the program, and those programs cannot be prepared ahead.
+export class ClipPlane extends THREE.Vector4 {
+  constructor(n, c = 0) { super(n.x, n.y, n.z, c); }
+  get constant() { return this.w; } set constant(v) { this.w = v; }
+  distanceToPoint(p) { return this.x * p.x + this.y * p.y + this.z * p.z + this.w; }
+}
+const PASS = new THREE.Vector4(0, 0, 0, 1);
+const clipV = (s) => s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vWC;').replace('#include <project_vertex>', `#include <project_vertex>
+    { vec4 wc = vec4(transformed, 1.);
+    #ifdef USE_INSTANCING
+      wc = instanceMatrix * wc;
+    #endif
+    vWC = (modelMatrix * wc).xyz; }`);
+const clipF = (s) => s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vWC; uniform vec4 uClA, uClB;').replace('#include <clipping_planes_fragment>', 'if (dot(uClA.xyz, vWC) + uClA.w < 0. || dot(uClB.xyz, vWC) + uClB.w < 0.) discard;');
+export function setClip(m, planes) {
+  const on = !!planes?.length; m.clips = on ? planes : null; m.clipU.uClA.value = planes?.[0] || PASS; m.clipU.uClB.value = planes?.[1] || PASS;
+  if (on !== 'TBM_CLIP' in m.defines) { if (on) m.defines.TBM_CLIP = 1; else delete m.defines.TBM_CLIP; m.needsUpdate = true; }
+}
+function depthOf(m) {
+  if (m.depthM) return m.depthM; const q = (m.depthM = new THREE.MeshDepthMaterial({ depthPacking: THREE.RGBADepthPacking }));
+  q.onBeforeCompile = (s) => { Object.assign(s.uniforms, m.clipU); clipV(s); clipF(s); }; q.customProgramCacheKey = () => 'tbmdepth'; return q;
+}
+const clipShadow = { configurable: true, get() { return this.material.clips ? depthOf(this.material) : undefined; } };
+export function makeMat(name, uni) {
   const [c, metalness, roughness, mott, cap] = MATS[name];
-  const m = new THREE.MeshStandardMaterial({ color: c, metalness, roughness, side: THREE.DoubleSide }); m.name = name; m.shadowSide = THREE.FrontSide;
+  const m = new THREE.MeshStandardMaterial({ color: c, metalness, roughness, side: THREE.DoubleSide }); m.name = name; m.shadowSide = THREE.FrontSide; m.forceSinglePass = true; m.clipU = { uClA: { value: PASS }, uClB: { value: PASS } };
   const cc = new THREE.Color(cap), rgb = [cc.r, cc.g, cc.b].map((v) => (v <= 0.0031308 ? v * 12.92 : 1.055 * v ** (1 / 2.4) - 0.055));
   m.onBeforeCompile = (s) => {
-    Object.assign(s.uniforms, { uHue: uni.hue, uGhost: uni.ghost, uGlow: uni.glow, uCut: CUT, uMot: { value: mott }, uCap: { value: new THREE.Vector3(...rgb) } });
+    Object.assign(s.uniforms, { uHue: uni.hue, uGhost: uni.ghost, uGlow: uni.glow, uCut: CUT, uMot: { value: mott }, uCap: { value: new THREE.Vector3(...rgb) } }); if ('TBM_CLIP' in m.defines) { Object.assign(s.uniforms, m.clipU); clipV(s); clipF(s); }
     s.vertexShader = s.vertexShader.replace('#include <common>', '#include <common>\nvarying vec3 vOP;').replace('#include <begin_vertex>', '#include <begin_vertex>\nvOP = position;');
     s.fragmentShader = s.fragmentShader.replace('#include <common>', '#include <common>\nvarying vec3 vOP; uniform float uGhost, uGlow, uCut, uMot; uniform vec3 uHue; uniform vec3 uCap;' + NOISE)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>
@@ -108,25 +132,26 @@ function makeMat(name, uni) {
         gl_FragColor.rgb = mix(gl_FragColor.rgb, vec3(.925,.94,.96) - (1.-dot(gl_FragColor.rgb, vec3(.333)))*.1, uGhost*.6);
         if (uGlow > .5) { float L = dot(gl_FragColor.rgb, vec3(.3,.5,.2)), rim = pow(1.-abs(dot(normal, normalize(vViewPosition))), 2.2); gl_FragColor.rgb = mix(gl_FragColor.rgb, uHue*(.55+L*1.3), clamp((.34-L)*2.6, 0., .85)); gl_FragColor.rgb = gl_FragColor.rgb*1.07 + uHue*.05 + uHue*rim*.28; }`);
   };
-  m.customProgramCacheKey = () => 'tbm1';
+  m.customProgramCacheKey = () => 'tbm2';
   return m;
 }
 
 // ------------------------------------------------------------------ a part: solids collected per material, merged or instanced at the end
 export class Part {
-  constructor(id, row = 0) { this.id = id; this.row = row; this.g = new THREE.Group(); this.g.name = id; this.uni = { hue: { value: new THREE.Vector3(1, 1, 1) }, ghost: { value: 0 }, glow: { value: 0 } }; this.mats = {}; this.bags = new Map(); this.off = [0, 0, 0]; }
-  mat(n) { return (this.mats[n] ||= makeMat(n, this.uni)); }
+  constructor(id, row = 0, pool = null) { this.id = id; this.row = row; this.g = new THREE.Group(); this.g.name = id; this.uni = { hue: { value: new THREE.Vector3(1, 1, 1) }, ghost: { value: 0 }, glow: { value: 0 } }; this.mats = {}; if (pool) { const q = (pool[id] ||= { uni: this.uni, mats: {} }); this.uni = q.uni; this.all = q.mats; } this.bags = new Map(); this.off = [0, 0, 0]; }
+  mat(n) { return (this.mats[n] ||= this.all ? (this.all[n] ||= makeMat(n, this.uni)) : makeMat(n, this.uni)); } // a pool keeps the materials, and with them the compiled programs, from one build to the next
   add(mat, geo, m, to = this.g) { if (!this.bags.has(to)) this.bags.set(to, new Map()); const b = this.bags.get(to); if (!b.has(mat)) b.set(mat, new Map()); const e = b.get(mat); if (!e.has(geo)) e.set(geo, []); e.get(geo).push(m || null); return this; }
   ring(mat, geo, x, r, a, to) { return this.add(mat, geo, ringM(x, r, a), to); }
   bar(mat, p, q, r, seg = 12, to) { const { L, m } = barM(p, q); return this.add(mat, cyl(0, L, r, seg), m, to); }
   sub(name) { const g = new THREE.Group(); g.name = this.id + '.' + name; this.g.add(g); return g; }
-  finish() {
-    for (const [to, bag] of this.bags) for (const [mat, geos] of bag) {
+  finish() { for (const _ of this.finishing()); return this; }
+  * finishing() {
+    for (const [to, bag] of this.bags) for (const [mat, geos] of bag) { yield;
       const small = []; let np = 0, ni = 0;
       for (const [g, ms] of geos) {
         if (ms.length >= 6 && ms.length * g.i.length > 6000) {
           const bg = new THREE.BufferGeometry(); bg.setAttribute('position', new THREE.BufferAttribute(g.p, 3)); bg.setAttribute('normal', new THREE.BufferAttribute(g.n, 3)); bg.setIndex(new THREE.BufferAttribute(g.i, 1));
-          const im = new THREE.InstancedMesh(bg, this.mat(mat), ms.length), id = M4(); ms.forEach((m, k) => im.setMatrixAt(k, m || id)); im.castShadow = im.receiveShadow = true; im.name = `${this.id}.${mat}`; to.add(im);
+          const im = new THREE.InstancedMesh(bg, this.mat(mat), ms.length), id = M4(); ms.forEach((m, k) => im.setMatrixAt(k, m || id)); im.castShadow = im.receiveShadow = true; Object.defineProperty(im, 'customDepthMaterial', clipShadow); im.name = `${this.id}.${mat}`; to.add(im);
         } else for (const m of ms) { small.push([g, m]); np += g.p.length; ni += g.i.length; }
       }
       if (!small.length) continue;
@@ -137,9 +162,9 @@ export class Part {
         const b = o / 3; for (let k = 0; k < g.i.length; k++) I[q + k] = g.i[k] + b; o += g.p.length; q += g.i.length;
       }
       const bg = new THREE.BufferGeometry(); bg.setAttribute('position', new THREE.BufferAttribute(P, 3)); bg.setAttribute('normal', new THREE.BufferAttribute(N, 3)); bg.setIndex(new THREE.BufferAttribute(I, 1));
-      const me = new THREE.Mesh(bg, this.mat(mat)); me.castShadow = me.receiveShadow = true; me.name = `${this.id}.${mat}`; to.add(me);
+      const me = new THREE.Mesh(bg, this.mat(mat)); me.castShadow = me.receiveShadow = true; Object.defineProperty(me, 'customDepthMaterial', clipShadow); me.name = `${this.id}.${mat}`; to.add(me);
     }
-    this.bags = null; return this;
+    this.bags = null;
   }
 }
 
@@ -328,14 +353,23 @@ export function person(part, M, to) {
 }
 
 // ------------------------------------------------------------------ the whole machine
-export function buildTBM(q = {}) {
+// The same build in one go (buildTBM) or in slices of a few milliseconds that leave the page free to scroll (buildTBMAsync).
+export function buildTBM(q = {}, pool) { const g = steps(q, pool); let r; while (!(r = g.next()).done); return r.value; }
+const breathe = () => new Promise((r) => { const c = new MessageChannel(); c.port1.onmessage = () => { c.port1.close(); r(); }; c.port2.postMessage(0); });
+export async function sliced(g, ms = 7) { let t = performance.now(), r; while (!(r = g.next()).done) if (performance.now() - t > ms) { const b = performance.now(); await breathe(); t = performance.now(); ms = Math.max(ms, (t - b) * 0.6); } return r.value; } // where the pauses themselves are long (no graphics card), the slices grow with them
+// The lining alone, for the launch shaft
+export function* liningOnly(q) {
+  const d = dims(q), parts = {}, mv = {}, add = (id) => (parts[id] = new Part(id)); yield* buildRings(d, add, mv, parts); yield* parts.lining.finishing(); mv.linE.position.x = d.xR0 + d.W; mv.linO.position.x = d.xR0 + 2 * d.W; return { d, lining: parts.lining };
+}
+export const buildTBMAsync = (q = {}, pool) => sliced(steps(q, pool));
+export function* steps(q, pool) {
   const d = dims(q), T = layoutTools(d), parts = {}, order = [], root = new THREE.Group(); root.name = 'TBM';
   const { D, R, Rs, Rin, Ro, Ri, W, type, soft } = d, S = D > 11 ? 128 : 96, k = clamp(D / 7.1, 0.5, 2), qb = d.qb;
-  const add = (id, row = 0) => { const p = (parts[id] = new Part(id, row)); order.push(id); return p; };
+  const add = (id, row = 0) => { const p = (parts[id] = new Part(id, row, pool)); order.push(id); return p; };
   const mv = {}; // moving groups
   const bolts = (p, mat, x, r, n, s = 0.03 * k, to) => { const b = cyl(-0.02 * k, 0.012, s, 6, 0.004); for (let i = 0; i < n; i++) p.ring(mat, b, x, r, ((i + 0.5) / n) * TAU, to); };
-  buildHead(d, T, add);
-  if (q.only === 'head') { for (const id of order) root.add(parts[id].finish().g); const Mh = { root, parts, order, d, tools: T, setHead: (a) => { for (const id of order) parts[id].g.rotation.x = a; }, dispose: () => { root.traverse((o) => { if (o.isMesh) { o.geometry.dispose(); if (o.isInstancedMesh) o.dispose(); } }); for (const id of order) for (const m of Object.values(parts[id].mats)) m.dispose(); } }; root.userData.model = Mh; return root; }
+  yield; buildHead(d, T, add); yield;
+  if (q.only === 'head') { for (const id of order) root.add(parts[id].finish().g); const Mh = { root, parts, order, d, tools: T, setHead: (a) => { for (const id of order) parts[id].g.rotation.x = a; }, dispose: () => { root.traverse((o) => { if (o.isMesh) { o.geometry.dispose(); if (o.isInstancedMesh) o.dispose(); } }); if (!pool) for (const id of order) for (const m of Object.values(parts[id].mats)) m.dispose(); } }; root.userData.model = Mh; return root; }
   // -------- chamber: bars that rotate with the head, bars that stand on the bulkhead
   const xDrv = d.xB + d.tB;
   if (soft) {
@@ -344,6 +378,7 @@ export function buildTBM(q = {}) {
     const st = cyl(0, d.Lc * 0.55, 0.055 * k, 16, 0.02); for (let i = 0; i < 5; i++) { const a = PI + (i - 2) * 0.62 + 0.3; p.ring('support', st, d.xW - d.Lc * 0.55, 0.73 * R, a); p.ring('steel', foot, d.xW - 0.06, 0.73 * R, a); }
   }
   const flange = (p, x, r = Rin, w = 0.09 * k, t = 0.16 * k, mat = 'frame') => { p.add(mat, tube(x - w, x + w * 0, r - t, r + 0.01, S, 0.01)); bolts(p, 'steel', x - w, r - t * 0.45, round(TAU * r / 0.34)); };
+  yield;
   // -------- front shield
   {
     const p = add('frontshield', 1), x0 = d.x1 + 0.13, x1 = d.xS1;
@@ -362,6 +397,7 @@ export function buildTBM(q = {}) {
     p.add('dark', tube(xb - 0.012, xb, r - 0.01, r + 0.002, S)); if (ports) for (let i = 0; i < np; i++) p.add('steel', cap, mul(ringM(lerp(xa, xb, 0.55), r, (i / np) * TAU + rot), out));
   }
   if (type === 'gripper') delete parts.frontshield, order.splice(order.indexOf('frontshield'), 1);
+  yield;
   // -------- submerged wall, crusher, slurry pipes
   if (type === 'slurry') {
     const p = add('subwall'), yb = -0.52 * R, pts = []; // plate with its opening at the invert
@@ -380,6 +416,7 @@ export function buildTBM(q = {}) {
     const fl = tube(-0.035, 0.035, rf, rf * 1.4, 20, 0.008); for (let x = d.xBack + 0.4; x < xe; x += 2.6) { pi.add('steel', fl, move(x, -0.08 * R, -0.52 * Ri)); pi.add('steel', fl, move(x, -0.12 * R, 0.52 * Ri)); }
     const pu = d.xBack + 1.1; pi.add('drive', lathe([[0, 0], [0, rf * 2.2], [0.05, rf * 2.5], [rf * 2, rf * 2.5], [rf * 2 + 0.05, rf * 2], [rf * 2 + 0.05, 0]], 28, false), move(pu, -0.12 * R - rf * 0.4, 0.52 * Ri)); pi.add('drive', cyl(0, 1.1 * k, rf * 1.4, 20, 0.02), move(pu + rf * 2 + 0.1, -0.12 * R - rf * 1.9, 0.52 * Ri));
   }
+  yield;
   // -------- bulkhead, sensors, man lock
   const inB = d.rb + 0.16 * qb, ySc = -(Rin - d.rSc * 1.12 - 0.05 * k);
   if (soft) {
@@ -401,6 +438,7 @@ export function buildTBM(q = {}) {
     const h = parts.frontshield ? add('bulkhead') : add('support1'); // support that carries the bearing
     if (type === 'dshield') { const pts = Array.from({ length: S }, (_, i) => [(Rin + 0.01) * cos((i / S) * TAU), (Rin + 0.01) * sin((i / S) * TAU)]); h.add('frame', holed(pts, inB, d.xB, xDrv)); h.add('steel', tube(d.xB - 0.03, xDrv + 0.05, inB - 0.02, inB + 0.08 * k, 80, 0.012)); for (let i = 0; i < 20; i++) h.ring('frame', box(0.24 * k, Rin - inB - 0.06, 0.035 * k, 0.006), xDrv + 0.12 * k, (Rin + inB) / 2, (i + 0.5) / 20 * TAU); bolts(h, 'steel', d.xB - 0.03, inB + 0.045 * k, round(TAU * inB / 0.3)); }
   }
+  yield;
   // -------- main bearing with its seals: outer ring fixed, inner ring turns
   const xb = xDrv - 0.03, wB = 0.46 * qb, b0 = d.rb, mod = clamp(0.0031 * D, 0.012, 0.032), rIn = b0 - 0.17 * qb, zP = 15, zR = round((2 * rIn) / mod) - 3, rpR = (zR * mod) / 2, rpP = (zP * mod) / 2; Object.assign(d, { mod, zP, zR, ratio: zR / zP, Db: 2 * (b0 + 0.13 * qb) });
   {
@@ -413,6 +451,7 @@ export function buildTBM(q = {}) {
     bolts(p, 'support', xb, b0 + 0.09 * s, round(TAU * b0 / 0.2), 0.022 * s); bolts(p, 'dark', xb - 0.02 * s, b0 - 0.115 * s, round(TAU * b0 / 0.2), 0.022 * s, g);
     if (soft) { p.add('support', tube(d.xB - 0.1 * s, xb + 0.0, b0 + 0.02 * s, b0 + 0.15 * s, 96, 0.012)); p.add('steel', tube(d.xB - 0.12 * s, xb - 0.02 * s, b0 - 0.15 * s, b0 - 0.045 * s, 96, 0.012), null, g); for (let i = 0; i < 4; i++) p.add(i % 2 ? 'grease' : 'rubber', tube(d.xB - 0.085 * s + i * 0.026 * s, d.xB - 0.068 * s + i * 0.026 * s, b0 - 0.05 * s, b0 + 0.025 * s, 96)); }
   }
+  yield;
   // -------- ring gear and pinions
   const bot = type === 'epb' ? 0.5 : 0, np = d.nM, rc = rpR - rpP, thP = [];
   for (let i = 0; i < np; i++) { const f = (i + 0.5) / np, a = bot ? (f < 0.5 ? f * 2 * (PI - bot) : -(1 - f) * 2 * (PI - bot)) : f * TAU; thP.push(round(a / (TAU / zR)) * (TAU / zR)); }
@@ -423,6 +462,7 @@ export function buildTBM(q = {}) {
     const pg = gear(zP, mod, xg0 - 0.01, xg1 + 0.01, true), hub = cyl(xg0 - 0.05, xg1 + 0.16 * qb, rpP * 0.5, 16, 0.008), cap = tube(xg0 - 0.03, xg0 - 0.012, rpP * 0.3, rpP * 0.8, 20);
     for (const a of thP) { const s = new THREE.Group(); s.name = 'gear.pinion'; s.position.set(0, rc * cos(a), rc * sin(a)); s.userData.a = a + PI / zP; s.rotation.x = s.userData.a; p.g.add(s); mv.pin.push(s); p.add('muckmove', pg, null, s); p.add('steel', hub, null, s); p.add('dark', cap, null, s); }
   }
+  yield;
   // -------- motors with planetary gearboxes on a back plate
   {
     const p = add('motors'), x = xb + wB, rm = min(rpP * 1.75, (PI * rc) / np * (bot ? 0.8 : 0.94), 0.3 * k + 0.06), L = rm * 3, Lm = rm * 4.2;
@@ -432,6 +472,7 @@ export function buildTBM(q = {}) {
     d.xM = xm + Lm;
   }
   function bolts2(p, x, r, n, M, s) { const b = cyl(-0.006, 0.02, s, 6); for (let i = 0; i < n; i++) p.add('steel', b, mul(M, ringM(x, r, (i / n) * TAU))); }
+  yield;
   // ======== gripper machine: head support, main beam, grippers, support tools
   if (type === 'gripper') buildGripper(d, add, mv, parts, S, k);
   // ======== double shield: telescope, gripper shield
@@ -440,6 +481,7 @@ export function buildTBM(q = {}) {
     // -------- middle shield with the pressure ring the jacks stand on
     if (type !== 'dshield') { const p = add('midshield', 1); p.add('shield', tube(d.xS1, d.xS2, Rin, Rs - 0.004, S, 0.006)); flange(p, d.xS1 + 0.1 * k); for (const f of [0.36, 0.7]) p.add('frame', tube(lerp(d.xS1, d.xS2, f), lerp(d.xS1, d.xS2, f) + 0.03 * k, d.rJ + d.rc * 1.5, Rin + 0.01, S));
       p.add('head', tube(d.xS2 - 0.16 * k, d.xS2 - 0.02, Rs - 0.006, Rs + 0.002, S)); skin(p, d.xS1, d.xS2 - 0.16 * k, Rs - 0.004, 6, 0.5, true); }
+    yield;
     // -------- thrust cylinders
     const xj = d.xS2 - 0.1 - d.Lj, rc2 = d.rc; d.xJ = xj; d.xShoe0 = d.xS2 + 0.12; { // retracted shoe face; stroke brings it to xR0 + W
       const p = add('jacks'); mv.rods = p.sub('rods'); mv.shoes = p.sub('shoes'); const t = 0.09 * k;
@@ -449,25 +491,28 @@ export function buildTBM(q = {}) {
       d.jackA.forEach((a, i) => { p.ring('thrust', brl, xj, d.rJ, a); for (const f of [0.35, 0.62]) p.ring('dark', band, xj + d.Lj * f, d.rJ, a); p.ring('dark', pb, xj + 0.2 * k, d.rJ - rc2 * 1.05, a); p.ring('dark', pb, xj + d.Lj - 0.32 * k, d.rJ - rc2 * 1.05, a);
         const c = cos(a), s = sin(a), q0 = d.rJ - rc2 * 1.35, h = (x, r) => [x, r * c, r * s]; if (i % 2 === 0) p.add('hose', pipe([h(xj + 0.2 * k, q0), h(xj + 0.5 * k, q0 - 0.1 * k), h(xj + d.Lj * 0.5, q0 - 0.03 * k), h(xj + d.Lj - 0.6 * k, q0 - 0.1 * k), h(xj + d.Lj - 0.32 * k, q0)], 0.016 * k, 6, 14)); });
       const L = d.stroke + 0.32, rod = cyl(-L, 0, rrod, 18, 0), wS = min(d.ts * 0.92, rc2 * 2.2), aS = (TAU / d.nJ) * 0.86, shoe = arc(-0.09, -0.035, d.rJ - wS / 2, d.rJ + wS / 2, -aS / 2, aS / 2, 5, 0.012), pad = arc(-0.036, 0, d.rJ - wS / 2 + 0.01, d.rJ + wS / 2 - 0.01, -aS / 2 + 0.004, aS / 2 - 0.004, 5), ball = cyl(-0.17, -0.08, rrod * 1.25, 18, 0.015);
-      const inst = (mat, g, to) => { const n = d.nJ; const bg = new THREE.BufferGeometry(); bg.setAttribute('position', new THREE.BufferAttribute(g.p, 3)); bg.setAttribute('normal', new THREE.BufferAttribute(g.n, 3)); bg.setIndex(new THREE.BufferAttribute(g.i, 1)); const m = new THREE.InstancedMesh(bg, p.mat(mat), n); m.castShadow = m.receiveShadow = true; m.frustumCulled = false; m.name = 'jacks.' + mat; to.add(m); return m; };
+      const inst = (mat, g, to) => { const n = d.nJ; const bg = new THREE.BufferGeometry(); bg.setAttribute('position', new THREE.BufferAttribute(g.p, 3)); bg.setAttribute('normal', new THREE.BufferAttribute(g.n, 3)); bg.setIndex(new THREE.BufferAttribute(g.i, 1)); const m = new THREE.InstancedMesh(bg, p.mat(mat), n); m.castShadow = m.receiveShadow = true; Object.defineProperty(m, 'customDepthMaterial', clipShadow); m.frustumCulled = false; m.name = 'jacks.' + mat; to.add(m); return m; };
       mv.jr = [[inst('chrome', rod, mv.rods), 1], [inst('thrust', ball, mv.shoes), 1], [inst('dark', shoe, mv.shoes), 0], [inst('rubber', pad, mv.shoes), 0]];
     }
+    yield;
     // -------- articulation between middle and tail shield
     if (type === 'epb' || type === 'slurry') { const p = add('artic'), n = clamp(round(D * 1.7), 8, 30), ra = d.rJ - d.rc * 1.9 - 0.09 * k, r = 0.055 * k, x0 = d.xS2 - 0.95 * k - 0.2, x1 = d.xS2 + 0.1; d.nA = n;
       const b = lathe([[0, 0], [0, r * 1.15], [0.62 * k, r * 1.15], [0.66 * k, r * 0.9], [0.66 * k, 0]], 16, false), lug = box(0.12 * k, 0.24 * k, 0.05 * k, 0.012); for (let i = 0; i < n; i++) { const a = ((i + 0.5) / n) * TAU; if (type === 'epb' && abs(a - PI) < 0.3 && d.rSc > ra) continue; p.ring('thrust', b, x0 + 0.05, ra, a); p.ring('chrome', cyl(0, x1 - x0 - 0.66 * k, r * 0.6, 12), x0 + 0.68 * k, ra, a); for (const x of [x0, x1]) for (const s of [-1, 1]) p.add('dark', lug, mul(ringM(x, ra + 0.04 * k, a), move(0, 0, s * 0.055 * k))); }
       p.add('rubber', tube(d.xS2 - 0.02, d.xS2 + 0.03, Rin - 0.02, Rs - 0.02, S)); p.add('steel', tube(d.xS2 + 0.03, d.xS2 + 0.06, Rin - 0.03, Rs - 0.015, S)); }
+    yield;
     // -------- screw conveyor
     if (type === 'epb') buildScrew(d, add('screw', -1), mv, ySc, xDrv, k);
+    yield;
     // -------- tail skin, brushes, grout lines
     { const p = add('tailskin', 1), t = d.t * 0.72; p.add('shield', lathe([[d.xS2 + 0.06, Rs - 0.004 - t], [d.xS2 + 0.06, Rs - 0.004], [d.xS3, Rs - 0.004], [d.xS3, Rs - 0.004 - t * 0.6], [d.xS3 - 0.1, Rs - 0.004 - t]], S)); d.rTail = Rs - 0.004 - t; skin(p, d.xS2 + 0.06, d.xS3, Rs - 0.004, 6, 0.2, false);
       const n = clamp(2 * round(D * 0.55), 4, 12); d.nG = n; for (let i = 0; i < n; i++) { const a = ((i + 0.5) / n) * TAU; p.add('grout', arc(d.xS2 + 0.3, d.xS3 + 0.004, Rs - 0.004 - t * 0.5, Rs + 0.012, a - 0.11 / R, a + 0.11 / R, 3, 0.006)); }
       const b = add('brushes'); for (let r = 0; r < 3; r++) { const x = d.xBr + r * d.br, h = d.rTail - Ro, nb = round((TAU * Ro) / (0.11 * clamp(k, 0.8, 1.6))), w = (TAU / nb) * 0.485; const pl = arc(0, d.br * 0.2, d.rTail - 0.03, d.rTail, 0, TAU, S); b.add('dark', pl, move(x));
         const bri = lathe([[d.br * 0.02, d.rTail - 0.012], [d.br * 0.24, d.rTail - 0.012], [d.br * 0.86, Ro + 0.012], [d.br * 0.72, Ro + 0.004]], 3, true, -w, w); for (let i = 0; i < nb; i++) b.add('brush', bri, mul(move(x), rotX((i / nb) * TAU))); if (r < 2) b.add('grease', lathe([[d.br * 0.95, Ro + 0.006], [d.br * 0.5, d.rTail - 0.004], [d.br * 0.99, d.rTail - 0.004], [d.br * 1.3, Ro + h * 0.4], [d.br * 1.45, Ro + 0.006]], S), move(x)); } }
-    buildErector(d, add, mv, k); buildRings(d, add, mv, parts);
+    yield; buildErector(d, add, mv, k); yield; yield* buildRings(d, add, mv, parts); yield;
   }
-  buildBackup(d, add, mv, k);
+  yield* buildBackup(d, add, mv, k); yield;
   buildMuck(d, add, mv, k, ySc);
-  for (const id of order) { const p = parts[id]; p.finish(); root.add(p.g); }
+  for (const id of order) { const p = parts[id]; yield* p.finishing(); root.add(p.g); }
 
   // ------------------------------------------------------------------ motion
   const tmp = M4(), Mdl = { root, parts, order, d, tools: T, mv, state: { head: 0, screw: 0, ext: 0, erA: 0, erR: 1, erX: 0, belt: 0 } };
@@ -480,7 +525,7 @@ export function buildTBM(q = {}) {
   Mdl.setHead(0); Mdl.setExt(0); Mdl.setJacks(d.lined ? d.xR0 : 0); Mdl.setErector(PI, 0, 0); Mdl.setBelt(0);
   // -------- where everything goes when it is pulled apart
   const bb = {}, B = new THREE.Box3(); root.updateMatrixWorld(true);
-  for (const id of order) { B.makeEmpty(); parts[id].g.traverse((o) => { if (o.isInstancedMesh) { o.computeBoundingBox(); B.union(new THREE.Box3().copy(o.boundingBox).applyMatrix4(o.matrixWorld)); } else if (o.isMesh) { o.geometry.computeBoundingBox(); B.union(new THREE.Box3().copy(o.geometry.boundingBox).applyMatrix4(o.matrixWorld)); } }); bb[id] = B.clone(); }
+  for (const id of order) { yield; B.makeEmpty(); parts[id].g.traverse((o) => { if (o.isInstancedMesh) { o.computeBoundingBox(); B.union(new THREE.Box3().copy(o.boundingBox).applyMatrix4(o.matrixWorld)); } else if (o.isMesh) { o.geometry.computeBoundingBox(); B.union(new THREE.Box3().copy(o.geometry.boundingBox).applyMatrix4(o.matrixWorld)); } }); bb[id] = B.clone(); }
   Mdl.bb = bb; const gap = 0.2 * D + 0.25, cur = { 0: 0, 1: 0, '-1': 0 }; let head = 0;
   for (const id of order) { const p = parts[id], b = bb[id]; if (id === 'muck') continue; if (id === 'gantries' || id === 'belt') { cur[1] = max(cur[1], 0); }
     const r = p.row; let x = cur[r]; if (r !== 0) x = max(x, cur[0] - (b.max.x - b.min.x) * 0.55); if (id === 'gantries' || id === 'pipes') x = max(x, cur[0], id === 'pipes' ? 0 : cur[1]);
@@ -490,7 +535,7 @@ export function buildTBM(q = {}) {
   Mdl.box = (id, e = Mdl.e || 0) => { const p = parts[id]; return bb[id].clone().translate(new THREE.Vector3(...p.off).multiplyScalar(e)); };
   Mdl.explode(0);
   Mdl.tris = () => { let n = 0; root.traverse((o) => { if (o.isMesh) n += (o.geometry.index.count / 3) * (o.isInstancedMesh ? o.count : 1); }); return n; };
-  Mdl.dispose = () => { root.traverse((o) => { if (o.isMesh) { o.geometry.dispose(); if (o.isInstancedMesh) o.dispose(); } }); for (const id of order) for (const m of Object.values(parts[id].mats)) m.dispose(); };
+  Mdl.dispose = () => { root.traverse((o) => { if (o.isMesh) { o.geometry.dispose(); if (o.isInstancedMesh) o.dispose(); } }); if (!pool) for (const id of order) for (const m of Object.values(parts[id].mats)) m.dispose(); };
   root.userData.model = Mdl; return root;
 }
 const acosc = (v) => Math.acos(clamp(v, -1, 1));
@@ -547,13 +592,13 @@ function buildErector(d, add, mv, k) {
 }
 const Rin2 = (d) => d.rJ - d.rc * 1.9;
 
-function buildRings(d, add, mv, parts) {
-  const pl = (d.plan = ringPlan(d)), geos = pl.segs.map((s) => segGeo(d, ...s)), p = add('ring'); mv.ring = p.sub('ring'); mv.seg = [];
+function* buildRings(d, add, mv, parts) {
+  const pl = (d.plan = ringPlan(d)), geos = []; for (const s of pl.segs) { geos.push(segGeo(d, ...s)); yield; } const p = add('ring'); mv.ring = p.sub('ring'); mv.seg = [];
   geos.forEach((g, i) => { const s = new THREE.Group(); s.name = `ring.segment${i + 1}`; mv.ring.add(s); mv.seg.push(s); const m = i === d.N - 1 ? 'concrete2' : i % 2 ? 'concrete' : 'concrete2'; p.add(i === d.N - 1 ? 'erector' : m, g.cs, null, s); p.add('rubber', g.gs, null, s); for (const b of g.bolts) p.add('steel', BOLT, b, s); if (i < d.N - 1) p.add('dark', SOCK, g.sock, s); });
   d.mids = geos.map((g) => g.mid);
   const l = add('lining'), n = d.lineRings || 5; mv.linE = l.sub('even'); mv.linO = l.sub('odd'); d.nLin = n;
   const col = (i) => (i === d.N - 1 ? 'concrete2' : i % 2 ? 'concrete' : 'concrete2');
-  for (let r = 0; r < n + 1; r++) { const to = r % 2 ? mv.linO : mv.linE, M = mul(move((r - (r % 2)) * d.W), rotX((r % 2 ? 1 : -1) * pl.rot)); geos.forEach((g, i) => { l.add(col(i), g.cs, M, to); if (r === 0) l.add('rubber', g.gs, M, to); for (const b of g.bolts) l.add('steel', BOLT, mul(M, b), to); if (i < d.N - 1) l.add('dark', SOCK, mul(M, g.sock), to); }); }
+  for (let r = 0; r < n + 1; r++) { yield; const to = r % 2 ? mv.linO : mv.linE, M = mul(move((r - (r % 2)) * d.W), rotX((r % 2 ? 1 : -1) * pl.rot)); geos.forEach((g, i) => { l.add(col(i), g.cs, M, to); if (r === 0) l.add('rubber', g.gs, M, to); for (const b of g.bolts) l.add('steel', BOLT, mul(M, b), to); if (i < d.N - 1) l.add('dark', SOCK, mul(M, g.sock), to); }); }
   d.xLin1 = d.xR0 + (n + 1) * d.W; const g = add('grout'); g.add('grout', tube(d.xS3 + 0.01, d.xLin1 - 0.02, d.Ro + 0.003, d.R, 96)); d.xBack = max(d.xBack, d.xS3 + 0.8);
 }
 const BOLT = lathe([[-0.02, 0], [-0.02, 0.026], [0.012, 0.026], [0.012, 0.014], [0.12, 0.014], [0.12, 0]], 10, false), SOCK = mul0(lathe([[-0.004, 0.022], [-0.004, 0.05], [0.03, 0.05], [0.03, 0.022]], 16));
@@ -596,7 +641,7 @@ function buildGripper(d, add, mv, parts, S, k) {
   const dr = add('drill'), xd = d.xS2 + 0.25 * k, rr = 0.6 * R; dr.add('erector', arc(xd - 0.06 * k, xd + 0.06 * k, rr - 0.07 * k, rr, -2.0, 2.0, 60, 0.012)); for (const s of [-1, 1]) dr.add('support', box(0.4 * k, 0.12 * k, rr - hb + 0.02, 0.015), move(xd - 0.0, 0.1 * R, s * (hb + rr) / 2)); for (const a of [-0.62, 0.62]) { const M = ringM(xd, rr, a); dr.add('erector', box(0.24 * k, 0.24 * k, 0.24 * k, 0.03), mul(M, move(0.05 * k, 0, 0))); dr.add('muckmove', box(0.12 * k, 0.36 * R, 0.1 * k, 0.015), mul(M, move(0.2 * k, 0.05 * R, 0))); dr.add('dark', box(0.16 * k, 0.1 * R, 0.14 * k, 0.02), mul(M, move(0.33 * k, -0.05 * R, 0))); dr.add('chrome', cyl(0, 0.38 * R, 0.018 * k, 8), mul(M, move(0.33 * k, 0, 0), X2Y)); }
 }
 
-function buildBackup(d, add, mv, k) {
+function* buildBackup(d, add, mv, k) {
   const { D, R, Ri, gantries: n } = d, wb = d.wBelt, rock = !d.soft, xb0 = type2x(d), xE = d.xBack + max(n, 0.2) * (d.Lg + 0.6), y = d.yBelt; mv.lumps = [];
   if (d.type !== 'slurry') {
     const p = add('belt', -1), run = (x0, x1, y0, y1, hw) => { const L = Math.hypot(x1 - x0, y1 - y0), g = p.sub('run'); g.position.set(x0, y0, 0); g.rotation.z = atan2(y1 - y0, x1 - x0); const tr = [[0.12 * hw * 2, -hw], [0, -hw * 0.45], [0, hw * 0.45], [0.12 * hw * 2, hw], [0.12 * hw * 2 + 0.02, hw], [0.022, hw * 0.45], [0.022, -hw * 0.45], [0.12 * hw * 2 + 0.02, -hw]]; p.add('belt', prism(tr, 0.1, L - 0.1), null, g); p.add('belt', box(L - 0.2, 0.014, hw * 1.9, 0.003), move(L / 2, -0.3 * hw - 0.1, 0), g);
@@ -607,7 +652,7 @@ function buildBackup(d, add, mv, k) {
     let seed = 7; const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647), ico = (() => { const g = new THREE.IcosahedronGeometry(1, 1), P = g.attributes.position.array.slice(); for (let i = 0; i < P.length; i += 3) { const s = 1 + 0.3 * sin(P[i] * 5 + P[i + 1] * 7) * cos(P[i + 2] * 6); P[i] *= s; P[i + 1] *= s * 0.72; P[i + 2] *= s; } g.setAttribute('position', new THREE.BufferAttribute(P, 3)); g.computeVertexNormals(); return { p: P, n: g.attributes.normal.array, i: Uint32Array.from({ length: P.length / 3 }, (_, i) => i) }; })();
     for (const [lg, L, hw] of p.sub2) { const pitch = 1.2, inner = new THREE.Group(); lg.add(inner); mv.lumps.push({ g: inner, pitch }); const base = Array.from({ length: 11 }, () => [rnd() * pitch, (rnd() - 0.5) * hw * 1.1, 0.055 + rnd() * 0.11 * hw * 2]); for (let q = 0; q < L / pitch - 1.6; q++) for (const [x, z, s] of base) p.add(rock ? 'rock' : 'muck', ico, mul(move(x + q * pitch + 0.25, 0.04 + s * 0.45, z), M4().makeRotationY(x * 9), M4().makeScale(s, s, s)), inner); }
   }
-  if (!n) return;
+  yield; if (!n) return;
   const p = add('gantries'), zi = 0.4 * Ri, zo = 0.82 * Ri, y1 = -0.36 * Ri, y2 = 0.3 * Ri, zw = 0.58 * Ri, yw = -sqrt(Ri * Ri - zw * zw), b = 0.11 * k + 0.03, L = d.Lg, zt = 0.72 * Ri, wh = 0.12 * k + 0.04; // portal frames, open in the middle for the segments
   const rail = 0.03;
   for (let g = 0; g < n; g++) { const X = d.xBack + g * (L + 0.6), G = p.sub('gantry' + (g + 1)); G.position.x = X; const A = (m, geo, M) => p.add(m, geo, M, G);
@@ -619,7 +664,7 @@ function buildBackup(d, add, mv, k) {
     }
     for (const x of [0.5, L / 2, L - 0.5]) A('support', box(b, b * 1.4, zt * 2, 0.015), move(x, y2 - b * 0.7, 0)); for (const s of [-1, 1]) A('frame', box(L, 0.03, zt * 0.42, 0.006), move(L / 2, y2 + 0.02, s * zt * 0.8));
     for (let x = 0.5; x <= L; x += (L - 1) / 4) for (const s of [-1, 1]) A('muckmove', box(0.06 * k, max(0.05, y - y2 - 0.12), 0.05 * k, 0.006), move(x, (y + y2) / 2 - 0.08, s * wb * 0.56));
-    // equipment
+    yield; // equipment
     const h = min(y2 - y1 - b * 1.6 - 0.08, 2.4), dz = (zo - zi) * 0.8, zc = (zi + zo) / 2 + 0.05 * Ri, base = y1 + 0.04, cz = min(dz, 2 * (sqrt(Ri * Ri - (base + h) ** 2) - 0.08 - zc)), Y = base + h / 2, kind = g % 3, cab = (x, w, m, s, hh = h) => A(m, box(w, hh, cz, 0.03), move(x, base + hh / 2, s * zc));
     if (kind === 0) { // control cabin; hydraulic power pack
       cab(1.9 + 0.3, 3.2, 'cabin', 1); const zf = zc - cz / 2, zo2 = zc + cz / 2; A('glass', box(1.7, h * 0.36, 0.03, 0.005), move(1.65, base + h * 0.66, zo2 + 0.004)); A('support', box(0.72, h * 0.8, 0.03, 0.005), move(3.25, base + h * 0.42, zo2 + 0.004)); A('support', box(3.22, h * 0.05, 0.02, 0.004), move(2.2, base + h * 0.2, zo2 + 0.006)); for (let i = 0; i < 7; i++) A('dark', box(L - 6 > 0.8 ? 1.5 : 0.8, 0.03, 0.02, 0.003), move(L - 2.2, base + h * (0.3 + i * 0.07), zo2 + 0.004)); A('glass', box(2.4, h * 0.42, 0.03, 0.005), move(2.1, base + h * 0.64, zf - 0.005)); A('glass', box(0.03, h * 0.42, cz * 0.66, 0.005), move(0.59, base + h * 0.64, zc)); A('support', box(0.75, h * 0.84, 0.03, 0.005), move(3.35, base + h * 0.44, zf - 0.006));

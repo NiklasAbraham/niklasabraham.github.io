@@ -3,7 +3,7 @@
 .concept.tb { .bx-stage { padding: 0.5rem 0.7rem 0.6rem; } .bx-legend { display: block; } }
 .tb-t { font-family: 'Inter', system-ui, sans-serif; }
 .tb-param { display: inline-flex; align-items: center; gap: 0.45rem; margin: 0; }
-.tb-out { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.74rem; font-weight: 600; min-width: 4.6em; color: #04204b; }
+.tb-out { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.74rem; font-weight: 600; min-width: 4.6em; color: #04204b; white-space: nowrap; }
 .tb-read { font-family: 'Inter', system-ui, sans-serif; font-size: 0.84rem; line-height: 1.55; color: var(--global-text-color-light); b { color: var(--global-text-color); font-weight: 600; } }
 @media (min-width: 1100px) {
   .tb-wide {
@@ -14,8 +14,8 @@
 .tb-table { width: 100%; border-collapse: collapse; font-size: 0.84rem; margin: 1rem 0 1.4rem;
   th, td { text-align: left; padding: 0.4rem 0.5rem; border-bottom: 1px solid #e3e8f0; vertical-align: top; }
   th { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.66rem; letter-spacing: 0.06em; text-transform: uppercase; color: #6b7280; font-weight: 500; } }
-@media (max-width: 640px) { .tb-table { font-size: 0.76rem; display: block; overflow-x: auto; } .tb-param { width: 100%; .bx-range { flex: 1; } .bx-lbl { min-width: 7.5em; } } }
-.concept.tb .bx-ctrl { flex-direction: column; align-items: stretch; gap: 0.45rem; }
+@media (max-width: 640px) { .tb-table { font-size: 0.76rem; display: block; overflow-x: auto; } .tb-param { width: 100%; .bx-range { flex: 1 1 0; width: auto; min-width: 0; } .bx-lbl { flex: 0 0 8.6rem; } .tb-out { flex: none; min-width: 5.4rem; } } }
+.concept.tb .bx-ctrl { flex-direction: column; flex-wrap: nowrap; align-items: stretch; gap: 0.45rem; }
 .tb-row { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; align-items: center; }
 .tb-draw svg { display: block; width: 100%; height: auto; }
 .tb-halo { paint-order: stroke; stroke: #fff; stroke-width: 3.5px; stroke-linejoin: round; }
@@ -32,3 +32,8 @@
 article.da figure[data-tb]:not(.concept) { counter-increment: figno; min-height: 560px; }
 @media (max-width: 640px) { .tb-table th, .tb-table td { min-width: 7.5rem; } }
 .tb-hero { margin: 1.6rem 0 1.8rem; img { width: 100%; height: auto; display: block; border: 1px solid #e3e8f0; border-radius: 10px; background: #fff; } figcaption { font-size: 0.8rem; color: var(--global-text-color-light); margin-top: 0.5rem; } }
+// the head seen from the front: only the inner layer turns (compositor), the plots beside it stand still
+.tb-hwrap { display: flex; gap: 22px; align-items: center; .tb-draw { flex: 1; min-width: 0; touch-action: pan-y; } }
+.tb-hface { position: relative; flex: none; aspect-ratio: 1; cursor: crosshair; touch-action: pan-y; }
+.tb-spin { position: absolute; inset: 0; will-change: transform; svg { display: block; width: 100%; height: 100%; } }
+.tb-hwrap.nar { flex-direction: column; gap: 10px; .tb-draw { flex: none; width: 100%; } }

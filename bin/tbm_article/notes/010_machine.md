@@ -57,3 +57,11 @@ https://en.wikipedia.org/wiki/Tunnel_boring_machine **opened**: up to 17.6 m; Mi
 
 ## Free 3D models
 Search on 22 Dec 2026: only paid or editorial-use models (CGTrader, TurboSquid, RenderHub). No CC model found; everything is procedural.
+
+## Drawing it fast (second round, 22 Dec 2026)
+- `Stage.kick()` must never request a frame while a frame runs: OrbitControls reports changes from inside `update()`, and the first version doubled its loops with every frame of a drag (thousands of draw calls a frame).
+- One WebGL canvas (`.tb3-gl`) sits in the figure in focus; the others show their last picture on a 2D canvas. One shadow map for all, redrawn only when the scene moved (`kick(true)` = camera only). Fewer pixels while a slow device is moving things.
+- Models are built in slices (`steps`, `sliced`, `buildTBMAsync`); one build at a time, the latest request wins (`serial`). Materials live in a pool per figure, so a slider compiles nothing.
+- Clipping is done in our own shader (`setClip`, `ClipPlane`), not with `material.clippingPlanes`: two variants, compiled ahead (`warm`).
+- `tbm-figs.js` keeps room for each figure from a table of measured heights: run `dev/heights.mjs <page url>` after changing figures or captions.
+- Card and hero: `render/export.mjs` (GLB without a browser), `render/scene.py`, `render/render.sh <out> ground|whole|break|studio`, `render/finish.py`.
