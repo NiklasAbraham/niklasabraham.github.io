@@ -1,0 +1,8 @@
+// The electrical grid long read (/blog/2026/electrical-grid/). Cards, controls and source tags come from the budget, oil and tunnel posts,
+// voltage-level dots and maps from _energy_article.scss.
+article.da figure[data-gr]:not(.concept) { counter-increment: figno; min-height: 480px; }
+.concept.tb .bx-play[disabled] { cursor: default; }
+.grd table { font-size: 0.88rem; }
+@media (max-width: 640px) { .grd table { display: block; overflow-x: auto; font-size: 0.8rem; } .grd table td, .grd table th { min-width: 6.5rem; } }
+// phones: the title gets a line of its own under the number and the buttons
+@media (max-width: 640px) { article.da.grd figure.concept > header { flex-wrap: wrap; row-gap: 0.35rem; .concept-title { order: 9; flex: 1 1 100%; } } }

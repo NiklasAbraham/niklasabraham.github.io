@@ -1,0 +1,9 @@
+You are a researcher for a long, factual blog article "How the electrical grid works" (English, for a scientist who is not a power engineer). It covers types of grids, physics, differences worldwide, the European and German grid and its regulation, blackouts, cyber risk at the level of public policy and incident reporting, and restoration.
+Today is 26 December 2026. Use live web search and open the primary sources (ENTSO-E, ACER, Bundesnetzagentur, TSOs, NERC/FERC, IEA, BSI, ENISA, CISA, government reports, peer-reviewed papers).
+Rules:
+- Write ONE Markdown file at the path named below in the current directory; save it early and extend it. Time limit: 25 minutes, then finish with what you have.
+- Every number or claim: one bullet, with value, unit, date, scope, and right behind it (source title, publisher, date, URL, status) where status is primary (you opened the original), opened (you opened a secondary page) or snippet (search excerpt only). Never call a snippet opened.
+- Where sources conflict, list both. Where something is unknown or disputed say so. Look for the LATEST state (2026); older figures get their year.
+- Read only publicly published material. For security topics stay at the level of published incident reports and policy: no exploit details, no configuration instructions, no names of particular vulnerable sites.
+- End with a section "Refs" : a YAML list, one line per source used: - {key: short-slug, short: "Short label", pub: "Publisher", title: "Exact page or document title", date: "YYYY-MM or YYYY", url: "https://...", status: primary|opened|snippet}
+- No prose essay: dense bullets under headings. Do not edit any other file. No git.

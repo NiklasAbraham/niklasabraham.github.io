@@ -1,0 +1,127 @@
+# short labels shown in the text, by source key
+p:network: TU Eindhoven 2010
+p:microgrid: US DOE microgrids
+p:rail: DB Energie
+p:cost: JRC 2023
+p:xinjiang: Hitachi 2020
+p:dc-loss: IEA 2010
+p:hvdc: ENTSO-E HVDC 2019
+p:h: ENTSO-E inertia 2020
+p:fault: NREL 2022
+p:history: DJT history
+p:japan-hz: FEPC Japan
+p:fc: OCCTO converters 2026
+p:japan: OCCTO demand 2026
+p:gccia: Gulf grid 2016
+p:itaipu: Itaipu
+p:china: NDRC 2025
+p:eastern: NREL inertia 2020
+p:india-review: Power Ministry India 2026
+p:india-sync: PIB India 2014
+p:west-pop: WECC 2025
+p:russia: SO UPS 2026
+p:br: ONS Brazil 2026
+p:texas: ERCOT peaks 2026
+p:nordic: Elering 2023
+p:gb: NESO winter 2026
+p:nem: AEMO Q1 2026
+p:irl: EirGrid 2026
+p:ferc: FERC markets 2026
+p:nerc: FERC reliability 2023
+p:doe-grid: US DOE 2023
+p:ercot-market: FERC on ERCOT 2025
+p:cn-reg: State Council China 2025
+p:wdi: World Bank losses
+p:eskom: Eskom 2026
+p:lv: TU Eindhoven 2009
+p:customer: FERC 2008
+p:split: US DOE handbook 1992
+p:german-cables: BDEW 2024
+p:eia-ug: EIA 2012
+p:eia: EIA reliability 2026
+b:uct: UCTE 2007
+b:fin: Final report 2026
+b:gov: Spanish government 2025
+b:mi: MITECO 2025
+b:volt: Red Eléctrica 2025
+b:voltn: Solarnews 2026
+b:sync2x: El Periódico de la Energía
+b:death: Nature Comms 2026
+b:law: RTVE Nov 2026
+b:vict2: RTVE Apr 2026
+b:gb: National Grid ESO 2019
+b:balr: ENTSO-E Balkans 2025
+b:macr: ENTSO-E Macedonia 2026
+b:ce2: ENTSO-E Jan 2021
+b:jul: ENTSO-E Jul 2021
+b:newe: ENTSO-E Feb 2026
+b:heads2: JRC 2020
+b:ita: UCTE Italy 2004
+b:us: US-Canada task force 2004
+b:ind: Enquiry committee 2012
+b:india: Evening Standard 2012
+b:sa: AEMO 2017
+b:sastat: AER 2018
+b:txd: Texas DSHS 2021
+b:tx: FERC Texas 2021
+r:tx: FERC Texas 2021
+b:czr: ENTSO-E Czechia 2026
+b:czp: E15 2025
+b:ber: Berlin.de Sep 2025
+b:berjan3: Berlin Senate 2026
+b:jan: Stromnetz Berlin 2026
+b:ukr: IEA Ukraine 2026
+b:tabpdf: Bundestag TAB 2011
+b:bbk: BBK 2025
+c:ua4: US DOE and DHS 2017
+c:ua: E-ISAC 2017
+c:ua2: ESET 2022
+c:ua3: Mandiant 2023
+c:wind: Reuters Enercon 2022
+c:dk: SektorCERT 2023
+c:pl: CERT Polska Jan 2026
+c:pl2: CERT Polska Aug 2026
+c:polb: ESET 2026
+c:gb: UK Government 2026
+c:ent4: sensor 2022
+c:nw: Nordex 2022
+c:dw: Deutsche Windtechnik 2022
+c:sta: Stadtwerke Achim 2026
+c:inv11: DNV 2025
+c:inv7: BSI via pv magazine 2026
+c:pi2: Project Inertia 2021
+c:pi: Project Inertia 2023
+x:inertia26: Project Inertia 2026
+c:ger3: EnWG §5c
+c:ger6: BSI NIS2
+c:nis: NIS2 directive
+c:ncc: ACER cyber code
+c:ger5: BBK KRITIS
+c:tele: 450connect 2026
+c:lt: ESO Lithuania 2026
+c:invc: EU funding rule 2026
+r:ornl: ORNL 2019
+r:iaea: IAEA 2012
+r:xe: US DOE xenon
+r:ders: ScottishPower 2020
+r:red: Distributed ReStart 2023
+r:ieso: IESO Ontario 2024
+r:clpu: Hachmann et al. 2022
+r:facts: Factual report 2025
+r:ree: REE updates 2025
+r:tso: TSO black-start portal
+r:rostock: 50Hertz Rostock 2020
+r:tbn: TransnetBW trial 2024
+r:amp: Amprion trial 2022
+r:tender: 50Hertz tender 2026
+r:nrw: NRW government 2022
+r:apg: APG Austria
+r:esrs: NESO restoration 2026
+r:tr: ENTSO-E Turkey 2015
+r:ny: NYISO 2005
+e:rota: TransnetBW winter guide
+e:inventory: Federal reply 2020
+e:peak: RTE 2024
+e:monitor: Monitoring report 2026
+e:expert: Expert commission 2026
+r:india: Enquiry committee 2012

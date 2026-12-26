@@ -1,0 +1,1198 @@
+# written by bin/grid_article/assemble.py; status: primary (original opened) / opened / snippet (search excerpt only)
+- key: p-network
+  short: TU Eindhoven 2010
+  pub: TU Eindhoven
+  title: 'Flexible distribution systems through the application of multi back-to-back converters : concept, implementation and experimental verification'
+  date: '2010'
+  url: https://pure.tue.nl/ws/files/3160200/201010343.pdf
+  status: primary
+- key: p-microgrid
+  short: US DOE microgrids
+  pub: US DOE
+  title: Microgrid Overview
+  date: 2024-01
+  url: https://www.energy.gov/sites/default/files/2024-01/2024-01-18%20Microgrid%20Overview%20Fact%20Sheet.pdf
+  status: primary
+- key: p-rail
+  short: DB Energie
+  pub: DB Energie
+  title: Über uns
+  date: 2026-12
+  url: https://www.dbenergie.de/dbenergie-de/ueber-uns?contentId=7781440&view=
+  status: primary
+- key: p-cost
+  short: JRC 2023
+  pub: European Commission
+  title: JRC technical report on "Assessment of the potential for energy efficiency in electricity generation, transmission and storage" (SWD(2023) 1 final, part 5/6)
+  date: 2023-01
+  url: https://eur-lex.europa.eu/resource.html?format=PDF&uri=cellar%3A0db611c5-9007-11ed-b508-01aa75ed71a1.0001.02%2FDOC_5
+  status: primary
+- key: p-xinjiang
+  short: Hitachi 2020
+  pub: Hitachi ABB Power Grids
+  title: The world’s most powerful transmission system facilitated by Hitachi ABB Power Grids Technologies
+  date: 2020-07
+  url: https://www.hitachienergy.com/africa/en/news-and-events/features/2020/07/the-world-s-most-powerful-transmis-sion-system-facilitated-by-hi
+  status: primary
+- key: p-dc-loss
+  short: IEA 2010
+  pub: IEA
+  title: Technology Roadmap - Concentrating Solar Power
+  date: '2010'
+  url: https://www.iea.org/files/663fabad-397e-4518-802f-7f1c94bc2076/csp_roadmap.pdf
+  status: primary
+- key: p-hvdc
+  short: ENTSO-E HVDC 2019
+  pub: ENTSO-E
+  title: HVDC Links in System Operations
+  date: 2019-12
+  url: https://eepublicdownloads.entsoe.eu/clean-documents/SOC%20documents/20191203_HVDC%20links%20in%20system%20operations.pdf
+  status: primary
+- key: p-h
+  short: ENTSO-E inertia 2020
+  pub: ENTSO-E
+  title: Inertia and Rate of Change of Frequency (RoCoF)
+  date: 2020-12
+  url: https://eepublicdownloads.entsoe.eu/clean-documents/SOC%20documents/Inertia%20and%20RoCoF_v17_clean.pdf
+  status: primary
+- key: e-sogl
+  short: SOGL
+  pub: European Commission
+  title: Commission Regulation (EU) 2017/1485 of 2 August 2017 establishing a guideline on electricity transmission system operation
+  date: 2017-08
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32017R1485
+  status: primary
+- key: e-ncer
+  short: NC ER
+  pub: European Commission
+  title: Commission Regulation (EU) 2017/2196 of 24 November 2017 establishing a network code on electricity emergency and restoration
+  date: 2017-11
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02017R2196-20171128
+  status: primary
+- key: e-defence
+  short: German defence plan
+  pub: 50Hertz, Amprion, TenneT and TransnetBW
+  title: Systemschutzplan der vier deutschen Übertragungsnetzbetreiber
+  date: 2024-06
+  url: https://www.netztransparenz.de/xspproxy/api/staticfiles/ntp-relaunch/dokumente/strommarktdesign/er-verordnung/ver%C3%B6ffentlichung-systemschutzplan/20240620_systemschutzplan_der_%C3%BCnb_2024.pdf
+  status: primary
+- key: b-uct
+  short: UCTE 2007
+  pub: UCTE
+  title: Final Report – System Disturbance on 4 November 2006
+  date: 2007-01
+  url: https://www.entsoe.eu/fileadmin/user_upload/_library/publications/ce/otherreports/Final-Report-20070130.pdf
+  status: primary
+- key: p-fault
+  short: NREL 2022
+  pub: NREL
+  title: Understanding Power Systems Protection in the Clean Energy Future
+  date: 2022-05
+  url: https://www.osti.gov/biblio/1870415
+  status: primary
+- key: p-lv
+  short: TU Eindhoven 2009
+  pub: TU Eindhoven
+  title: Intelligent distribution network design
+  date: '2009'
+  url: https://pure.tue.nl/ws/files/3380759/200911963.pdf
+  status: primary
+- key: p-history
+  short: DJT history
+  pub: DJT Electrical Training
+  title: Frequency – what it is, and why it’s important.
+  date: 2026-12
+  url: https://www.djtelectricaltraining.co.uk/downloads/50Hz-Frequency.pdf
+  status: opened
+- key: p-japan-hz
+  short: FEPC Japan
+  pub: FEPC Japan
+  title: 全国を連携する送電線
+  date: 2026-12
+  url: https://www.fepc.or.jp/supply/network/soudensen/
+  status: primary
+- key: p-fc
+  short: OCCTO converters 2026
+  pub: OCCTO
+  title: 広域系統整備計画の進捗状況について（2026年度第2四半期）（報告）
+  date: 2026-11
+  url: https://www.occto.or.jp/assets/iinkai/kouikikeitouseibi/106/seibi_106_04_01.pdf.pdf
+  status: primary
+- key: p-japan
+  short: OCCTO demand 2026
+  pub: OCCTO
+  title: 全国及び供給区域ごとの需要想定 (2026 年度)
+  date: 2026-01
+  url: https://www.occto.or.jp/assets/news/juyousoutei/260121_juyousoutei_r1.pdf
+  status: primary
+- key: x-gccia
+  short: GE Vernova, Gulf link
+  pub: GE Vernova
+  title: 'Case study: GCCIA HVDC interconnection'
+  date: undated
+  url: https://www.gevernova.com/electrification/sites/default/files/case_studies_pdfs/case-study-gccia-hvdc-interconnection.pdf
+  status: opened
+- key: p-itaipu
+  short: Itaipu
+  pub: Itaipu Binacional
+  title: Perguntas Frequentes
+  date: 2026-12
+  url: https://www.itaipu.gov.br/contatos/perguntas-frequentes
+  status: primary
+- key: x-china
+  short: SMM 2026
+  pub: Shanghai Metals Market
+  title: China's National Electricity Load Hits Record High, Surpassing 1.553 Billion kW Amid Economic Growth
+  date: 2026-08
+  url: https://news.metal.com/newscontent/104036288-chinas-national-electricity-load-hits-record-high-surpassing-1553-billion-kw-amid-economic-growth
+  status: snippet
+- key: p-china
+  short: NDRC 2025
+  pub: NDRC / National Energy Administration
+  title: 关于促进电网高质量发展的指导意见(发改能源〔2025〕1710号)
+  date: 2025-12
+  url: https://www.ndrc.gov.cn/xxgk/zcfb/tz/202512/t20251231_1402949.html
+  status: primary
+- key: p-eastern
+  short: NREL inertia 2020
+  pub: NREL
+  title: 'Inertia and the Power Grid: A Guide Without the Spin'
+  date: 2020-05
+  url: https://www.osti.gov/biblio/1659820
+  status: primary
+- key: e-peak
+  short: RTE 2024
+  pub: Washington State University and RTE, IEEE SmartGridComm
+  title: Wide-area Measurement Based Online Oscillation Alarming System at RTE
+  date: 2024-09
+  url: https://www.gridprotectionalliance.org/UserForum/2024/Synchrophasor/205%20-%20AlarmingSystemRTE_Mani_GPA_Oct_24.pdf
+  status: opened
+- key: e-baltic
+  short: Baltic synchronisation
+  pub: ENTSO-E
+  title: ENTSO-E confirms successful synchronization of the Continental European electricity system with the systems of the Baltic countries
+  date: 2025-02
+  url: https://www.entsoe.eu/news/2025/02/09/entso-e-confirms-successful-synchronization-of-the-continental-european-electricity-system-with-the-systems-of-the-baltic-countries/
+  status: primary
+- key: p-india-review
+  short: Power Ministry India 2026
+  pub: India Ministry of Power / PIB
+  title: YEAR END REVIEW, 2026- Ministry of Power
+  date: 2026-12
+  url: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2352234&V=8&lang=1&reg=48
+  status: primary
+- key: p-india-sync
+  short: PIB India 2014
+  pub: Ministry of Power / PIB
+  title: Southern Grid Connectivity is A Landmark Achievement for the Power Sector Says the Power Minister
+  date: 2014-01
+  url: https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=102544
+  status: primary
+- key: p-west-pop
+  short: WECC 2025
+  pub: WECC
+  title: State of the Interconnection 2025
+  date: '2025'
+  url: https://www.wecc.org/sites/default/files/documents/communications/2025/WECC_State_of_the_Interconnection_2025.pdf
+  status: primary
+- key: p-russia
+  short: SO UPS 2026
+  pub: SO UPS
+  title: Системный оператор опубликовал оперативные данные о работе ЕЭС России в 2025 году
+  date: 2026-01
+  url: https://www.so-ups.ru/news/press/press-release-view/news/29416/
+  status: primary
+- key: x-brazil
+  short: Agência iNFRA 2026
+  pub: Agência iNFRA
+  title: ONS registra recorde de demanda instantânea de energia de 112,2 GW
+  date: 2026-12
+  url: https://agenciainfra.com/blog/ons-registra-recorde-de-demanda-instantanea-de-energia-de-1122-gw/
+  status: opened
+- key: p-texas
+  short: ERCOT peaks 2026
+  pub: ERCOT
+  title: ERCOT Yearly Peak Demand Records
+  date: 2026-12
+  url: https://www.ercot.com/static-assets/data/news/content/a-peak-demand/all-time-records.htm
+  status: snippet
+- key: x-nordic
+  short: Nordic winter 2019
+  pub: Nordic Operations Group / Nord Pool
+  title: Nordic summary of the winter 2018-2019
+  date: '2019'
+  url: https://www.nordpoolgroup.com/globalassets/download-center/tso/nordic-summary-of-the-winter_2018-2019.pdf
+  status: primary
+- key: p-gb
+  short: NESO winter 2026
+  pub: NESO
+  title: Winter Review and Consultation 2025/26
+  date: 2026-06
+  url: https://www.neso.energy/document/383456/download
+  status: primary
+- key: p-nem
+  short: AEMO Q1 2026
+  pub: AEMO
+  title: Quarterly Energy Dynamics Q1 2026
+  date: 2026-04
+  url: https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q1-2026.pdf?rev=0567011109cc484c80e0d82ea40df323&sc_lang=en
+  status: primary
+- key: p-irl
+  short: EirGrid 2026
+  pub: EirGrid / SONI
+  title: All-Island Resource Adequacy Assessment 2026–2035
+  date: '2026'
+  url: https://cms.eirgrid.ie/sites/default/files/publications/AIRAA-2026-2035_Ireland.pdf
+  status: primary
+- key: p-ferc
+  short: FERC markets 2026
+  pub: FERC
+  title: 'Wholesale Electricity Markets: Overview and Guide'
+  date: 2026-06
+  url: https://www.ferc.gov/wholesale-electricity-markets-overview-and-guide
+  status: primary
+- key: p-nerc
+  short: FERC reliability 2023
+  pub: FERC
+  title: Reliability Explainer
+  date: 2023-08
+  url: https://ferc.gov/reliability-explainer
+  status: primary
+- key: p-doe-grid
+  short: US DOE 2023
+  pub: US DOE
+  title: 'How It Works: Electric Transmission & Distribution and Protective Measures'
+  date: 2023-11
+  url: https://www.energy.gov/sites/default/files/2023-11/FINAL_CESER%20Electricity%20Grid%20Backgrounder_508.pdf
+  status: primary
+- key: p-ercot-market
+  short: FERC on ERCOT 2025
+  pub: FERC
+  title: ERCOT
+  date: 2025-01
+  url: https://www.ferc.gov/industries-data/electric/electric-power-markets/ercot
+  status: primary
+- key: p-cn-reg
+  short: State Council China 2025
+  pub: State Council of China / Xinhua
+  title: China sees vibrant innovation in green, low-carbon technologies
+  date: 2025-07
+  url: https://english.www.gov.cn/news/202507/17/content_WS6878a4cdc6d0868f4e8f43da.html
+  status: opened
+- key: p-wdi
+  short: World Bank losses
+  pub: World Bank / IEA
+  title: Electric power transmission and distribution losses (% of output)
+  date: 2026-12
+  url: https://data.worldbank.org/indicator/EG.ELC.LOSS.ZS?most_recent_value_desc=true
+  status: primary
+- key: p-eskom
+  short: Eskom 2026
+  pub: Eskom
+  title: Eskom sustains stable energy security during the festive-season as EAF reaches six-year high of 67.90%, diesel expenditure falls 66.42% and customers affected by load reduction decline 94% - Eskom
+  date: 2026-12
+  url: https://www.eskom.co.za/eskom-sustains-stable-energy-security-during-the-festive-season-as-eaf-reaches-six-year-high-of-67-90-diesel-expenditure-falls-66-42-and-customers-affected-by-load-reduction-decline-94/
+  status: primary
+- key: p-customer
+  short: FERC 2008
+  pub: FERC
+  title: Assessment of Demand Response & Advanced Metering
+  date: '2008'
+  url: https://www.ferc.gov/sites/default/files/2020-04/demand-response_1.pdf
+  status: primary
+- key: p-split
+  short: US DOE handbook 1992
+  pub: US DOE
+  title: DOE Fundamentals Handbook Electrical Science Volume 4 of 4
+  date: 1992-06
+  url: https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1011-92_VOL4.pdf
+  status: primary
+- key: p-german-cables
+  short: BDEW 2024
+  pub: BDEW
+  title: Die Energieversorgung 2024
+  date: 2024-12
+  url: https://emvg.energie-und-management.de/filestore/newsimgorg/Illustrationen_Stimmungsbilder/Studien_als_PDF/Die_Energieversorgung_2024_Quelle_BDEW.orig.pdf
+  status: primary
+- key: p-eia-ug
+  short: EIA 2012
+  pub: US EIA
+  title: Power outages often spur questions around burying power lines
+  date: 2012-07
+  url: https://www.eia.gov/TodayinEnergy/detail.php?id=7250
+  status: opened
+- key: e-expert
+  short: Expert commission 2026
+  pub: Expertenkommission zum Energiewende-Monitoring
+  title: Monitoringbericht 2026
+  date: 2026-12
+  url: https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Downloads/E/eem-2026-monitoringbericht.pdf?__blob=publicationFile&v=4
+  status: primary
+- key: p-eia
+  short: EIA reliability 2026
+  pub: US EIA
+  title: Table 11.1 Reliability Metrics of U.S. Distribution System
+  date: 2026-10
+  url: https://www.eia.gov/electricity/annual/table.php?t=epa_11_01.html
+  status: primary
+- key: e-soc
+  short: Operating regions
+  pub: ENTSO-E
+  title: System Operations Committee
+  date: '2026'
+  url: https://www.entsoe.eu/about/system-operations/
+  status: primary
+- key: e-ua
+  short: Emergency synchronisation
+  pub: ENTSO-E
+  title: Continental Europe successful synchronisation with Ukraine and Moldova power systems
+  date: 2022-03
+  url: https://www.entsoe.eu/news/2022/03/16/continental-europe-successful-synchronisation-with-ukraine-and-moldova-power-systems/
+  status: primary
+- key: e-members
+  short: Membership
+  pub: ENTSO-E
+  title: Member Companies
+  date: '2026'
+  url: https://www.entsoe.eu/about/inside-entsoe/members/
+  status: primary
+- key: e-north
+  short: Frequency monitoring
+  pub: Amprion
+  title: Systemführung
+  date: '2026'
+  url: https://www.amprion.net/Netzjournal/Themenwelt/Systemfuehrung.html
+  status: primary
+- key: e-south
+  short: Swiss coordination
+  pub: Swissgrid
+  title: Annual Report 2025
+  date: '2026'
+  url: https://www.swissgrid.ch/dam/jcr%3A96d467f1-2dc9-4977-bf99-9dc8722c6149/swissgrid-annual-report-2025-en.pdf
+  status: primary
+- key: e-regions
+  short: Regional coordination
+  pub: ENTSO-E
+  title: Power Regions
+  date: '2026'
+  url: https://www.entsoe.eu/regions/
+  status: primary
+- key: e-monitor
+  short: Monitoring report 2026
+  pub: Bundesnetzagentur and Bundeskartellamt
+  title: Monitoringbericht 2026
+  date: 2026-11
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Monitoringberichte/monitoringberichtenergie2026.pdf
+  status: primary
+- key: e-stations
+  short: Local substations
+  pub: BDEW and ZVEI
+  title: 'Maßnahmen zur Beschleunigung des Netzausbaus im Verteilnetz: BDEW und ZVEI legen Katalog zur Harmonisierung von Ortsnetzstationen vor'
+  date: 2026-09
+  url: https://www.bdew.de/presse/ma%C3%9Fnahmen-zur-beschleunigung-des-netzausbaus-im-verteilnetz-bdew-und-zvei-legen-katalog-zur-harmonisierung-von-ortsnetzstationen-vor/
+  status: primary
+- key: e-ten-length
+  short: TenneT circuits
+  pub: TenneT
+  title: Strukturmerkmale
+  date: '2026'
+  url: https://netztransparenz.tennet.eu/de/strommarkt/transparenz/transparenz-deutschland/netzkennzahlen/strukturmerkmale
+  status: primary
+- key: e-ten-sale
+  short: TenneT closing
+  pub: TenneT Germany via EQS News
+  title: Equity transactions with APG, GIC, NBIM and KfW mark completion of TenneT Germany’s new ownership structure
+  date: 2026-07
+  url: https://www.eqs-news.com/news/corporate/equity-transactions-with-apg-gic-nbim-and-kfw-mark-completion-of-tennet-germanys-new-ownership-structure/033810df-8ec7-4aea-ab3c-41a9b85ef4f7_en
+  status: primary
+- key: e-hz-length
+  short: 50Hertz circuits
+  pub: 50Hertz
+  title: Das Übertragungsnetz von 50Hertz
+  date: 2025-12
+  url: https://www.50hertz.com/de/Netz/%7B
+  status: primary
+- key: e-hz-owners
+  short: 50Hertz ownership
+  pub: 50Hertz
+  title: Das ist 50Hertz
+  date: '2026'
+  url: https://www.50hertz.com/de/Unternehmen/Ueber-uns/Finanzen
+  status: primary
+- key: e-am-length
+  short: Amprion circuits
+  pub: Amprion
+  title: Structural characteristics
+  date: 2026-04
+  url: https://www.amprion.net/Grid-Data/Structural-Characteristics/
+  status: primary
+- key: e-am-owners
+  short: Amprion ownership
+  pub: Amprion
+  title: Anteilseigner
+  date: '2026'
+  url: https://www.amprion.net/Investor-Relations/Anteilseigner/
+  status: primary
+- key: e-bw-length
+  short: TransnetBW circuits
+  pub: TransnetBW
+  title: Wer wir sind
+  date: '2026'
+  url: https://www.transnetbw.de/de/unternehmen/portraet/wer-wir-sind
+  status: primary
+- key: e-bw-sw
+  short: Südwest purchase
+  pub: EnBW
+  title: Südwest Konsortium erwirbt von EnBW 24,95%-Anteil an Übertragungsnetzbetreiberin TransnetBW
+  date: 2023-05
+  url: https://www.enbw.com/presse/suedwest-konsortium-erwirbt-transnetbw-anteil-von-enbw.html
+  status: primary
+- key: e-bw-sale
+  short: Federal purchase
+  pub: EnBW and TransnetBW
+  title: Bund erwirbt von EnBW 24,95%-Anteil an TransnetBW
+  date: 2023-11
+  url: https://www.transnetbw.de/de/newsroom/pressemitteilungen/bund-erwirbt-von-enbw-24-95-anteil-an-transnetbw
+  status: primary
+- key: e-nep
+  short: Confirmed NEP
+  pub: Bundesnetzagentur
+  title: Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045
+  date: 2026-12
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html?r=1
+  status: primary
+- key: e-cost
+  short: Second draft costs
+  pub: 50Hertz, Amprion, TenneT and TransnetBW
+  title: Netzentwicklungsplan Strom 2037/2045, Version 2025, 2. Entwurf – NEP kompakt
+  date: 2026-04
+  url: https://www.netzentwicklungsplan.de/sites/default/files/2026-04/NEP-kompakt_2037_2045_V2025_2_Entwurf.pdf
+  status: primary
+- key: e-ultra
+  short: ULTRANET milestone
+  pub: Amprion and TransnetBW
+  title: 'Erster Gleichstromfluss: Amprion und TransnetBW feiern Meilenstein der Gleichstromverbindung ULTRANET'
+  date: 2026-12
+  url: https://www.amprion.net/Presse/Presse-Detailseite_103172.html
+  status: primary
+- key: e-east
+  short: BBPlG 5
+  pub: Bundesnetzagentur
+  title: Netzausbau – Leitungsvorhaben
+  date: '2026'
+  url: https://www.netzausbau.de/Vorhaben/ansicht/de.html?gruppe=bbplg&nummer=5
+  status: primary
+- key: e-anord-date
+  short: A-Nord schedule
+  pub: Amprion
+  title: A-Nord - Projektfortschritt
+  date: '2026'
+  url: https://www.amprion.net/Netzausbau/Unsere-Projekte/A-Nord/Projektfortschritt.html
+  status: primary
+- key: e-sued-size
+  short: SuedLink rating
+  pub: TransnetBW
+  title: Baustart für SuedLink in Bayern – Netzausbau schreitet voran
+  date: 2024-07
+  url: https://www.transnetbw.de/_Resources/Persistent/9/9/7/2/99728f4037f2155e6195e46a12d4808adcde79fc/2025-07-25%20Pressemitteilung%20Baustart%20fu%CC%88r%20SuedLink%20in%20Bayern.pdf
+  status: primary
+- key: e-sued
+  short: SuedLink progress
+  pub: TransnetBW
+  title: Bundesweit laufen auf allen SuedLink-Baustellen die Arbeiten weiterhin mit Hochdruck
+  date: 2026-09
+  url: https://www.transnetbw.de/de/newsroom/news/bundesweit-laufen-auf-allen-suedlink-baustellen-die-arbeiten-weiterhin-mit-hochdruck
+  status: primary
+- key: e-batt
+  short: Connection applications
+  pub: 50Hertz, Amprion, TenneT and TransnetBW
+  title: Übertragungsnetzbetreiber führen „Reifegradverfahren“ für Netzanschlussanträge von Speichern und Großverbrauchern ein
+  date: 2026-02
+  url: https://www.netztransparenz.de/Portals/1/Dokumente/Presse/2026/260205_Reifegradverfahren_DE.pdf?ver=NXifmeHUTUbyti3BTd-bMA%3D%3D
+  status: primary
+- key: e-exit
+  short: Nuclear exit
+  pub: German Federal Government
+  title: Bezahlbare und saubere Energie
+  date: 2023-08
+  url: https://www.bundesregierung.de/breg-de/schwerpunkte/bezahlbare-und-saubere-energie-1581908
+  status: primary
+- key: e-boost
+  short: Grid booster design
+  pub: TransnetBW
+  title: Technologie und Umwelt – Netzbooster Kupferzell
+  date: '2026'
+  url: https://www.transnetbw.de/de/netzentwicklung/projekte/netzbooster-kupferzell/technologie-und-umwelt
+  status: primary
+- key: e-inertia
+  short: Inertia procurement
+  pub: 50Hertz, Amprion, TenneT and TransnetBW
+  title: Marktgestützte Beschaffung von Momentanreserve
+  date: '2026'
+  url: https://www.netztransparenz.de/de-de/Systemdienstleistungen/Frequenzhaltung/Marktgest%C3%BCtzte-Beschaffung-von-Momentanreserve
+  status: primary
+- key: e-forming
+  short: Battery transition
+  pub: VDE FNN
+  title: Batteriespeichersysteme über 10 MW müssen netzbildend sein
+  date: 2026-11
+  url: https://www.vde.com/de/fnn/aktuelles/netzbildende-batteriespeichersysteme-hochspannung
+  status: primary
+- key: e-enwg-8
+  short: EnWG §8
+  pub: Federal Ministry of Justice and Federal Office of Justice
+  title: § 8 EnWG - Einzelnorm
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/enwg_2005/__8.html
+  status: primary
+- key: e-court
+  short: Commission v Germany
+  pub: Court of Justice of the European Union
+  title: Monthly Case-law Digest – September 2021
+  date: 2021-09
+  url: https://curia.europa.eu/site/upload/docs/application/pdf/2021-10/bulletin_de_jurisprudence_-_septembre_2021-en.pdf
+  status: primary
+- key: e-nest
+  short: NEST decisions
+  pub: Bundesnetzagentur
+  title: Stand des NEST Prozesses Dezember 2025
+  date: 2025-12
+  url: https://www.bundesnetzagentur.de/DE/Beschlusskammern/GBK/Kosten_ErloesReg/Stand_DEZ_25/artikel.html?nn=861126
+  status: primary
+- key: e-enwg-21
+  short: EnWG §21
+  pub: Federal Ministry of Justice and Federal Office of Justice
+  title: § 21 EnWG - Einzelnorm
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/enwg_2005/__21.html
+  status: primary
+- key: e-grant
+  short: Transmission grant
+  pub: Bundesnetzagentur
+  title: Informationen zu Strom- und Gaspreisen für Haushaltskundinnen und -kunden
+  date: '2026'
+  url: https://www.bundesnetzagentur.de/DE/Vportal/Energie/PreiseAbschlaege/Preise-table.html
+  status: primary
+- key: e-agnes
+  short: AgNes decision
+  pub: Bundesnetzagentur
+  title: Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest
+  date: 2026-12
+  url: https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html
+  status: primary
+- key: e-enwg-11
+  short: EnWG §11
+  pub: Federal Ministry of Justice and Federal Office of Justice
+  title: § 11 EnWG - Einzelnorm
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/enwg_2005/__11.html
+  status: primary
+- key: e-enwg-17
+  short: EnWG §17
+  pub: Federal Ministry of Justice and Federal Office of Justice
+  title: § 17 EnWG - Einzelnorm
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/enwg_2005/__17.html
+  status: primary
+- key: e-enwg-13
+  short: EnWG §13
+  pub: Federal Ministry of Justice and Federal Office of Justice
+  title: § 13 EnWG - Einzelnorm
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/enwg_2005/__13.html
+  status: primary
+- key: e-rfg
+  short: RfG
+  pub: European Commission
+  title: Commission Regulation (EU) 2016/631 of 14 April 2016 establishing a network code on requirements for grid connection of generators
+  date: 2016-04
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?rid=1&uri=CELEX%3A32016R0631
+  status: primary
+- key: e-legacy
+  short: Legacy PV
+  pub: German Federal Government, Bundesrat
+  title: Verordnung zur Gewährleistung der technischen Sicherheit und Systemstabilität des Elektrizitätsversorgungsnetzes (Systemstabilitätsverordnung - SysStabV)
+  date: 2012-05
+  url: https://dserver.bundestag.de/brd/2012/0257-12.pdf
+  status: primary
+- key: b-gb
+  short: National Grid ESO 2019
+  pub: National Grid ESO
+  title: Technical Report on the events of 9 August 2019
+  date: 2019-09
+  url: https://www.ofgem.gov.uk/sites/default/files/docs/2019/09/eso_technical_report_-_final.pdf
+  status: primary
+- key: b-balr
+  short: ENTSO-E Balkans 2025
+  pub: ENTSO-E
+  title: Grid Incident in South-East Europe on 21 June 2024 – Final Report
+  date: 2025-02
+  url: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2024/entso-e_incident_report_240621_250225_02.pdf
+  status: primary
+- key: b-macr
+  short: ENTSO-E Macedonia 2026
+  pub: ENTSO-E
+  title: Grid Incident in North Macedonia on 18 May 2025 – Final Report
+  date: 2026-04
+  url: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Reports/2026/ENTSO-E_250518_Final_Report_260420.pdf
+  status: primary
+- key: b-fin
+  short: Final report 2026
+  pub: ENTSO-E ICS Investigation Expert Panel
+  title: Grid Incident in Spain and Portugal on 28 April 2025 – Final Report
+  date: 2026-03
+  url: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/Final%20Report%20on%20the%20Grid%20Incident%20in%20Spain%20and%20Portugal%20on%2028%20April%202025.pdf
+  status: primary
+- key: b-gov
+  short: Spanish government 2025
+  pub: Gobierno de España, Consejo de Seguridad Nacional
+  title: Versión no confidencial del informe del comité para el análisis de las circunstancias que concurrieron en la crisis de electricidad del 28 de abril de 2025
+  date: 2025-06
+  url: https://www.lamoncloa.gob.es/consejodeministros/resumenes/Documents/2025/Informe-no-confidencial-Comite-de-analisis-28A.pdf
+  status: primary
+- key: b-mi
+  short: MITECO 2025
+  pub: MITECO
+  title: Se presenta el informe del Comité de análisis de la crisis eléctrica del 28 de abril
+  date: 2025-06
+  url: https://www.miteco.gob.es/va/prensa/ultimas-noticias/2025/junio/se-presenta-el-informe-del-comite-de-analisis-de-la-crisis-elect.html
+  status: primary
+- key: b-volt
+  short: Red Eléctrica 2025
+  pub: Red Eléctrica
+  title: Red Eléctrica habilita las primeras renovables que podrán contribuir al control dinámico de tensión
+  date: 2025-10
+  url: https://www.ree.es/es/sala-de-prensa/actualidad/nota-de-prensa/2025/10/redelectrica-habilita-las-primeras-renovables-que-podran-contribuir-al-control-dinamico-de-tension
+  status: primary
+- key: b-voltn
+  short: Solarnews 2026
+  pub: Solarnews
+  title: 'Las renovables ya cobran más por controlar la tensión: 16,5 GW habilitados y nuevas tarifas desde noviembre'
+  date: 2026-12
+  url: https://www.solarnews.es/2026/12/03/las-renovables-ya-cobran-mas-por-controlar-la-tension-165-gw-habilitados-y-nuevas-tarifas-desde-noviembre/
+  status: opened
+- key: b-sync2x
+  short: El Periódico de la Energía
+  pub: El Periódico de la Energía
+  title: El Gobierno da el 'ok' a Red Eléctrica para construir los grandes salvavidas antiapagones
+  date: 2026-10
+  url: https://elperiodicodelaenergia.com/el-gobierno-da-el-ok-a-red-electrica-para-construir-los-grandes-salvavidas-antiapagones/
+  status: opened
+- key: b-death
+  short: Nature Comms 2026
+  pub: Nature Communications
+  title: Excess mortality attributable to the 2025 Iberian Peninsula blackout
+  date: 2026-07
+  url: https://www.nature.com/articles/s41467-026-75581-w
+  status: snippet
+- key: b-law
+  short: RTVE Nov 2026
+  pub: RTVE
+  title: Repsol demanda a las eléctricas por el apagón de abril de 2025 y les pide 120 millones de euros
+  date: 2026-11
+  url: https://www.rtve.es/noticias/20261116/repsol-demanda-red-electrica-iberdrola-endesa-naturgy-apagon-abril-2025-pide-120-millones/17315579.shtml
+  status: opened
+- key: b-vict2
+  short: RTVE Apr 2026
+  pub: RTVE
+  title: Competencia abre expediente sancionador a Endesa, Naturgy, Iberdrola, Red Eléctrica y Repsol, entre otras, por el apagón
+  date: 2026-04
+  url: https://www.rtve.es/noticias/20260417/cnmc-expedientes-sancionadores-infraccion-apagon/17028124.shtml
+  status: opened
+- key: b-ce2
+  short: ENTSO-E Jan 2021
+  pub: ENTSO-E
+  title: Continental Europe Synchronous Area Separation on 08 January 2021 – ICS Final Report / Executive Summary
+  date: '2021'
+  url: https://eepublicdownloads.entsoe.eu/clean-documents/SOC%20documents/SOC%20Reports/Continental_Europe_Synchronous_Area_Separation_on_08_January_2021_-_Executive_Summary_updated.pdf
+  status: primary
+- key: b-jul
+  short: ENTSO-E Jul 2021
+  pub: ENTSO-E
+  title: Continental Europe Synchronous Area Separation on 24 July 2021 – Technical Report
+  date: '2021'
+  url: https://www.entsoe.eu/Documents/SOC%20documents/SOC%20Reports/entso-e_CESysSep_210724_211112.pdf
+  status: primary
+- key: b-newe
+  short: ENTSO-E Feb 2026
+  pub: ENTSO-E
+  title: Power system incident in Ukraine and Moldova
+  date: 2026-02
+  url: https://www.entsoe.eu/news/2026/02/05/power-system-incident-in-ukraine-and-moldova/
+  status: primary
+- key: b-heads2
+  short: JRC 2020
+  pub: European Commission JRC
+  title: 'Science for Disaster Risk Management 2020: acting today, protecting tomorrow'
+  date: '2020'
+  url: https://drmkc.jrc.ec.europa.eu/portals/0/Knowledge/ScienceforDRM2020/Files/ch03_subch0304.pdf
+  status: opened
+- key: b-ita
+  short: UCTE Italy 2004
+  pub: UCTE
+  title: Final Report of the Investigation Committee on the 28 September 2003 Blackout in Italy
+  date: 2004-04
+  url: https://eepublicdownloads.entsoe.eu/clean-documents/pre2015/publications/ce/otherreports/20040427_UCTE_IC_Final_report.pdf
+  status: primary
+- key: b-us
+  short: US-Canada task force 2004
+  pub: U.S.–Canada Power System Outage Task Force
+  title: 'Final Report on the August 14, 2003 Blackout in the United States and Canada: Causes and Recommendations'
+  date: 2004-04
+  url: https://www.energy.gov/sites/prod/files/oeprod/DocumentsandMedia/BlackoutFinal-Web.pdf
+  status: primary
+- key: r-india
+  short: Enquiry committee 2012
+  pub: Central Electricity Regulatory Commission, India (host)
+  title: Report on the Grid Disturbance on 30th July 2012 and Grid Disturbance on 31st July 2012
+  date: 2012-08
+  url: https://www.cercind.gov.in/2012/orders/Final_Report_Grid_Disturbance.pdf#page=3
+  status: primary
+- key: b-india
+  short: Evening Standard 2012
+  pub: Evening Standard
+  title: Power back after India suffers 'biggest electricity blackout in history'
+  date: 2012-08
+  url: https://www.standard.co.uk/news/world/power-back-after-india-suffers-biggest-electricity-blackout-in-history-7998804.html
+  status: opened
+- key: b-sa
+  short: AEMO 2017
+  pub: AEMO
+  title: Black System South Australia 28 September 2016 – Final Report
+  date: 2017-03
+  url: https://www.aemo.com.au/-/media/Files/Electricity/NEM/Market_Notices_and_Events/Power_System_Incident_Reports/2017/Integrated-Final-Report-SA-Black-System-28-September-2016.pdf
+  status: primary
+- key: b-sastat
+  short: AER 2018
+  pub: Australian Energy Regulator
+  title: 'The Black System Event Compliance Report: Investigation into the pre-event, system restoration, and market suspension aspects surrounding the 28 September 2016 event'
+  date: 2018-12
+  url: https://www.aer.gov.au/system/files/Fact%20sheet%20-%20Black%20System%20Event%20Compliance%20Report%20-%20Investigation%20into%20the%20pre-event%20system%20restoration%20and%20market%20suspension%20aspects%20surrounding%20the%2028%20September%202016.pdf
+  status: primary
+- key: b-txd
+  short: Texas DSHS 2021
+  pub: Texas DSHS
+  title: February 2021 Winter Storm-Related Deaths – Texas
+  date: 2021-12
+  url: https://www.dshs.texas.gov/sites/default/files/news/updates/SMOC_FebWinterStorm_MortalitySurvReport_12-30-21.pdf
+  status: primary
+- key: b-tx
+  short: FERC Texas 2021
+  pub: FERC, NERC and Regional Entity staff
+  title: The February 2021 Cold Weather Outages in Texas and the South Central United States
+  date: 2021-11
+  url: https://www.ferc.gov/sites/default/files/2021-11/Cold%20Weather%20Report_%20November%202021.pdf
+  status: primary
+- key: r-tx
+  short: FERC Texas 2021
+  pub: FERC, NERC and Regional Entity staff
+  title: The February 2021 Cold Weather Outages in Texas and the South Central United States
+  date: 2021-11
+  url: https://www.ferc.gov/sites/default/files/2021-12/Cold%20Weather%20Report_%202021_120821.pdf#page=237
+  status: primary
+- key: b-czr
+  short: ENTSO-E Czechia 2026
+  pub: ENTSO-E
+  title: Grid Incident in Czech Republic on 4 July 2025 – Final Report
+  date: 2026-06
+  url: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Reports/2026/entso-e_incident_report_CZ_final_report_260626_fv.pdf
+  status: primary
+- key: b-czp
+  short: E15 2025
+  pub: E15
+  title: Česko zažilo rozsáhlý blackout, dodávky elektřiny už byly obnoveny. Výpadek se dotkl milionu lidí
+  date: 2025-07
+  url: https://www.e15.cz/domaci/cesko-zazilo-rozsahly-blackout-dodavky-elektriny-uz-byly-obnoveny-vypadek-se-dotkl-milionu-lidi-1425803?reportPage=3
+  status: opened
+- key: c-ua4
+  short: US DOE and DHS 2017
+  pub: US DOE and DHS
+  title: 'Strengthening the Cybersecurity of Federal Networks and Critical Infrastructure Section 2(e): Assessment of Electricity Disruption Incident Response Capabilities'
+  date: 2017-08
+  url: https://www.cisa.gov/sites/default/files/publications/EO13800-electricity-subsector-report.pdf
+  status: primary
+- key: c-ua
+  short: E-ISAC 2017
+  pub: E-ISAC and SANS
+  title: Analysis of the Malware Reportedly Used in the December 2016 Ukrainian Power System Attack
+  date: 2017-08
+  url: https://assets.contentstack.io/v3/assets/blt36c2e63521272fdc/blt4f6cc0b6358c6883/607f235a6371c75a11ad9f5a/E-ISAC_SANS_Ukraine_DUC_6.pdf
+  status: primary
+- key: c-ua2
+  short: ESET 2022
+  pub: ESET Research
+  title: 'Industroyer2: Industroyer reloaded'
+  date: 2022-04
+  url: https://www.welivesecurity.com/2022/04/12/industroyer2-industroyer-reloaded/
+  status: primary
+- key: c-ua3
+  short: Mandiant 2023
+  pub: Mandiant / Google Cloud
+  title: Sandworm Disrupts Power in Ukraine Using a Novel Attack Against Operational Technology
+  date: 2023-11
+  url: https://cloud.google.com/blog/topics/threat-intelligence/sandworm-disrupts-power-ukraine-operational-technology/
+  status: primary
+- key: c-wind
+  short: Reuters Enercon 2022
+  pub: Reuters via Investing.com
+  title: Satellite outage knocks out control of Enercon wind turbines
+  date: 2022-02
+  url: https://uk.investing.com/news/commodities-news/satellite-outage-knocks-out-control-of-enercon-wind-turbines-2594329
+  status: opened
+- key: c-dk
+  short: SektorCERT 2023
+  pub: SektorCERT
+  title: The attack against Danish, critical infrastructure
+  date: 2023-11
+  url: https://sektorcert.dk/wp-content/uploads/2023/11/SektorCERT-The-attack-against-Danish-critical-infrastructure-TLP-CLEAR.pdf
+  status: primary
+- key: c-pl
+  short: CERT Polska Jan 2026
+  pub: CERT Polska / NASK
+  title: Energy Sector Incident Report - 29 December 2025
+  date: 2026-01
+  url: https://cert.pl/en/posts/2026/01/incident-report-energy-sector-2025/
+  status: primary
+- key: c-pl2
+  short: CERT Polska Aug 2026
+  pub: CERT Polska / NASK
+  title: Follow-Up Report of the December 2025 Energy Sector Incident
+  date: 2026-08
+  url: https://cert.pl/en/posts/2026/08/incident-follow-up-report-energy-sector-2025/
+  status: primary
+- key: c-polb
+  short: ESET 2026
+  pub: ESET Research
+  title: 'ESET Research: Sandworm behind cyberattack on Poland’s power grid in late 2025'
+  date: 2026-01
+  url: https://www.welivesecurity.com/en/eset-research/eset-research-sandworm-cyberattack-poland-power-grid-late-2025/
+  status: primary
+- key: c-gb
+  short: UK Government 2026
+  pub: UK Government
+  title: UK sanctions Russian spies behind cyber-attack on Britain
+  date: 2026-12
+  url: https://www.gov.uk/government/news/uk-sanctions-russian-spies-behind-cyber-attack-on-britain
+  status: primary
+- key: c-ent4
+  short: sensor 2022
+  pub: sensor Magazin Mainz
+  title: Hacker legen Entega- & Mainzer Stadtwerke-IT lahm
+  date: 2022-06
+  url: https://sensor-magazin.de/hacker-legen-entega-mainzer-stadtwerke-it-lahm/
+  status: opened
+- key: c-nw
+  short: Nordex 2022
+  pub: Nordex SE
+  title: Update on cyber security incident
+  date: 2022-04
+  url: https://www.nordex-online.com/en/2022/04/update-on-cyber-security-incident/
+  status: primary
+- key: c-dw
+  short: Deutsche Windtechnik 2022
+  pub: Deutsche Windtechnik
+  title: Cyber attack on Deutsche Windtechnik
+  date: 2022-04
+  url: https://www.deutsche-windtechnik.com/nl/news/press-releases/detail/cyber-attack-on-deutsche-windtechnik/
+  status: primary
+- key: c-sta
+  short: Stadtwerke Achim 2026
+  pub: Stadtwerke Achim AG
+  title: Aktuelle Informationen zum Cyber-Angriff auf die Stadtwerke Achim und dessen Auswirkungen
+  date: 2026-12
+  url: https://www.stadtwerke-achim.de/de/Unternehmen/Aktuelles/Wichtige-News/
+  status: primary
+- key: c-inv11
+  short: DNV 2025
+  pub: SolarPower Europe / DNV
+  title: Solutions for PV Cyber Risks to Grid Stability
+  date: 2025-04
+  url: https://www.scribd.com/document/886957101/SPE-2025-Solutions-for-PV-Cyber-Risks-to-Grid-Stability
+  status: primary
+- key: c-inv7
+  short: BSI via pv magazine 2026
+  pub: pv magazine Deutschland
+  title: BSI empfiehlt Schutzmaßnahmen für mit dem Internet verbundene Photovoltaik-Anlagen
+  date: 2026-10
+  url: https://www.pv-magazine.de/2026/10/16/bsi-empfiehlt-schutzmassnahmen-fuer-mit-dem-internet-verbundene-photovoltaik-anlagen/
+  status: opened
+- key: b-ber
+  short: Berlin.de Sep 2025
+  pub: Berlin.de / dpa
+  title: Stromversorgung in Treptow-Köpenick wiederhergestellt
+  date: 2025-09
+  url: https://www.berlin.de/aktuelles/9890881-958090-stromversorgung-in-treptowkoepenick-wied.html
+  status: opened
+- key: b-berjan3
+  short: Berlin Senate 2026
+  pub: Berlin Senate Department for Economic Affairs, Energy and Public Enterprises
+  title: Stromausfall im Berliner Südwesten
+  date: 2026-01
+  url: https://www.berlin.de/sen/web/presse/pressemitteilungen/2026/pressemitteilung.1629952.php
+  status: primary
+- key: b-jan
+  short: Stromnetz Berlin 2026
+  pub: Stromnetz Berlin
+  title: Strom ist für alle wieder da
+  date: 2026-01
+  url: https://www.stromnetz.berlin/uber-uns/presse/pressemitteilungen-2026/strom-ist-fur-alle-wieder-da/
+  status: primary
+- key: x-tsp
+  short: Tagesspiegel
+  pub: Tagesspiegel
+  title: 'Anatomie eines Ausfalls: Berlin, der Anschlag und hundert Stunden Zittern'
+  date: 2026-01
+  url: https://www.tagesspiegel.de/berlin/anatomie-eines-ausfalls-berlin-der-anschlag-und-hundert-stunden-zittern-15112195.html
+  status: snippet
+- key: b-ukr
+  short: IEA Ukraine 2026
+  pub: IEA
+  title: 'Ukraine’s Energy Security 2026: Pre-winter assessment 2026-2027'
+  date: 2026-11
+  url: https://www.iea.org/files/d3823d5d-4dc9-420f-8f5a-f5a26763c319/Ukrainesenergysecurity2026Pre-winterassessment2026-2027.pdf
+  status: primary
+- key: c-pi2
+  short: Project Inertia 2021
+  pub: ENTSO-E
+  title: Frequency Stability in Long-Term Scenarios and Relevant Requirements
+  date: 2021-12
+  url: https://eepublicdownloads.azureedge.net/clean-documents/Publications/ENTSO-E%20general%20publications/211203_Long_term_frequency_stability_scenarios_for_publication.pdf
+  status: primary
+- key: c-pi
+  short: Project Inertia 2023
+  pub: ENTSO-E
+  title: 'Project Inertia – Phase II: Updated Frequency Stability Analysis in Long Term Scenarios, Relevant Solutions and Mitigation Measures'
+  date: 2023-11
+  url: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/sdc-documents/231108_Project_Inertia_Phase_II_First_Report_FOR_PUBLICATION_clean.pdf
+  status: primary
+- key: x-inertia26
+  short: Project Inertia 2026
+  pub: ENTSO-E
+  title: New study identifies solutions to strengthen resilience as system inertia evolves
+  date: 2026-12
+  url: https://www.entsoe.eu/news/2026/12/04/new-study-identifies-solutions-to-strengthen-resilience-as-system-inertia-evolves/
+  status: primary
+- key: c-ger3
+  short: EnWG §5c
+  pub: Federal Ministry of Justice / Gesetze im Internet
+  title: § 5c EnWG – IT-Sicherheit im Anlagen- und im Netzbetrieb, Festlegungskompetenz
+  date: 2025-12
+  url: https://www.gesetze-im-internet.de/enwg_2005/__5c.html
+  status: primary
+- key: c-ger6
+  short: BSI NIS2
+  pub: BSI
+  title: Infos zu NIS-2
+  date: 2025-12
+  url: https://mip2.bsi.bund.de/de/info-nis2-registrierung/
+  status: primary
+- key: c-nis
+  short: NIS2 directive
+  pub: European Parliament and Council / EUR-Lex
+  title: Directive (EU) 2022/2555 of the European Parliament and of the Council of 14 December 2022 on measures for a high common level of cybersecurity across the Union, amending Regulation (EU) No 910/2014 and Directive (EU) 2018/1972, and repealing Directive (EU) 2016/1148 (NIS 2 Directive)
+  date: 2022-12
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1759512754080&uri=CELEX%3A02022L2555-20221227
+  status: primary
+- key: c-ncc
+  short: ACER cyber code
+  pub: ACER
+  title: Cybersecurity network code for electricity
+  date: '2026'
+  url: https://www.acer.europa.eu/electricity/cybersecurity
+  status: primary
+- key: c-ger5
+  short: BBK KRITIS
+  pub: BBK
+  title: FAQ – KRITIS-Dachgesetz
+  date: '2026'
+  url: https://www.bbk.bund.de/DE/Themen/Kritische-Infrastrukturen/Strategien-und-rechtlicher-Rahmen/KRITISDachG/FAQ/faq_node.html
+  status: primary
+- key: c-tele
+  short: 450connect 2026
+  pub: 450connect
+  title: 'Stromausfall rund um Freiburg: 450-MHz-Mobilfunknetz bleibt durchgehend verfügbar'
+  date: 2026-10
+  url: https://www.450connect.de/aktuelles-medien/pressemitteilungen/detail/stromausfall-rund-um-freiburg-450-mhz-mobilfunknetz-bleibt-durchgehend-verfuegbar
+  status: primary
+- key: c-lt
+  short: ESO Lithuania 2026
+  pub: ESO
+  title: Saugumo atitikties deklaravimas (elektrinės virš 100 kW)
+  date: '2026'
+  url: https://www.eso.lt/duk/saugumo-atitikties-deklaravimas-elektrines-virs-100-kw-285
+  status: primary
+- key: c-invc
+  short: EU funding rule 2026
+  pub: European Commission
+  title: Questions and answers inverters
+  date: '2026'
+  url: https://policy.trade.ec.europa.eu/economic-security/questions-and-answers-inverters_en
+  status: primary
+- key: r-ornl
+  short: ORNL 2019
+  pub: Oak Ridge National Laboratory / US DOE
+  title: Hydropower Plants as Black Start Resources
+  date: 2019-05
+  url: https://www.energy.gov/sites/default/files/2019/05/f62/Hydro-Black-Start_May2019.pdf
+  status: primary
+- key: r-iaea
+  short: IAEA 2012
+  pub: IAEA
+  title: Electric Grid Reliability and Interface with Nuclear Power Plants
+  date: '2012'
+  url: https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1542_web.pdf
+  status: primary
+- key: r-xe
+  short: US DOE xenon
+  pub: US Department of Energy
+  title: DOE Fundamentals Handbook Nuclear Physics and Reactor Theory Volume 2 of 2
+  date: 1993-01
+  url: https://www.energy.gov/sites/default/files/2026-04/DOE-HDBK-1019-93_VOL2.pdf
+  status: primary
+- key: r-ders
+  short: ScottishPower 2020
+  pub: ScottishPower Renewables
+  title: Global first for ScottishPower as COP countdown starts
+  date: 2020-11
+  url: https://www.scottishpowerrenewables.com/w/global-first-for-scottishpower-as-cop-countdown-starts
+  status: primary
+- key: r-red
+  short: Distributed ReStart 2023
+  pub: National Grid ESO
+  title: NIA Project Close Down Report Document — Distributed ReStart – Redhouse Live Trial
+  date: 2023-11
+  url: https://www.neso.energy/document/353901/download#page=5
+  status: primary
+- key: r-ncer
+  short: EU emergency and restoration code
+  pub: European Commission
+  title: Commission Regulation (EU) 2017/2196 of 24 November 2017 establishing a network code on electricity emergency and restoration
+  date: 2017-11
+  url: https://eur-lex.europa.eu/eli/reg/2017/2196/oj/eng
+  status: primary
+- key: r-ieso
+  short: IESO Ontario 2024
+  pub: IESO
+  title: 'Market Manual 7: System Operations — Part 7.8: Ontario Power System Restoration Plan'
+  date: 2024-12
+  url: https://www.ieso.ca/-/media/Files/IESO/Document-Library/Market-Rules-and-Manuals-Library/market-manuals/system-operations/so-OntPowerSysRestorePlan.ashx#page=25
+  status: primary
+- key: r-clpu
+  short: Hachmann et al. 2022
+  pub: Hachmann, Becker & Braun, Energies
+  title: Cold Load Pickup Model Adequacy for Power System Restoration Studies
+  date: 2022-10
+  url: https://www.mdpi.com/1996-1073/15/20/7675
+  status: primary
+- key: r-facts
+  short: Factual report 2025
+  pub: ENTSO-E ICS Investigation Expert Panel
+  title: Grid Incident in Spain and Portugal on 28 April 2025 — Factual Report
+  date: 2025-10
+  url: https://eepublicdownloads.blob.core.windows.net/public-cdn-container/clean-documents/Publications/2025/iberian-blackout/entso-e_incident_report_ES-PT_April_2025_06.pdf
+  status: primary
+- key: r-ree
+  short: REE updates 2025
+  pub: Red Eléctrica
+  title: Red Eléctrica's response to the incident of 28 April
+  date: 2025-04
+  url: https://www.ree.es/en/press-office/news/press-release/2025/04/red-electrica-response-to-the-incident-of-28-april
+  status: primary
+- key: r-tso
+  short: TSO black-start portal
+  pub: 50Hertz, Amprion, TenneT and TransnetBW
+  title: Marktgestützte Beschaffung von Schwarzstartfähigkeit
+  date: '2026'
+  url: https://www.netztransparenz.de/de-de/Systemdienstleistungen/Versorgungswiederaufbau/Marktgest%C3%BCtzte-Beschaffung-von-Schwarzstartf%C3%A4higkeit
+  status: primary
+- key: r-rostock
+  short: 50Hertz Rostock 2020
+  pub: 50Hertz
+  title: '„Schwarzstart“ mit Windstrom: Kraftwerk Rostock erfolgreich via deutsch-dänischem Seekabel angefahren'
+  date: 2020-12
+  url: https://www.50hertz.com/Portals/1/Dokumente/Medien/Pressemitteilungen/20201211_Schwarzstart_Rostock_DE.pdf?ver=2020-12-09-113804-843#page=2
+  status: primary
+- key: r-tbn
+  short: TransnetBW trial 2024
+  pub: TransnetBW
+  title: Betriebsversuch Netzwiederaufbau — Die Spannung steigt
+  date: '2024'
+  url: https://www.transnetbw.de/de/3239plus/das-netz-von-morgen/betriebsversuch-netzwiederaufbau-grosser-stresstest-fuer-das-stromnetz
+  status: primary
+- key: e-inventory
+  short: Federal reply 2020
+  pub: German Federal Government, Deutscher Bundestag
+  title: Kraftwerke mit Schwarzstartfähigkeit
+  date: 2020-01
+  url: https://dserver.bundestag.de/btd/19/167/1916714.pdf
+  status: primary
+- key: r-amp
+  short: Amprion trial 2022
+  pub: Amprion
+  title: Hochfahrnetze im Praxistest
+  date: '2022'
+  url: https://www.amprion.net/Netzjournal/Beitraege-2022/Hochfahrnetze-im-Praxistest.html
+  status: primary
+- key: r-tender
+  short: 50Hertz tender 2026
+  pub: 50Hertz
+  title: Ausschreibung 2026
+  date: 2026-05
+  url: https://www.50hertz.com/de/Vertragspartner/Systemdienstleistungen/Schwarzstartfaehigkeit/Ausschreibung2026
+  status: primary
+- key: r-nrw
+  short: NRW government 2022
+  pub: Landesregierung Nordrhein-Westfalen
+  title: Ist das Stromnetz für den Blackout gerüstet – Wie hoch ist der Bestand an schwarzstartfähigen Kraftwerken in Nordrhein-Westfalen und wie leistungsfähig sind diese?
+  date: 2022-08
+  url: https://www.landtag.nrw.de/portal/WWW/dokumentenarchiv/Dokument/MMD18-657.pdf#page=3
+  status: primary
+- key: r-apg
+  short: APG Austria
+  pub: Austrian Power Grid
+  title: Sichere Stromversorgung
+  date: '2026'
+  url: https://www.apg.at/stromnetz/sichere-stromversorgung/
+  status: primary
+- key: x-esrs
+  short: NESO restoration standard
+  pub: NESO
+  title: Electricity System Restoration Standard
+  date: '2026'
+  url: https://www.neso.energy/industry-information/balancing-services/electricity-system-restoration-standard
+  status: primary
+- key: r-tr
+  short: ENTSO-E Turkey 2015
+  pub: ENTSO-E Project Group Turkey
+  title: Report on Blackout in Turkey on 31st March 2015 – Final Version 1.0
+  date: 2015-09
+  url: https://www.entsoe.eu/Documents/SOC%20documents/Regional_Groups_Continental_Europe/20150921_Black_Out_Report_v10_w.pdf
+  status: primary
+- key: r-ny
+  short: NYISO 2005
+  pub: NYISO
+  title: 'Final Report: On the August 14, 2003 Blackout'
+  date: 2005-02
+  url: https://www.nyiso.com/documents/20142/3059489/blackout_rpt_final.pdf/8fde000f-6b73-82a0-2c5d-1c599f8fe056#page=23
+  status: primary
+- key: e-rota
+  short: TransnetBW winter guide
+  pub: TransnetBW
+  title: So kommen wir gut durch den Winter
+  date: '2026'
+  url: https://www.transnetbw.de/de/so-kommen-wir-gut-durch-den-winter
+  status: primary
+- key: b-tabpdf
+  short: Bundestag TAB 2011
+  pub: Deutscher Bundestag / TAB
+  title: 'TA-Projekt: Gefährdung und Verletzbarkeit moderner Gesellschaften – am Beispiel eines großräumigen und langandauernden Ausfalls der Stromversorgung'
+  date: 2011-04
+  url: https://dserver.bundestag.de/btd/17/056/1705672.pdf
+  status: primary
+- key: b-bbk
+  short: BBK 2025
+  pub: BBK
+  title: Vorsorgen für Krisen und Katastrophen
+  date: 2025-11
+  url: https://www.bbk.bund.de/SharedDocs/Downloads/DE/Mediathek/Publikationen/Buergerinformationen/Ratgeber/ratgeber-notfallvorsorge.pdf?__blob=publicationFile&v=27
+  status: primary

@@ -110,3 +110,9 @@ Niklas wanted the physics-first post *and* the biology with 3D, so section 00 "T
 `assets/tbm-article/biz.json` (built by `build_biz.py`), sources `_data/tbm_article/refs_*.yml`. The static imports between the
 `tbm-*.js` modules carry `?v=N` (nginx caches JS for 7 days): raise N when an imported module changes. Very long reads can set
 `data-rail="parts"` on the article for the calmer contents rail (one row per part, short names in `data-rail` on each `h2`). Quick render of this post alone: `bin/tbm_article/dev/preview.sh 4011`.
+
+## Electrical-grid post
+`_posts/2026-12-26-electrical-grid.md` is generated: edit `bin/grid_article/prose/*.md` and run `python3 bin/grid_article/assemble.py --publish`
+(README there). Figures are `{% include gr.html kind="types|phases|freq|flow|line|restart|spain" %}` (`assets/js/grid-figs.js`, physics in
+`grid-phys-core.js`), pictures `gr-fig.html`, maps `gr-map.html`; sources `_data/grid_article/refs.yml` are written by the script. Companion of the
+energy-market post, whose scenes, map and concept cards it reuses: check both when one of those changes. The cyber part names no methods and no weak sites.

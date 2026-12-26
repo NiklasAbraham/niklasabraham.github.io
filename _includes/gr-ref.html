@@ -1,0 +1,1 @@
+{%- comment -%} A source tag: {% raw %}{% include gr-ref.html k="key" %}{% endraw %}; entries in _data/grid_article/refs.yml (written by bin/grid_article/assemble.py) {%- endcomment -%}{%- assign r = site.data.grid_article.refs | where: "key", include.k | first -%}<sup class="oil-ref tb-ref"><a href="#r-{{ include.k }}" title="{{ r.title | escape }}">[{{ r.short }}]</a></sup>

@@ -24,3 +24,9 @@ bin/coffee_article/anatomy/*/shots/
 bin/tbm_article/dev/main.css
 bin/tbm_article/cache/
 bin/tbm_article/dev/post.md
+
+# electrical grid post: API caches, research logs, previews (regenerable)
+bin/grid_article/cache/
+bin/grid_article/notes/logs/
+bin/grid_article/dev/main.css
+bin/grid_article/dev/post.md

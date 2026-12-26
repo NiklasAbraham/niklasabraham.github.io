@@ -1,0 +1,29 @@
+<h2 id="germany-restart" data-rail="Germany's restart">How Germany would do it</h2>
+
+There has never been a nationwide blackout in the Federal Republic, so what follows is the plan. Each of the four transmission operators keeps a restoration plan for its area {% ref r:tso %}, and European law requires that it can work in both directions, from a neighbour or from within {% ref r:ncer %}.
+
+**If a neighbour stands,** the way is top-down. The operators sort the dead grid into sections, switch off the customers in them, and take voltage from Austria, France, Denmark or whoever has it. Germany's position in the middle, which makes it a carrier of disturbances, is an advantage here: with nine neighbours and several direct-current links to other synchronous areas, it is unlikely that all of them are dark. It has been practised. In December 2020 a coal unit in Rostock was started with voltage from Denmark over a sea link that also carries offshore wind power {% ref r:rostock %}, and in April 2024 operators built a trial island from pumped storage in the Austrian Vorarlberg {% ref r:tbn %}.
+
+**If nobody stands,** it starts from within. In January 2020 the government counted **174 units** of at least 10 MW that can start without outside help, 26 of which the operators had chosen for the restoration {% ref e:inventory %}. Pumped storage and gas turbines are the usual candidates. Pumped-storage plants in the southern Black Forest have been started from nothing in a trial and their islands joined, with the pumps playing the part of the customers {% ref r:amp %}. The operators now buy this ability in regional tenders. The awards made public for 2025 comprise four plants with 887 MW {% ref e:black %}. That sounds little compared with a peak demand of 75 GW, but the first plants do not need to supply the country. They need to supply the pumps of the next ones. In newer tenders 50Hertz asks for at least 150 to 200 MW per region, able to serve for 16 hours {% ref r:tender %}.
+
+**Roughly how long?** No one can promise a number. The government of North Rhine-Westphalia considered a return to regular operation within 24 hours possible under favourable conditions {% ref r:nrw %}, and the Austrian operator expects 10 to 24 hours for its country {% ref r:apg %}. Britain has made it a duty: 60 % of demand within 24 hours and all of it within five days, from the end of 2026 {% ref x:esrs %}. Spain had its transmission grid back after some 16 hours and practically all customers after 18, under good conditions and with two living neighbours. Turkey was at 95 % after nine {% ref r:tr %}, New York at 56 % after fourteen and complete after thirty {% ref r:ny %}, Italy done after eighteen {% ref b:ita %}. If the grid is undamaged, the honest range is therefore **half a day to two days**, with the first cities supplied after a few hours. If transformers are destroyed, it is a matter of weeks in the affected places, with rotating supply for the rest.
+
+**After a cyberattack** one more thing is missing: trust. After a storm the operators know what is broken. After an attack they have to ask whether the picture on the screen is true, whether the attacker is still inside, and whether a system that is brought back will be attacked again. In Ukraine the supply returned after hours because people in the substations did it by hand, while the computers stayed out of use for much longer. A grid that has been automated to the last station and has no one left who can do that would lose the shortcut. It is the strongest argument for keeping a few "unnecessary" people.
+
+**Then the market.** During a restoration there is no exchange price. Operators give orders, and the market reopens by a fixed procedure when the grid is stable. If there is too little electricity for days, the Bundesnetzagentur becomes the national **load dispatcher** and allocates it under the Energy Security Act {% ref e:rota %}, and the network operators switch off areas in turn. This is a managed shortage. It is often confused with a blackout, and it is the measure that prevents one.
+
+<h2 id="dark" data-rail="A country without power">What a long blackout means</h2>
+
+The Office of Technology Assessment at the German Bundestag described it in 2011, and its study is still the reference {% ref b:tabpdf %}.
+
+- **Minutes.** Traffic lights, lifts, trains and card payments stop. Mobile phone cells are overloaded at once and most fail when their batteries are empty.
+- **Hours.** Water pressure falls where pumps are needed, and toilets no longer flush. Most petrol stations cannot pump. Heating stops, including gas and district heating, since their pumps run on electricity.
+- **A day.** Water towers are empty after a few hours to a day. Hospitals have fuel for one to two days and work in a reduced mode; care homes and dialysis centres have to close or move patients.
+- **A week.** Food and medicines become scarce, and the deliveries that would help need fuel, telephones and open roads. The study expects medical care to be close to collapse unless help comes from outside.
+
+The study's conclusion was that a blackout of this length and size would come close to a national catastrophe, and that it is improbable. Both halves of the sentence still hold. The Spanish one lasted most of a day, in mild weather. It was linked directly to eight deaths, and a statistical estimate runs to many more.
+
+What a household can do is dull and useful. The Federal Office of Civil Protection recommends supplies for ten days, says that three already help, and counts two litres of water per person and day {% ref b:bbk %}. Add a torch, a battery radio, a charged power bank, cash, blankets, the medicines one needs, and a neighbour one knows.
+
+{: .da-bridge}
+One question remains: is all of this getting better or worse?
