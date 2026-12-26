@@ -1,0 +1,8 @@
+Write notes/40_world_market.md. Topics (tables wanted, with exact numbers):
+A. Crude steel production by country: top 15 for 2025 (worldsteel final), plus history in Mt for China, EU(27 or as reported), USA, Japan, India, Soviet Union/Russia, South Korea, Germany, world for 1950, 1960, 1970, 1980, 1990, 2000, 2005, 2010, 2015, 2020, 2021, 2022, 2023, 2024, 2025 where available; Jan-Nov 2026 latest monthly figures. Per capita output/use.
+B. Top 15 companies by tonnage 2025; production by route (BF-BOF, EAF) per country 2024/2025.
+C. Excess capacity: OECD numbers latest (2025/2026: capacity, gap), Chinese exports 2015, 2023, 2024, 2025, 2026 to date; steel subsidies OECD; new capacity plans; Chinese property slump and demand; India growth.
+D. Trade measures: US Section 232 (25 % in 2018, 2025 raised to 50 %, any 2026 changes, court rulings, deals with EU/UK/Japan), Canada, Mexico, EU safeguard and its replacement (quota cut ~47 %, 50 % out-of-quota duty: legal state and entry into force 2026), anti-dumping.
+E. Prices: hot-rolled coil in US, North Europe, China 2019-2026 (yearly low/high or averages with source), iron ore, coking coal, scrap; margins; cost structure per tonne BF-BOF vs EAF by region with source.
+F. Ownership and politics: Nippon Steel - U.S. Steel (terms, golden share), British Steel Scunthorpe 2025 emergency law and status in 2026, Tata Port Talbot EAF, Baosteel, JFE; employment worldwide.
+G. Strategic importance: defence steel, armour plate, electrical steel, share of world trade, embargoes; steel in WWII; ECSC 1951/52 (Schuman plan) with facts.

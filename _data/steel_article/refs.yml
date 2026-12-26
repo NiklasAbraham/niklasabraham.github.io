@@ -1,0 +1,1422 @@
+# written by bin/steel_article/assemble.py; status: primary (original opened) / opened / snippet (search excerpt only)
+- key: s-what
+  short: Steel grades
+  pub: World Steel Association
+  title: What is steel?
+  date: '2026'
+  url: https://worldsteel.org/about-steel/what-is-steel/
+  status: primary
+- key: s-book
+  short: World steel statistics
+  pub: World Steel Association
+  title: World Steel in Figures 2026
+  date: 2026-06
+  url: https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf
+  status: primary
+- key: s-yrb
+  short: Historical world statistics
+  pub: International Iron and Steel Institute
+  title: A Handbook of World Steel Statistics
+  date: '1978'
+  url: https://worldsteel.org/wp-content/uploads/A-handbook-of-world-steel-statistics-1978-2.pdf
+  status: primary
+- key: s-auto
+  short: EU passenger cars
+  pub: IMT-IDDRI
+  title: 'Car-to-Car Steel: Potential of End-of-Life Vehicle deep-dismantling and use of copper depolluted steel scrap to decarbonize automotive flat steel production'
+  date: 2025-03
+  url: https://circulareconomy.europa.eu/platform/sites/default/files/2025-03/IMT_Car-to-car_Steel_final.pdf
+  status: opened
+- key: s-build
+  short: Office frames
+  pub: SteelConstruction.info
+  title: Concept design of steel structures for multi-storey buildings
+  date: '2026'
+  url: https://steelconstruction.info/topics/design/concept-design/
+  status: opened
+- key: s-stock
+  short: In-use stock
+  pub: International Energy Agency
+  title: 'Iron and Steel Technology Roadmap: Towards more sustainable steelmaking'
+  date: 2020-10
+  url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2020/10/iron-and-steel-technology-roadmap_040b14d5/3dcc2a1b-en.pdf
+  status: primary
+- key: s-stock2
+  short: Regional steel stocks
+  pub: Journal of Cleaner Production
+  title: Scrap endowment and inequalities in global steel decarbonization
+  date: 2023-09
+  url: https://opus.lib.uts.edu.au/bitstream/10453/174019/2/Scrap%20endowment%20and%20inequalities%20in%20global%20steel%20decarbonization.pdf
+  status: primary
+- key: s-fe2
+  short: Steel transformations
+  pub: Texas A&M University
+  title: 'Week 2: Steel'
+  date: '2026'
+  url: https://www.chem.tamu.edu/class/majors/chem470/Steel.pdf
+  status: opened
+- key: s-ph
+  short: Fe–Fe₃C diagram
+  pub: University of Washington
+  title: 'Chapter 9: Fe-C system'
+  date: '2008'
+  url: https://courses.washington.edu/mse170/lecture_notes/rolandiF08/Lecture18-MR2008.pdf
+  status: opened
+- key: s-ms
+  short: Bhadeshia on microstructures
+  pub: University of Cambridge
+  title: Interpretation of the Microstructure of Steels
+  date: '2008'
+  url: https://www.phase-trans.msm.cam.ac.uk/2008/Steel_Microstructure/SM.html
+  status: opened
+- key: s-aef
+  short: Iron–carbon diagram
+  pub: CRC Press
+  title: 'Introduction to Steels: Processing, Properties, and Applications'
+  date: '2019'
+  url: https://api.pageplace.de/preview/DT0400.9780429752476_A36813891/preview-9780429752476_A36813891.pdf
+  status: opened
+- key: s-fe
+  short: MIT steel lecture
+  pub: MIT OpenCourseWare
+  title: Introduction to Steel Case Study
+  date: 2009-11
+  url: https://ocw.mit.edu/courses/3-40j-physical-metallurgy-fall-2009/MIT3_40JF09_lec21.pdf
+  status: opened
+- key: s-inter
+  short: Dislocations and yield
+  pub: MIT OpenCourseWare
+  title: The Dislocation Basis of Yield and Creep
+  date: 2001-03
+  url: https://ocw.mit.edu/courses/3-11-mechanics-of-materials-fall-1999/339d0d74796cc35538c78bbed818b629_MIT3_11F99_dn.pdf
+  status: opened
+- key: x-maynier
+  short: Trzaska on Maynier
+  pub: Archives of Metallurgy and Materials
+  title: Empirical formulas for the calculations of the hardness of steels cooled from the austenitizing temperature
+  date: '2016'
+  url: https://journals.pan.pl//Content/104760/PDF/10172%20Volume%2061%20Issue%203-8%20paper.%20pdf.pdf
+  status: opened
+- key: s-and
+  short: Andrews equations
+  pub: ISIJ International
+  title: Prediction of Ac3 and Martensite Start Temperatures by a Data-driven Model Selection Approach
+  date: 2017-12
+  url: https://www.jstage.jst.go.jp/article/isijinternational/57/12/57_ISIJINT-2017-212/_html/-char/ja
+  status: primary
+- key: s-hv
+  short: Martensite hardness
+  pub: ISIJ International
+  title: Estimation of True Hardness and Quantitative Evaluation of Auto-Tempering in As-Quenched Martensitic Steels
+  date: 2024-10
+  url: https://www.jstage.jst.go.jp/article/isijinternational/64/10/64_ISIJINT-2024-140/_html/-char/ja
+  status: primary
+- key: s-hp6
+  short: Grain size and yield
+  pub: Materials Transactions
+  title: Effect of Grain Boundary Segregation of Interstitial Elements on Hall–Petch Coefficient in Steels
+  date: 2014-01
+  url: https://www.jstage.jst.go.jp/article/matertrans/55/1/55_MA201314/_pdf/-char/en
+  status: primary
+- key: s-ele
+  short: HSLA alloy design
+  pub: Total Materia
+  title: Control of High Strength Low Alloy (HSLA) Steel Properties
+  date: '2026'
+  url: https://www.totalmateria.com/en-us/articles/high-strength-low-alloy-steel-properties/
+  status: opened
+- key: s-st
+  short: Stainless definition
+  pub: Euro Inox
+  title: Pickling and Passivating Stainless Steel
+  date: '2007'
+  url: https://worldstainless.org/wp-content/uploads/2025/02/Passivating_Pickling_EN.pdf
+  status: opened
+- key: s-all
+  short: Austenite stabilisers
+  pub: Total Materia
+  title: The Effects of Alloying Elements on Iron-Carbon Alloys
+  date: '2026'
+  url: https://www.totalmateria.com/en-us/articles/alloying-elements-on-iron-carbon-alloys/
+  status: opened
+- key: s-mo
+  short: Hardenability
+  pub: International Molybdenum Association
+  title: Transformation delaying (hardenability) effects
+  date: '2026'
+  url: https://www.imoa.info/molybdenum-uses/molybdenum-grade-alloy-steels-irons/hardening.php
+  status: opened
+- key: s-tube
+  short: Structural tube
+  pub: SSAB
+  title: SSAB Domex Tube Structural Hollow Sections EN 1993 – handbook
+  date: '2016'
+  url: https://www.ssab.com/-/media/8952369CD8E149889C9AE7D6AB8D414D.ashx
+  status: primary
+- key: s-dp
+  short: DP600
+  pub: SSAB
+  title: Docol® 600DP - Steel for automotive applications
+  date: '2026'
+  url: https://www.ssab.com/en/brands-and-products/docol/automotive-steel-grades/dual-phase-steel/600dp
+  status: primary
+- key: s-press
+  short: Press hardening
+  pub: WorldAutoSteel
+  title: 'Press Hardening Steel Grades: Unlocking Strength Through Innovation'
+  date: '2026'
+  url: https://ahssinsights.org/forming/press-hardened-steels/press-hardening-steel-grades/
+  status: opened
+- key: s-wire
+  short: Piano wire
+  pub: J-WITEX Corporation
+  title: Piano Wire
+  date: '2026'
+  url: https://www.j-witex.co.jp/en/products/wire2/piano.html
+  status: primary
+- key: s-al2
+  short: Aluminium extrusion
+  pub: Hydro Extrusion Albi SAS
+  title: Declaration of Performance (DoP)
+  date: 2024-03
+  url: https://www.hydro.com/globalassets/08-about-hydro/hydro-worldwide/france/albi/en-aw-6082-t6--ce.pdf
+  status: primary
+- key: s-conc
+  short: Concrete strengths
+  pub: EurocodeApplied.com
+  title: Table of concrete design properties (fcd, fctm, Ecm, fctd) - Eurocode 2
+  date: '2026'
+  url: https://eurocodeapplied.com/design/en1992/concrete-design-properties
+  status: opened
+- key: s-el
+  short: Electrical grades
+  pub: thyssenkrupp Steel
+  title: 'Electrical steel portfolio: NO & GOES'
+  date: '2026'
+  url: https://www.thyssenkrupp-steel.com/en/products/electrical-steel/electrical-steel-overview.html
+  status: primary
+- key: s-met
+  short: Gerzeh beads
+  pub: Journal of Archaeological Science
+  title: 5,000 years old Egyptian iron beads made from hammered meteoritic iron
+  date: '2013'
+  url: https://discovery.ucl.ac.uk/id/eprint/1430496/1/Rehren_et_al_2013_Petrie_iron_beads_JAS_40.pdf
+  status: primary
+- key: s-hist
+  short: Steel history
+  pub: World Steel Association
+  title: The Steel Story
+  date: '2026'
+  url: https://worldsteel.org/about-steel/steel-story/
+  status: opened
+- key: s-chin
+  short: Early Chinese iron
+  pub: Archaeopress
+  title: The earliest use of iron in China
+  date: '1999'
+  url: https://www.donwagner.dk/EARFE/EARFE.html
+  status: opened
+- key: s-lorrb
+  short: Minette and Thomas steel
+  pub: Universität des Saarlandes
+  title: Industrie- und Gewerbearchitektur
+  date: '2009'
+  url: https://www.memotransfront.uni-saarland.de/pdf/industriearchitektur.pdf
+  status: opened
+- key: s-thomt
+  short: Thomas licences
+  pub: Industrie.lu
+  title: Procédé - Thomas - Gilchrist - Process
+  date: '2026'
+  url: https://www.industrie.lu/Thomas_Gilchrist.html
+  status: opened
+- key: s-un
+  short: Early electric furnaces
+  pub: United Nations
+  title: Electric Steel Melting
+  date: 1963-09
+  url: https://downloads.unido.org/ot/46/88/4688888/00001-10000_05478.pdf
+  status: opened
+- key: s-eaf
+  short: Process history
+  pub: Institute of Materials, Minerals & Mining
+  title: Industry evolution in steel
+  date: 2019-02
+  url: https://www.iom3.org/resource/industry-evolution-in-steel.html
+  status: opened
+- key: s-ld
+  short: Linz LD start
+  pub: voestalpine
+  title: 60 years of the Linz-Donawitz (LD) process
+  date: '2012'
+  url: https://www.voestalpine.com/stahl/en/The-Steel-Division/News/60-years-of-the-Linz-Donawitz-LD-process
+  status: primary
+- key: s-price
+  short: US rail prices
+  pub: US Department of Commerce, Bureau of Foreign and Domestic Commerce
+  title: Statistical Abstract of the United States 1912
+  date: '1913'
+  url: https://www2.census.gov/library/publications/1913/compendia/statab/35ed/1912-14.pdf
+  status: primary
+- key: s-usgs
+  short: Crustal abundance
+  pub: US Geological Survey
+  title: Statistical Compendium
+  date: '2026'
+  url: https://www.usgs.gov/centers/national-minerals-information-center/statistical-compendium
+  status: opened
+- key: s-irondec
+  short: Stellar explosions
+  pub: University of Texas at Austin
+  title: 'Chapter 21: Stellar Explosions'
+  date: '2010'
+  url: https://www.as.utexas.edu/astronomy/education/fall10/scalo/secure/301F10.Ch21Supernovae.SLIDES.pdf
+  status: opened
+- key: s-ni
+  short: Nuclear binding
+  pub: American Journal of Physics
+  title: The atomic nuclide with the highest mean binding energy
+  date: 1995-07
+  url: https://www.physics.smu.edu/scalise/P6321sp22/FewellAJP000653.pdf
+  status: primary
+- key: s-anox
+  short: Banded iron formations
+  pub: PalZ
+  title: Microbial processes during deposition and diagenesis of Banded Iron Formations
+  date: 2021-12
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8724090/
+  status: opened
+- key: o-usgs-ore
+  short: USGS iron ore
+  pub: U.S. Geological Survey
+  title: Mineral Commodity Summaries 2026 — Iron Ore
+  date: 2026-02
+  url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-ore.pdf
+  status: primary
+- key: o-req
+  short: December outlook
+  pub: Australian Department of Industry, Science and Resources
+  title: Resources and Energy Quarterly – December 2026
+  date: 2026-12
+  url: https://www.industry.gov.au/sites/default/files/2026-12/resources-and-energy-quarterly-december-2026.pdf
+  status: primary
+- key: o-valemax
+  short: Valemax
+  pub: Vale
+  title: Vale adopts wind power on world’s largest ore carrier
+  date: 2023-11
+  url: https://www.vale.com/w/vale-adopts-wind-power-on-worlds-largest-ore-carrier/-/categories/4488008
+  status: primary
+- key: o-simstart
+  short: Simandou launch
+  pub: Rio Tinto
+  title: Simandou partners celebrate start of operations
+  date: 2025-11
+  url: https://www.riotinto.com/en/news/releases/2025/simandou-partners-celebrate-start-of-operations
+  status: primary
+- key: o-winning
+  short: First arrival
+  pub: S&P Global
+  title: Simandou’s first shipment with 200,000-mt high-grade iron ore arrives in China
+  date: 2026-01
+  url: https://www.spglobal.com/energy/en/news-research/latest-news/metals/011926-simandous-first-shipment-with-200000-mt-high-grade-iron-ore-arrives-in-china
+  status: opened
+- key: o-brum
+  short: Dam failure history
+  pub: Governo de Minas Gerais
+  title: Histórico do rompimento das barragens da Vale na Mina Córrego do Feijão
+  date: '2024'
+  url: https://www.mg.gov.br/pro-brumadinho/pagina/historico-do-rompimento-das-barragens-da-vale-na-mina-corrego-do-feijao
+  status: primary
+- key: o-bref
+  short: Iron and steel BREF
+  pub: European Commission JRC
+  title: Best Available Techniques (BAT) Reference Document for Iron and Steel Production
+  date: '2012'
+  url: https://emis.vito.be/sites/emis/files/pages/1142/2012/ijzerenstaalBREF03_2012.pdf
+  status: primary
+- key: o-kth
+  short: Andersson thesis
+  pub: KTH Royal Institute of Technology
+  title: A Study on Selected Hot-Metal and Slag Components for Improved Blast Furnace Control
+  date: '2003'
+  url: https://www.diva-portal.org/smash/get/diva2:7617/FULLTEXT01.pdf
+  status: primary
+- key: m-bir
+  short: BIR 2025 update
+  pub: Bureau of International Recycling
+  title: 'BIR Gothenburg 2026 – Ferrous Division – Statistics: 17th Edition of “World Steel Recycling in Figures”'
+  date: 2026-06
+  url: https://www.bir.org/news-press/press-releases/1000042793-ferrous-division-statistics-17th-edition-of-world-steel-recycling-in-figures
+  status: primary
+- key: m-facts
+  short: Sustainable steel
+  pub: World Steel Association
+  title: Sustainable steel
+  date: '2026'
+  url: https://worldsteel.org/media/blog/fact_section/sustainable-steel/
+  status: primary
+- key: m-raw
+  short: Scrap types
+  pub: World Steel Association
+  title: Raw materials
+  date: '2026'
+  url: https://worldsteel.org/about-steel/raw-materials/
+  status: primary
+- key: m-sector
+  short: Recovery rates
+  pub: World Steel Association
+  title: '#SteelFacts, June 2026'
+  date: 2026-06
+  url: https://worldsteel.org/wp-content/uploads/SteelFacts_update-June-2026.pdf
+  status: primary
+- key: c-scrb
+  short: Scrap forecast
+  pub: World Steel Association
+  title: 'Blog: Scrap and the steel industry'
+  date: 2024-11
+  url: https://worldsteel.org/media/blog/2024/blog-scrap-and-the-steel-industry/
+  status: primary
+- key: f-scrap
+  short: EU scrap trade
+  pub: EUROFER
+  title: European Steel in Figures 2026
+  date: '2026'
+  url: https://www.eurofer.eu/assets/european-steel-in-figures-2026/Steel-in-Figures-SIF-Final_printer.pdf
+  status: primary
+- key: w-ws
+  short: WSIF 2026
+  pub: World Steel Association
+  title: World Steel in Figures 2026
+  date: '2026'
+  url: https://worldsteel.org/data/world-steel-in-figures/world-steel-in-figures-2026/
+  status: primary
+- key: o-posco
+  short: Furnace anatomy
+  pub: POSCO
+  title: 'Blast Furnace Anatomy #1 – To the Heart of Steelworks Operation'
+  date: 2019-07
+  url: https://newsroom.posco.com/en/blast-furnace-anatomy-1/
+  status: primary
+- key: o-gwang
+  short: Gwangyang reline
+  pub: POSCO
+  title: POSCO Renovates World’s Biggest Furnace at Gwangyang Steelworks
+  date: 2013-06
+  url: https://newsroom.posco.com/en/posco-renovates-worlds-biggest-furnace-at-gwangyang-steelworks/
+  status: primary
+- key: o-schw
+  short: Schwelgern 2 outage
+  pub: thyssenkrupp Steel Europe
+  title: thyssenkrupp Steel startet Teilsanierung am Hochofen Schwelgern 2
+  date: 2026-08
+  url: https://www.thyssenkrupp-steel.com/de/newsroom/pressemitteilungen/thyssenkrupp-steel-startet-teilsanierung-am-hochofen-schwelgern-2.html
+  status: primary
+- key: o-raceway
+  short: Xie et al.
+  pub: Metals
+  title: Study on Precipitation and Dissolution Mechanisms of Graphite in Hot Metal of Blast Furnace
+  date: 2022-09
+  url: https://www.mdpi.com/2075-4701/12/10/1608
+  status: primary
+- key: o-fehs
+  short: EUROSLAG 2025
+  pub: FEhS Institute
+  title: EUROSLAG figures for 2025 on the production and use of ferrous slag
+  date: 2026-09
+  url: https://www.fehs.de/pressemeldungen-aktuell-englisch-de/euroslag-figures-for-2025-on-the-production-and-use-of-ferrous-slag/
+  status: primary
+- key: o-eubf
+  short: EU furnace tracker
+  pub: SteelOnTheNet
+  title: EU Blast Furnace Tracker | Reline-or-Replace Decisions
+  date: 2026-11
+  url: https://www.steelonthenet.com/resources/capacity/eu-blast-furnace-tracker.html
+  status: opened
+- key: o-feo
+  short: FeO thermochemistry
+  pub: NIST Chemistry WebBook
+  title: iron oxide
+  date: '1998'
+  url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C1345251&Mask=2
+  status: primary
+- key: o-co
+  short: CO thermochemistry
+  pub: NIST Chemistry WebBook
+  title: Carbon monoxide
+  date: '1998'
+  url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C630080&Mask=1
+  status: primary
+- key: o-co2
+  short: CO₂ thermochemistry
+  pub: NIST Chemistry WebBook
+  title: Carbon dioxide
+  date: '1998'
+  url: https://webbook.nist.gov/cgi/cbook.cgi?ID=C124389&Mask=1
+  status: primary
+- key: c-min
+  short: Thermodynamic minima
+  pub: US Department of Energy
+  title: Theoretical Minimum Energies To Produce Steel for Selected Conditions
+  date: 2000-03
+  url: https://www.energy.gov/sites/prod/files/2013/11/f4/theoretical_minimum_energies.pdf
+  status: primary
+- key: c-bfs
+  short: Integrated mill balance
+  pub: IEAGHG
+  title: CO2 Capture in the Steel Industry — Review of the Current State of Art
+  date: 2014-04
+  url: https://publications.ieaghg.org/docs/General_Docs/IEAGHG_Presentations/SSantos_IEAGHG_-_Iron__Steel_CCSSEC.pdf
+  status: primary
+- key: m-bref2
+  short: Iron and steel BREF
+  pub: European Commission JRC
+  title: Best Available Techniques (BAT) Reference Document for Iron and Steel Production
+  date: '2013'
+  url: https://mepr.gov.ua/wp-content/uploads/2024/04/IS_Adopted_03_2012-2.pdf
+  status: primary
+- key: m-jet
+  short: Converter jets
+  pub: Iron and Steel Institute of Japan
+  title: Enhanced Impingement Characteristics of Supersonic Oxygen Jets on Molten Bath Using a Multi-nozzle Oxygen Lance in a Converter
+  date: 2024-05
+  url: https://www.jstage.jst.go.jp/article/isijinternational/64/5/64_ISIJINT-2023-362/_html/-char/ja
+  status: primary
+- key: m-heat
+  short: Madhavan et al., Appendix 3
+  pub: Iron and Steel Institute of Japan
+  title: Analytical Evaluation of Heat Flow in Oxygen Steelmaking
+  date: 2022-07
+  url: https://www.jstage.jst.go.jp/article/isijinternational/62/7/62_ISIJINT-2021-378/_html/-char/en
+  status: primary
+- key: m-blow
+  short: BOF model
+  pub: Iron and Steel Institute of Japan
+  title: Insights Thermodynamic in Basic Oxygen Steel Making Process
+  date: 2023-08
+  url: https://www.jstage.jst.go.jp/article/isijinternational/63/8/63_ISIJINT-2023-087/_html/-char/en
+  status: primary
+- key: m-scrap
+  short: BOF charge
+  pub: World Steel Association
+  title: Scrap use in the steel industry
+  date: 2021-05
+  url: https://worldsteel.org/wp-content/uploads/Fact-sheet-on-scrap_2021.pdf
+  status: primary
+- key: m-slag
+  short: BOF slag equilibria
+  pub: Iron and Steel Institute of Japan
+  title: Phosphorus Partition and Phosphate Capacity of Basic Oxygen Steelmaking Slags
+  date: 2018-11
+  url: https://www.jstage.jst.go.jp/article/isijinternational/58/11/58_ISIJINT-2018-129/_html/-char/ja
+  status: primary
+- key: m-eaf
+  short: Kirschen et al., Table 2
+  pub: MDPI, Processes
+  title: Process Improvements for Direct Reduced Iron Melting in the Electric Arc Furnace with Emphasis on Slag Operation
+  date: 2021-02
+  url: https://www.mdpi.com/2227-9717/9/2/402
+  status: primary
+- key: m-iea
+  short: IEA energy analysis
+  pub: International Energy Agency
+  title: Tracking Industrial Energy Efficiency and CO2 Emissions
+  date: 2007-06
+  url: https://iea.blob.core.windows.net/assets/84e31bc6-6ebd-4026-9060-3c9ae64e4c11/tracking_emissions.pdf
+  status: primary
+- key: m-sust
+  short: Sustainability indicators
+  pub: World Steel Association
+  title: Sustainability Indicators Report 2026
+  date: 2026-12
+  url: https://worldsteel.org/wp-content/uploads/Sustainability-Indicators-2026.pdf
+  status: primary
+- key: m-grid
+  short: UAE grid case
+  pub: Hitachi Energy
+  title: Emirates Steel
+  date: '2026'
+  url: https://www.hitachienergy.com/news-and-events/customer-stories/reference-emirates-steel
+  status: primary
+- key: m-usgs
+  short: US steel mills
+  pub: U.S. Geological Survey
+  title: 'Mineral Commodity Summaries 2026: Iron and Steel'
+  date: '2026'
+  url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-iron-steel.pdf
+  status: primary
+- key: m-cu19
+  short: Daehn et al., Cu removal
+  pub: Springer, Metallurgical and Materials Transactions B
+  title: Finding the Most Efficient Way to Remove Residual Copper from Steel Scrap
+  date: 2019-02
+  url: https://link.springer.com/content/pdf/10.1007/s11663-019-01537-9.pdf
+  status: primary
+- key: m-hotcu
+  short: Cu enrichment
+  pub: MDPI, Materials
+  title: Thermo-History-Dependent Copper Enrichment During High-Temperature Oxidation of Recycled Steels
+  date: '2026'
+  url: https://www.mdpi.com/1996-1944/19/3/595
+  status: primary
+- key: m-draw
+  short: Scrap sorting
+  pub: MDPI, Processes
+  title: Robust YOLO-Based Ejection of Copper-Containing Particles in Heavily Corroded Scrap Towards Green-Steel Production
+  date: '2026'
+  url: https://www.mdpi.com/2227-9717/14/5/746
+  status: primary
+- key: m-daehn
+  short: Daehn, Cabrera Serrenho & Allwood
+  pub: American Chemical Society, Environmental Science & Technology
+  title: How Will Copper Contamination Constrain Future Global Steel Recycling?
+  date: 2017-05
+  url: https://pubmed.ncbi.nlm.nih.gov/28445647/
+  status: primary
+- key: m-lf
+  short: Ladle refining
+  pub: Primetals Technologies
+  title: Refining Quality with Secondary Metallurgy
+  date: 2026-02
+  url: https://www.primetals.com/en/metals-magazine/refining-quality-with-secondary-metallurgy/
+  status: primary
+- key: m-cal
+  short: Inclusion modification
+  pub: Iron and Steel Institute of Japan
+  title: Characteristics of Inclusions in Low Carbon Al-Killed Steel during Ladle Furnace Refining and Calcium Treatment
+  date: 2013-08
+  url: https://www.jstage.jst.go.jp/article/isijinternational/53/8/53_1401/_html/-char/en
+  status: primary
+- key: m-rh
+  short: RH vacuum circulation
+  pub: Tenova
+  title: RH Vacuum Degasser
+  date: '2026'
+  url: https://tenova.com/technologies/rh-vacuum-degasser
+  status: primary
+- key: m-bearing
+  short: Bearing fatigue
+  pub: Iron and Steel Institute of Japan
+  title: Production of High Carbon Chromium Bearing Steel by Vertical Type Continuous Caster
+  date: '1985'
+  url: https://www.jstage.jst.go.jp/article/tetsutohagane1955/71/14/71_14_1631/_article/-char/en
+  status: primary
+- key: m-asm
+  short: ASM handbook
+  pub: ASM International
+  title: General Introduction to Carbon and Alloy Steels
+  date: '1996'
+  url: https://www.asminternational.org/wp-content/uploads/files/16867815/16867815-preview.pdf
+  status: opened
+- key: m-osc
+  short: Mould simulator
+  pub: Iron and Steel Institute of Japan
+  title: Mold Simulator Study of Effect of Mold Oscillation Frequency on Heat Transfer and Lubrication of Mold Flux
+  date: 2018-09
+  url: https://www.jstage.jst.go.jp/article/isijinternational/58/9/58_ISIJINT-2018-275/_html/-char/en
+  status: primary
+- key: m-caster
+  short: Slab caster data
+  pub: MDPI, Metals
+  title: A Prediction Model for Internal Cracks during Slab Continuous Casting
+  date: 2019-05
+  url: https://www.mdpi.com/2075-4701/9/5/587
+  status: primary
+- key: m-sticker
+  short: Breakout prediction
+  pub: MDPI, Micromachines
+  title: 'An Intelligent Logic-Based Mold Breakout Prediction System Algorithm for the Continuous Casting Process of Steel: A Novel Study'
+  date: 2022-12
+  url: https://www.mdpi.com/2072-666X/13/12/2148/xml
+  status: primary
+- key: m-esp
+  short: Zhongshou startup
+  pub: Primetals Technologies
+  title: Primetals Technologies Breaks One Record After Another at Zhongshou Arvedi ESP Plant in China
+  date: 2026-10
+  url: https://www.primetals.com/en/news/primetals-technologies-breaks-one-record-after-another-at-zhongshou-arvedi-esp-plant-in-china/
+  status: primary
+- key: m-fmp
+  short: Ferrous processing BREF
+  pub: European Commission JRC
+  title: Best Available Techniques (BAT) Reference Document for the Ferrous Metals Processing Industry
+  date: '2022'
+  url: https://aida.ineris.fr/sites/default/files/documents-bref/FMP%20BREF_Final%20Version.pdf
+  status: primary
+- key: m-strip
+  short: Hakomori et al., Table 1
+  pub: Japan Society for Technology of Plasticity
+  title: Development of Head End Thickness Control Technology for Gripping Ultra High-Tensile-Strength Steel Strip in Tandem Hot Strip Mill
+  date: 2009-09
+  url: https://www.jstage.jst.go.jp/article/sosei/50/584/50_584_862/_pdf
+  status: primary
+- key: m-tolerance
+  short: Hot strip tolerances
+  pub: voestalpine
+  title: Thickness tolerances for hot-rolled steel strip
+  date: 2024-12
+  url: https://www.voestalpine.com/ultralights/en/content/download/65360/file/Factsheet_voestalpine_EN_12122024.pdf
+  status: primary
+- key: m-pack
+  short: Andernach gauges
+  pub: thyssenkrupp Steel
+  title: Packaging steel
+  date: '2026'
+  url: https://www.thyssenkrupp-steel.com/en/products/packaging-steel/packaging-steel-overview.html
+  status: primary
+- key: m-zinc
+  short: SSAB coating masses
+  pub: SSAB
+  title: Protection against rust with zinc coating
+  date: '2026'
+  url: https://www.ssab.com/en/brands-and-products/steel-categories/coated-steel/zinc-coating
+  status: primary
+- key: f-zinc
+  short: Zinc protection
+  pub: SteelConstruction.info
+  title: Hot-dip galvanising and other metallic coatings for steel
+  date: '2026'
+  url: https://steelconstruction.info/topics/corrosion-protection/metallic-coatings/
+  status: opened
+- key: m-rail
+  short: British Steel EPD
+  pub: British Steel
+  title: Steel Rails and Sections (including semi-finished long products)
+  date: 2026-04
+  url: https://www.britishsteel.co.uk/wp-content/uploads/2026/04/British-Steel-Rails-Sections-EPD-extended-April-2026-update.pdf
+  status: primary
+- key: m-tubes
+  short: Seamless tubes
+  pub: Mannesmann
+  title: Manufacturing processes at Mannesmann
+  date: '2026'
+  url: https://www.mannesmann.com/en/knowledge/production-processes.html
+  status: primary
+- key: w-y1980
+  short: SSY 1980
+  pub: International Iron and Steel Institute
+  title: Steel Statistical Yearbook 1980
+  date: '1980'
+  url: https://worldsteel.org/wp-content/uploads/Steel-Statistical-Yearbook-1980.pdf
+  status: primary
+- key: w-w21
+  short: WSIF 2021
+  pub: World Steel Association
+  title: World Steel in Figures 2021
+  date: '2021'
+  url: https://worldsteel.org/wp-content/uploads/2021-World-Steel-in-Figures.pdf
+  status: primary
+- key: w-nov
+  short: nov 2026
+  pub: World Steel Association
+  title: November 2026 crude steel production
+  date: 2026-12
+  url: https://worldsteel.org/media/press-releases/2026/november-2026-crude-steel-production/
+  status: primary
+- key: w-nipclean
+  short: Nippon closing
+  pub: Nippon Steel
+  title: Beginning of a Partnership with U. S. Steel
+  date: 2025-06
+  url: https://www.nipponsteel.com/en/ir/library/pdf/20250619_200.pdf
+  status: primary
+- key: w-brit
+  short: British Steel
+  pub: UK Government
+  title: Government brings British Steel into public ownership to protect UK steelmaking
+  date: 2026-07
+  url: https://www.gov.uk/government/news/government-brings-british-steel-into-public-ownership-to-protect-uk-steelmaking
+  status: primary
+- key: c-ce
+  short: China steel action plan
+  pub: National Development and Reform Commission of China and partner ministries
+  title: 钢铁行业节能降碳专项行动计划
+  date: 2024-06
+  url: https://www.ndrc.gov.cn/xwdt/tzgg/202406/P020240607590381066762.pdf
+  status: primary
+- key: w-oecd
+  short: Steel Outlook 2026
+  pub: OECD
+  title: OECD Steel Outlook 2026
+  date: 2026-06
+  url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/06/oecd-steel-outlook-2026_a79fb861/99ab9b0c-en.pdf
+  status: primary
+- key: w-chair
+  short: 100th session
+  pub: OECD Steel Committee
+  title: '100th Session of the Steel Committee: Statement by the Chair'
+  date: 2026-11
+  url: https://www.oecd.org/en/about/news/speech-statements/2026/11/100th-session-of-the-steel-committee-statement-by-the-chair.html
+  status: primary
+- key: w-real
+  short: Chinese property
+  pub: National Bureau of Statistics of China
+  title: Investment in Real Estate Development from January to November 2026
+  date: 2026-12
+  url: https://www.stats.gov.cn/english/PressRelease/202612/t20261217_1966111.html
+  status: primary
+- key: w-pr26
+  short: ArcelorMittal 26
+  pub: ArcelorMittal
+  title: Half-year report for the six months ended June 30, 2026
+  date: '2026'
+  url: https://www.sec.gov/Archives/edgar/data/1243429/000124342926000075/mt-20260630.htm
+  status: primary
+- key: w-costs
+  short: JRC production costs
+  pub: European Commission Joint Research Centre
+  title: Production costs from energy intensive industries in the EU and third countries
+  date: '2016'
+  url: https://publications.jrc.ec.europa.eu/repository/bitstream/JRC100101/ldna27729enn.pdf
+  status: primary
+- key: w-wh25
+  short: US steel 2025-06
+  pub: White House
+  title: Adjusting Imports of Aluminum and Steel into the United States
+  date: 2025-06
+  url: https://www.whitehouse.gov/presidential-actions/2025/06/adjusting-imports-of-aluminum-and-steel-into-the-united-states/
+  status: primary
+- key: w-can
+  short: Canada steel
+  pub: Department of Finance Canada
+  title: 'Canada’s tariffs: Steel and aluminum'
+  date: 2026-09
+  url: https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/canadas-tariffs-steel-aluminum.html
+  status: primary
+- key: w-ec2
+  short: New EU safeguards on steel imports from third countries
+  pub: European Commission
+  title: New EU safeguards on steel imports from third countries
+  date: 2026-06
+  url: https://trade.ec.europa.eu/access-to-markets/en/news/new-eu-safeguards-steel-imports-third-countries
+  status: primary
+- key: e-trade
+  short: Steel trade regulation
+  pub: European Parliament and Council / Publications Office of the EU
+  title: Regulation (EU) 2026/1384 of the European Parliament and of the Council of 17 June 2026 addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170
+  date: 2026-06
+  url: https://publications.europa.eu/resource/cellar/082b958d-6f65-11f1-ae88-01aa75ed71a1.0006.01/DOC_1
+  status: primary
+- key: w-eut
+  short: Steel Regulation
+  pub: Official Journal of the European Union
+  title: Regulation (EU) 2026/1384 of the European Parliament and of the Council of 17 June 2026 addressing the negative trade-related effects of global overcapacity on the Union steel market and amending Regulation (EU) 2020/2170
+  date: 2026-06
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?qid=1789681033431&uri=OJ%3AL_202601384
+  status: primary
+- key: e-im
+  short: EUROFER Q4
+  pub: EUROFER
+  title: 2026–2027 Fourth Quarter Report — Data up to the second quarter of 2026, and Outlook for 2026-2027
+  date: '2026'
+  url: https://www.eurofer.eu/assets/press-releases/eu-steel-demand-stagnates-as-rising-energy-costs-and-declining-production-weigh-on-recovery/Economic-Report-Q4-2026-V.F.pdf
+  status: primary
+- key: w-jobs
+  short: Steel jobs
+  pub: Oxford Economics
+  title: The Role of Steel Manufacturing in the Global Economy
+  date: 2019-05
+  url: https://worldsteel.org/wp-content/uploads/The-role-of-steel-manufacturing-in-the-global-economy.pdf
+  status: primary
+- key: w-sch
+  short: Schuman
+  pub: Council of the European Union
+  title: The Schuman Declaration
+  date: 2025-04
+  url: https://www.consilium.europa.eu/en/schuman-declaration/
+  status: opened
+- key: e-hist
+  short: worldsteel 2010
+  pub: World Steel Association
+  title: Steel Statistical Yearbook 2010
+  date: '2010'
+  url: https://worldsteel.org/wp-content/uploads/Steel-Statistical-Yearbook-2010.pdf
+  status: primary
+- key: e-ng
+  short: WV scrap
+  pub: Wirtschaftsvereinigung Stahl
+  title: Statistischer Bericht Stahlschrott 2026
+  date: 2026-10
+  url: https://www.wvstahl.de/wp-content/uploads/20261014_Statistischer_Bericht__Stahlschrott_2026.pdf
+  status: primary
+- key: e-de
+  short: WV November
+  pub: Wirtschaftsvereinigung Stahl
+  title: Rohstahlerzeugung sinkt im November um mehr als sechs Prozent
+  date: 2026-12
+  url: https://www.wvstahl.de/pressemitteilungen/rohstahlerzeugung-sinkt-im-november-um-mehr-als-sechs-prozent/
+  status: primary
+- key: s-mine
+  short: Lorraine and the Ruhr
+  pub: Institut für Zeitgeschichte
+  title: Der Schumanplan als Instrument französischer Stahlpolitik. Zur historischen Wirkung eines falschen Kalküls
+  date: 1989-04
+  url: https://www.ifz-muenchen.de/heftarchiv/1989_2.pdf
+  status: primary
+- key: e-jobs
+  short: Restructuring agreement
+  pub: thyssenkrupp Steel
+  title: thyssenkrupp Steel concludes collective restructuring agreement with the IG Metall union
+  date: 2025-12
+  url: https://www.thyssenkrupp-steel.com/en/newsroom/press-releases/thyssenkrupp-steel-concludes-collective-restructuring-agreement-with-the-ig-metall-union.html
+  status: primary
+- key: e-ji
+  short: Jindal talks
+  pub: Shanghai Metals Market
+  title: 〖SMM Steel〗Thyssenkrupp, Jindal call off steel division sale talks
+  date: 2026-05
+  url: https://news.metal.com/newscontent/WB36OUHVRAF4ICOVUZWPGEUYB2O65F7QO7Z45AQ-smm-steelthyssenkrupp-jindal-call-off-steel-division-sale-talks
+  status: opened
+- key: e-tkr
+  short: Duisburg H₂ tender
+  pub: thyssenkrupp Steel
+  title: thyssenkrupp Steel startet Wasserstoffausschreibung zur Versorgung der Direktreduktionsanlage am Standort Duisburg
+  date: 2026-11
+  url: https://www.thyssenkrupp-steel.com/de/newsroom/pressemitteilungen/thyssenkrupp-steel-startet-wasserstoffausschreibung-zur-versorgung-der-direktreduktionsanlage-am-standort-duisburg.html
+  status: primary
+- key: e-sub
+  short: Government reply 21/9561
+  pub: Deutscher Bundestag
+  title: Treibhausgas Methan – Identifikation und Nutzung der Reduktionspotentiale
+  date: 2026-12
+  url: https://dserver.bundestag.de/btd/21/095/2109561.pdf
+  status: primary
+- key: e-tk
+  short: thyssenkrupp annual report
+  pub: thyssenkrupp AG
+  title: Annual report 2025/2026
+  date: 2026-12
+  url: https://ucpcdn.thyssenkrupp.com/_binary/UCP5thyssenkruppAG/865b8208-6d5c-4a0a-a72c-66c9dabd639a/Annual_report_2025_2026_of_thyssenkrupp_AG_Web.pdf
+  status: primary
+- key: e-bfcount
+  short: HKM final tap
+  pub: Salzgitter AG
+  title: Final tap from Blast Furnace A at HKM in Duisburg
+  date: 2026-09
+  url: https://www.salzgitter-ag.com/en/newsroom/press-releases/details/final-tap-from-blast-furnace-a-at-hkm-in-duisburg-27041.html
+  status: primary
+- key: e-sal
+  short: Salzgitter November
+  pub: Salzgitter AG
+  title: Salzgitter AG – Presentation of the Group
+  date: 2026-11
+  url: https://www.salzgitter-ag.com/fileadmin/footage/MEDIA/SZAG/investor_relations/praesentationen/2026/2026-11-02-SZAG-Presentation-of-the-Group.pdf
+  status: primary
+- key: e-aid
+  short: Question 21/9504
+  pub: Deutscher Bundestag
+  title: Wirtschaftlichkeit, Förderrisiken und Zielerreichung staatlich geförderter Transformationsprojekte in der deutschen Stahlindustrie
+  date: 2026-11
+  url: https://dserver.bundestag.de/btd/21/095/2109504.pdf
+  status: opened
+- key: c-canc
+  short: German DRI withdrawal
+  pub: ArcelorMittal
+  title: ArcelorMittal Europe urges faster implementation of Steel and Metals Action Plan
+  date: 2025-06
+  url: https://corporate.arcelormittal.com/media/news/non-regulatory-news/arcelormittal-europe-urges-faster-implementation-of-steel-and-metals-action-plan
+  status: primary
+- key: e-act
+  short: COM(2025) 125
+  pub: European Commission
+  title: A European Steel and Metals Action Plan
+  date: 2025-03
+  url: https://publications.europa.eu/resource/cellar/34365315-04e6-11f0-b1a3-01aa75ed71a1.0001.02/DOC_1
+  status: primary
+- key: e-pwr
+  short: German power relief
+  pub: European Commission
+  title: Commission approves amended German State aid schemes for energy-intensive companies
+  date: 2026-11
+  url: https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2456/IP_26_2456_EN.pdf
+  status: primary
+- key: e-ets
+  short: ETS revision
+  pub: European Parliament and Council / Publications Office of the EU
+  title: Directive (EU) 2023/959 of the European Parliament and of the Council of 10 May 2023 amending Directive 2003/87/EC establishing a system for greenhouse gas emission allowance trading within the Union and Decision (EU) 2015/1814 concerning the establishment and operation of a market stability reserve for the Union greenhouse gas emission trading system
+  date: 2023-05
+  url: https://publications.europa.eu/resource/cellar/7477bc6a-f384-11ed-a05c-01aa75ed71a1.0006.01/DOC_1
+  status: primary
+- key: e-price
+  short: CBAM price series
+  pub: European Commission
+  title: Price of CBAM certificates
+  date: 2026-10
+  url: https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en
+  status: primary
+- key: e-def
+  short: CBAM definitive
+  pub: European Commission
+  title: CBAM definitive regime
+  date: '2026'
+  url: https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en
+  status: primary
+- key: e-health
+  short: Leogrande et al.
+  pub: Environment International / PubMed
+  title: 'Industrial air pollution and mortality in the Taranto area, Southern Italy: A difference-in-differences approach'
+  date: 2019-11
+  url: https://pubmed.ncbi.nlm.nih.gov/31398654/
+  status: primary
+- key: e-tar
+  short: C-626/22
+  pub: Court of Justice of the European Union
+  title: Judgment of the Court (Grand Chamber) of 25 June 2024 – Ilva and Others, Case C-626/22
+  date: 2024-06
+  url: https://publications.europa.eu/resource/cellar/152b16c8-32cb-11ef-a61b-01aa75ed71a1.0006.04/DOC_1
+  status: primary
+- key: e-italy
+  short: Senate dossier 782/1
+  pub: Senato della Repubblica, Servizio studi
+  title: Misure urgenti a sostegno dei lavoratori dell'ex ILVA e dell'indotto e per il rilancio industriale del territorio. D.L. n. 185/2026 - A.S. n. 2065-A
+  date: '2026'
+  url: https://www.senato.it/show-doc?id=1529839&idoggetto=0&leg=19&part=dossier_dossier1&tipodoc=DOSSIER
+  status: opened
+- key: e-ied
+  short: IED consolidated
+  pub: European Parliament and Council / Publications Office of the EU
+  title: Directive 2010/75/EU of the European Parliament and of the Council of 24 November 2010 on industrial and livestock rearing emissions (integrated pollution prevention and control) (Recast)
+  date: 2024-08
+  url: https://publications.europa.eu/resource/cellar/d0809a07-543a-11ef-acbc-01aa75ed71a1.0004.03/DOC_1
+  status: primary
+- key: f-duisburg
+  short: Duisburg air monitoring
+  pub: LANUK Nordrhein-Westfalen
+  title: Bericht über die Luftqualität 2024
+  date: 2025-07
+  url: https://www.lanuk.nrw.de/fileadmin/lanuvpubl/3_fachberichte/LANUK-Fachbericht_163.pdf
+  status: primary
+- key: f-eu-crm
+  short: EU import reliance
+  pub: European Commission
+  title: Study on the Critical Raw Materials for the EU 2023 – Final Report
+  date: '2023'
+  url: https://www.eunews.it/wp-content/uploads/2023/10/study-on-the-critical-raw-materials-for-the-eu-2023-ET0723116ENN.pdf
+  status: primary
+- key: f-coal-origin
+  short: Coking coal origins
+  pub: The Trade Hub using Eurostat COMEXT
+  title: 27011210 - Bituminous coal, Coking coal - EU Trade - The Trade Hub
+  date: 2026-03
+  url: https://www.thetradehub.eu/en/customs/trade/27011210
+  status: opened
+- key: f-usgs-nb
+  short: USGS niobium estimates
+  pub: U.S. Geological Survey
+  title: Mineral Commodity Summaries 2026
+  date: 2026-02
+  url: https://pubs.usgs.gov/periodicals/mcs2026/mcs2026.pdf
+  status: primary
+- key: f-cbmm
+  short: CBMM share
+  pub: Sojitz Corporation
+  title: 'Sojitz’s Niobium Business: Ensuring Stable Supply of an Essential Additive in High-Strength Steel Manufacturing'
+  date: 2025-09
+  url: https://www.sojitz.com/en/discover/project/article/2025090805.html
+  status: primary
+- key: f-magnesia
+  short: Refractory magnesia
+  pub: Project Blue for Euromines
+  title: Magnesia Industry Study
+  date: 2025-01
+  url: https://www.rhimagnesita.com/wp-content/uploads/2025/02/euromines-magnesia-market-study-january-2025.pdf
+  status: primary
+- key: f-banking
+  short: Banking and blowdown
+  pub: AIST
+  title: 'Blast Furnace Banking and Blowdown: A Theoretical and Practical Approach to Preparing for an Extended Outage and Start-Up'
+  date: '2015'
+  url: https://rexresearch1.com/IronSteelManufactureLibrary/BlastFurnaceBankingBlowdown.pdf
+  status: primary
+- key: f-cosipa
+  short: Cosipa chilled hearth
+  pub: ABM
+  title: 'QUICK RECOVERY FROM A CHILLY HEARTH OF COSIPA #1 BLAST FURNCE'
+  date: '2008'
+  url: https://abmproceedings.com.br/en/article/download-pdf/quick-recovery-from-a-chilly-hearth-of-cosipa-1-blast-furnce
+  status: primary
+- key: f-pohang-restart
+  short: Pohang furnace No. 3
+  pub: POSCO
+  title: 포스코 포항제철소, 10일 3고로 정상 가동
+  date: 2022-09
+  url: https://newsroom.posco.com/kr/%ED%8F%AC%EC%8A%A4%EC%BD%94-%ED%8F%AC%ED%95%AD%EC%A0%9C%EC%B2%A0%EC%86%8C-10%EC%9D%BC-3%EA%B3%A0%EB%A1%9C-%EC%A0%95%EC%83%81-%EA%B0%80%EB%8F%99/
+  status: primary
+- key: f-pohang
+  short: Pohang flood recovery
+  pub: POSCO
+  title: POSCO’s Pohang Works fully restored… All factories start operation from the 20th
+  date: 2023-02
+  url: https://newsroom.posco.com/en/poscos-pohang-works-fully-restored-all-factories-start-operation-from-the-20th/
+  status: primary
+- key: f-silica
+  short: Silica phase changes
+  pub: IspatGuru
+  title: Silica Refractories
+  date: 2015-02
+  url: https://www.ispatguru.com/silica-refractories/
+  status: opened
+- key: f-mariupol
+  short: Mariupol shutdown
+  pub: Metinvest
+  title: Metinvest temporarily suspends its production facilities in Mariupol
+  date: 2022-02
+  url: https://metinvestholding.com/en/media/news/metnvest-timchasovo-zakonservu-virobnictvo-v-marupol
+  status: primary
+- key: f-mariupol-hold
+  short: Mariupol hot conservation
+  pub: Metinvest
+  title: Metinvest Group provides an update on its Ukrainian production facilities
+  date: 2022-03
+  url: https://metinvestholding.com/en/media/news/grupa-metnvest-nformu-pro-robotu-svoh-virobnichih-pdprimstv-v-ukran
+  status: primary
+- key: f-scunthorpe-nao
+  short: British Steel audit
+  pub: UK National Audit Office
+  title: Investigation into the government’s intervention in British Steel’s Scunthorpe site
+  date: 2026-03
+  url: https://www.nao.org.uk/wp-content/uploads/2026/03/investigation-into-the-governments-intervention-in-british-steels-Scunthorpe-site.pdf
+  status: primary
+- key: f-talbot
+  short: Port Talbot No. 5
+  pub: Health and Safety Executive
+  title: The explosion of No. 5 Blast Furnace, Corus UK Ltd, Port Talbot 8 November 2001
+  date: 2008-09
+  url: https://www.icheme.org/media/10689/the-explosion-of-no-5-blast-furnace-corus-uk-ltd-port-talbot.pdf
+  status: primary
+- key: f-wet-scrap
+  short: Molten metal and water
+  pub: Health and Safety Executive
+  title: Safety hazards in the molten metal industries
+  date: 2025-03
+  url: https://www.hse.gov.uk/moltenmetals/safety-topics.htm
+  status: primary
+- key: f-clairton
+  short: Clairton final report
+  pub: U.S. Chemical Safety and Hazard Investigation Board
+  title: Fatal Coke Oven Gas Explosion at U.S. Steel Clairton Coke Works
+  date: 2026-08
+  url: https://www.csb.gov/assets/1/6/us_steel_clairton_investigation_report_publication_copy.pdf
+  status: primary
+- key: f-qinghe
+  short: Qinghe ladle investigation
+  pub: State Administration of Work Safety, China
+  title: 辽宁省铁岭市清河特殊钢有限公司"4·18"钢水包倾覆特别重大事故
+  date: 2008-01
+  url: https://www.mem.gov.cn/gk/sgcc/tbzdsgdcbg/2008/200801/t20080125_245250.shtml
+  status: primary
+- key: f-worldsteel-safety
+  short: Safety data 2025
+  pub: World Steel Association
+  title: Safety and health in the steel industry – Data report 2025
+  date: '2025'
+  url: https://worldsteel.org/wp-content/uploads/Safety-and-Health-Data-Report-2025.pdf
+  status: primary
+- key: f-worldsteel-revised
+  short: Revised safety series
+  pub: World Steel Association
+  title: Safety and health in the steel industry – Data report 2026
+  date: '2026'
+  url: https://worldsteel.org/wp-content/uploads/Safety-Data-Report-2026.pdf
+  status: primary
+- key: f-liberty-abs
+  short: Wartime fracture survey
+  pub: American Bureau of Shipping
+  title: 'Workhorse of the Fleet: A History of the Liberty Ships'
+  date: '2008'
+  url: https://ww2.eagle.org/content/dam/eagle/publications/company-information/workhorse-of-the-fleet-2019.pdf
+  status: opened
+- key: f-titanic
+  short: Titanic metallurgy
+  pub: NIST
+  title: Metallurgy of the RMS Titanic
+  date: 1998-02
+  url: https://www.nist.gov/publications/metallurgy-rms-titanic
+  status: primary
+- key: f-eschede
+  short: Eschede expert account
+  pub: Empa
+  title: Der Kluge reist sicherer im Zuge – trotz Restrisiko
+  date: 2004-08
+  url: https://www.empa.ch/documents/56164/314416/a592-2004-08-30-de-01%2BSichere%2BEisenbahnen.pdf/438d88d6-b275-4d51-b228-623903ff7731?version=1.0
+  status: primary
+- key: f-silver
+  short: Silver Bridge investigation
+  pub: National Transportation Safety Board
+  title: Collapse of U. S. 35 Highway Bridge, Point Pleasant, West Virginia, December 15, 1967
+  date: 1970-12
+  url: https://www.ntsb.gov/investigations/AccidentReports/Reports/HAR7101.pdf
+  status: primary
+- key: f-carola
+  short: Carola Bridge full report
+  pub: MKP GmbH for Landeshauptstadt Dresden
+  title: Carolabrücke – Gutachten zur Ursache des Teileinsturzes Zug C
+  date: 2025-03
+  url: https://www.dresden.de/media/pdf/Strassenbau/Gutachten-Carolabruecke.pdf
+  status: primary
+- key: f-carola-summary
+  short: Carola Bridge summary
+  pub: MKP GmbH for Landeshauptstadt Dresden
+  title: Dresden, Carolabrücke – Gutachten zur Ursache des Teileinsturzes – Kurzfassung
+  date: 2025-05
+  url: https://www.dresden.de/media/pdf/Strassenbau/20250527_05485_01_Carolabruecke_Kurzfassung-1.pdf
+  status: primary
+- key: f-impact
+  short: NACE IMPACT
+  pub: NACE International
+  title: International Measures of Prevention, Application, and Economics of Corrosion Technologies Study
+  date: 2016-03
+  url: https://www.zerust.com/wp-content/uploads/2018/10/Nace-International-Report.pdf
+  status: primary
+- key: f-replacement
+  short: Corrosion replacement scenarios
+  pub: npj Materials Degradation
+  title: The carbon footprint of steel corrosion
+  date: 2022-12
+  url: https://pmc-oa-opendata.s3.amazonaws.com/PMC9797878.1/PMC9797878.1.pdf
+  status: primary
+- key: f-bradken
+  short: Bradken sentencing
+  pub: U.S. Department of Justice
+  title: Former lab director sentenced to prison for falsifying results of steel testing on parts for Navy subs
+  date: 2022-02
+  url: https://www.justice.gov/usao-wdwa/pr/former-lab-director-sentenced-prison-falsifying-results-steel-testing-parts-navy-subs
+  status: primary
+- key: f-bsi
+  short: BSI steelworks
+  pub: Bundesamt für Sicherheit in der Informationstechnik
+  title: Die Lage der IT-Sicherheit in Deutschland 2014
+  date: 2014-11
+  url: https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/Publikationen/Lageberichte/Lagebericht2014.pdf?__blob=publicationFile
+  status: primary
+- key: f-iran
+  short: Khuzestan interruption
+  pub: Associated Press via KTVZ
+  title: Cyberattack forces Iran steel company to halt production
+  date: 2022-06
+  url: https://ktvz.com/news/2022/06/27/cyberattack-forces-iran-steel-company-to-halt-production-2/
+  status: opened
+- key: f-nucor-8k
+  short: Nucor original filing
+  pub: Nucor Corporation via SEC
+  title: 8-K
+  date: 2025-05
+  url: https://www.sec.gov/Archives/edgar/data/73309/000119312525119311/d795264d8k.htm
+  status: primary
+- key: f-nucor-amend
+  short: Nucor amended filing
+  pub: Nucor Corporation via SEC
+  title: 8-K/A
+  date: 2025-06
+  url: https://www.sec.gov/Archives/edgar/data/73309/000119312525143135/d926586d8ka.htm
+  status: primary
+- key: c-wf
+  short: Indicators release
+  pub: World Steel Association
+  title: Sustainability Indicators Report 2026
+  date: 2026-12
+  url: https://worldsteel.org/media/press-releases/2026/sustainability-indicators-2026/
+  status: primary
+- key: c-iea
+  short: Steel roadmap
+  pub: IEA
+  title: Iron and Steel Technology Roadmap
+  date: 2020-10
+  url: https://www.iea.org/reports/iron-and-steel-technology-roadmap
+  status: primary
+- key: c-iecc
+  short: Steel measurement
+  pub: IEA
+  title: Executive summary - Emissions Measurement and Data Collection for a Net Zero Steel Industry
+  date: '2023'
+  url: https://www.iea.org/reports/emissions-measurement-and-data-collection-for-a-net-zero-steel-industry/executive-summary
+  status: primary
+- key: e-wv
+  short: WV facts
+  pub: Wirtschaftsvereinigung Stahl
+  title: Daten und Fakten zur Stahlindustrie in Deutschland
+  date: 2025-09
+  url: https://www.wvstahl.de/wp-content/uploads/WV-Stahl_Daten-und-Fakten-2025_Web.pdf
+  status: primary
+- key: o-mid26
+  short: Midrex 2025 statistics
+  pub: Midrex Technologies
+  title: World DRI production reaches 151.0 Mt in 2025
+  date: 2026-09
+  url: https://www.midrex.com/world-dri-statistics/world-dri-production-reaches-151-0-mt-in-2025/
+  status: primary
+- key: o-hred
+  short: Hydrogen stoichiometry
+  pub: Energies
+  title: Application of Liquid Hydrogen Carriers in Hydrogen Steelmaking
+  date: 2021-03
+  url: https://www.mdpi.com/1996-1073/14/5/1392
+  status: primary
+- key: o-drfeed
+  short: Ore selection
+  pub: Midrex Technologies
+  title: Maximizing Iron Unit Yield from Ore to Liquid Steel (Part 1 - Ore Selection)
+  date: 2019-12
+  url: https://www.midrex.com/direct-from-midrex/technical-articles/maximizing-iron-unit-yield-from-ore-to-liquid-steel-part-1-ore-selection/
+  status: primary
+- key: c-v
+  short: Vogl, Åhman & Nilsson
+  pub: Journal of Cleaner Production
+  title: Assessment of hydrogen direct reduction for fossil-free steelmaking
+  date: 2018-08
+  url: https://doi.org/10.1016/j.jclepro.2018.08.279
+  status: primary
+- key: c-pricall
+  short: HYDRIX price observations
+  pub: Vattenfall Europe Power Management
+  title: Energy News
+  date: 2026-03
+  url: https://energysales.vattenfall.de/media/3739/download/Vattenfall%20Europe%20Power%20Management%20GmbH_Energy%20News_20260326.pdf?v=1
+  status: opened
+- key: c-cstall
+  short: Clean Steel
+  pub: IEAGHG
+  title: 'Clean Steel: an Environmental and Technoeconomic Outlook of a Disruptive Technology'
+  date: 2024-03
+  url: https://publications.ieaghg.org/technicalreports/2024-02%20Clean%20Steel%20An%20environmental%20and%20technoeconomic%20outlook%20of%20a%20disruptive%20technology.pdf
+  status: primary
+- key: c-hr
+  short: HYBRIT trials
+  pub: HYBRIT
+  title: Fossil-free steel production ready for industrialisation
+  date: '2024'
+  url: https://www.hybritdevelopment.se/en/fossil-free-steel-production-ready-for-industrialisation/
+  status: primary
+- key: c-h
+  short: Storage results
+  pub: HYBRIT
+  title: 'HYBRIT: Large-scale storage of fossil-free hydrogen gas successfully proven'
+  date: 2025-02
+  url: https://www.hybritdevelopment.se/en/hybrit-large-scale-storage-of-fossil-free-hydrogen-gas-successfully-proven/
+  status: primary
+- key: c-sg
+  short: Gällivare permit
+  pub: LKAB
+  title: LKAB granted environmental permit for operations in Gällivare
+  date: 2026-06
+  url: https://lkab.com/en/press/lkab-granted-environmental-permit-for-operations-in-gallivare/
+  status: primary
+- key: c-stf
+  short: Boden financing
+  pub: Stegra
+  title: Stegra announces closing of €1.4 billion financing round
+  date: 2026-06
+  url: https://stegra.com/en/news-and-stories/stegra-announces-closing-of-14-billion-financing-round
+  status: primary
+- key: c-st
+  short: Boden review
+  pub: Stegra
+  title: Stegra implements changes following 100-day review under new owners – Håkan Buskhe appointed CEO
+  date: 2026-09
+  url: https://stegra.com/en/news-and-stories/stegra-implements-changes-following-100-day-review-under-new-owners--hkan-buskhe-appointed-ceo
+  status: primary
+- key: c-latest
+  short: Boden December update
+  pub: SVT Nyheter
+  title: 'Uppgifter: Staten på väg in som storägare i Stegra • L och SD säger nej'
+  date: 2026-12
+  url: https://www.svt.se/nyheter/lokalt/norrbotten/uppgifter-staten-pa-vag-in-som-storagare-i-stegra
+  status: opened
+- key: e-bid
+  short: Tender suspension
+  pub: EUROMETAL / S&P Global Commodity Insights
+  title: Thyssenkrupp Steel pauses German green hydrogen tender on high prices
+  date: 2025-03
+  url: https://eurometal.net/thyssenkrupp-steel-pauses-german-green-hydrogen-tender-on-high-prices/
+  status: opened
+- key: c-sal
+  short: SALCOS timetable
+  pub: Salzgitter AG
+  title: Unternehmenspräsentation, November 2026
+  date: 2026-11
+  url: https://www.salzgitter-ag.com/fileadmin/footage/MEDIA/SZAG/investor_relations/praesentationen/2026/2026-11-02-SZAG-Unternehmenspraesentation.pdf
+  status: primary
+- key: c-zh1
+  short: Zhanjiang EAF
+  pub: SIFANG
+  title: SIFANG’s 250-MVAr STATCOM Supports Full Commissioning of China’s First Million-Ton-Class Near-Zero-Carbon Steel Production Line
+  date: 2026-01
+  url: https://www.sf-auto.com/en/companyNews-c-4991.html
+  status: primary
+- key: c-nam
+  short: Oshivela
+  pub: HyIron
+  title: Toyota Tsusho Invests in HyIron
+  date: 2026-12
+  url: https://hyiron.com/toyota-tsusho-invests-in-hyiron/
+  status: primary
+- key: e-cor
+  short: Hydrogen core network
+  pub: Bundesnetzagentur
+  title: Wasserstoff-Kernnetz
+  date: 2024-10
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Wasserstoff/Kernnetz/start.html
+  status: primary
+- key: c-ie26
+  short: Breakthrough 2026
+  pub: IEA
+  title: 'Breakthrough Agenda Special Report 2026: Strengthening international collaboration to accelerate delivery'
+  date: '2026'
+  url: https://www.iea.org/files/db5f570c-e35a-4535-8358-ca8f79b1400f/BreakthroughAgendaReport2026.pdf
+  status: primary
+- key: c-gem
+  short: Pedal to the Metal
+  pub: Global Energy Monitor
+  title: 'Pedal to the Metal 2026: The iron and steel industry’s coal lock-in crisis'
+  date: 2026-05
+  url: https://globalenergymonitor.org/sites/default/files/2026-05/Pedal%20to%20the%20Metal%202026.pdf
+  status: primary
+- key: c-bsl
+  short: NeoSmelt update
+  pub: BHP
+  title: 'Steelmaking decarbonisation: progress to near zero'
+  date: 2026-10
+  url: https://www.bhp.com/news/bhp-insights/2026/10/steelmaking-decarbonisation-progress-to-near-zero
+  status: primary
+- key: c-hb2
+  short: Emirates DRI capture
+  pub: World Steel Association
+  title: 'CO2 synergy: transforming Emirates Steel Arkan emissions into enhanced oil recovery solution for ADNOC'
+  date: '2023'
+  url: https://worldsteel.org/case-studies/environment/co2-synergy-transforming-emirates-steel-arkan-emissions-into-enhanced-oil-recovery-solution-for-adnoc/
+  status: primary
+- key: c-bos
+  short: MOE
+  pub: Boston Metal
+  title: MOE Steel
+  date: '2026'
+  url: https://www.bostonmetal.com/moe-steel/
+  status: primary
+- key: c-elc
+  short: Acid electrowinning
+  pub: Electra
+  title: Technology
+  date: '2026'
+  url: https://www.electra.earth/our-technology/
+  status: primary
+- key: c-bio
+  short: Brazilian charcoal
+  pub: Gerdau
+  title: Histórico e Perfil Corporativo
+  date: '2026'
+  url: https://ri.gerdau.com/a-gerdau/historico-e-perfil-corporativo/
+  status: primary
+- key: c-coall
+  short: Super COURSE50
+  pub: Nippon Steel
+  title: Q3 FY2024 Financial Results
+  date: 2025-02
+  url: https://www.nipponsteel.com/en/ir/library/pdf/20250206_300.pdf
+  status: primary
+- key: c-om
+  short: Duqm agreement
+  pub: Meranti Green Steel
+  title: OPAZ and Meranti Green Steel Oman Sign USD 1.5 Billion Investment Compliance Agreement, Alongside Sub-Usufruct Agreement with SEZAD and Port of Duqm
+  date: 2026-12
+  url: https://www.merantigreensteel.com/blog/port-of-duqm-signs-usd-1-5-billion-green-steel-investment-agreement-with-meranti-green-steel-oman
+  status: primary

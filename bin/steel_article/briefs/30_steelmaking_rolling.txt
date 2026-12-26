@@ -1,0 +1,8 @@
+Write notes/30_steelmaking_rolling.md. Topics:
+A. Basic oxygen converter (LD/BOF): heat size, blow time, oxygen per tonne, lance speed, scrap share, tapping temperature, reactions with heats (C, Si, Mn, P), course of C, Si, Mn, P and temperature during the blow, slag chemistry and basicity, dephosphorisation, gas recovery, tap-to-tap.
+B. Electric arc furnace: tap weight, power rating (MVA/MW), arc temperature, kWh per tonne (typical, best), theoretical minimum, electrode consumption, oxygen and gas use, tap-to-tap, scrap preheating, flicker and grid demands, share of EAF world/US/EU/Germany/China/Turkey/Italy/India.
+C. Scrap: world scrap use, collection, copper tramp element limits by product (rebar 0.4 %, deep drawing 0.06 %), why copper cannot be removed (Ellingham), hot shortness, sorting; estimates how much copper limits recycling (Daehn, Cabrera Serrenho, Allwood 2017); recycling rates.
+D. Secondary metallurgy: ladle furnace, argon stirring, RH vacuum degassing, ppm of C/H/N/S reached, inclusions, calcium treatment, aluminium killing; clean steel for bearings.
+E. Continuous casting: share of world steel, slab size, casting speed, mould oscillation, mould powder, metallurgical length, segregation, breakouts; thin-slab casting/ESP; steel wasted by ingot casting (yield before and after).
+F. Hot strip mill: reheating temperature and energy, stands, roll force (MN), reductions, exit speed, finishing temperature, coil weight, length of strip; run-out table cooling; cold rolling reductions, annealing, galvanising zinc thickness; plate, long products, rails, wire, seamless tubes (Mannesmann); thermomechanical rolling; tolerances (0.1 mm tinplate).
+G. Energy per tonne for each step (GJ/t), yields, total water use.

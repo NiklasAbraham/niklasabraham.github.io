@@ -30,3 +30,9 @@ bin/grid_article/cache/
 bin/grid_article/notes/logs/
 bin/grid_article/dev/main.css
 bin/grid_article/dev/post.md
+
+# steel post: caches, research logs, previews (regenerable)
+bin/steel_article/cache/
+bin/steel_article/notes/logs/
+bin/steel_article/dev/main.css
+bin/steel_article/dev/post.md

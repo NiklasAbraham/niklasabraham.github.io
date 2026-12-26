@@ -1,0 +1,7 @@
+Write notes/20_ore_coal_ironmaking.md. Topics:
+A. Iron ore: world production and exports by country (USGS 2026, latest), reserves, grades (62 % Fe benchmark, Pilbara grade decline), Simandou (first shipments, capacity, status 2026), Vale/Rio/BHP/FMG volumes, price range 2021-2026, sinter vs pellet vs lump, beneficiation, iron ore ship sizes, tailings dam disaster Brumadinho 2019 (numbers).
+B. Metallurgical coal: producers and exporters, price, coke oven (temperature, hours of coking, kg coal per kg coke, by-products), why coke cannot be fully replaced (mechanical support).
+C. Blast furnace: size (volume, hearth diameter, height, daily output of the largest: POSCO Gwangyang, Shagang, Schwelgern 2), temperatures by zone, hot blast temperature, oxygen enrichment, raceway temperature, descent time, reactions with enthalpies (Boudouard, indirect and direct reduction), coke rate/PCI rate typical and best (kg per t hot metal), ore per t hot metal, slag per t, top gas volume, composition and use, top pressure recovery turbine, hot metal composition (C, Si, Mn, P, S) and tapping temperature, campaign life and relining cost, hearth cooling/staves, number of blast furnaces worldwide / EU / Germany.
+D. Slag use in cement (GGBS), quantities.
+E. Direct reduction: Midrex/Energiron, world DRI output 2025, India and Iran, gas consumption GJ/t, metallisation, pellets quality needed (67 % Fe) and scarcity, hydrogen need kg/t (50-60), hydrogen reduction endothermic numbers.
+F. Smelting reduction (Corex, Finex, HIsarna) status.

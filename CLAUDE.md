@@ -116,3 +116,8 @@ Niklas wanted the physics-first post *and* the biology with 3D, so section 00 "T
 (README there). Figures are `{% include gr.html kind="types|phases|freq|flow|line|restart|spain" %}` (`assets/js/grid-figs.js`, physics in
 `grid-phys-core.js`), pictures `gr-fig.html`, maps `gr-map.html`; sources `_data/grid_article/refs.yml` are written by the script. Companion of the
 energy-market post, whose scenes, map and concept cards it reuses: check both when one of those changes. The cyber part names no methods and no weak sites.
+
+## Steel post
+`_posts/2026-12-26-steel.md` is generated: edit `bin/steel_article/prose/*.md` and run `python3 bin/steel_article/assemble.py --publish`
+(README there). Figures are `{% include st.html kind="phase|quench|furnace|blow|copper|strip|race|cost" %}` (`assets/js/steel-figs.js`, physics in
+`steel-phys-core.js`), pictures `st-fig.html`, maps `st-map.html`; sources `_data/steel_article/refs.yml` are written by the script.

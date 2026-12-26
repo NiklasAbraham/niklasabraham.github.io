@@ -1,0 +1,7 @@
+import * as P from '../../assets/js/steel-phys-core.js';
+const f = (x, d = 2) => (+x).toFixed(d);
+for (const [c, T] of [[0.2, 800], [0.4, 20], [0.76, 700], [0.2, 1200], [4.3, 1200], [3, 1200], [1.2, 800], [0, 950]]) { const r = P.phases(c, T); console.log('phases', c, T, r.name, r.parts.map(([n, x, k]) => `${n} ${f(x)} @${f(k)}`).join(', ')); }
+for (const o of [{}, { grade: 58 }, { grade: 66, coal: 220 }, { blast: 950, coal: 0 }]) { const r = P.furnace(o); console.log('furnace', JSON.stringify(o), Object.entries(r).map(([k, v]) => k + ' ' + (typeof v === 'number' ? f(v, 0) : v)).join(' ')); }
+for (const s of [0, 0.1, 0.2, 0.25, 0.3]) { const r = P.blow({ scrap: s }); console.log('blow scrap', s, [0, 3, 6, 10, 14, 16, 17, 18, 20].map((t) => { const q = r.reduce((a, b) => Math.abs(b.t - t) < Math.abs(a.t - t) ? b : a); return `${t}:${f(q.C)}/${f(q.Si)}/${f(q.P, 3)}/${f(q.T, 0)}/${f(q.FeO, 0)}`; }).join(' ')); }
+for (const C of [0.1, 0.2, 0.4]) for (const V of [0.02, 1, 30, 300]) { const r = P.quench({ C, V }); console.log('quench', C, V, 'M', f(r.M), 'B', f(r.B), 'F', f(r.F), 'HV', f(r.HV, 0), 'Ms', f(r.Ms, 0), 'l', f(r.l1), f(r.l2), f(r.l3)); }
+const s = P.strip({}); console.log('strip', s.h.map((x) => f(x, 1)).join(' '), s.v.map((x) => f(x, 1)).join(' '), f(s.red), s.length, f(s.time, 0)); console.log('copper', P.copper({}).map((x) => f(x)).join(' '), P.copper({ fresh: 0.3 }).map((x) => f(x)).join(' '));

@@ -1,0 +1,17 @@
+"""Labels for the steel scenes, drawn by bin/energy_article/grid3d_label.py's functions.  python3 bin/steel_article/steel3d_label.py [scene ...]"""
+import importlib.util, pathlib, sys
+H = pathlib.Path(__file__).resolve().parent
+sp = importlib.util.spec_from_file_location("lab", H.parent / "energy_article" / "grid3d_label.py"); m = importlib.util.module_from_spec(sp); sp.loader.exec_module(m)
+m.SRC = H / "cache" / "steel3d"; m.DST = H.parents[1] / "assets" / "steel-article" / "media"; m.COL["dc"] = "#A06A12"
+m.L = {
+    "furnace": [("belt", "Ore, coke and limestone", "carried to the top in turns", "lv", ("x:330", "t")), ("stoves", "Hot stoves", "heat the air to about 1,200 °C", "", ("x:20", 40)), ("layers", "Layers", "coke dark, ore red", "lv", ("x:1010", -40)), ("soft", "Softening zone", "the ore melts, the coke does not", "dc", ("x:1010", 60)),
+                ("tuyere", "Hot blast", "blown in through a ring of nozzles", "hv", ("x:1010", 60)), ("iron", "Liquid iron, slag on top", "", "lv", ("x:430", "b")), ("gas", "Top gas", "cleaned and burnt in the works", "", ("x:1290", 330)), ("torpedo", "Torpedo wagon", "takes the iron to the steel shop", "", ("x:1230", "b"))],
+    "melt": [("lance", "Oxygen lance", "pure oxygen, faster than sound", "mv", (60, -60)), ("foam", "Slag and foam", "take up phosphorus and silicon", "dc", ("x:40", 330)), ("bath", "Hot metal and scrap", "", "lv", ("x:250", "b")), ("vessel", "Converter", "tilts to be filled and emptied", "", (70, -110)),
+             ("electrodes", "Graphite electrodes", "", "", ("x:890", "t")), ("arc", "Electric arcs", "", "ehv", ("x:905", 640)), ("panels", "Water-cooled walls", "", "hv", (50, 170)), ("scrap", "Scrap", "", "", ("x:760", 400)), ("steel", "Liquid steel", "", "lv", ("x:1110", "b"))],
+    "caster": [("ladle", "Ladle", "a few hundred tonnes of liquid steel", "lv", ("x:620", 40)), ("tundish", "Tundish", "a buffer, so that ladles can be changed", "lv", ("x:620", 150)), ("mould", "Mould", "water-cooled copper, always moving up and down", "ehv", ("x:620", 260)), ("strand", "Strand", "solid shell, liquid core", "dc", ("x:620", 370)),
+               ("rollers", "Rollers and water sprays", "", "hv", ("x:240", "b")), ("torch", "Cutting torches", "", "", (0, -190)), ("slab", "Slab", "about 250 mm thick", "lv", ("x:1330", 610))],
+    "mill": [("reheat", "Reheating furnace", "slabs at about 1,200 °C", "lv", ("x:20", "t")), ("rough", "Roughing stand", "from 250 to about 35 mm", "hv", ("x:350", "t")), ("finish", "Seven finishing stands", "each thinner, each faster", "hv", ("x:760", "t")), ("strip", "Strip", "a few millimetres", "", ("x:900", "b")), ("water", "Cooling water", "sets the structure", "mv", ("x:1090", "t")), ("coiler", "Coiler", "", "", ("x:1420", "t"))],
+    "hydrogen": [("wind", "Electricity", "3.5 to 4 MWh per tonne of steel", "hv", ("x:250", 30)), ("electro", "Electrolysers", "split water", "mv", ("x:60", "b")), ("store", "Hydrogen store", "", "mv", ("x:640", 270)), ("pellets", "Ore pellets", "sink slowly", "lv", ("x:1130", 190)), ("shaft", "Hydrogen rises", "and leaves as steam", "mv", ("x:1130", 300)),
+                 ("sponge", "Sponge iron", "solid, never melted here", "", ("x:620", "b")), ("eaf", "Electric arc furnace", "melts it to steel", "ehv", ("x:1050", "b")), ("cast", "Casting", "", "", ("x:1420", 520))],
+}
+for n in sys.argv[1:] or list(m.L): m.label(n); (m.DST / f"grid_{n}.webp").rename(m.DST / f"scene_{n}.webp")
