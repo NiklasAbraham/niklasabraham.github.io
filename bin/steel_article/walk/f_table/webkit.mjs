@@ -1,0 +1,8 @@
+// Safari's engine (Playwright WebKit): does it draw, run, and how fast
+import { createRequire } from 'node:module'; import { dirname, join } from 'node:path'; import { fileURLToPath } from 'node:url';
+const { webkit } = createRequire(process.env.HOME + '/code/Website/')('playwright'), HERE = dirname(fileURLToPath(import.meta.url));
+const b = await webkit.launch({ executablePath: process.env.HOME + '/.cache/ms-playwright/webkit-2311/pw_run.sh' }), p = await b.newPage({ viewport: { width: 1280, height: 1000 } }), bad = []; p.on('pageerror', (e) => bad.push(e.message)); p.on('console', (m) => m.type() === 'error' && bad.push(m.text()));
+await p.goto('file://' + join(HERE, 'index.html')); await p.waitForTimeout(1200); await p.screenshot({ path: join(HERE, 'shots/webkit_table.png') });
+const fps = (ms) => p.evaluate((ms) => new Promise((r) => { const d = []; let l = performance.now(); const t0 = l, f = (n) => { d.push(n - l); l = n; n - t0 < ms ? requestAnimationFrame(f) : r((1000 * d.length / d.reduce((a, c) => a + c, 0)).toFixed(0)); }; requestAnimationFrame(f); }), ms);
+const go = (i) => p.evaluate((i) => document.querySelector('.sf').steelTable.go(i), i), out = ['table ' + (await fps(2000))]; for (const i of [2, 4, 7]) { await go(i); out.push(`flight to ${i + 1} ${await fps(1300)}`); await p.waitForTimeout(500); out.push(`station ${i + 1} ${await fps(2000)}`); }
+await go(4); await p.waitForTimeout(4200); await p.screenshot({ path: join(HERE, 'shots/webkit_converter.png') }); await p.keyboard.press('Escape'); console.log('webkit fps · ' + out.join(' | ')); console.log(bad.length ? 'errors: ' + bad.join(' / ') : 'no errors'); await b.close();

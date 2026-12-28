@@ -1,0 +1,19 @@
+/* only what the house style does not have: hot steel, water, the wheel */
+.stl-caster .cc-hot,.stl-caster .cc-h path,.stl-caster .cc-e{stroke-width:.6;stroke-linejoin:round}
+.stl-caster .cc-lv path{stroke:none}
+.stl-caster .cc-marks{fill:none;stroke-width:.6;opacity:.5}
+.stl-caster .cc-kerf{fill:none;stroke:#04204b;stroke-width:.9}
+.stl-caster .cc-spray{fill:none;stroke:#7f8aa0;stroke-width:.6;stroke-dasharray:1.6 1.8;opacity:.75}
+.stl-caster .cc-key{stroke:var(--anatomy-hi)}
+.stl-caster .cc-dark{fill:#c3cad7}.stl-caster .cc-dark2{fill:#d9dee7}
+.stl-caster [class^=cc-s]{stroke:var(--anatomy-hi);stroke-width:.6}.stl-caster .cc-s3{fill:var(--anatomy-shade-3)}.stl-caster .cc-s1{fill:var(--anatomy-shade-0)}
+.stl-caster .cc-set{display:inline-flex;gap:.35rem;stroke:none}
+.stl-caster .cc-w0{fill:#c9d0dc}.stl-caster .cc-w1{fill:#d3d9e3}.stl-caster .cc-w2{fill:#dde2ea}.stl-caster .cc-w3,.stl-caster .cc-w4{fill:#e6eaf0}
+.stl-caster .cc-flag path{fill:#04204b;stroke:#04204b}
+.stl-caster .cc-spoke{fill:var(--anatomy-shade-3);stroke:var(--anatomy-hi);stroke-width:.6}.stl-caster .cc-point,.stl-caster .cc-tick{fill:#04204b;stroke:#04204b;stroke-width:.6}
+.stl-caster .cc-over{fill:none;stroke:#04204b;stroke-width:1.6;opacity:.85}
+.stl-caster .cc-wheel{cursor:grab;touch-action:none;outline:none}.stl-caster .cc-wheel:active{cursor:grabbing}.stl-caster .cc-hit{fill:transparent;stroke:none}
+.stl-caster .cc-wheel:focus-visible .cc-hit{stroke:#0b4fc0;stroke-width:2}
+.stl-caster [data-on]{--anatomy-shade-0:#aebfe0;--anatomy-shade-1:#bccae6;--anatomy-shade-2:#cbd7ec;--anatomy-shade-3:#dbe4f3;--anatomy-top:#e9eff9;--anatomy-hi:#0b4fc0;--anatomy-mid:#0b4fc0}
+.stl-caster .cc-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.stl-caster .si-hint b{color:#04204b;font-weight:600}

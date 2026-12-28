@@ -36,3 +36,24 @@ bin/steel_article/cache/
 bin/steel_article/notes/logs/
 bin/steel_article/dev/main.css
 bin/steel_article/dev/post.md
+bin/steel_article/walk/*/cache/
+bin/steel_article/photos/cache/
+bin/steel_article/walk/*/run.mp4
+bin/steel_article/walk/*/media/
+bin/steel_article/walk/compare/a/
+bin/steel_article/walk/compare/blind/
+bin/steel_article/walk/compare/judge/
+bin/steel_article/walk/*/shots/
+bin/steel_article/walk/*/*.png
+bin/steel_article/walk/compare/*.jpg
+bin/steel_article/walk/compare/clips/
+bin/steel_article/walk/compare/strips/
+# built by build.mjs in each folder; the live copies are in assets/steel-article/iso/
+bin/steel_article/walk/f_table/index.html
+bin/steel_article/walk/f_table/fragment.html
+bin/steel_article/walk/g_caster/index.html
+bin/steel_article/walk/g_caster/fragment.html
+bin/steel_article/anatomy/single/out/
+bin/steel_article/anatomy/*/shots/
+bin/steel_article/anatomy/page/posters/
+bin/steel_article/photos/sheet_*.png

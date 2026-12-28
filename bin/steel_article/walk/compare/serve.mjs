@@ -1,0 +1,6 @@
+// static server with byte ranges (films need them): node serve.mjs <dir> <port>
+import http from 'http'; import fs from 'fs'; import path from 'path';
+const D = path.resolve(process.argv[2]), P = +process.argv[3], T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.mp4': 'video/mp4', '.jpg': 'image/jpeg', '.png': 'image/png', '.webp': 'image/webp', '.svg': 'image/svg+xml' };
+http.createServer((q, r) => { let f = path.join(D, decodeURIComponent(q.url.split('?')[0])); if (!f.startsWith(D)) { r.writeHead(403); return r.end(); } if (fs.existsSync(f) && fs.statSync(f).isDirectory()) { if (!q.url.split('?')[0].endsWith('/')) { r.writeHead(302, { location: q.url.split('?')[0] + '/' }); return r.end(); } f += '/index.html'; } if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  const n = fs.statSync(f).size, m = /bytes=(\d+)-(\d*)/.exec(q.headers.range || ''), h = { 'content-type': T[path.extname(f)] || 'application/octet-stream', 'accept-ranges': 'bytes' };
+  if (m) { const a = +m[1], b = m[2] ? +m[2] : n - 1; r.writeHead(206, { ...h, 'content-range': `bytes ${a}-${b}/${n}`, 'content-length': b - a + 1 }); fs.createReadStream(f, { start: a, end: b }).pipe(r); } else { r.writeHead(200, { ...h, 'content-length': n }); fs.createReadStream(f).pipe(r); } }).listen(P, '127.0.0.1');

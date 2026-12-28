@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A run through a steelworks</title>
+<style>
+/* the site's card, as in main.css */
+:root{--global-card-border:rgba(15,23,42,.07);--global-card-bg:#fff;--global-text-color:#1f2937;--global-text-color-light:#6b7280}
+*{box-sizing:border-box}
+body{margin:0;background:#fff;color:var(--global-text-color);font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+main{max-width:960px;margin:0 auto;padding:1rem}
+.concept{margin:2rem 0;border:1px solid var(--global-card-border);border-radius:14px;background:var(--global-card-bg);overflow:hidden}
+.concept>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .75rem;padding:.6rem .9rem;border-bottom:1px solid var(--global-card-border)}
+.concept .concept-kind{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#138374}
+.concept .concept-title{font-weight:600;flex:1;min-width:0;font-size:.95rem}
+.concept.bx{--bx-ink:#04204b;--bx-muted:#6b7280;--bx-rule:#e3e8f0;font-size:.86rem;color:var(--bx-ink)}
+.concept.bx button{font-family:"JetBrains Mono",ui-monospace,monospace}
+.concept figcaption{padding:.6rem .9rem .7rem;font-size:.8rem;line-height:1.5;color:var(--global-text-color-light);border-top:1px solid var(--global-card-border)}
+.bx-play,.bx-chip{font-size:.74rem;border:1px solid #d5dbe6;border-radius:8px;background:#fff;padding:.42rem .8rem;cursor:pointer;color:#0b4fc0;min-height:34px}
+.bx-chip{border-radius:999px;color:#04204b}
+.bx-play:hover,.bx-chip:hover{border-color:#0b4fc0}
+.bx-chip.on{border-color:#04204b;background:#f4f6fb}
+/* the film */
+.sw-pic{position:relative;aspect-ratio:16/9;background:#14110f;overflow:hidden;cursor:pointer;touch-action:manipulation}
+.sw-pic video{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.sw-pic svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.sw-pic svg line{stroke:#fff;stroke-width:1.4;transition:opacity .25s}
+.sw-pic svg circle{fill:#fff;stroke:#04204b;stroke-width:1.2;transition:opacity .25s}
+.sw-lab{position:absolute;left:0;top:0;transform:translate(-50%,-50%);background:rgba(255,255,255,.95);color:#04204b;font-size:.78rem;font-weight:550;line-height:1.2;padding:.26rem .5rem;border-radius:6px;white-space:nowrap;pointer-events:none;opacity:0;transition:opacity .25s;will-change:left,top}
+.sw-lab.on{opacity:1}
+.sw-lab b{display:none}
+.sw-big{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;border:0;background:rgba(255,255,255,.94);cursor:pointer;display:grid;place-items:center}
+.sw-big:hover{background:#fff}
+.sw-big svg{position:static;width:26px;height:26px;margin-left:5px}
+.sw.started .sw-big{display:none}
+/* the way through the works */
+.sw-route{position:relative;padding:.55rem .9rem .1rem}
+.sw-line{position:relative;height:26px;cursor:pointer;touch-action:none}
+.sw-line::before{content:"";position:absolute;left:0;right:0;top:12px;height:2px;background:#d5dbe6}
+.sw-line i{position:absolute;left:0;top:12px;height:2px;background:#b4552f;width:0}
+.sw-line em{position:absolute;top:5px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#b4552f;border:2px solid #fff;box-shadow:0 0 0 1px #b4552f}
+.sw-line:focus-visible{outline:2px solid #0b4fc0;outline-offset:2px;border-radius:6px}
+.sw-line span{position:absolute;top:9px;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#fff;border:2px solid #9aa5b8}
+.sw-line span.past{border-color:#b4552f;background:#b4552f}
+.sw-stops{display:grid;grid-template-columns:repeat(11,1fr)}
+.concept .sw-stops button{border:0;background:none;padding:.2rem .1rem .45rem 0;text-align:left;font-family:Inter,system-ui,sans-serif;font-size:.72rem;line-height:1.2;color:#5b6475;cursor:pointer;min-height:38px}
+.concept .sw-stops button:hover{color:#0b4fc0}
+.concept .sw-stops button.on{color:#04204b;font-weight:650}
+.sw-ctrl{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;padding:.35rem .9rem .7rem}
+.sw-ctrl .sp{flex:1}
+.sw-play{min-width:6.6rem}
+.sw-text{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,15.5rem);gap:.2rem 1.6rem;padding:.85rem .9rem .95rem;border-top:1px solid var(--global-card-border);min-height:9.6rem;align-content:start}
+.sw-text h4{margin:0 0 .3rem;font-size:1.02rem;font-weight:700;letter-spacing:-.01em;color:#04204b;grid-column:1/-1}
+.sw-text h4 small{font-weight:500;font-size:.78rem;color:#6b7280;margin-left:.5rem;letter-spacing:0}
+.sw-text p{margin:0;font-size:.9rem;line-height:1.55;color:#1f2937}
+.sw-text dl{margin:0;font-size:.82rem;line-height:1.45;display:grid;grid-template-columns:auto 1fr;gap:.2rem .7rem;align-content:start}
+.sw-text dt{color:#6b7280}
+.sw-text dd{margin:0;color:#04204b}
+.sw-key{display:none;margin:.5rem 0 0;padding:0;list-style:none;font-size:.82rem;color:#04204b;grid-column:1/-1}
+.sw-err{padding:.6rem .9rem;color:#b4552f;font-size:.84rem}
+.sw.solo .sw-route,.sw.solo .sw-nav{display:none}
+@media (max-width:620px){
+  main{padding:.6rem}
+  .concept .sw-stops button{font-size:0;min-height:0;height:0;padding:0;overflow:hidden}
+  .sw-line{height:34px}.sw-line::before,.sw-line i{top:16px}.sw-line em{top:8px;width:18px;height:18px;margin-left:-9px}.sw-line span{top:13px}
+  .sw-lab{width:22px;height:22px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:0}
+  .sw-lab b{display:block;font-size:.76rem;font-weight:700}
+  .sw-text{grid-template-columns:1fr;min-height:19.5rem}
+  .sw-text dl{margin-top:.5rem}
+  .sw-key{display:flex;flex-wrap:wrap;gap:.15rem .9rem}
+  .sw-key li::before{content:attr(data-n);display:inline-grid;place-items:center;width:1.25rem;height:1.25rem;border-radius:50%;border:1px solid #04204b;font-size:.7rem;font-weight:700;margin-right:.35rem}
+  .sw-ctrl{gap:.35rem;padding:.35rem .7rem .6rem;flex-wrap:nowrap}.sw-ctrl .bx-chip{font-size:.66rem;line-height:1.2}.sw-ctrl .bx-play,.sw-ctrl .bx-chip{min-height:42px;padding:.4rem .7rem}.sw-play{min-width:4.6rem}.sw-ctrl .sp{display:none}.sw-ctrl .bx-chip{flex:1}
+  .sw-big{width:62px;height:62px}
+}
+@media (prefers-reduced-motion:reduce){.sw-lab,.sw-pic svg line,.sw-pic svg circle{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<figure class="concept bx sw" id="steelrun" tabindex="-1" aria-label="Film: a run through a steelworks in eleven stations">
+  <header><span class="concept-kind">Film</span><span class="concept-title">A run through a steelworks, from the ore pile to the finished coil</span></header>
+  <div class="sw-pic"><video controls playsinline muted preload="none" poster="poster.jpg" src="run.mp4" width="1280" height="720"></video></div>
+  <figcaption>A computer model, rendered in Blender. The machines are drawn at about their real size. The distances between them are much shorter than in a real works, and some walls are left out so that one can see in.</figcaption>
+</figure>
+</main>
+<script src="labels.js"></script>
+<script>
+(() => {
+'use strict';
+const root = document.getElementById('steelrun'), D = window.SW_LABELS, START = D.start, END = D.end;
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// name on the way, full name, text, what goes in, what comes out, the second shown when the reader jumps here
+const ST = [
+ ['Harbour', 'Harbour and stockyard', 'Ships bring iron ore and coal, and long piles keep the works supplied. A wheel of buckets digs the ore away and a belt carries it to the furnaces. One tonne of steel takes about 1.4 tonnes of ore and 0.6 tonnes of coal.', 'ore and coal from the ship', 'both, blended, on the belt', 2.9],
+ ['Coke ovens', 'Coke ovens', 'Coal is baked without air for most of a day in a row of tall, narrow chambers. Then a ram pushes the glowing cake out at the far side. It falls into a car, which takes it to a tower to be cooled with water. That is where the white cloud comes from.', 'coal', 'coke, hard and porous carbon', 9.7],
+ ['Sinter plant', 'Sinter plant', 'Very fine ore would choke the blast furnace. It is mixed with coke dust, lit from above and baked into a solid cake on a moving grate. At the end of the line the cake breaks off, still glowing, and is crushed into lumps.', 'fine ore, coke dust, lime', 'sinter, ore in lumps', 17.7],
+ ['Blast furnace', 'Blast furnace', 'Here it is cut open. Ore and coke lie in layers and sink. Air at 900 to 1,350 °C is blown in near the bottom and burns the coke at more than 2,000 °C. The gas takes the oxygen out of the ore on its way up, and liquid iron collects at the very bottom. The tower is about 110 metres tall, the vessel holds up to 6,000 cubic metres.', 'sinter, ore, coke, hot air', 'liquid iron, slag, gas', 24.2],
+ ['Cast house', 'Cast house', 'The furnace is drilled open at the bottom, and iron at about 1,500 °C shoots out into a channel lined with sand and brick. Slag is lighter and floats, so it can be led off to the side. The largest furnace in Duisburg makes about 12,000 tonnes of iron a day.', 'iron and slag from the hearth', 'iron with 4 to 5 % carbon', 28.3],
+ ['Torpedo wagon', 'Torpedo wagon', 'The iron falls through the floor into a railway wagon with the shape of a torpedo. A thick lining of brick keeps it liquid on the way to the steel shop.', 'liquid iron', 'the same iron, a little cooler', 32.65],
+ ['Converter', 'Converter', 'Three vessels show the three steps. The first gets scrap and then liquid iron, up to 380 tonnes. In the second, cut open, a lance blows more than 99 % pure oxygen onto the bath for 15 to 20 minutes. The carbon burns, and the bath heats itself from 1,300 to nearly 1,700 °C. The third is tipped over and the steel runs out.', 'liquid iron, scrap, oxygen', 'steel, slag, gas', 42.7],
+ ['Ladle', 'Ladle treatment', 'Three graphite electrodes keep the steel hot while alloys are added. Next to them a vacuum vessel dips two snorkels into the ladle and sucks the steel through. That takes out gas and the last carbon, down to 20 parts in a million.', 'raw steel, alloys', 'steel of an exact composition', 48.7],
+ ['Caster', 'Continuous caster', 'Steel runs from the ladle through a trough into a copper mould that has no bottom. A skin freezes at once. Rollers draw the strand down and around the bend at 0.6 to 1.2 metres a minute while water sprays cool it. Torches cut it into slabs 230 to 250 mm thick.', 'liquid steel', 'slabs', 53.7],
+ ['Rolling mill', 'Hot strip mill', 'The slab is heated again and water jets blast off the scale. A roughing stand presses it from 250 to about 35 mm, and seven stands in a row take it down to 2 mm. The strip gets as much faster as it gets thinner. Each stand presses with about 10 meganewtons, the weight of a thousand tonnes.', 'a slab, 250 mm thick', 'strip, 2 mm thick', 64.1],
+ ['Coiler', 'Run-out table and coiler', 'Curtains of water cool the strip from orange to grey within seconds. How fast this happens sets the strength of the steel. Then the strip is wound into a coil, the form in which most steel leaves the works.', 'hot strip', 'a coil of finished steel', 70.4]];
+const h = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) n.startsWith('on') ? e.addEventListener(n.slice(2), v) : v === false || v == null ? 0 : e.setAttribute(n, v === true ? '' : v); e.append(...k); return e; };
+const NS = 'http://www.w3.org/2000/svg', s = (t, a) => { const e = document.createElementNS(NS, t); for (const [n, v] of Object.entries(a)) e.setAttribute(n, v); return e; };
+const pic = root.querySelector('.sw-pic'), vid = pic.querySelector('video'), cap = root.querySelector('figcaption');
+const solo = +(root.dataset.station || new URLSearchParams(location.search).get('station') || 0);     // one unit alone: data-station="7"
+const clampT = (t) => Math.max(0, Math.min(END - .05, t)), stationAt = (t) => { let i = 10; while (i && START[i] > t + .02) i--; return i; }, endOf = (i) => (i < 10 ? START[i + 1] : END);
+vid.controls = false; vid.preload = 'none'; let cur = -1, at = solo ? ST[solo - 1][5] : 0, stops = false, stopT = null, loaded = false;
+
+// ---- frame, route, controls, text
+const svg = s('svg', { 'aria-hidden': 'true' }), big = h('button', { class: 'sw-big', type: 'button', 'aria-label': 'Play the film' }); big.innerHTML = '<svg viewBox="0 0 24 24"><path d="M4 2l18 10L4 22z" fill="#04204b"/></svg>'; pic.append(svg, big);
+const line = h('div', { class: 'sw-line', role: 'slider', tabindex: 0, 'aria-label': 'Place in the works', 'aria-valuemin': 1, 'aria-valuemax': 11 }), fill = h('i'), knob = h('em'); line.append(fill);
+const dots = ST.map((_, i) => { const d = h('span', { style: `left:${i / 11 * 100}%` }); line.append(d); return d; }); line.append(knob);
+const stopsRow = h('div', { class: 'sw-stops' }), btns = ST.map((x, i) => { const b = h('button', { type: 'button', 'aria-label': `${i + 1}. ${x[1]}`, onclick: () => jump(i) }, x[0]); stopsRow.append(b); return b; });
+const route = h('div', { class: 'sw-route' }, line, stopsRow);
+const play = h('button', { class: 'bx-play sw-play', type: 'button', onclick: toggle }, 'Play'), back = h('button', { class: 'bx-play sw-nav', type: 'button', onclick: () => jump(Math.max(0, cur - (vid.currentTime < ST[cur][5] - 1.2 ? 1 : (at > ST[cur][5] + 1.5 ? 0 : 1)))) }, 'Back'), next = h('button', { class: 'bx-play sw-nav', type: 'button', onclick: () => jump(Math.min(10, cur + 1)) }, 'Next');
+const chip = h('button', { class: 'bx-chip sw-nav', type: 'button', 'aria-pressed': 'false', onclick: () => { stops = !stops; chip.classList.toggle('on', stops); chip.setAttribute('aria-pressed', stops); arm(); } }, 'Stop at every station');
+const text = h('div', { class: 'sw-text', 'aria-live': 'polite' }), ctrl = h('div', { class: 'sw-ctrl' }, back, play, next, h('span', { class: 'sp' }), chip);
+cap.before(route, ctrl, text); if (solo) root.classList.add('solo');
+
+// ---- labels, tracked with the camera
+const LAB = [];
+for (const [n, rows] of Object.entries(D.labels)) rows.forEach((r, k) => { const el = h('div', { class: 'sw-lab' }, h('b', {}, String(k + 1)), r.s), ln = s('line', {}), c = s('circle', { r: 3.4 }); for (const e of [ln, c]) e.style.opacity = 0; pic.append(el); svg.append(ln, c); LAB.push({ r, st: +n, el, ln, c, on: false, w: 0, h: 0 }); });
+pic.append(big);
+function labels(t) {
+  const W = pic.clientWidth, H = pic.clientHeight, small = W < 560;
+  for (const L of LAB) {
+    const { r } = L, f = (t - r.t) * 6, on = f >= 0 && f <= r.p.length - 1;
+    if (on !== L.on) { L.on = on; L.el.classList.toggle('on', on); L.ln.style.opacity = on ? 1 : 0; L.c.style.opacity = on ? 1 : 0; }
+    if (!on) continue;
+    const i = Math.min(r.p.length - 2, Math.floor(f)), u = f - i, a = r.p[i], b = r.p[i + 1] || a, x = (a[0] + (b[0] - a[0]) * u) / 100 * W, y = (a[1] + (b[1] - a[1]) * u) / 100 * H;
+    const w = L.el.offsetWidth, hh = L.el.offsetHeight, k = small ? .8 : 1, lx = Math.min(W - w / 2 - 6, Math.max(w / 2 + 6, x + r.dx / 100 * W * k)), ly = Math.min(H - hh / 2 - 6, Math.max(hh / 2 + 6, y + r.dy / 100 * H * k));
+    L.el.style.left = lx + 'px'; L.el.style.top = ly + 'px';
+    const ex = Math.max(lx - w / 2, Math.min(lx + w / 2, x)), ey = Math.max(ly - hh / 2, Math.min(ly + hh / 2, y));
+    L.ln.setAttribute('x1', x); L.ln.setAttribute('y1', y); L.ln.setAttribute('x2', ex); L.ln.setAttribute('y2', ey); L.c.setAttribute('cx', x); L.c.setAttribute('cy', y);
+  }
+}
+
+// ---- state
+const pos = (t) => { const i = stationAt(t); return (i + (t - START[i]) / (endOf(i) - START[i])) / 11; };
+function show(t) {
+  at = t; const i = solo ? solo - 1 : stationAt(t), p = pos(t) * 100; fill.style.width = p + '%'; knob.style.left = p + '%'; labels(t);
+  if (i === cur) return; cur = i; const x = ST[i];
+  dots.forEach((d, k) => d.classList.toggle('past', k <= i)); btns.forEach((b, k) => { b.classList.toggle('on', k === i); k === i ? b.setAttribute('aria-current', 'step') : b.removeAttribute('aria-current'); });
+  line.setAttribute('aria-valuenow', i + 1); line.setAttribute('aria-valuetext', x[1]);
+  text.replaceChildren(h('h4', {}, x[1], h('small', {}, `${i + 1} of 11`)), h('p', {}, x[2]), h('dl', {}, h('dt', {}, 'goes in'), h('dd', {}, x[3]), h('dt', {}, 'comes out'), h('dd', {}, x[4])), h('ul', { class: 'sw-key' }, ...(D.labels[i + 1] || []).map((l, k) => h('li', { 'data-n': k + 1 }, l.s))));
+  back.disabled = i === 0; next.disabled = i === 10;
+}
+function load() { if (!loaded) { loaded = true; vid.preload = 'auto'; vid.load(); } }
+function seek(t) { load(); t = clampT(t); show(t); root.classList.add('started'); const go = () => { vid.currentTime = t; }; vid.readyState >= 1 ? go() : vid.addEventListener('loadedmetadata', go, { once: true }); }
+function arm() { const t = at + .15; stopT = stops && !solo ? (ST.map((x) => x[5]).find((q) => q > t) ?? null) : null; }
+function jump(i) { const run = !vid.paused; seek(run ? START[i] : ST[i][5]); arm(); }
+function toggle() { load(); if (vid.paused) { if (at > END - .3) seek(0); if (solo && at > endOf(solo - 1) - .2) seek(START[solo - 1]); arm(); vid.play().catch(() => {}); } else vid.pause(); }
+function tick() {
+  if (vid.paused) return; const t = vid.currentTime;
+  if (solo && t >= endOf(solo - 1) - .04) { vid.currentTime = START[solo - 1]; }
+  if (stopT != null && t >= stopT) { vid.pause(); stopT = null; }
+  show(t); requestAnimationFrame(tick);
+}
+vid.addEventListener('play', () => { root.classList.add('started'); play.textContent = 'Pause'; tick(); });
+vid.addEventListener('pause', () => { play.textContent = 'Play'; show(vid.currentTime); });
+vid.addEventListener('seeked', () => show(vid.currentTime));
+vid.addEventListener('error', () => { if (vid.error && !root.querySelector('.sw-err')) pic.after(h('div', { class: 'sw-err' }, 'The film could not be loaded.')); });
+big.addEventListener('click', (e) => { e.stopPropagation(); toggle(); }); pic.addEventListener('click', toggle);
+
+// ---- drag along the route; keyboard
+const drag = (e) => { const b = line.getBoundingClientRect(), u = Math.max(0, Math.min(.9999, (e.clientX - b.left) / b.width)) * 11, i = Math.floor(u); seek(START[i] + (u - i) * (endOf(i) - START[i])); };
+line.addEventListener('pointerdown', (e) => { line.setPointerCapture(e.pointerId); vid.pause(); drag(e); line.onpointermove = drag; });
+for (const n of ['pointerup', 'pointercancel']) line.addEventListener(n, () => { line.onpointermove = null; arm(); });
+root.addEventListener('keydown', (e) => {
+  if (e.metaKey || e.ctrlKey || e.altKey) return; const k = e.key;
+  if (k === 'ArrowRight' || k === 'ArrowLeft') { e.preventDefault(); if (e.shiftKey) seek(at + (k === 'ArrowRight' ? .5 : -.5)); else if (!solo) jump(Math.max(0, Math.min(10, cur + (k === 'ArrowRight' ? 1 : -1)))); }
+  else if (k === 'Home' && !solo) { e.preventDefault(); jump(0); } else if (k === 'End' && !solo) { e.preventDefault(); jump(10); }
+  else if (k === ' ' && !(e.target instanceof HTMLButtonElement)) { e.preventDefault(); toggle(); }
+});
+if (REDUCED) { stops = true; chip.classList.add('on'); chip.setAttribute('aria-pressed', 'true'); }
+new ResizeObserver(() => labels(at)).observe(pic);
+new IntersectionObserver((es, o) => { if (es.some((x) => x.isIntersecting)) { o.disconnect(); if (!loaded) { vid.preload = 'metadata'; } if (solo) seek(at); } }, { rootMargin: '500px' }).observe(root);
+new IntersectionObserver((es) => { if (es.every((x) => !x.isIntersecting) && !vid.paused) vid.pause(); }).observe(pic);
+show(at); if (!solo) root.classList.remove('started');
+window.__steelrun = { seek, jump, toggle, vid, get t() { return at; } };
+})();
+</script>
+</body>
+</html>

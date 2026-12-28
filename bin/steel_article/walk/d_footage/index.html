@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A run through a steelworks</title>
+<link rel="stylesheet" href="player.css">
+</head>
+<body>
+<figure class="wk" id="walk" tabindex="0" aria-label="A run through a steelworks, eleven stations">
+  <header><span class="wk-kind">A run through the works</span><span class="wk-title">From the ore pile to the coil, in real pictures</span></header>
+  <nav class="wk-chapters" aria-label="Stations"></nav>
+  <div class="wk-main">
+    <div class="wk-screen">
+      <div class="wk-media"></div>
+      <svg class="wk-lines" aria-hidden="true"></svg>
+      <div class="wk-labels"></div>
+      <div class="wk-year"></div>
+    </div>
+    <div class="wk-plan"></div>
+  </div>
+  <ol class="wk-legend"></ol>
+  <div class="wk-ctrl">
+    <button type="button" data-a="prev" aria-label="Previous station">&#8592; Back</button>
+    <button type="button" data-a="play">Play</button>
+    <button type="button" data-a="next" aria-label="Next station">Next &#8594;</button>
+    <div class="wk-bar" aria-hidden="true"><i></i></div>
+    <span class="wk-count"></span>
+  </div>
+  <div class="wk-cap" aria-live="polite">
+    <h3></h3>
+    <p class="wk-text"></p>
+    <dl><dt>In</dt><dd class="wk-in"></dd><dt>Out</dt><dd class="wk-out"></dd></dl>
+    <p class="wk-today"></p>
+    <p class="wk-credit"></p>
+  </div>
+</figure>
+<noscript><p>The run through the works needs JavaScript.</p></noscript>
+<script src="data.js"></script>
+<script src="player.js"></script>
+</body>
+</html>

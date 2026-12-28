@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>A walk through a steelworks</title>
+<style>
+:root{--global-card-border:#e3e8f0;--global-card-bg:#fff;--ink:#04204b;--blue:#0b4fc0;--muted:#5b6472}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1160px;margin:0 auto;padding:1.2rem 1rem 3rem}
+.concept{margin:0;border:1px solid var(--global-card-border);border-radius:14px;background:#fff;overflow:hidden}
+.concept>header{display:flex;align-items:baseline;gap:.75rem;padding:.6rem .9rem;border-bottom:1px solid var(--global-card-border)}
+.concept-kind{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--blue)}
+.concept-title{font-weight:600;font-size:.95rem}
+.wk-stage{position:relative;aspect-ratio:16/9;background:#1b1c1e url(poster.webp) center/cover;overflow:hidden}
+.wk-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;outline-offset:-3px;opacity:0;transition:opacity .4s}
+.wk-ready .wk-stage canvas{opacity:1}.wk-stage canvas.grab{cursor:grabbing}.wk-stage canvas:focus-visible{outline:2px solid #fff}
+.wk-labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}.wk-labels svg{position:absolute;inset:0;width:100%;height:100%}
+.wk-labels line{stroke:#fff;stroke-width:1.2;transition:opacity .25s;opacity:0}.wk-labels circle{fill:#fff;stroke:#04204b;stroke-width:1.5;transition:opacity .25s;opacity:0}
+.wk-labels span{position:absolute;left:0;top:0;background:#fff;color:var(--ink);font-size:.82rem;font-weight:600;line-height:1.25;padding:.24rem .55rem;border-radius:7px;white-space:nowrap;opacity:0;transition:opacity .25s}.wk-labels span.on{opacity:1}
+.wk-fade{position:absolute;inset:0;background:#1b1c1e;opacity:0;pointer-events:none;transition:opacity .24s}.wk-fade.on{opacity:1}
+.wk-zoom{position:absolute;right:.6rem;bottom:.6rem;display:grid;gap:.3rem}.wk-z{width:34px;height:34px;border:0;border-radius:8px;background:rgba(255,255,255,.92);color:var(--ink);font-size:1.15rem;line-height:1;cursor:pointer}
+.wk-route{position:relative;height:66px;border-top:1px solid var(--global-card-border)}
+.wk-track{position:absolute;left:0;right:0;top:6px;height:20px;cursor:pointer;touch-action:none}.wk-track::before{content:"";position:absolute;left:0;right:0;top:9px;height:2px;background:#d6dde8}
+.wk-fill{position:absolute;left:0;top:9px;height:2px;background:var(--blue)}.wk-knob{position:absolute;top:2px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--blue);border:3px solid #fff;box-shadow:0 0 0 1px var(--blue);z-index:2;pointer-events:none}
+.wk-dot{position:absolute;top:10px;transform:translateX(-50%);width:9.09%;padding:0 .2rem;border:0;background:none;color:var(--muted);font:inherit;font-size:.7rem;line-height:1.2;cursor:pointer;display:grid;justify-items:center;gap:.36rem;pointer-events:none}
+.wk-dot i{width:10px;height:10px;margin-top:1px;border-radius:50%;background:#fff;border:2px solid #aab6c8;pointer-events:auto}.wk-dot.past i{border-color:var(--blue);background:var(--blue)}.wk-dot.on{color:var(--ink);font-weight:600}.wk-dot span{pointer-events:auto}.wk-dot:hover{color:var(--blue)}
+.wk-ctrl{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;justify-content:space-between;padding:.5rem .9rem .6rem}.wk-grp{display:inline-flex;gap:.4rem;align-items:center}
+.wk-btn{display:inline-flex;align-items:center;gap:.4rem;border:1px solid var(--global-card-border);background:#fff;color:var(--ink);border-radius:8px;padding:.38rem .75rem;font:inherit;font-size:.82rem;cursor:pointer;min-height:36px}.wk-btn:hover:not(:disabled){border-color:var(--blue);color:var(--blue)}.wk-btn:disabled{opacity:.4;cursor:default}.wk-ic{display:inline-flex}
+.wk-main{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:600;min-width:94px;justify-content:center}.wk-main:hover:not(:disabled){background:#0a45a8;color:#fff}
+.bx-chip{display:inline-flex;align-items:center;font:inherit;font-size:.78rem;background:#fff;color:var(--ink);border:1px solid var(--global-card-border);border-radius:999px;padding:.34rem .8rem;cursor:pointer;min-height:34px}.bx-chip.on{border-color:var(--ink);background:#eef2fa;font-weight:600}.bx-chip.dis{opacity:.4;cursor:default}
+.wk-info{border-top:1px solid var(--global-card-border);padding:.8rem .9rem 1rem;display:grid;grid-template-columns:1.25fr 1fr;gap:.4rem 2rem;min-height:178px}
+.wk-info h3{margin:0 0 .25rem;font-size:1.12rem;line-height:1.3}.wk-n{font-weight:400;color:var(--muted);font-size:.82rem;margin-left:.5rem}.wk-text{margin:0;font-size:.95rem;max-width:62ch}
+.wk-io{margin:0;font-size:.88rem;display:grid;grid-template-columns:auto 1fr;gap:.3rem .9rem;align-content:start}.wk-io dt{color:var(--muted)}.wk-io dd{margin:0}
+.concept figcaption{padding:.6rem .9rem .7rem;font-size:.84rem;color:var(--muted);border-top:1px solid var(--global-card-border)}
+button:focus-visible,.wk-track:focus-visible{outline:2px solid var(--blue);outline-offset:2px}.wk-one .wk-route,.wk-one .wk-btn:not(.wk-main),.wk-one .wk-n{display:none}.wk-still .wk-route,.wk-still .wk-ctrl{display:none}
+@media (min-width:761px){.wk-stage{max-height:max(380px,calc(100vh - 330px));width:100%}}
+@media (max-width:760px){main{padding:.5rem}.wk-stage{aspect-ratio:1/1}.wk-dot span{display:none}.wk-route{height:32px}.wk-info{grid-template-columns:1fr;min-height:330px;align-content:start}.wk-labels span{font-size:.72rem;padding:.18rem .42rem}.wk-btn{padding:.38rem .6rem}.wk-main{min-width:86px}.wk-ctrl{justify-content:center}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<figure class="concept bx" data-walk>
+  <header><span class="concept-kind">3D</span><span class="concept-title">Through a steelworks, from the ore pile to the coil</span></header>
+  <div class="wk-stage"></div>
+  <div class="wk-route"></div>
+  <div class="wk-ctrl"></div>
+  <div class="wk-info"><div><h3><span class="wk-name">Harbour and stockyard</span><span class="wk-n">1 of 11</span></h3><p class="wk-text"></p></div><dl class="wk-io"><dt>Goes in</dt><dd></dd><dt>Happens</dt><dd></dd><dt>Comes out</dt><dd></dd></dl></div>
+  <figcaption>Drag to look around, let go and play on. A simplified model: slab, strip and rolls are drawn thicker than they are, the ways between the stations are shortened, and slow processes run faster than in the plant.</figcaption>
+</figure>
+</main>
+<script>
+// The model is loaded only when the card comes near the window.
+(function(){var f=document.querySelector('[data-walk]'),go=function(){var s=document.createElement('script');s.src='walk.js';document.body.append(s)};
+if(!('IntersectionObserver' in window)){go();return}var o=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){o.disconnect();go()}},{rootMargin:'600px'});o.observe(f)})();
+</script>
+</body>
+</html>

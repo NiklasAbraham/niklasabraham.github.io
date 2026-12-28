@@ -1,0 +1,3 @@
+#!/bin/bash
+# usage: dl.sh identifier file  (runs in cache/dl)
+for x in "steel_the_hardest_metal steel_the_hardest_metal.mp4" "6107_Steel_for_the_Armed_Forces_Part_1_How_Steel_Is_Made_01_40_47_25 6107_Steel_for_the_Armed_Forces_Part_1_How_Steel_Is_Made_01_40_47_25.mp4" "0525_Steel_A_Symphony_of_Industry_00_11_34_12 0525_Steel_A_Symphony_of_Industry_00_11_34_12.mp4" "fc-fc-4518 fc-fc-4518.mp4" "Pageant_of_Steel_P1 Pageant_of_Steel_P1_master.intros.ia.mp4" "IronCoun1952 IronCoun1952.mp4" "0473_Story_of_Alloys_in_Steel_01_48_21_20 0473_Story_of_Alloys_in_Steel_01_48_21_20_3mb.mp4"; do set -- $x; [ -s $1.mp4 ] || curl -sL -m 900 -A media-research/1.0 -o $1.mp4 https://archive.org/download/$1/$2; echo done $1 $(du -h $1.mp4); done

@@ -1,0 +1,4 @@
+#!/bin/bash
+# frame rate in headless Chrome without a GPU, on 1.3 of 8 shared cores
+cd "$(dirname "$0")"; FPS='(async()=>{const s=document.querySelector(".sf").steelTable;const meas=(ms)=>new Promise(r=>{const d=[];let l=performance.now(),t0=l;const f=(n)=>{d.push(n-l);l=n;if(n-t0<ms)requestAnimationFrame(f);else{d.sort((a,b)=>a-b);r((1000*d.length/d.reduce((a,b)=>a+b,0)).toFixed(0)+" fps, p95 "+d[Math.floor(d.length*.95)].toFixed(0)+" ms")}};requestAnimationFrame(f)});const o=[];s.go(-1);await new Promise(r=>setTimeout(r,1500));o.push("table "+await meas(2500));for(const i of [2,4,7]){s.go(i);o.push("flight to "+(i+1)+" "+await meas(1300));await new Promise(r=>setTimeout(r,600));o.push("station "+(i+1)+" "+await meas(2500));}return o.join(" | ")})()'
+./shoot.sh "$(python3 -c "import json,sys;print(json.dumps([['wait',800],['eval',sys.argv[1]]]))" "$FPS")" --width ${1:-1280} --height 1000

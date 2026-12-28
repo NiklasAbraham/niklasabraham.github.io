@@ -1,0 +1,13 @@
+/* House style of the moving figures inside the article: controls and small text like the machines' frame. Goes into _sass/_steel_article.scss when published */
+.stl .st-num { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.stl .concept.tb .bx-ctrl .bx-lbl { text-transform: none; letter-spacing: 0; font-size: 0.72rem; color: #5a667d; }
+.stl .concept.tb .tb-out { font-weight: 500; font-variant-numeric: tabular-nums; }
+.stl .concept.tb .bx-range { accent-color: #04204b; }
+.stl .concept.tb .bx-chip, .stl .concept.tb .bx-play { font-size: 0.72rem; color: #04204b; border: 1px solid #cfd6e2; border-radius: 8px; padding: 0.3rem 0.7rem; background: #fff; }
+.stl .concept.tb .bx-chip:hover, .stl .concept.tb .bx-play:hover { border-color: #04204b; color: #04204b; }
+.stl .concept.tb .bx-seg { border-color: #cfd6e2; } .stl .concept.tb .bx-seg button { color: #04204b; border-color: #cfd6e2; padding: 0.3rem 0.7rem; } .stl .concept.tb .bx-seg button.on { background: #04204b; color: #fff; }
+.stl .concept.tb .concept-kind, .stl .st-iso .concept-kind { color: #5a667d; }
+/* the machines */
+.stl .st-iso .si-slot { min-height: 420px; } .stl .st-iso.on .si-slot { min-height: 0; } .stl .st-iso .si-slot > img { display: block; width: 100%; height: auto; }
+.stl .st-iso .iso button { font-family: inherit; }
+.stl .st-iso .iso label, .stl .st-iso .iso output { margin: 0; } .stl .st-iso .iso label { color: #5a667d; }

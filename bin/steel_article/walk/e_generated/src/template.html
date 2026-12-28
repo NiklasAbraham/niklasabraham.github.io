@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A walk through a steelworks</title>
+<style>
+body{margin:0;background:#fff;color:#04204b;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.55}
+main{max-width:1000px;margin:0 auto;padding:20px 16px 48px}
+/* the site's card, as in assets/css; only needed for this stand-alone page */
+.concept.bx{--bx-ink:#04204b;--bx-muted:#5d6675;--bx-rule:#e3e8f0;margin:0;border:1px solid var(--bx-rule);border-radius:14px;background:#fff;overflow:hidden;font-size:.86rem;color:var(--bx-ink)}
+.concept.bx>header{display:flex;flex-wrap:wrap;align-items:baseline;gap:.2rem .75rem;padding:.6rem .9rem;border-bottom:1px solid var(--bx-rule)}
+.concept-kind{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:#138374}
+.concept-title{font-weight:600;font-size:.95rem}
+/* the walk */
+.sw-stage{position:relative;aspect-ratio:16/9;background:#10151c;overflow:hidden;outline-offset:-3px}
+.sw-stage video,.sw-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.sw-stage img{pointer-events:none}
+.sw-pic{opacity:0;transition:opacity .6s linear}
+.sw-pic.on{opacity:1}
+.sw-clay{opacity:0;transition:opacity .7s ease;pointer-events:none}
+.model .sw-clay.on{opacity:1}
+.sw-over{position:absolute;inset:0;pointer-events:none;transition:opacity .35s}
+.sw-over.off{opacity:0}
+.sw-over svg{position:absolute;inset:0;width:100%;height:100%}
+.sw-lab{position:absolute;left:0;top:0;background:rgba(255,255,255,.95);color:#04204b;border-radius:6px;padding:3px 8px;font-size:12.5px;line-height:1.3;white-space:nowrap;box-shadow:0 1px 3px rgba(4,20,40,.35)}
+.sw-go{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:76px;height:76px;border-radius:50%;border:0;background:rgba(255,255,255,.95);color:#0b4fc0;cursor:pointer;box-shadow:0 2px 12px rgba(4,20,40,.4);display:grid;place-items:center}
+.sw-go[hidden]{display:none}
+.sw-go svg{width:30px;height:30px;margin-left:5px}
+.sw-gen{position:absolute;right:8px;bottom:8px;background:rgba(255,255,255,.93);color:#04204b;border-radius:5px;padding:2px 7px;font-size:11.5px;pointer-events:none}
+.sw-route{list-style:none;margin:0;padding:12px 8px 4px;display:grid;grid-template-columns:repeat(11,1fr)}
+.sw-route li{position:relative;min-width:0}
+.sw-route li+li::before{content:"";position:absolute;top:12px;right:50%;width:100%;height:2px;background:var(--bx-rule);z-index:0}
+.sw-route li.past::before,.sw-route li.now::before{background:#0b4fc0}
+.sw-route button{position:relative;z-index:1;width:100%;min-height:58px;padding:0 2px;border:0;background:none;color:var(--bx-muted);cursor:pointer;font:inherit;font-size:11.5px;line-height:1.25;display:flex;flex-direction:column;align-items:center;gap:5px}
+.sw-dot{box-sizing:border-box;width:26px;height:26px;border-radius:50%;background:#fff;border:2px solid #c8d1df;display:grid;place-items:center;font-size:12px;font-weight:600;color:var(--bx-muted);flex:none}
+.past .sw-dot{border-color:#0b4fc0;color:#0b4fc0}
+.now .sw-dot{border-color:#0b4fc0;background:#0b4fc0;color:#fff}
+.now button{color:#04204b;font-weight:600}
+.sw-bar{height:4px;background:var(--bx-rule)}
+.sw-bar i{display:block;height:100%;width:0;background:#0b4fc0}
+.sw-ctrl{display:flex;flex-wrap:wrap;gap:8px;padding:.7rem .9rem .2rem;align-items:center}
+.sw-ctrl button{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:12.5px;min-height:38px;padding:0 13px;border-radius:8px;border:1px solid #c8d1df;background:#fff;color:#04204b;cursor:pointer}
+.sw-ctrl button:hover{border-color:#0b4fc0;color:#0b4fc0}
+.sw-ctrl .main,.sw-ctrl .main:hover{background:#0b4fc0;border-color:#0b4fc0;color:#fff;min-width:86px}
+.sw-ctrl .model-b[aria-pressed=true]{background:#138374;border-color:#138374;color:#fff}
+.sw-ctrl button:disabled{opacity:.4;cursor:default}
+button:focus-visible,.sw-stage:focus-visible{outline:3px solid #0b4fc0;outline-offset:2px}
+.sw-text{padding:.55rem .9rem .9rem;min-height:8.4em}
+.sw-text h3{margin:0 0 .15rem;font-size:1.06rem;line-height:1.3}
+.sw-text p{margin:0 0 .5rem;font-size:.95rem;max-width:74ch}
+.sw-io{display:flex;flex-wrap:wrap;gap:.15rem 1.6rem;margin:0;font-size:.88rem}
+.sw-io div{display:flex;gap:.45rem}
+.sw-io dt{color:var(--bx-muted)}
+.sw-io dd{margin:0;font-weight:600}
+.sw-key{margin:0 0 .5rem;padding:0;list-style:none;font-size:.86rem;display:none;flex-wrap:wrap;gap:.1rem .9rem;color:var(--bx-muted)}
+.sw-key b{color:#0b4fc0}
+.concept.bx figcaption{padding:.6rem .9rem .7rem;font-size:.84rem;color:var(--bx-muted);border-top:1px solid var(--bx-rule)}
+@media (max-width:640px){
+ main{padding:10px 8px 32px}
+ .sw-stage{aspect-ratio:4/3}
+ .sw-lab{padding:0;width:22px;height:22px;border-radius:50%;text-align:center;line-height:22px;font-weight:700;font-size:12px;color:#0b4fc0}
+ .sw-key{display:flex}
+ .sw-route{padding:10px 2px 2px}
+ .sw-route button{min-height:44px}
+ .sw-route .nm{display:none}
+ .sw-text{min-height:15em}
+ .sw-ctrl{gap:7px}
+ .sw-ctrl button{padding:0 9px;min-height:42px;font-size:12px}
+ .sw-ctrl .main{min-width:62px}
+ .sw-gen{font-size:10.5px;right:5px;bottom:5px}
+}
+@media (prefers-reduced-motion:reduce){.sw-pic,.sw-clay,.sw-over{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<figure class="concept bx" id="steel-walk">
+ <header><span class="concept-kind">Walk</span><span class="concept-title">Through a steelworks, from the ore heap to the finished coil</span></header>
+ <div class="sw-stage" tabindex="0" role="group" aria-label="Film of the walk. Space plays and pauses, the arrow keys change the station, M shows the model."></div>
+ <div class="sw-bar"><i></i></div>
+ <ol class="sw-route"></ol>
+ <div class="sw-ctrl"></div>
+ <div class="sw-text" aria-live="polite"></div>
+ <figcaption>These are not photographs. Every picture is computer-generated from a 3D model built for this article: the model fixes the machines, their proportions and the camera, and an image model and a video model added soot, light, steam and fire. Machines are simplified and moved closer together than in a real works. “Show the model” gives the plain model from the same viewpoint.</figcaption>
+</figure>
+</main>
+<script>
+(() => {
+const DATA = /*DATA*/[];
+const BASE = 'media/', HOLD = 2600;               // ms the last frame stays while playing, so that the text can be read
+const root = document.getElementById('steel-walk'), $ = (s) => root.querySelector(s), reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const el = (t, a = {}, ...k) => { const e = document.createElement(t); for (const [n, v] of Object.entries(a)) n.startsWith('on') ? e.addEventListener(n.slice(2), v) : v != null && v !== false && e.setAttribute(n, v); e.append(...k); return e; };
+const NS = 'http://www.w3.org/2000/svg', stage = $('.sw-stage'), id = (k) => String(k + 1).padStart(2, '0');
+let cur = 0, playing = false, model = false, holdAt = 0, token = 0, lost = false;
+
+// two picture layers that dissolve into each other, one model layer
+const mk = (cls) => { const v = el('video', { class: cls, muted: '', playsinline: '', preload: 'none', 'aria-hidden': 'true' }); v.muted = true; v.playsInline = true; return v; };
+let A = mk('sw-pic'), B = mk('sw-pic'); const clay = mk('sw-clay'), over = el('div', { class: 'sw-over' }), svg = document.createElementNS(NS, 'svg');
+const go = el('button', { type: 'button', class: 'sw-go', 'aria-label': 'Play the walk' }); go.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M5 3l16 9-16 9z"/></svg>';
+over.append(svg); stage.append(A, B, clay, over, el('span', { class: 'sw-gen' }, 'Computer-generated from a 3D model'), go);
+
+// whole small files as blobs: seeking then also works on servers without range requests
+const blobs = {};
+const load = (n) => blobs[n] ||= location.protocol === 'file:' ? Promise.resolve(BASE + n) : fetch(BASE + n).then((r) => { if (!r.ok) throw new Error(n); return r.blob(); }).then((b) => URL.createObjectURL(b)).catch((e) => { delete blobs[n]; throw e; });
+const ready = (v) => new Promise((ok) => v.readyState >= 2 ? ok() : (v.addEventListener('loadeddata', ok, { once: true }), v.addEventListener('error', ok, { once: true })));
+
+// route, buttons, text
+DATA.forEach((s, i) => $('.sw-route').append(el('li', {}, el('button', { type: 'button', 'aria-label': `Station ${i + 1}: ${s.name}`, onclick: () => jump(i) }, el('span', { class: 'sw-dot' }, String(i + 1)), el('span', { class: 'nm' }, s.short)))));
+const bPlay = el('button', { type: 'button', class: 'main', onclick: () => toggle() }, 'Play'), bBack = el('button', { type: 'button', onclick: () => jump(cur - 1) }, 'Back'), bNext = el('button', { type: 'button', onclick: () => jump(cur + 1) }, 'Next'),
+  bModel = el('button', { type: 'button', class: 'model-b', 'aria-pressed': 'false', onclick: () => setModel(!model) }, 'Show the model');
+$('.sw-ctrl').append(bPlay, bBack, bNext, bModel); go.addEventListener('click', () => toggle(true));
+
+let labs = [];
+function buildLabels() {
+  labs.forEach((l) => { l.box.remove(); l.g.remove(); }); const s = DATA[cur];
+  labs = s.labels.filter((l) => l.w === 'b' || l.w === (model ? 'm' : 'p')).map((l, i) => {
+    const box = el('span', { class: 'sw-lab' }), g = document.createElementNS(NS, 'g'); g.innerHTML = '<line stroke="#04142a" stroke-opacity=".55" stroke-width="3.2"/><line stroke="#fff" stroke-width="1.5"/><circle r="3.6" fill="#fff" stroke="#04142a" stroke-width="1.2"/>';
+    svg.append(g); over.append(box); return { ...l, box, g, i };
+  });
+  const k = $('.sw-key'); if (k) { k.innerHTML = ''; labs.forEach((l, i) => k.append(el('li', {}, el('b', {}, String(i + 1)), ' ' + l.n))); }
+  size();
+}
+let W = 0, H = 0, sx = 1, narrow = false;
+function size() { W = stage.clientWidth; H = stage.clientHeight; sx = (16 / 9) / (W / H); narrow = matchMedia('(max-width:640px)').matches; svg.setAttribute('viewBox', `0 0 ${W} ${H}`); labs.forEach((l) => { l.box.textContent = narrow ? String(l.i + 1) : l.n; l.bw = l.box.offsetWidth; l.bh = l.box.offsetHeight; }); draw(); }
+function draw() {
+  const d = A.duration || 6.48, t = Math.min(1, (A.currentTime || 0) / (d - .04)), f = t * 27, i = Math.min(26, Math.floor(f)), u = f - i;
+  for (const l of labs) {
+    const p = l.xy[i], q = l.xy[i + 1], x = ((p[0] + (q[0] - p[0]) * u - 50) * sx + 50) / 100 * W, y = (p[1] + (q[1] - p[1]) * u) / 100 * H, k = narrow ? .75 : 1;
+    let cx = x + l.dx / 100 * W * k, cy = y + l.dy / 100 * H * k; cx = Math.max(l.bw / 2 + 6, Math.min(W - l.bw / 2 - 6, cx)); cy = Math.max(l.bh / 2 + 6, Math.min(H - l.bh / 2 - (narrow ? 24 : 32), cy));
+    const out = x < 4 || x > W - 4 || y < 4 || y > H - 4; l.box.style.visibility = l.g.style.visibility = out ? 'hidden' : 'visible'; l.at = { x, y, cx, cy };
+    l.box.style.transform = `translate(${(cx - l.bw / 2).toFixed(1)}px,${(cy - l.bh / 2).toFixed(1)}px)`;
+    for (const n of [0, 1]) { const e = l.g.children[n]; e.setAttribute('x1', x); e.setAttribute('y1', y); e.setAttribute('x2', cx); e.setAttribute('y2', cy); } l.g.children[2].setAttribute('cx', x); l.g.children[2].setAttribute('cy', y);
+  }
+  $('.sw-bar i').style.width = (t * 100).toFixed(2) + '%';
+}
+function text() {
+  const s = DATA[cur]; $('.sw-text').innerHTML = `<h3>${cur + 1}. ${s.name}</h3><ul class="sw-key"></ul><p>${s.text}</p><dl class="sw-io"><div><dt>In</dt><dd>${s.in}</dd></div><div><dt>Out</dt><dd>${s.out}</dd></div></dl>`;
+  [...$('.sw-route').children].forEach((li, i) => { li.className = i < cur ? 'past' : i === cur ? 'now' : ''; li.firstChild.toggleAttribute('aria-current', i === cur); });
+  bBack.disabled = cur === 0; bNext.disabled = cur === DATA.length - 1; bPlay.textContent = playing ? 'Pause' : cur === DATA.length - 1 && A.ended ? 'Again' : 'Play';
+}
+
+const put = (v, u) => { v.preload = 'auto'; v.src = u; v.load(); return ready(v); };
+const clear = (v) => { v.pause(); v.removeAttribute('src'); v.load(); };
+async function show(k, first) {
+  const my = ++token; cur = k; holdAt = 0; lost = false; const nx = first ? A : B; over.classList.add('off'); text(); clear(nx); nx.poster = `${BASE}s${id(k)}.webp`;
+  const file = !first || playing ? load(`s${id(k)}.mp4`).catch(() => null) : null;
+  if (file && k + 1 < DATA.length) file.then(() => { load(`s${id(k + 1)}.mp4`).catch(() => {}); new Image().src = `${BASE}s${id(k + 1)}.webp`; });
+  if (file) { const u = await Promise.race([file, new Promise((r) => setTimeout(r, 250))]); if (my !== token) return; if (u) { await put(nx, u); if (my !== token) return; } }     // already here: start at once, otherwise the still first
+  if (!first) { const old = A; A = nx; B = old; B.pause(); A.style.zIndex = 1; B.style.zIndex = 0; setTimeout(() => { if (my === token) B.classList.remove('on'); }, 620); }
+  A.classList.add('on'); clay.style.zIndex = over.style.zIndex = 2; stage.querySelector('.sw-gen').style.zIndex = go.style.zIndex = 3;
+  if (model) clayOn(my); else clay.classList.remove('on'); buildLabels(); over.classList.remove('off');
+  if (file && !A.src) { const u = await file; if (my !== token) return; if (!u) { lost = true; return; } await put(A, u); if (my !== token) return; }
+  if (playing) A.play().catch(() => {});
+}
+async function clayOn(my) {
+  clay.classList.remove('on'); clear(clay); clay.poster = `${BASE}c${id(cur)}.webp`; const u = await load(`c${id(cur)}.mp4`).catch(() => null); if (my !== token) return;
+  if (u) { await put(clay, u); if (my !== token) return; clay.currentTime = A.currentTime || 0; if (playing) clay.play().catch(() => {}); }
+  if (model) clay.classList.add('on');
+}
+async function setModel(on) {
+  model = on; bModel.setAttribute('aria-pressed', on); bModel.textContent = on ? 'Show the picture' : 'Show the model'; root.classList.toggle('model', on); go.hidden = true;
+  if (on) await clayOn(token); else { clay.pause(); setTimeout(() => { if (!model) clay.classList.remove('on'); }, 750); } buildLabels();
+}
+async function toggle(on = !playing) {
+  playing = on; go.hidden = true;
+  if (on) { if (!A.src) return show(cur, true); if (cur === DATA.length - 1 && A.ended) return show(0); if (A.ended) { return cur + 1 < DATA.length ? show(cur + 1) : null; } A.play().catch(() => {}); if (model) { clay.currentTime = A.currentTime; clay.play().catch(() => {}); } }
+  else { A.pause(); clay.pause(); }
+  text(); buildLabels();
+}
+function jump(k) { if (k < 0 || k >= DATA.length) return; go.hidden = true; show(k); }
+
+stage.addEventListener('click', (e) => { if (!e.target.closest('.sw-go')) toggle(); });
+root.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight') jump(cur + 1); else if (e.key === 'ArrowLeft') jump(cur - 1); else if (e.key === 'm' || e.key === 'M') setModel(!model); else if (e.key === ' ' && e.target === stage) toggle(); else return; e.preventDefault();
+});
+(function tick(now) {
+  if (A.src) {
+    draw();
+    if (model && clay.readyState >= 2) { const d = Math.abs(clay.currentTime - A.currentTime); if (d > (playing && !A.ended ? .12 : .02) && !clay.seeking) clay.currentTime = A.currentTime; }
+  }
+  if (A.src || lost) {
+    if (playing && (A.ended || lost)) { holdAt ||= now + (reduced ? 6000 : HOLD); if (now > holdAt) { if (cur + 1 < DATA.length) show(cur + 1); else { playing = false; text(); buildLabels(); } } }
+  }
+  requestAnimationFrame(tick);
+})(0);
+new ResizeObserver(size).observe(stage);
+// nothing is loaded before the card comes near the screen, nothing plays before the reader says so
+new IntersectionObserver((es, o) => { if (es.some((e) => e.isIntersecting)) { o.disconnect(); show(0, true); } }, { rootMargin: '400px' }).observe(root);
+new IntersectionObserver((es) => { if (!es.at(-1).isIntersecting && playing) toggle(false); }).observe(stage);
+root.walk = { jump, toggle, setModel, get labs() { return labs; }, get cur() { return cur; }, get A() { return A; } };
+})();
+</script>
+</body>
+</html>
