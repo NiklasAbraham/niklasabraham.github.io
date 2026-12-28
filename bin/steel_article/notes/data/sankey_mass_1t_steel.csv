@@ -1,0 +1,78 @@
+from,to,tonnes,source,note
+Hard coking coal,Coke plant,0.2986068724,mill,Reference model; E28; 1257292 tonnes/y
+Semi-soft coking coal,Coke plant,0.1990710899,mill,Reference model; E28; 838194 tonnes/y
+Coke plant,BF and screens,0.3344572626,mill,Reference model; D2 dry BF coke; 1408241 tonnes/y; 0.35483184 tonnes/t HM
+Coke plant,Sinter,0.0527910290,mill,Reference model; D2 breeze; 222278 tonnes/y
+Coke plant,Tar including naphthalene,0.0159315012,mill,Reference model; D2; 67080 tonnes/y
+Coke plant,BTX,0.0046856379,mill,Reference model; D2; 19729 tonnes/y
+Coke plant,Recovered sulphur,0.0011725376,mill,Reference model; D2; 4937 tonnes/y
+Coke plant,COG to underfiring,0.0175365263,mill,Reference model; D2 fuel boundary; 73838 tonnes/y
+Coke plant,COG to flare,0.0016107251,mill,Reference model; D2; 6782 tonnes/y
+Coke plant,COG to other users,0.0509200038,mill,Reference model; D2; 214400 tonnes/y
+Ore fines,Sinter,0.8364798127,mill,Reference model; D4; 3522020 tonnes/y
+Limestone,Sinter,0.1229946092,mill,Reference model; D4; 517872 tonnes/y
+Quartzite,Sinter,0.0126699135,mill,Reference model; D4; 53347 tonnes/y
+Olivine,Sinter,0.0214578891,mill,Reference model; D4; 90349 tonnes/y
+Burnt lime,Sinter,0.0105583008,mill,Reference model; D4; 44456 tonnes/y
+Rolling scale return,Sinter,0.0141044136,mill,Reference model; E24; 59387 tonnes/y
+Caster,Sinter,0.0087333507,mill,Reference model; E24 scale; 36772 tonnes/y
+BF and screens,Sinter,0.0215638141,mill,Reference model; D4 and D6 undersize including recovered coke; 90795 tonnes/y; 0.02287745 tonnes/t HM
+BF and screens,Sinter,0.0141386136,mill,Reference model; E24 dust; 59531 tonnes/y; 0.01499991 tonnes/t HM
+Desulphurisation,Sinter,0.0074021631,mill,Reference model; E24 slag and spillage; 31167 tonnes/y
+BOF,Sinter,0.0308037523,mill,Reference model; E24 BOF dust and sludge; 129700 tonnes/y
+BOF,Sinter,0.0325120899,mill,Reference model; E24 BOF slag; 136893 tonnes/y
+Sinter,BF and screens,1.0558203417,mill,Reference model; D4 net strand product; 4445559 tonnes/y; 1.12013916 tonnes/t HM
+Lump ore,BF and screens,0.1180705214,mill,Reference model; D6; 497139 tonnes/y; 0.12526318 tonnes/t HM
+Pellets,BF and screens,0.3315922999,mill,Reference model; D6; 1396178 tonnes/y; 0.35179235 tonnes/t HM
+Limestone,BF and screens,0.0124680384,mill,Reference model; D6 stream 5; 52497 tonnes/y; 0.01322757 tonnes/t HM
+Quartzite,BF and screens,0.0102431383,mill,Reference model; D6 stream 6; 43129 tonnes/y; 0.01086713 tonnes/t HM
+N2 top feed,BF and screens,0.0023567127,mill,Reference model; D6; 9923 tonnes/y; 0.00250028 tonnes/t HM
+PCI coal,BF and screens,0.1432721232,mill,Reference model; D6 injected dry; 603251 tonnes/y; 0.15200002 tonnes/t HM
+N2 injection,BF and screens,0.0035349503,mill,Reference model; D6; 14884 tonnes/y; 0.00375029 tonnes/t HM
+Hot blast,BF and screens,1.2579851068,mill,Reference model; D6 dry including enriched oxygen; 5296779 tonnes/y; 1.33461946 tonnes/t HM
+BF and screens,Granulated slag dry,0.2639223698,mill,Reference model; D6; 1111252 tonnes/y; 0.28000008 tonnes/t HM
+BF and screens,Desulphurisation,0.9425796207,mill,Reference model; D6 tapped HM; 3968756 tonnes/y; 1.00000000 tonnes/t HM
+BF and screens,BF sludge landfill,0.0037703128,mill,Reference model; D6; 15875 tonnes/y; 0.00399999 tonnes/t HM
+BF and screens,Clean BF gas,2.0200953515,mill,Reference model; D6 dry; 8505664 tonnes/y; 2.14315619 tonnes/t HM
+Clean BF gas,Stoves,0.5921502444,mill,Reference model; D6; 2493264 tonnes/y; 0.62822305 tonnes/t HM
+Clean BF gas,Power station,1.1681837376,mill,Reference model; D6; 4918668 tonnes/y; 1.23934754 tonnes/t HM
+Clean BF gas,Oven heating,0.2312763298,mill,Reference model; D6; 973795 tonnes/y; 0.24536530 tonnes/t HM
+Clean BF gas,BF flare,0.0284850396,mill,Reference model; D6; 119937 tonnes/y; 0.03022030 tonnes/t HM
+Calcium carbide,Desulphurisation,0.0030186252,mill,Reference model; D8; 12710 tonnes/y
+N2 desulphurisation,Desulphurisation,0.0001698125,mill,Reference model; D8; 715 tonnes/y
+Desulphurisation,Desulphurisation waste,0.0126036509,mill,Reference model; D8; 53068 tonnes/y
+Desulphurisation,BOF,0.9248875319,mill,Reference model; D8 treated HM; 3894263 tonnes/y
+Purchased scrap,BOF,0.1200543590,mill,Reference model; D10; 505492 tonnes/y
+Rolling scrap return,Home scrap,0.0399999905,mill,Reference model; E24; 168421 tonnes/y
+Caster,Home scrap,0.0257998644,mill,Reference model; E24; 108631 tonnes/y
+Ladle,Home scrap,0.0102678383,mill,Reference model; E24; 43233 tonnes/y
+Home scrap,BOF,0.0750357556,mill,Reference model; D10; 315940 tonnes/y
+Home scrap,Ladle,0.0010319376,mill,Reference model; D12; 4345 tonnes/y
+Pellets,BOF,0.0051167004,mill,Reference model; D10 coolant; 21544 tonnes/y
+Burnt lime,BOF,0.0665546300,mill,Reference model; D10; 280230 tonnes/y
+Burnt dolomite,BOF,0.0112014508,mill,Reference model; D10; 47164 tonnes/y
+Oxygen,BOF,0.0756470807,mill,Reference model; D10; 318514 tonnes/y
+Nitrogen,BOF,0.0003890250,mill,Reference model; D10; 1638 tonnes/y
+Argon,BOF,0.0007951501,mill,Reference model; D10; 3348 tonnes/y
+BOF,Ladle,1.0267902395,mill,Reference model; D10 liquid steel; 4323327 tonnes/y
+BOF,BOF slag sold,0.0534144665,mill,Reference model; D10; 224903 tonnes/y
+BOF,BOF slag landfill,0.0301919523,mill,Reference model; D10; 127124 tonnes/y
+BOF,Recovered converter gas,0.0982345199,mill,Reference model; D10; 413619 tonnes/y
+Burnt lime,Ladle,0.0051599254,mill,Reference model; D12; 21726 tonnes/y
+FeMnC,Ladle,0.0113520259,mill,Reference model; D12; 47798 tonnes/y
+FeSi75,Ladle,0.0030960502,mill,Reference model; D12; 13036 tonnes/y
+Aluminium,Ladle,0.0015480251,mill,Reference model; D12; 6518 tonnes/y
+Oxygen,Ladle,0.0030946252,mill,Reference model; D12; 13030 tonnes/y
+Argon,Ladle,0.0005301000,mill,Reference model; D12; 2232 tonnes/y
+Ladle,Ladle slag,0.0081728506,mill,Reference model; D12; 34412 tonnes/y
+Ladle,Caster,1.0319917274,mill,Reference model; D12 refined steel; 4345228 tonnes/y
+Oxygen,Caster,0.0029471377,mill,Reference model; D14; 12409 tonnes/y
+Argon,Caster,0.0001838250,mill,Reference model; D14; 774 tonnes/y
+Caster,Crude steel slab,1.0000000000,mill,Reference model; D14 as cast before reheating; 4210526 tonnes/y
+Coke plant,Unallocated dry balance - Coke plant,0.0185727389,mill,Reference model; Calculated dry difference; no assigned composition; 78201 tonnes/y
+Sinter,Unallocated dry balance - Sinter,0.1303894098,mill,Reference model; Calculated dry difference; no assigned composition; 549008 tonnes/y
+BF and screens,Unallocated dry balance - BF and screens,0.0037304128,mill,Reference model; Calculated dry difference; no assigned composition; 15707 tonnes/y; 0.00395766 tonnes/t HM
+Desulphurisation,Unallocated dry balance - Desulphurisation,0.0008747126,mill,Reference model; Calculated dry difference; no assigned composition; 3683 tonnes/y
+BOF,Unallocated dry balance - BOF,0.0077346631,mill,Reference model; Calculated dry difference; no assigned composition; 32567 tonnes/y
+Ladle,Unallocated dry balance - Ladle,0.0021705127,mill,Reference model; Calculated dry difference; no assigned composition; 9139 tonnes/y
+Caster,Unallocated dry balance - Caster,0.0005894750,mill,Reference model; Calculated dry difference; no assigned composition; 2482 tonnes/y

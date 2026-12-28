@@ -1,0 +1,8 @@
+zone,temp_low,temp_high,what_happens,source,note
+Stockline gas,100,150,Top gas leaves above fresh layers,book,degC gas; 2020 ch 2
+Shaft solids,,950,Drying and partial reduction,jrc,degC burden; lower bound ambient unspecified
+Belly burden,950,1250,Further reduction and coke reaction,jrc,degC geometric region
+Cohesive region coke,1000,1300,Coke gasification accelerates as soft ore obstructs gas,book,degC reaction interval; overlaps geometric zones
+Dripping region,1200,1500,Iron and slag trickle through active coke,book,degC packed bed
+Raceway flame,1900,2300,Blast reacts with coke and injected fuel,book,degC gas; local maximum region
+Hearth outlet,1440,1500,Iron drains to runner,jrc,degC tapped metal; not average deadman

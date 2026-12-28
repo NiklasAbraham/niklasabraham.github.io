@@ -1,0 +1,148 @@
+machine,dimension,value,unit,plant,source,note
+BOF,tap,232,t liquid steel,Unnamed No. 60 (2009),cip,
+BOF,initial lining minimum,750,mm,Unnamed No. 60 (2009),cip,
+BOF,initial lining maximum,800,mm,Unnamed No. 60 (2009),cip,
+BOF,height,11,m,Bruckhausen I (2013),bof,
+BOF,diameter,11,m,Bruckhausen I (2013),bof,
+BOF,vessel mass,500,t,Bruckhausen I (2013),bof,"Approximate, before lining"
+BOF,new volume,270,m³,Bruckhausen I (2013),bof,
+lance,nozzles,4,holes,120 t BOF model,noz2,
+lance,inclination,14,deg,120 t BOF model,noz2,
+lance,bath clearance,1.3,m,120 t BOF model,noz2,
+lance,bath depth,1.32,m,120 t BOF model,noz2,
+twin ladle furnace,heat,150,t liquid steel,MMKI Mariupol (2019),mm,
+twin ladle furnace,transformer,28,MVA,MMKI Mariupol (2019),mm,
+twin ladle furnace,heating rate,4.5,°C/min,MMKI Mariupol (2019),mm,
+ladle,nominal heat,130,t liquid steel,130 t RH model,rh2,
+ladle,bottom bore,2592,mm,130 t RH model,rh2,
+RH,chamber bore,1800,mm,130 t RH model,rh2,
+RH,snorkel bore,480,mm,130 t RH model,rh2,
+RH,snorkel length,1435,mm,130 t RH model,rh2,
+RH,immersion,500,mm,130 t RH model,rh2,
+RH,pressure,0.67,mbar,130 t RH model,rh2,Model assumption
+slab caster,radius,9,m,MMKI (2019),mm,
+slab caster,design metallurgical length,29.8,m,MMKI (2019),mm,
+slab caster,maximum speed,2.2,m/min,MMKI (2019),mm,
+slab caster,thin setting,170,mm,MMKI (2019),mm,
+slab caster,thick setting,250,mm,MMKI (2019),mm,
+strand support,bender,1,unit,Wide-slab case (2014),cast,
+strand support,bow,6,segments,Wide-slab case (2014),cast,
+strand support,straightening,2,segments,Wide-slab case (2014),cast,
+strand support,horizontal,6,segments,Wide-slab case (2014),cast,
+strand support,per segment,7,roll pairs,Wide-slab case (2014),cast,
+strand support,cooling zones,10,zones,Wide-slab case (2014),cast,
+AC EAF,shell diameter,6800,mm,Piracicaba (2008),eafb,
+AC EAF,tap,130,t liquid steel,Piracicaba (2008),eafb,
+AC EAF,transformer,102,MVA,Piracicaba (2008),eafb,Plus 20% per Table 1
+AC EAF,electrode diameter,610,mm,Piracicaba (2008),eafb,
+AC EAF,electrode pitch circle,1250,mm,Piracicaba (2008),eafb,
+AC EAF,maximum secondary voltage,1350,V,Piracicaba (2008),eafb,
+ladle crane,main minimum,100,t gross load,Double trolley catalogue,kc,
+ladle crane,main maximum,540,t gross load,Double trolley catalogue,kc,
+ladle crane,span minimum,20,m,Double trolley catalogue,kc,
+ladle crane,span maximum,30,m,Double trolley catalogue,kc,
+ladle crane,maximum lift,30,m,Double trolley catalogue,kc,
+ladle,permanent side lining,77,mm,IJmuiden,lf,
+ladle,working side lining,140,mm,IJmuiden,lf,
+tundish,capacity,30,t liquid steel,One-strand 2019 model,tu,
+tundish,steel volume,4.28,m³,One-strand 2019 model,tu,Estimated from mass and model density
+tundish,shroud immersion,100,mm,One-strand 2019 model,tu,
+thin slab mould,overall length,1100,mm,Con1D base case,k,
+thin slab mould,meniscus depth,100,mm,Con1D base case,k,
+thin slab mould,strand thickness,67,mm,Con1D base case,k,
+thin slab mould,strand width,1300,mm,Con1D base case,k,
+thin slab mould,casting speed,4.29,m/min,Con1D base case,k,
+thin slab mould,stroke,6,mm,Con1D base case,k,
+thin slab mould,oscillation,5.42,Hz,Con1D base case,k,
+thin slab mould,mean heat flux,2.76,MW/m²,Con1D base case,k,
+thin slab mould,ideal taper,1.09,%,Con1D base case,k,Estimated by model
+thin slab mould,narrow shell,9.8,mm,Con1D base case,k,Estimated by model
+thin slab mould,wide shell,10.4,mm,Con1D base case,k,Estimated by model
+slab mould,length,900,mm,Yawata No. 2,con2,
+slab mould,taper per side,9.5,mm,Yawata No. 2,con2,
+slab mould,casting speed,1.4,m/min,Yawata No. 2,con2,
+slab mould,fixed wide face flux,1.279,MW/m²,Yawata No. 2,con2,
+slab mould,loose wide face flux,1.195,MW/m²,Yawata No. 2,con2,
+slab mould,south narrow face flux,1.294,MW/m²,Yawata No. 2,con2,
+slab mould,north narrow face flux,1.336,MW/m²,Yawata No. 2,con2,
+round billet,diameter,178,mm,26CrMoVTiB trial,bil,
+round billet,speed,2.1,m/min,26CrMoVTiB trial,bil,
+round billet,water,0.35,L/kg,26CrMoVTiB trial,bil,
+round billet,superheat,25,K,26CrMoVTiB trial,bil,
+arc,current,85,kA,2015 benchmark,arc3,Model case
+arc,length,45,cm,2015 benchmark,arc3,Model case
+arc,average temperature,16136,K,2015 benchmark,arc3,Model assumption
+EAF,upper shell diameter,8500,mm,Yolbulan Baştuğ post-retrofit,energy,
+EAF,upper shell height,5040,mm,Yolbulan Baştuğ post-retrofit,energy,
+EAF,tap,165,t liquid steel,Yolbulan Baştuğ post-retrofit,energy,
+EAF,transformer,165,MVA,Yolbulan Baştuğ post-retrofit,energy,
+walking beam furnace,length,35,m,2008 industrial model,reheat2,Approximate
+walking beam furnace,width,11,m,2008 industrial model,reheat2,Approximate
+walking beam furnace,maximum inner height,5,m,2008 industrial model,reheat2,Approximate
+walking beam furnace,inventory,29,slabs,2008 industrial model,reheat2,
+walking beam furnace,slab spacing,0.1,m,2008 industrial model,reheat2,
+hot strip mill,length,700,m,Beeckerwerth No. 2,thy,Approximate
+hot strip mill,slab gauge,250,mm,Beeckerwerth No. 2,thy,
+hot strip mill,strip gauge,1.5,mm,Beeckerwerth No. 2,thy,
+hot strip mill,maximum example strip length,1700,m,Beeckerwerth No. 2,thy,
+hot mill water,descaling,150,bar,Ghent,fmp22,
+hot mill water,work rolls,12,bar,Ghent,fmp22,
+hot mill water,backup rolls,3,bar,Ghent,fmp22,
+hot mill water,combined peak,13000,m³/h,Ghent,fmp22,
+run-out table,entry gap,3.82,m,DP980 Table 3,rot,
+run-out table,ultrafast zone,9.12,m,DP980 Table 3,rot,
+run-out table,interzone gap,0.75,m,DP980 Table 3,rot,
+run-out table,conventional zone,96.52,m,DP980 Table 3,rot,
+run-out table,exit gap,7.5,m,DP980 Table 3,rot,
+run-out table,strip speed,11.5,m/s,DP980 Table 3,rot,
+coiling,last stand to drum,150,m,Kraków,kr,Approximate
+coiling,wet section,112,m,Kraków,kr,Approximate
+coiling,maximum coil,35,t hot strip,Kraków,kr,
+coiling,thin strip length,1500,m,Kraków,kr,Up to
+cold tandem,maximum speed,1400,m/min,Hyundai Dangjin No. 1,cold,
+cold tandem,minimum exit,0.25,mm,Hyundai Dangjin No. 1,cold,
+cold tandem,maximum exit,3,mm,Hyundai Dangjin No. 1,cold,
+stainless tandem,total drives,10,MW,Beihai Chengde,cold2,Approximate
+stainless tandem,speed,200,m/min,Beihai Chengde,cold2,
+galvanising line,length,500,m,Sollac Florange (2003),galv3,
+galvanising line,lower speed,80,m/min,Sollac Florange (2003),galv3,
+galvanising line,upper speed,120,m/min,Sollac Florange (2003),galv3,
+galvanising line,maximum speed,160,m/min,BlueScope Sydney,galv,
+galvanising line,maximum width,1325,mm,BlueScope Sydney,galv,
+galvanising line,minimum gauge,0.3,mm,BlueScope Sydney,galv,
+galvanising line,maximum gauge,1,mm,BlueScope Sydney,galv,
+hot strip mill,shift crew,30,people,Kraków,kr,"Approximate, crane operators counted separately in narrative"
+BOF,tap,80,t liquid steel,Acesita LD2,fl3,
+BOF,internal volume,60,m³,Acesita LD2,fl3,
+BOF,oxygen lance flow,240,Nm³/min,Acesita LD2,fl3,
+bottom stirring,tuyeres,6,units,Gerdau Açominas,fl4,
+bottom stirring,capillaries per tuyere,91,tubes,Gerdau Açominas,fl4,
+bottom stirring,capillary diameter,2,mm,Gerdau Açominas,fl4,
+bottom stirring,early blow per tuyere,70,Nm³/h,Gerdau Açominas,fl4,
+bottom stirring,late blow per tuyere,220,Nm³/h,Gerdau Açominas,fl4,
+bottom stirring,sublance per tuyere,60,Nm³/h,Gerdau Açominas,fl4,
+BOF,1988 mean campaign,1258,heats,Acesita LD2,lining2,
+BOF,1993 mean campaign,3844,heats,Acesita LD2,lining2,
+steel ladle,diameter,4.9,m,Port Talbot (2004),tare,
+steel ladle,height,5.6,m,Port Talbot (2004),tare,
+steel ladle,gross mass,470,t,Port Talbot (2004),tare,Approximate
+steel ladle,steel payload,320,t liquid steel,Port Talbot (2004),tare,
+caster turret bay,crane SWL,500,t,Port Talbot (2004),tare,
+caster turret bay,inside height upper bound,50,m,Port Talbot (2004),tare,"Just under 50 m, caster building only"
+rougher,motor rating each,7.5,MW,CST Brazil,drive,
+rougher,motors,2,units,CST Brazil,drive,
+finisher,motor rating each,8,MW,CST Brazil,drive,
+finisher,motors,6,units,CST Brazil,drive,
+strip cooling,finish temperature,860,°C,Shougang Qian’an A,cooling,
+strip cooling,laminar outlet,610,°C,Shougang Qian’an A,cooling,
+strip cooling,before coiling,560,°C,Shougang Qian’an A,cooling,
+strip cooling,cooling rate low,40,°C/s,Shougang Qian’an A,cooling,
+strip cooling,cooling rate high,50,°C/s,Shougang Qian’an A,cooling,
+hot strip mill,output on 2025-02-07,438,coils/day,Rourkela HSM 2,daily2,Single-day achievement
+hot strip,width ≤1200 mm,0.15,mm,SSAB Strenx >3 to 4 mm,tol,"Symmetric tolerance, plus or minus the tabulated value"
+hot strip,width >1200 to 1500 mm,0.17,mm,SSAB Strenx >3 to 4 mm,tol,"Symmetric tolerance, plus or minus the tabulated value"
+hot strip,width >1500 to 1800 mm,0.18,mm,SSAB Strenx >3 to 4 mm,tol,"Symmetric tolerance, plus or minus the tabulated value"
+slab caster,liquid feed per slab tonne,1032,kg liquid steel/t slab,IEAGHG Unit 700,ccyield,Reference model
+slab caster,mass yield,96.9,%,IEAGHG Unit 700,ccyield,Calculated from model input and output
+bell annealing,electric mixed atmosphere,427,kWh/t feed,SSAB Borlänge,fmp22,
+bell annealing,hydrogen atmosphere,253,kWh/t feed,SSAB Borlänge,fmp22,

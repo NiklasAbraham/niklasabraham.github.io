@@ -1,0 +1,5 @@
+minute_start,minute_end,step,source,note
+0,40,"Burners on hold, electrode off, charge both buckets",cycle2,"SSAB DC shell, Fig. 3. Exact second bucket time unspecified."
+40,50,Melt with electrode and burners,cycle2,"SSAB DC shell, Fig. 3. Exact second bucket time unspecified."
+50,77,Refine and melt,cycle2,"SSAB DC shell, Fig. 3. Exact second bucket time unspecified."
+77,87,Short break ending at tap,cycle2,"SSAB DC shell, Fig. 3. Exact second bucket time unspecified."

@@ -19,7 +19,7 @@ Iron atoms stack themselves in one of two ways. At room temperature they sit at 
 
 All of steelmaking's heat treatment lives off this difference. Heat steel until it is austenite, and the carbon dissolves. Cool it, and the iron wants to become ferrite, which has no room for the carbon. The carbon has to go somewhere. If it has time, it gathers with iron in a hard, brittle compound, Fe₃C or **cementite**. At exactly 0.76 % carbon this happens at 727 °C all at once, and the result is a fine stack of alternating soft and hard plates called **pearlite** {% ref s:ph s:ms %}. Under the microscope it shimmers like mother-of-pearl, hence the name.
 
-{% include st.html kind="phase" title="The iron and carbon map: <em>move the point</em>" caption="Drag across the diagram, or use the buttons. Below, the share of each phase follows from the lever rule, the balance between the two ends of the horizontal line. The boundaries are redrawn with simple curves through the known corner points, the small corner of delta ferrite near the melting point is left out, and the diagram describes slow cooling only." %}
+{% include st.html kind="phase" title="The iron and carbon map: <em>move the point</em>" caption="Drag across the diagram, or use the buttons. Below, the share of each phase follows from the lever rule, the balance between the two ends of the dark line. The colours are those of glowing metal, hatched where two kinds of crystal, or crystals and liquid, exist side by side. The boundaries are redrawn with simple curves through the known corner points, the small corner of delta ferrite near the melting point is left out, and the diagram describes slow cooling only." %}
 
 Two corners of this map run the industry. One is the lowest melting point, 4.3 % carbon at about 1,147 °C {% ref s:aef %}, almost 400 degrees below that of pure iron at 1,538 °C {% ref s:fe %}. A blast furnace full of coke always ends up near there, which is why its iron flows at temperatures that a pre-industrial furnace could reach, and why it comes out with far too much carbon. The other is the pearlite point at 0.76 % carbon, the landmark from which the structure of ordinary steels is read.
 
@@ -68,23 +68,4 @@ Ordinary structural steel is rated at 360 to 510 MPa {% ref s:tube %}. Dual-phas
 Some grades are made for other properties altogether. **Electrical steel**, alloyed with silicon, guides magnetic fields with little loss: with carefully aligned grains in [transformers](/blog/2026/electrical-grid/#hardware), with grains pointing every way in motors {% ref s:el %}. Without it there would be no grid.
 
 {: .da-bridge}
-People made steel for three thousand years without knowing any of this. What they lacked was a way to make a lot of it.
-
-<h2 id="history" data-rail="A short history">How it became cheap</h2>
-
-The oldest iron objects did not come from ore. Nine beads from two graves at Gerzeh in Egypt, made around 3200 BCE, are hammered from a meteorite {% ref s:met %}. Smelting came later, in Anatolia around 1500 BCE by the usual account {% ref s:hist %}. For most of history an iron furnace never melted its iron. Ore was heated with charcoal until a spongy lump remained, the **bloom**, and a smith beat the slag out of it {% ref s:hist %}. China went another way: a piece of cast iron from Jiangsu is dated to the early fifth century BCE, and by the first century BCE Chinese works ran blast furnaces and refined the product in a second step {% ref s:chin %}. That is the two-stage process still in use today.
-
-Then come five dates.
-
-- **1709.** Abraham Darby runs a blast furnace on coke instead of charcoal {% ref s:hist %}. Smelting no longer has to depend on forests.
-- **1856.** Henry Bessemer blows air through liquid pig iron. The carbon and silicon burn, and their heat keeps the metal liquid without any fuel {% ref s:hist %}. It looks absurd, cold air making iron hotter, and it is still the principle of most steel made today.
-- **1878.** Sidney Gilchrist Thomas and his cousin Percy Gilchrist line the vessel with a basic material and add lime, which removes phosphorus {% ref s:lorrb %}. The phosphorus-rich ores of Lorraine and Luxembourg become usable. A year later the works at Hörde and Meiderich adopt the process {% ref s:thomt %}, and with it the Ruhr.
-- **1899 and 1900.** Paul Héroult builds an industrial electric arc furnace in Savoy and sells the first steel from it {% ref s:un s:eaf %}.
-- **1952.** In Linz, VÖEST taps the first 30 tonnes from a vessel that uses pure oxygen in place of air {% ref s:ld %}. Named after Linz and Donawitz, the LD process displaced nearly every earlier way of turning pig iron into steel.
-
-{% include st-fig.html src="steel-article/media/rails.webp" title="What thirty years of Bessemer steel did to a price" caption="Average annual price of steel rails at Pennsylvania mills, in dollars of the time per long ton (1,016 kg). Table 281 of the source; only the years shown here were read out. The rebound in 1899 shows how much the end point matters." %}
-
-A steel rail cost 166 dollars per ton in Pennsylvania in 1867 and less than 18 in 1898, a fall of 89 % {% ref s:price %}. Longer-lasting railways, skyscrapers and steel battleships rode on that curve.
-
-{: .da-bridge}
-The recipe has changed little since. It starts with three things dug out of the ground, or picked up from it.
+People made steel for three thousand years without knowing any of this. How they got there is a story of fire, wind and a good deal of luck.

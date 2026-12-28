@@ -195,12 +195,411 @@
   date: '2026'
   url: https://www.thyssenkrupp-steel.com/en/products/electrical-steel/electrical-steel-overview.html
   status: primary
+- key: h-anat
+  short: Anatolian metallurgy
+  pub: Yalçın & Özbal, Kiel University copy
+  title: History of Mining and Metallurgy in Anatolia
+  date: '2026'
+  url: https://www.tf.uni-kiel.de/matwis/amat/iss/kap_a/articles/anatolian_metallurgy_review_yalcin_oezbal.pdf
+  status: opened
+- key: h-asi
+  short: Aşıklı copper
+  pub: Der Anschnitt, Beiheft 9
+  title: Frühneolithische Metallurgie von Aşıklı Höyük
+  date: '1999'
+  url: https://www.asiklihoyuk.org/wp-content/uploads/2017/10/Yalc%CC%A7%C4%B1n-and-Pernicka-1999.pdf
+  status: primary
+- key: h-bel
+  short: Vinča slags
+  pub: Cambridge Archaeological Journal
+  title: 'Inventing Metallurgy in Western Eurasia: a Look Through the Microscope Lens'
+  date: '2015'
+  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/F99DD8BDE33F603786CF81FB9871D316/S0959774314001097a.pdf/div-class-title-inventing-metallurgy-in-western-eurasia-a-look-through-the-microscope-lens-div.pdf
+  status: primary
+- key: h-bo
+  short: Moravian smelts
+  pub: EXARC Journal
+  title: Experimental Smelting of Local Copper Ores from Moravia
+  date: '2026'
+  url: https://www.exarc.net/issue-2026-3/rev/experimental-smelting-local-copper-ores-moravia
+  status: primary
+- key: h-ul3
+  short: Cargo weights
+  pub: Journal of World Prehistory
+  title: Resilient Social Actors in the Transition from the Late Bronze to the Early Iron Age on Cyprus
+  date: '2021'
+  url: https://www.academia.edu/82117452/Resilient_Social_Actors_in_the_Transition_from_the_Late_Bronze_to_the_Early_Iron_Age_on_Cyprus
+  status: opened
+- key: h-ulu
+  short: Uluburun excavation
+  pub: Institute of Nautical Archaeology
+  title: Uluburun Late Bronze Age Shipwreck Excavation
+  date: '2026'
+  url: https://nauticalarch.org/projects/uluburun-late-bronze-age-shipwreck-excavation/
+  status: primary
+- key: h-tl
+  short: British tin
+  pub: Antiquity
+  title: 'From Land''s End to the Levant: did Britain''s tin sources transform the Bronze Age in Europe and the Mediterranean?'
+  date: '2025'
+  url: https://www.cambridge.org/core/journals/antiquity/article/from-lands-end-to-the-levant-did-britains-tin-sources-transform-the-bronze-age-in-europe-and-the-mediterranean/2330F3B6498B210DA61B89026A1F38EA
+  status: primary
+- key: h-pwl
+  short: Original tin claim
+  pub: Washington University in St. Louis
+  title: Findings from 3,000-year-old Uluburun shipwreck reveal complex trade network
+  date: 2022-11
+  url: https://source.washu.edu/2022/11/findings-from-2000-year-old-uluburun-shipwreck-reveal-complex-trade-network/
+  status: opened
+- key: h-ca
+  short: Tin provenance dispute
+  pub: Frontiers in Earth Science
+  title: Why Central Asia’s Mushiston is not a source for the Late Bronze Age tin ingots from the Uluburun shipwreck
+  date: '2023'
+  url: https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2023.1211478/full
+  status: primary
+- key: h-go
+  short: Great Orme
+  pub: Antiquity
+  title: 'Boom and bust in Bronze Age Britain: major copper production from the Great Orme mine and European trade, c. 1600–1400 BC'
+  date: '2019'
+  url: https://www.cambridge.org/core/journals/antiquity/article/boom-and-bust-in-bronze-age-britain-major-copper-production-from-the-great-orme-mine-and-european-trade-c-16001400-bc/356E30145B1F6597D8AAA0DDBE69BD51
+  status: primary
+- key: h-tm4
+  short: Timna fuel
+  pub: Scientific Reports
+  title: Fuel exploitation and environmental degradation at the Iron Age copper industry of the Timna Valley, southern Israel
+  date: '2022'
+  url: https://www.nature.com/articles/s41598-022-18940-z.pdf
+  status: primary
+- key: h-elling
+  short: Oxide stability
+  pub: MIT course readings
+  title: Ellingham Diagrams
+  date: '2026'
+  url: https://www.mit.edu/course/2/2.813/www/readings/Ellingham_diagrams.pdf
+  status: opened
 - key: s-met
   short: Gerzeh beads
   pub: Journal of Archaeological Science
   title: 5,000 years old Egyptian iron beads made from hammered meteoritic iron
   date: '2013'
   url: https://discovery.ucl.ac.uk/id/eprint/1430496/1/Rehren_et_al_2013_Petrie_iron_beads_JAS_40.pdf
+  status: primary
+- key: h-eg
+  short: Dagger XRF
+  pub: Meteoritics & Planetary Science
+  title: The meteoritic origin of Tutankhamun's iron dagger blade
+  date: '2016'
+  url: https://onlinelibrary.wiley.com/doi/10.1111/maps.12664
+  status: primary
+- key: h-er2
+  short: Near East review
+  pub: Journal of Archaeological Research
+  title: The Innovation and Adoption of Iron in the Ancient Near East
+  date: '2019'
+  url: https://www.tf.uni-kiel.de/matwis/amat/iss/kap_b/articles/literature_evaluations_old_swords/general_2019_erb-satullo_iron_neareast_review.pdf
+  status: opened
+- key: h-ha
+  short: Tell Hammeh
+  pub: Radiocarbon
+  title: 'The Transition from Bronze to Iron in Canaan: Chronology, Technology, and Context'
+  date: '2015'
+  url: https://journals.uair.arizona.edu/index.php/radiocarbon/article/download/18563/18211
+  status: primary
+- key: h-in
+  short: Ganga excavations
+  pub: Antiquity
+  title: 'The origins of iron-working in India: new evidence from the Central Ganga Plain and the Eastern Vindhyas'
+  date: '2003'
+  url: https://www.lkouniv.ac.in/site/writereaddata/siteContent/202004150925271082anil_kumar_origins_of_iron_working.pdf
+  status: primary
+- key: h-ind
+  short: Tamil Nadu dating
+  pub: Government of Tamil Nadu, Department of Archaeology
+  title: 'Antiquity of Iron: Recent radiometric dates from Tamil Nadu'
+  date: '2025'
+  url: https://tamildigitallibrary.in/assets/docs/uploads/catalogue_article_file/BOK/upload/2025/08/TVA_BOK_0065866_Antiquity_of_iron.pdf
+  status: primary
+- key: h-afr4
+  short: Douroula
+  pub: UNESCO World Heritage Centre
+  title: Ancient Ferrous Metallurgy Sites of Burkina Faso
+  date: '2019'
+  url: https://whc.unesco.org/en/list/1602/
+  status: opened
+- key: h-nk
+  short: Nok chronology
+  pub: Journal of African Archaeology
+  title: A Chronology of the Central Nigerian Nok Culture – 1500 BC to the Beginning of the Common Era
+  date: '2016'
+  url: https://brill.com/downloadpdf/view/journals/jaa/14/3/article-p257_2.pdf
+  status: primary
+- key: h-afr2
+  short: Holl on Oboui
+  pub: De Gruyter
+  title: 'Chapter 2 “Living together” in remote Africa’s past: Indirect evidence'
+  date: '2025'
+  url: https://uplopen.com/chapters/9410/files/03ca3699-e2cf-4c86-8d78-b1105eff0fcb.pdf
+  status: opened
+- key: h-crit2
+  short: Downes on dating
+  pub: University of Oxford
+  title: 'Forging a new Age: the technological origins of iron metallurgy in the Late Bronze Age Near East.'
+  date: 2023-11
+  url: https://ora.ox.ac.uk/objects/uuid%3Ab5768087-c7ff-4686-9373-dc6a3b15e7d7/files/dqn59q4601
+  status: opened
+- key: h-ty
+  short: Two bed heights
+  pub: EXARC Journal
+  title: 'Smelting Conditions and Smelting Products: Experimental Insights into the Development of Iron Bloomery Furnaces'
+  date: '2020'
+  url: https://exarc.net/issue-2020-2/ea/development-bloomery-furnaces
+  status: primary
+- key: h-sa
+  short: Sauder and Williams
+  pub: Historical Metallurgy
+  title: A practical treatise on the smelting and smithing of bloomery iron
+  date: '2002'
+  url: https://d3zr9vspdnjxi.cloudfront.net/sites/eliz2406/sup/7044449-6-Sauder-Williams.pdf
+  status: primary
+- key: d-us
+  short: AISI profile
+  pub: American Iron and Steel Institute
+  title: Steel Profile
+  date: 2023-03
+  url: https://www.steel.org/wp-content/uploads/2023/04/AISI-Profile-Book_UPDATED-Mar-2023-REDUCED-SIZE.pdf
+  status: primary
+- key: h-we2
+  short: Weald accounts
+  pub: Merton Priory Press
+  title: The Iron Industry of the Weald
+  date: '1995'
+  url: https://www.wealdeniron.org.uk/bigfiles/The%20Iron%20Industry%20of%20the%20Weald%20-%20C%2BC.pdf
+  status: opened
+- key: h-da
+  short: Damascus microstructure
+  pub: JOM
+  title: The Key Role of Impurities in Ancient Damascus Steel Blades
+  date: 1998-09
+  url: https://www.tms.org/pubs/journals/jom/9809/verhoeven-9809.html
+  status: primary
+- key: h-wo
+  short: Merv workshop
+  pub: Materials Research Society
+  title: 'Production of Crucible Steel by Co-Fusion: Archaeometallurgical Evidence from the Ninth-Early Tenth Century at the Site of Merv, Turkmenistan'
+  date: '1996'
+  url: https://www.cambridge.org/core/journals/mrs-online-proceedings-library-archive/article/abs/production-of-crucible-steel-by-cofusion-archaeometallurgical-evidence-from-the-ninthearly-tenth-century-at-the-site-of-merv-turkmenistan/CC4416D5A26DC57AF4B8557086062E4C
+  status: primary
+- key: h-ak1
+  short: Akhsiket mass balance
+  pub: Metalla
+  title: Cutting Edge Technology - The Ferghana Process of medieval crucible steel smelting
+  date: '2000'
+  url: https://discovery.ucl.ac.uk/id/eprint/93654/1/Rehren_Cutting_edge_technology_-_the_Ferghana_p.pdf
+  status: primary
+- key: h-sr
+  short: Juleff excavations
+  pub: Archaeology
+  title: Wind-Powered Furnaces
+  date: '1996'
+  url: https://archive.archaeology.org/9609/newsbriefs/srilanka.html
+  status: opened
+- key: h-sr2
+  short: Monsoon flow
+  pub: Journal of Archaeological Science
+  title: Computational simulation of air flows through a Sri Lankan wind-driven furnace
+  date: 2005-05
+  url: https://www.sciencedirect.com/science/article/abs/pii/S0305440305000099
+  status: primary
+- key: h-ta
+  short: Tatara inputs
+  pub: Japan Tourism Agency
+  title: Raw Material Usage at Nittōho Tatara
+  date: '2026'
+  url: https://www.mlit.go.jp/tagengo-db/common/001782010.pdf
+  status: primary
+- key: h-ke
+  short: Kera composition
+  pub: Japan Tourism Agency
+  title: 'Kera: A Mass of Iron and Steel'
+  date: '2026'
+  url: https://www.mlit.go.jp/tagengo-db/common/001782012.pdf
+  status: primary
+- key: h-del1
+  short: Delhi dimensions
+  pub: Uttarakhand Open University
+  title: Material Science
+  date: '2023'
+  url: https://uou.ac.in/sites/default/files/slm/MSCPH-552.pdf
+  status: opened
+- key: h-de2
+  short: Delhi rust
+  pub: Corrosion Science
+  title: On the corrosion resistance of the Delhi iron pillar
+  date: '2000'
+  url: https://home.iitk.ac.in/~bala/journalpaper/journal/journalpaper_17.pdf
+  status: primary
+- key: s-chin
+  short: Early Chinese iron
+  pub: Archaeopress
+  title: The earliest use of iron in China
+  date: '1999'
+  url: https://www.donwagner.dk/EARFE/EARFE.html
+  status: opened
+- key: h-chi0
+  short: Wagner on Chinese iron
+  pub: Cambridge University Press
+  title: 'Science and Civilisation in China, Volume 5, Part 11: Ferrous Metallurgy'
+  date: '2007'
+  url: https://donwagner.dk/SCC36cx.pdf
+  status: opened
+- key: h-chao2
+  short: Chao
+  pub: Donald B. Wagner
+  title: Traditional Chinese iron-production technology
+  date: '2026'
+  url: https://www.donwagner.dk/MS-new/IronProductionTechn.html
+  status: opened
+- key: h-cn
+  short: Han works
+  pub: Istituto della Enciclopedia Italiana, author’s English version
+  title: Technology as seen through the case of ferrous metallurgy in Han China
+  date: '2026'
+  url: https://donwagner.dk/EncIt/EncIt.html
+  status: opened
+- key: h-so
+  short: Song receipts
+  pub: Nordic Institute of Asian Studies
+  title: 'Research note: The administration of the iron industry in eleventh-century China'
+  date: 2001-03
+  url: https://www.donwagner.dk/SongAdmin/SongAdmin.pdf
+  status: opened
+- key: h-sc
+  short: Song mineral fuel
+  pub: Nordic Institute of Asian Studies
+  title: Blast furnaces in Song–Yuan China
+  date: 2001-03
+  url: https://donwagner.dk/SongBF/SongBF.pdf
+  status: opened
+- key: h-lpe
+  short: Norberg symposium
+  pub: Jernkontoret and Riksantikvarieämbetet
+  title: Medieval Iron in Society
+  date: '1985'
+  url: https://www.jernkontoret.se/sv/publicerat/bergshistoria/bergshistoria/rapport-h-34/
+  status: primary
+- key: h-du
+  short: Dürstel excavation
+  pub: Archäologie Baselland
+  title: Mittelalterliche Eisenverhüttung im Dürsteltal
+  date: '2026'
+  url: https://www.archaeologie.bl.ch/uploads/files/website/2020_Langenbruck-Duerstel_web.pdf
+  status: primary
+- key: h-we
+  short: Water and iron
+  pub: Wealden Iron Research Group
+  title: The Wealden Iron Industry
+  date: '2026'
+  url: https://www.wealdeniron.org.uk/history/
+  status: opened
+- key: h-nef
+  short: English decade series
+  pub: University of Toronto
+  title: The Nef Thesis and the 'Early-Modern Industrial Revolution'
+  date: 2000-06
+  url: https://www.economics.utoronto.ca/munro5/Nefindt2.htm
+  status: opened
+- key: i-dh
+  short: Sieferle
+  pub: White Horse Press
+  title: 'The Subterranean Forest: Energy Systems and the Industrial Revolution'
+  date: '2001'
+  url: https://www.environmentandsociety.org/sites/default/files/key_docs/sieferle.pdf
+  status: opened
+- key: i-co
+  short: R. A. Mott
+  pub: Shropshire Archaeological Society
+  title: The Shropshire Iron Industry
+  date: '1961'
+  url: https://shropshirearchaeologyhistory.org/wp-content/uploads/2019/10/shropshire-transactions-vol.-56-part-1.pdf#page=78
+  status: primary
+- key: i-cly
+  short: Kane
+  pub: Hodges & Smith
+  title: The Industrial Resources of Ireland
+  date: '1844'
+  url: https://celt.ucc.ie/document/E840001-001/
+  status: opened
+- key: i-bar2
+  short: Barraclough II
+  pub: University of Sheffield
+  title: 'The development of early steelmaking processes : an essay in the history of technology.'
+  date: '1981'
+  url: https://etheses.whiterose.ac.uk/14433/3/237901_vol.2.pdf#page=4
+  status: primary
+- key: i-der
+  short: Derwentcote
+  pub: English Heritage
+  title: History of Derwentcote Steel Furnace
+  date: '2026'
+  url: https://www.english-heritage.org.uk/visit/places/derwentcote-steel-furnace/history/
+  status: opened
+- key: i-bar1
+  short: Barraclough I
+  pub: University of Sheffield
+  title: 'The development of early steelmaking processes : an essay in the history of technology.'
+  date: '1981'
+  url: https://etheses.whiterose.ac.uk/id/eprint/14433/1/237901_vol.1.pdf#page=101
+  status: primary
+- key: i-hms
+  short: Archaeology Datasheet 302
+  pub: Historical Metallurgy Society
+  title: Steelmaking
+  date: 2010-10
+  url: https://historicalmetallurgy.org/media/eoikpxmw/hmsdatasheet302.pdf#page=1
+  status: opened
+- key: i-hack
+  short: Hackney in Appendix PP
+  pub: University of Sheffield
+  title: 'The development of early steelmaking processes : an essay in the history of technology.'
+  date: '1981'
+  url: https://etheses.whiterose.ac.uk/id/eprint/14433/4/237901_vol.2_Sup.pdf#page=29
+  status: primary
+- key: i-k73
+  short: Zeman in Vienna
+  pub: Polytechnisches Journal
+  title: Notizen aus der Wiener Weltausstellung 1873; mitgetheilt vom Docenten Johann Zeman.
+  date: '1873'
+  url: https://dingler.bbaw.de/articles/ar208097.html
+  status: primary
+- key: s-geoarch
+  short: Cort patents
+  pub: GeoArch
+  title: Archaeometallurgical residues from Ynysfach Ironworks, Merthyr Tydfil
+  date: 2014-02
+  url: https://heneb.org.uk/archive/ggat/ynys_fach_excav/pdf_docs/2013-29%20Residues%20from%20Ynysfach%20pt1%20report%20%28small%29%20%281%29.pdf
+  status: opened
+- key: i-fitch
+  short: Fitch
+  pub: Russell Sage Foundation
+  title: The Steel Workers
+  date: '1910'
+  url: https://www.russellsage.org/sites/default/files/Fitch_Steel%20Workers_0.pdf#page=65
+  status: primary
+- key: i-fte
+  short: Tower frame
+  pub: Société d’Exploitation de la Tour Eiffel
+  title: Hauteur, poids, construction
+  date: '2026'
+  url: https://www.toureiffel.paris/fr/le-monument/chiffres-cle
+  status: primary
+- key: i-ef
+  short: Pompey deliveries
+  pub: Société d’Exploitation de la Tour Eiffel
+  title: D’où vient le fer de la tour Eiffel ?
+  date: '2026'
+  url: https://www.toureiffel.paris/fr/actualites/histoire-et-culture/dou-vient-le-fer-de-la-tour-eiffel
   status: primary
 - key: s-hist
   short: Steel history
@@ -209,13 +608,27 @@
   date: '2026'
   url: https://worldsteel.org/about-steel/steel-story/
   status: opened
-- key: s-chin
-  short: Early Chinese iron
-  pub: Archaeopress
-  title: The earliest use of iron in China
-  date: '1999'
-  url: https://www.donwagner.dk/EARFE/EARFE.html
+- key: i-kel
+  short: Kelly
+  pub: American Chemical Society
+  title: Kelly Pneumatic Iron Process
+  date: 2015-05
+  url: https://www.acs.org/education/whatischemistry/landmarks/kelly-iron.html
   status: opened
+- key: i-bes
+  short: Bessemer
+  pub: Smith, Elder & Co.
+  title: Dictionary of National Biography, Supplement, Vol. I
+  date: '1901'
+  url: https://en.wikisource.org/wiki/Page%3ADictionary_of_National_Biography._Sup._Vol_I_%281901%29.djvu/250
+  status: opened
+- key: i-ch
+  short: Spring
+  pub: Frederick A. Stokes Company
+  title: Non-Technical Chats on Iron and Steel and Their Application to Modern Industry
+  date: '1917'
+  url: https://www.gutenberg.org/files/73090/73090-h/73090-h.htm
+  status: primary
 - key: s-lorrb
   short: Minette and Thomas steel
   pub: Universität des Saarlandes
@@ -251,12 +664,75 @@
   date: '2012'
   url: https://www.voestalpine.com/stahl/en/The-Steel-Division/News/60-years-of-the-Linz-Donawitz-LD-process
   status: primary
+- key: i-ldus
+  short: Oxygen timeline
+  pub: 33 Metal Producing
+  title: 40 Years of Basic Oxygen Steelmaking Progress
+  date: 1992-03
+  url: https://storage.googleapis.com/fruition-aime/s3fs-public/basic_oxygen_steelmaking_history.pdf#page=1
+  status: opened
+- key: i-rus
+  short: Zaporizhstal
+  pub: Zaporizhstal
+  title: 'Russia Systematically Attacks Zaporizhstal: Third Ballistic Missile Strike in a Month'
+  date: 2026-09
+  url: https://zaporizhstal.com/en-us/news/rosiia-sistemno-atakuie-zaporizhstal-tretii-balistichnii-udar-za-misiats/
+  status: primary
 - key: s-price
   short: US rail prices
   pub: US Department of Commerce, Bureau of Foreign and Domestic Commerce
   title: Statistical Abstract of the United States 1912
   date: '1913'
   url: https://www2.census.gov/library/publications/1913/compendia/statab/35ed/1912-14.pdf
+  status: primary
+- key: i-railg
+  short: Pike
+  pub: Hamilton, Adams, and Co.
+  title: 'Railway Adventures and Anecdotes: extending over more than fifty years'
+  date: '1888'
+  url: https://www.gutenberg.org/files/31395/31395-h/31395-h.htm
+  status: opened
+- key: i-fo
+  short: Forth
+  pub: The Forth Bridges
+  title: Forth Bridge Facts & Figures
+  date: '2026'
+  url: https://www.theforthbridges.org/about-the-forth-bridges/forth-bridge/forth-bridge-facts-figures/
+  status: opened
+- key: i-car2
+  short: Lockout
+  pub: Library of Congress
+  title: 1892 Homestead Strike
+  date: '2026'
+  url: https://guides.loc.gov/this-month-in-business-history/july/1892-homestead-strike
+  status: opened
+- key: i-rate
+  short: BLS Table 50
+  pub: US Bureau of Labor Statistics
+  title: Record of Industrial Accidents in the United States to 1925
+  date: 1927-01
+  url: https://www.govinfo.gov/content/pkg/SERIALSET-08652_00_00-004-0473-0000/pdf/SERIALSET-08652_00_00-004-0473-0000.pdf#page=55
+  status: primary
+- key: q-safe26
+  short: Safety data 2026
+  pub: World Steel Association
+  title: 'Safety and health in the steel industry: Data report 2026'
+  date: '2026'
+  url: https://worldsteel.org/safety-and-health/safety-and-health-in-the-steel-industry-data-reports/safety-and-health-in-the-steel-industry-data-report-2026/
+  status: primary
+- key: i-hrs
+  short: Attachment E
+  pub: US Congress, Joint Economic Committee
+  title: Inflationary Impact of Pricing by Concentrated Industries
+  date: '1974'
+  url: https://www.jec.senate.gov/reports/93rd%20Congress/Hearings/Inflationary%20Impact%20of%20Pricing%20by%20Concentrated%20Industries%20%28688%29.pdf#page=141
+  status: primary
+- key: i-c73
+  short: Census 1225
+  pub: U.S. Bureau of the Census
+  title: 'Statistical Abstract of the United States: 1973'
+  date: '1973'
+  url: https://www2.census.gov/prod2/statcomp/documents/1973-11.pdf#page=33
   status: primary
 - key: s-usgs
   short: Crustal abundance
@@ -384,6 +860,132 @@
   date: '2026'
   url: https://www.eurofer.eu/assets/european-steel-in-figures-2026/Steel-in-Figures-SIF-Final_printer.pdf
   status: primary
+- key: p-tl
+  short: Duisburg roads
+  pub: thyssenkrupp Steel
+  title: 'Digitale Verkehrssteuerung: Neues Leitsystem navigiert Lkw-Transporte zum thyssenkrupp-Gelände in Duisburg und kalkuliert Ankunftszeit für die Ladestellen'
+  date: 2016-12
+  url: https://www.thyssenkrupp-steel.com/de/newsroom/pressemitteilungen/digitale-verkehrssteuerung-neues-leitsystem-navigiert-lkw-transporte-zum-thyssenkrupp-gelaende.html
+  status: primary
+- key: p-tr
+  short: Duisburg rail
+  pub: thyssenkrupp Steel
+  title: thyssenkrupp Steel digitalisiert Auftragsdisposition im Eisenbahnbetrieb
+  date: 2020-02
+  url: https://www.thyssenkrupp-steel.com/de/newsroom/pressemitteilungen/thyssenkrupp-steel-digitalisiert-auftragsdisposition-im-eisenbahnbetrieb.html
+  status: primary
+- key: p-ij
+  short: IJmuiden layout
+  pub: Tata Steel Nederland
+  title: Tata Steel IJmuiden
+  date: 2026-12
+  url: https://www.tatasteelnederland.com/en/about-tata-steel/tata-steel-ijmuiden
+  status: primary
+- key: p-ln
+  short: Linz 2025 indicators
+  pub: voestalpine Steel Division
+  title: Umwelterklärung 2026 – Aktualisierte Umwelterklärung für die Standorte Linz, Steyrling und Traisen
+  date: '2026'
+  url: https://www.voestalpine.com/stella/content/download/73763/file/Umwelterklaerung_voestalpine_2026_DE.pdf
+  status: primary
+- key: p-dpa0
+  short: Duisburg low water
+  pub: dpa via t-online
+  title: 'Trotz Niedrigwassers: Thyssenkrupp hält Produktion am Laufen'
+  date: 2026-08
+  url: https://duisburg.t-online.de/region/duisburg/id_101387314/trotz-niedrigwassers-thyssenkrupp-haelt-produktion-am-laufen.html
+  status: opened
+- key: p-port
+  short: IJmuiden harbour
+  pub: Tata Steel Nederland
+  title: Haven
+  date: 2026-12
+  url: https://www.tatasteelnederland.com/staal-maken/fabrieken/haven
+  status: primary
+- key: p-kc
+  short: Schwelgern layout
+  pub: thyssenkrupp Steel
+  title: Kokerei Schwelgern – Wir setzen neue Umweltstandards
+  date: 2026-12
+  url: https://www.thyssenkrupp-steel.com/media/content_1/publikationen/kokerei_schwelgern/thyssenkrupp_kokerei_schwelgern.pdf
+  status: primary
+- key: p-sn2
+  short: Oita wind boxes
+  pub: ISIJ International
+  title: Investigation on the Dioxin Emission from a Commercial Sintering Plant
+  date: 2006-07
+  url: https://www.jstage.jst.go.jp/article/isijinternational/46/7/46_7_1014/_pdf
+  status: primary
+- key: p-hy
+  short: Dangjin BF 1–3
+  pub: Paul Wurth
+  title: HYUNDAI STEEL, South Korea – Construction of new Blast Furnaces 1, 2 & 3
+  date: '2015'
+  url: https://www.paulwurth.com/wp-content/uploads/2020/08/Brochure-BF-Constructions-Hyundai-BF-1-2-3-en.pdf
+  status: primary
+- key: p-po
+  short: POSCO yards and ladle cars
+  pub: POSCO
+  title: 'Blast Furnace Anatomy #3 – FE Odyssey: “I Am a ButterFEly.”'
+  date: 2019-08
+  url: https://newsroom.posco.com/en/blast-furnace-anatomy-3/
+  status: primary
+- key: p-tor2
+  short: Durdán et al., car and ladles
+  pub: Metals
+  title: 'Complex Model for Hot Metal Temperature Prediction: Torpedo Car and Ladle Processes'
+  date: 2025-06
+  url: https://www.mdpi.com/2075-4701/15/6/657
+  status: primary
+- key: q-bof
+  short: Bruckhausen rebuild
+  pub: Duisburg am Rhein – Betrachtungen
+  title: '20 Mio. Euro Investition in Duisburg-Bruckhausen: ThyssenKrupp Steel modernisiert Oxygenstahlwerk'
+  date: 2013-09
+  url: https://duisburgamrhein-betrachtungen.de/2013/09/05/20-mio-euro-investition-in-duisburg-bruckhausen-thyssenkrupp-steel-modernisiert-oxygenstahlwerk/
+  status: opened
+- key: q-rh2
+  short: RH calculation
+  pub: MDPI, Metals
+  title: Transient Coupled Modeling of Multiphase Flow and Decarburization Kinetics in RH with Ladle Bottom-Blowing
+  date: 2026-09
+  url: https://www.mdpi.com/2075-4701/16/9/963
+  status: primary
+- key: q-tare
+  short: Port Talbot caster hall
+  pub: New Steel Construction
+  title: Extension of Concast Facility, Port Talbot
+  date: 2004-11
+  url: https://www.newsteelconstruction.com/wp/extension-of-concast-facility-port-talbot/
+  status: opened
+- key: q-thy
+  short: Beeckerwerth No. 2
+  pub: thyssenkrupp Steel
+  title: Warmbandwerk 2 erreicht 250-Millionen-Tonnen-Marke – Hightech für Premiumstahl
+  date: 2025-12
+  url: https://www.thyssenkrupp-steel.com/de/newsroom/pressemitteilungen/warmbandwerk-2-erreicht-250-millionen-tonnen-marke-%E2%80%93-hightech-fuer-premiumstahl.html
+  status: primary
+- key: q-rot
+  short: DP980 · Table 3
+  pub: Iron and Steel Institute of Japan
+  title: Evolution and Control of Residual Stress of Hot-Rolled Dual-Phase Steel during Laminar Cooling on Run-out Table
+  date: 2025-07
+  url: https://www.jstage.jst.go.jp/article/isijinternational/65/7/65_ISIJINT-2024-401/_html/-char/en
+  status: primary
+- key: p-mill
+  short: IEAGHG reference mill, vol. I
+  pub: IEA Greenhouse Gas R&D Programme
+  title: 'Understanding the Economics of Deploying CO2 Capture Technology in an Integrated Steel Mill – Volume I: Estimating the Cost of Hot Rolled Coil Production from an Integrated Steel Mill (Reference Case)'
+  date: 2012-11
+  url: https://publications.ieaghg.org/technicalreports/2013-04%20Iron%20and%20Steel%20CCS%20Study%20(Techno-Economics%20Integrated%20Steel%20Mill).pdf
+  status: primary
+- key: q-kr
+  short: Kraków visit · accessed
+  pub: Zrobotyzowani
+  title: 'Hot Rolling Mill Tour: ArcelorMittal Krakow'
+  date: 2026-12
+  url: https://zrobotyzowani.com.pl/hot-rolling-mill-tour-arcelormittal-krakow/
+  status: opened
 - key: w-ws
   short: WSIF 2026
   pub: World Steel Association
@@ -412,12 +1014,26 @@
   date: 2026-08
   url: https://www.thyssenkrupp-steel.com/de/newsroom/pressemitteilungen/thyssenkrupp-steel-startet-teilsanierung-am-hochofen-schwelgern-2.html
   status: primary
+- key: p-book
+  short: Geerdes et al., 4th ed.
+  pub: IOS Press
+  title: 'Modern Blast Furnace Ironmaking: An Introduction'
+  date: '2020'
+  url: https://www.asau.ru/files/pdf/2700446.pdf
+  status: opened
 - key: o-raceway
   short: Xie et al.
   pub: Metals
   title: Study on Precipitation and Dissolution Mechanisms of Graphite in Hot Metal of Blast Furnace
   date: 2022-09
   url: https://www.mdpi.com/2075-4701/12/10/1608
+  status: primary
+- key: p-st
+  short: Port Talbot stoves
+  pub: Tata Steel UK
+  title: SteelNews Issue 12 March 2023
+  date: 2023-03
+  url: https://www.tatasteeluk.com/sites/default/files/steel-matters-issue-12_0.pdf
   status: primary
 - key: o-fehs
   short: EUROSLAG 2025
@@ -468,6 +1084,13 @@
   date: 2014-04
   url: https://publications.ieaghg.org/docs/General_Docs/IEAGHG_Presentations/SSantos_IEAGHG_-_Iron__Steel_CCSSEC.pdf
   status: primary
+- key: p-slw
+  short: Slag jets
+  pub: ISIJ International
+  title: Effect of Water Granulation Conditions on Density and Grain Size of Granulated Blast Furnace Slag
+  date: 2015-11
+  url: https://www.jstage.jst.go.jp/article/isijinternational/55/11/55_ISIJINT-2015-254/_html
+  status: primary
 - key: m-bref2
   short: Iron and steel BREF
   pub: European Commission JRC
@@ -509,6 +1132,20 @@
   title: Phosphorus Partition and Phosphate Capacity of Basic Oxygen Steelmaking Slags
   date: 2018-11
   url: https://www.jstage.jst.go.jp/article/isijinternational/58/11/58_ISIJINT-2018-129/_html/-char/ja
+  status: primary
+- key: q-cip
+  short: Kollmann · BOF 60
+  pub: Montanuniversität Leoben
+  title: Influence of bottom purging on the metallurgical results and the BOF process
+  date: 2010-01
+  url: https://pure.unileoben.ac.at/ws/portalfiles/portal/2469625/AC08230761n01vt.pdf
+  status: primary
+- key: q-lining2
+  short: LD2 campaigns
+  pub: ABM
+  title: Aumento da Vida do Revestimento Refratário do LD 2 da ACESITA
+  date: '1994'
+  url: https://app.abmproceedings.com.br/pt-br/article/aumento-da-vida-do-revestimento-refratario-do-ld-2-da-acesita
   status: primary
 - key: m-eaf
   short: Kirschen et al., Table 2
@@ -622,12 +1259,26 @@
   date: 2019-05
   url: https://www.mdpi.com/2075-4701/9/5/587
   status: primary
+- key: q-k
+  short: Con1D thin slab
+  pub: MDPI, Metals
+  title: Modeling Mold Heat Transfer Phenomena in Continuous Casting of Steel
+  date: 2026-05
+  url: https://www.mdpi.com/2075-4701/16/5/489
+  status: primary
 - key: m-sticker
   short: Breakout prediction
   pub: MDPI, Micromachines
   title: 'An Intelligent Logic-Based Mold Breakout Prediction System Algorithm for the Continuous Casting Process of Steel: A Novel Study'
   date: 2022-12
   url: https://www.mdpi.com/2072-666X/13/12/2148/xml
+  status: primary
+- key: q-seq2
+  short: Ipatinga sequence
+  pub: ABM
+  title: Evolução do sequencial de corridas na máquina de lingotamento contínuo nº 4 da Usiminas Ipatinga
+  date: 2013-05
+  url: https://abmproceedings.com.br/ptbr/article/download-pdf/evoluo-do-sequencial-de-corridas-na-mquina-de-lingotamento-contnuo-no-4-da-usiminas-ipatinga
   status: primary
 - key: m-esp
   short: Zhongshou startup
@@ -636,8 +1287,15 @@
   date: 2026-10
   url: https://www.primetals.com/en/news/primetals-technologies-breaks-one-record-after-another-at-zhongshou-arvedi-esp-plant-in-china/
   status: primary
-- key: m-fmp
-  short: Ferrous processing BREF
+- key: q-reheat2
+  short: Walking beams
+  pub: Iron and Steel Institute of Japan
+  title: Prediction of Furnace Heat Transfer and Its Influence on the Steel Slab Heating and Skid Mark Formation in a Reheating Furnace
+  date: 2008-10
+  url: https://www.jstage.jst.go.jp/article/isijinternational/48/10/48_10_1325/_pdf/-char/en
+  status: primary
+- key: q-fmp22
+  short: Processing BREF
   pub: European Commission JRC
   title: Best Available Techniques (BAT) Reference Document for the Ferrous Metals Processing Industry
   date: '2022'
@@ -733,6 +1391,13 @@
   title: 钢铁行业节能降碳专项行动计划
   date: 2024-06
   url: https://www.ndrc.gov.cn/xwdt/tzgg/202406/P020240607590381066762.pdf
+  status: primary
+- key: d-mfa
+  short: Rostek et al.
+  pub: Fraunhofer ISI
+  title: A dynamic material flow model for the European steel cycle
+  date: '2022'
+  url: https://www.isi.fraunhofer.de/content/dam/isi/dokumente/sustainability-innovation/2022/WP07_2022_A_dynamic_material_flow_model_for_the_European_steel_cycle.pdf
   status: primary
 - key: w-oecd
   short: Steel Outlook 2026
@@ -845,6 +1510,20 @@
   title: Rohstahlerzeugung sinkt im November um mehr als sechs Prozent
   date: 2026-12
   url: https://www.wvstahl.de/pressemitteilungen/rohstahlerzeugung-sinkt-im-november-um-mehr-als-sechs-prozent/
+  status: primary
+- key: d-gas2
+  short: WV yearbook
+  pub: Wirtschaftsvereinigung Stahl
+  title: Statistisches Jahrbuch der Stahlindustrie 2023 | 2024
+  date: '2024'
+  url: https://www.wvstahl.de/wp-content/uploads/2024/10/Statistisches-Jahresbuch-23-24_Web.pdf
+  status: primary
+- key: w-wb
+  short: World ore market
+  pub: IBRD / IDA
+  title: The World Market for Iron Ore
+  date: 1964-07
+  url: https://documents1.worldbank.org/curated/en/874561468345858631/pdf/multi0page.pdf
   status: primary
 - key: s-mine
   short: Lorraine and the Ruhr

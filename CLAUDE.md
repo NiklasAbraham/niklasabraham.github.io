@@ -119,5 +119,5 @@ energy-market post, whose scenes, map and concept cards it reuses: check both wh
 
 ## Steel post
 `_posts/2026-12-26-steel.md` is generated: edit `bin/steel_article/prose/*.md` and run `python3 bin/steel_article/assemble.py --publish`
-(README there). Figures are `{% include st.html kind="phase|quench|furnace|blow|copper|strip|race|cost" %}` (`assets/js/steel-figs.js`, physics in
-`steel-phys-core.js`), pictures `st-fig.html`, maps `st-map.html`; sources `_data/steel_article/refs.yml` are written by the script.
+(README there). Charts are `{% include st.html kind="phase|quench|copper|cost|race|flow" %}` (`assets/js/steel-charts.js`, physics in
+`steel-phys-core.js`), pictures `st-fig.html`, photos `st-photo.html`, film clips `st-clip.html`, maps `st-map.html`, the nine drawn machines `st-iso.html` (sources and build in `bin/steel_article/anatomy/`, README there; `st-walk.html` and `works/` are the older drawing, no longer used); sources `_data/steel_article/refs.yml` are written by the script.

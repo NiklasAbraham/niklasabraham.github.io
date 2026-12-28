@@ -1,0 +1,21 @@
+publication_year,category,mean_years,sd_years,rate_low_pct,rate_high_pct,scope,source,note
+2022,Buildings,50,23,,,EU model,mfa,assumed distribution
+2022,Infrastructure,50,23,,,EU model,mfa,assumed distribution
+2022,Cars,15,4,,,EU model,mfa,assumed distribution
+2022,Trucks,15,4,,,EU model,mfa,assumed distribution
+2022,Ships and other transport,30,13,,,EU model,mfa,assumed distribution
+2022,Machinery,25,10,,,EU model,mfa,assumed distribution
+2022,Electrical equipment,14,3,,,EU model,mfa,assumed distribution
+2022,Metal goods,13,4,,,EU model,mfa,assumed distribution
+2022,Domestic appliances,18,4,,,EU model,mfa,assumed distribution
+2022,Food packaging,2,1,,,EU model,mfa,assumed distribution
+2023,Construction,,,85,,world recovery,facts23,estimated minimum
+2023,Automotive,,,90,,world recovery,facts23,estimated minimum
+2023,Machinery,,,90,,world recovery,facts23,estimated minimum
+2023,Electrical and domestic appliances,,,50,,world recovery,facts23,estimated minimum
+2020,Structural steel,,,95,,world recycling,stock,estimate; lower bound if upper blank
+2020,Vehicles,,,95,,world recycling,stock,estimate; lower bound if upper blank
+2020,Industrial equipment,,,95,,world recycling,stock,estimate; lower bound if upper blank
+2020,Appliances,,,95,,world recycling,stock,estimate; lower bound if upper blank
+2020,Packaging,,,50,60,world recycling,stock,estimate; lower bound if upper blank
+2020,Rebar,,,50,60,world recycling,stock,estimate; lower bound if upper blank

@@ -1,0 +1,49 @@
+from,to,GJ,source,note
+Hard coking coal,Coke plant,9.2866737315,mill,Reference model; E28 x C1 dry LHV; 39101781.2000 GJ/y
+Semi-soft coking coal,Coke plant,6.1911108968,mill,Reference model; E28 x C1 dry LHV; 26067833.4000 GJ/y
+Coke plant,Tar including naphthalene,0.6691230502,mill,Reference model; E20 x C by-products; 2817360 GJ/y
+Coke plant,BTX,0.1780542384,mill,Reference model; E20 x C by-products; 749702 GJ/y
+Coke plant,Sulphur,0.0109045996,mill,Reference model; E20 x C by-products; 45914.1000 GJ/y
+Coke plant,Sinter,1.5314677501,mill,Reference model; D2 breeze x coke LHV; 6448284.7800 GJ/y
+Coke plant,Ironmaking,9.7026051876,mill,Reference model; D2 gross coke x coke LHV; screen returns not revalued; 40853071.4100 GJ/y; 10.29367172 GJ/t HM
+Coke plant,COG main,2.1945982521,mill,Reference model; E25 net export; 9240413 GJ/y
+COG main,Sinter,0.0770749308,mill,Reference model; E25 ignition; 324526 GJ/y
+COG main,Ironmaking,0.1185381589,mill,Reference model; E25 stove enrichment; 499108 GJ/y; 0.12575931 GJ/t HM
+COG main,Ironmaking,0.0613764171,mill,Reference model; E25 ironmaking auxiliaries; 258427 GJ/y; 0.06511537 GJ/t HM
+COG main,Steelmaking,0.2205456040,mill,Reference model; E25 ladle allocation; conflicts with D11; 928613 GJ/y
+COG main,Caster,0.0186287889,mill,Reference model; E25; 78437 GJ/y
+COG main,Rolling outside boundary,1.4000001425,mill,Reference model; E25 reheating; 5894737 GJ/y
+COG main,Lime kiln,0.2984344474,mill,Reference model; E25; 1256566 GJ/y
+PCI coal,Ironmaking,4.7809907527,mill,Reference model; D6 x C2 dry LHV; 20130485.8700 GJ/y; 5.07224074 GJ/t HM
+Ironmaking,Export BFG main,3.3874798541,mill,Reference model; E25 net of local stove use and flare; 14263072 GJ/y; 3.59383948 GJ/t HM
+Export BFG main,Coke plant,0.5600098420,mill,Reference model; E25; 2357936 GJ/y
+Export BFG main,Generation,2.8274702496,mill,Reference model; E25; 11905137 GJ/y
+Steelmaking,Generation,0.6267276345,mill,Reference model; E25 converter gas; 2638853 GJ/y
+Steelmaking,Steam main,0.2011045651,mill,Reference model; E26 BOF steam; 846756 GJ/y
+Steam main,Coke plant,0.1611147871,mill,Reference model; E26; 678378 GJ/y
+Steam main,Ironmaking,0.0207945516,mill,Reference model; E26 ironmaking; 87556 GJ/y; 0.02206132 GJ/t HM
+Steam main,Air separation,0.0191949889,mill,Reference model; E26; 80821 GJ/y
+Natural gas,Generation,0.8071404855,mill,Reference model; E35; 3398486 GJ/y
+Generation,Electricity bus,1.3683959676,mill,Reference model; E section 8.8 net output; 5761666.8000 GJ/y
+Electricity bus,Coke plant,0.0487931437,mill,Reference model; E section 8.8; 205444.8000 GJ/y
+Electricity bus,Sinter,0.1216305991,mill,Reference model; E section 8.8; 512128.8000 GJ/y
+Electricity bus,Ironmaking,0.3353361552,mill,Reference model; E section 8.8 ironmaking and desulphurisation; 1411941.6000 GJ/y; 0.35576427 GJ/t HM
+Electricity bus,Ironmaking,0.0164775612,mill,Reference model; E section 8.8 ironmaking auxiliaries; 69379.2000 GJ/y; 0.01748135 GJ/t HM
+Electricity bus,Steelmaking,0.1668079475,mill,Reference model; E section 8.8 BOF and ladle; 702349.2000 GJ/y
+Electricity bus,Caster,0.0371514628,mill,Reference model; E section 8.8; 156427.2000 GJ/y
+Electricity bus,Rolling outside boundary,0.3600003420,mill,Reference model; E section 8.8; 1515790.8000 GJ/y
+Electricity bus,Lime kiln,0.0088851607,mill,Reference model; E section 8.8; 37411.2000 GJ/y
+Electricity bus,Air separation,0.2283739371,mill,Reference model; E section 8.8; 961574.4000 GJ/y
+Electricity bus,Other users and system losses,0.0449388034,mill,Reference model; E section 8.8; 189216 GJ/y
+Ironmaking,Steelmaking,11.6486389301,mill,Reference model; Calculated upstream net energy assigned to HM incl de-S; not enthalpy or a second external input; 49046897.0800 GJ/y; 12.35825460 GJ/t HM
+Steelmaking,Reduction and steelmaking net use,11.2081602821,mill,Reference model; Calculated difference; not a measured loss; 47192250.2800 GJ/y
+Coke plant,Coking net use and untracked energy,1.9609493232,mill,Reference model; Calculated difference; not a measured loss; 8256628.1100 GJ/y
+Sinter,Sinter net use,1.7301732800,mill,Reference model; Calculated difference; not a measured loss; 7284939.5800 GJ/y
+Caster,Caster net use,0.0557802517,mill,Reference model; Calculated difference; not a measured loss; 234864.2000 GJ/y
+Lime kiln,Lime net use,0.3073196080,mill,Reference model; Calculated difference; not a measured loss; 1293977.2000 GJ/y
+Air separation,ASU net use,0.2475689261,mill,Reference model; Calculated difference; not a measured loss; 1042395.4000 GJ/y
+Generation,Power conversion net remainder,2.8929424020,mill,Reference model; Calculated difference; not a measured loss; 12180809.2000 GJ/y
+Electricity bus,Rounding - Electricity bus,0.0000008550,mill,Reference model; Calculated difference; not a measured loss; 3.6000 GJ/y
+Steam main,Rounding - Steam main,0.0000002375,mill,Reference model; Calculated difference; not a measured loss; 1 GJ/y
+Rounding - COG main,COG main,0.0000002375,mill,Reference model; Calculated difference; not a measured loss; 1 GJ/y
+Rounding - Export BFG main,Export BFG main,0.0000002375,mill,Reference model; Calculated difference; not a measured loss; 1 GJ/y

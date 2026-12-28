@@ -1,0 +1,16 @@
+technology,temp_C_low,temp_C_high,what it allows,source,note
+Vinča smelting,1083,1083,Molten copper prills,bel,estimate from microstructure
+Pure copper,1085,1085,Melting,bo,rounded phase boundary
+Elder blowpipes,1000,1100,Partial reaction in crucible,bo,reconstruction furnace temperature
+Lever bellows,1200,1200,Completed crucible smelt,bo,approximate furnace reading
+Bellows smelt 3,,1300,Peak near fuel bed,bo,approximate maximum only
+Reconstructed shaft reduction,750,750,Onset of ore reduction,ty,approximate literature threshold
+80 cm charcoal bed,800,1000,Middle reducing zone,ty,experiment 1
+Bloomery lower zone,1200,,Mobile slag and solid bloom,ty,above thermocouple limit
+Pure iron,1538,1538,Melting,fe,phase boundary
+Sauder hot zone,1450,1650,Local peak near tuyère,sa,later tests not smelt 25
+Indian historical crucible accounts,,1200,Reported long firing,si,approximate upper value
+Indian fired ceramic,1300,1400,Mullite and cristobalite,si2,inferred threshold range exceeded
+Akhsiket ceramic test,,1650,Refractory survived,ak1,test limit only
+Traditional chao,1200,1500,Oxidising fining of cast iron,chao2,process range not Han pyrometry
+Pyrenean Catalan forge,1200,1200,Direct bloom formation,cat2,approximate traditional operation

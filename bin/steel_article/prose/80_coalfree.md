@@ -21,7 +21,7 @@ $$\text{Fe}_2\text{O}_3 + 3\,\text{H}_2 \rightarrow 2\,\text{Fe} + 3\,\text{H}_2
 
 The exhaust is steam. In theory 54 kilograms of hydrogen are enough for a tonne of pure iron {% ref o:hred %}. The sponge is then melted in an arc furnace, usually together with scrap.
 
-{% include st-fig.html src="steel-article/media/scene_hydrogen.webp" kind="3D" title="The hydrogen route" wide=true caption="Electricity splits water, hydrogen takes the oxygen out of the ore in the shaft, and an arc furnace melts the iron. Schematic and not to scale. In reality the electrolysis may stand hundreds of kilometres away, and the wind farm would have to be far larger than shown." %}
+{% include st-iso.html id="works-13" name="hydrogen" title="The hydrogen route" caption="Electricity splits water, hydrogen takes the oxygen out of the ore in the shaft, and an arc furnace melts the iron. Unused hydrogen is washed and goes round again. This is a schematic, squeezed together: the electrolysis may stand hundreds of kilometres away, and it would have to be far larger than shown. The sizes are chosen by eye, pellets and cells are drawn much too large. The amounts come from a process model of 2018 for a charge without scrap. They leave out lost hydrogen, the making of the pellets and everything after the furnace. The water is worked out from the hydrogen." %}
 
 Three difficulties remain, and none of them is a mystery.
 
@@ -42,7 +42,7 @@ With the study's energy prices, among them hydrogen at 4.10 euros a kilogram, my
 
 First, natural gas is already level with coal once the CO₂ has to be paid for in full, and it causes about a third of the direct emissions. That helps to explain why so many of the new plants plan to start on gas.
 
-Second, hydrogen loses, and the reason is the price of the hydrogen. Every euro per kilogram adds 53 euros to the tonne. In this calculation it would take a CO₂ price of about 170 euros to draw level with the blast furnace. And 4.10 euros is optimistic. The German index for green hydrogen stood at an equivalent of about 8.50 euros in March 2026 {% ref c:pricall %}, which would raise the break-even to some 320 euros a tonne of CO₂.
+Second, hydrogen loses, and the reason is the price of the hydrogen. Every euro per kilogram adds 53 euros to the tonne, as this study counts 53 kg. In this calculation it would take a CO₂ price of about 170 euros to draw level with the blast furnace. And 4.10 euros is optimistic. The German index for green hydrogen stood at an equivalent of about 8.50 euros in March 2026 {% ref c:pricall %}, which would raise the break-even to some 320 euros a tonne of CO₂.
 
 For the final buyer the difference is small. If the 1.5 tonnes of steel bought for a car cost 30 % more, the car becomes about 240 euros more expensive, less than one per cent of 30,000 {% ref c:cstall %}. This is the odd thing about green steel: ruinous for the mill, hardly noticeable for the driver. What is missing is a way for the money to travel up the chain.
 
@@ -74,6 +74,8 @@ Hydrogen is the best-known way out. It is not the only one.
 **Charcoal** instead of coke works in Brazil, from eucalyptus plantations {% ref c:bio %}. Charcoal is too weak to carry the load of a large furnace, and there isn't enough land to supply the world.
 
 **Hydrogen in the blast furnace** can save part of the coal. Japan reports 43 % less CO₂ in a small test furnace {% ref c:coall %}. The coke that holds up the pile has to stay.
+
+{% include st-photo.html id="540_hbi" title="Iron as a bulk cargo" caption="Hot-briquetted iron: sponge iron pressed into dense lumps, so that it can travel by ship." %}
 
 **Move the ironmaking.** Reducing the ore needs most of the energy, melting only a little. So why ship hydrogen to the Ruhr? Iron can be reduced where wind and sun are cheap, pressed into briquettes, and shipped like any other bulk cargo {% ref c:cstall %}. Oman, Namibia, Brazil, Australia and northern Sweden are candidates. In Duqm in Oman a plant for 2.5 million tonnes a year was agreed in December 2026, and local hydrogen may be bought later {% ref c:om %}. For the climate and for costs it is an attractive idea. For Duisburg it means the end of a job it has done since the 19th century.
 
@@ -110,7 +112,7 @@ A blast furnace is one of the most refined machines people have built, the resul
 <h2 id="sources" data-rail="Sources">Sources</h2>
 
 <div class="da-note" markdown="1">
-**How to read the tags.** Each tag in the text leads to an entry here. *Primary* means that the original document was opened, *opened* that a report about it was, *snippet* that only a search excerpt or abstract was available. Maps are drawn with Natural Earth outlines. All 3D scenes, maps, plots and simulators were made for this article, and the code is in `bin/steel_article/` of the site's repository.
+**How to read the tags.** Each tag in the text leads to an entry here. *Primary* means that the original document was opened, *opened* that a report about it was, *snippet* that only a search excerpt or abstract was available. Maps are drawn with Natural Earth outlines. All drawings, maps, plots and simulators were made for this article, and the code is in `bin/steel_article/` of the site's repository.
 </div>
 
 {% include st-refs.html %}

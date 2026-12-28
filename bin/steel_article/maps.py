@@ -42,5 +42,15 @@ def germany():
         m.label(lon, lat, n, size=18 if bf else 15, weight=700 if bf else 500, dx=d[0], dy=d[1], anchor=d[2])
         if op: m.label(lon, lat, op, size=14, role=INK2, dx=d[0], dy=d[1] + 17, anchor=d[2])
     legend_box(m, 24, 40, [("dot", WARM, "blast furnaces"), ("dot", TEAL, "electric arc furnaces")], size=17); out(m, "map_germany")
+# places of the early history (notes/80): lon, lat, name, note, kind, label side
+EARLY = [(39.7, 38.2, "Çayönü", "copper, 8200 BCE", "c", "r"), (21.5, 44.3, "Belovode", "smelted copper, 5000 BCE", "c", "u"), (35.0, 29.8, "Timna", "copper, 11th–10th c. BCE", "c", "d"), (-3.85, 53.3, "Great Orme", "copper, 1600 BCE", "c", "l"), (31.2, 29.4, "Gerzeh", "meteorite beads, 3200 BCE", "i", "l"),
+         (33.8, 39.3, "Kaman-Kalehöyük", "iron, 20th–18th c. BCE", "i", "l"), (8, 9.5, "Nok", "iron, 7th c. BCE", "i", "r"), (-3.3, 13.2, "Douroula", "iron, 8th c. BCE", "i", "u"), (82, 25.5, "Uttar Pradesh", "iron, 1800–1000 BCE", "i", "r"), (77.2, 28.5, "Delhi", "pillar, about 400", "i", "u"), (62.2, 37.7, "Merv", "crucible steel, 9th c.", "s", "r"), (71.6, 41, "Akhsiket", "crucible steel, 9th–12th c.", "s", "u"),
+         (80.8, 6.7, "Samanalawewa", "wind furnaces, 7th–11th c.", "s", "d"), (78.6, 11.6, "Tamil Nadu", "wootz", "s", "l"), (133, 35.3, "Shimane", "tatara steel", "s", "u"), (119, 32.3, "Luhe", "cast iron, 5th c. BCE", "l", "d"), (113.4, 34.8, "Guxingzhen", "Han furnaces", "l", "l"), (116.9, 38.3, "Cangzhou", "iron lion, 953", "l", "u"), (15.9, 60.1, "Lapphyttan", "blast furnace, 12th c.", "l", "r"), (.3, 51, "Weald", "cannon, 1543", "l", "d")]
+def early():
+    m = Map(equirect(0), bbox=(-30, -2, 146, 66), size=(1200, 620), theme=theme(), id="se", rand=0.0); m.base(scale="110m", graticule=0, borders=False); C = dict(c=GOLD, i=INK2, s=VIOLET, l=WARM)
+    for lon, lat, n, t, k, sd in EARLY:
+        m.point(lon, lat, None, r=7.5, role=C[k]); dx, dy, an = {"r": (13, 0, "start"), "l": (-13, 0, "end"), "u": (0, -29, "middle"), "d": (0, 25, "middle")}[sd]
+        m.label(lon, lat, n, size=17, weight=700, dx=dx, dy=dy, anchor=an); m.label(lon, lat, t, size=13.5, role=INK2, dx=dx, dy=dy + 16, anchor=an)
+    legend_box(m, 24, 470, [("dot", GOLD, "copper"), ("dot", INK2, "iron that was never melted"), ("dot", VIOLET, "steel"), ("dot", WARM, "liquid iron")], size=16); out(m, "map_early")
 if __name__ == "__main__":
-    for w in sys.argv[1:] or ["world", "trade", "germany"]: globals()[w]()
+    for w in sys.argv[1:] or ["world", "trade", "germany", "early"]: globals()[w]()

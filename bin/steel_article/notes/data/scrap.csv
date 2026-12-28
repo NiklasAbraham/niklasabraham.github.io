@@ -1,0 +1,14 @@
+year,scenario,flow,Mt,home_Mt,prompt_Mt,obsolete_Mt,home_pct,prompt_pct,obsolete_pct,source,note
+2019,IEA,available incl foundries,865,165,255,445,20,30,50,stock,estimate
+2019,IEA,used in iron foundries,70,,,,,,,stock,estimate; subset
+2050,IEA STEPS,available incl foundries,1480,,,,12,22,67,stock,projection; rounded shares sum to 101
+2050,IEA SDS,available incl foundries,1240,,,,10,16,74,stock,projection
+2021,global,recycled,680,,,,,,,facts23,estimate
+2022,global,used for steelmaking,630,,,,,,,oeall,lower bound
+annual,global,generated obsolete,650,,,650,,,,blog,estimate at 2024; year unspecified
+2050,global,available for recycling,900,,,,,,,blog,projection; scope ambiguous
+2050,global,steelmaking availability STEPS,1400,,,,,,,stock,projection
+2050,global,steelmaking availability SDS,1160,,,,,,,stock,projection
+annual,global,ferrous recycling,800,,,,,,,raw,lower bound; year unspecified
+2025,BIR key markets,used for steelmaking,480,,,,,,,bir,partial geography
+annual,BIR world,used for steelmaking,630,,,,,,,bir,estimate reported June 2026

@@ -1,0 +1,111 @@
+works,item,value,unit,year,source,note
+Duisburg-Nord,area,10,km2,2016,tl,just under
+Duisburg-Nord,roads,70,km,2016,tl,
+Duisburg-Nord,rail,300,km,2020,tr,approximate
+Schwelgern and Walsum,port logistics staff,300,people,2023,kh,approximate
+Schwelgern and Walsum,cargo handled,25000000,t/y,2023,kh,approximate all cargo
+Schwelgern and Walsum,cargo calendar mean,68493,t/day,2023,kh,estimate annual /365
+Duisburg-Nord,water reuse maximum,40,uses,2026,tw,circulating systems
+IJmuiden,area,7.5,km2,2026,ij,750 ha undated profile accessed 2026
+IJmuiden,roads,80,km,2026,ij,access year
+IJmuiden,rail,100,km,2026,ij,access year
+IJmuiden,belts,55,km,2026,ij,access year
+IJmuiden,seagoing calls,800,ships/y,2026,port,approximate access year
+IJmuiden,inland calls,1500,ships/y,2026,port,approximate access year
+IJmuiden,calls calendar mean,6.3,ships/day,2026,port,estimate 2300/365
+IJmuiden,ore or coal maximum,160000,t/ship,2026,port,access year
+IJmuiden,raw materials maximum,170000,t/ship,2026,ij,access year
+IJmuiden,grab,25,t/lift,2026,port,access year
+IJmuiden,largest grab,40,t/lift,2026,port,access year
+Dunkirk,steel capacity lower bound,6000000,t/y,2026,dk,strictly greater; stage unspecified; access year
+Dunkirk,Medway inbound,300,trains,2026,dk2,first ten months from December 2025
+Dunkirk,Medway lime and limestone,650000,t,2026,dk2,approximate first ten months
+Taranto,piers,4,piers,2026,tar,access year
+Taranto,rail,200,km,2026,tar,access year
+Taranto,roads,50,km,2026,tar,access year
+Taranto,belts,90,km,2026,tar,access year
+Pohang,area,9.5,km2,2019,pos,
+Gwangyang,area,21.35,km2,2019,pos,
+Pohang and Gwangyang,raw material yards,1.85,km2,2019,po,combined
+Pohang and Gwangyang,ore receipts,55000000,t/y,2019,po,combined approximate
+Pohang and Gwangyang,ore calendar mean,150685,t/day,2019,po,estimate annual /365
+Dangjin,three furnace design capacity,12440000,t HM/y,2013,hy,sum of rated capacities
+Linz,rail,130,km,2022,ld,
+Linz,pipes,500,km,2022,ld,all pipes
+Linz,channels,226,km,2022,ld,
+Linz,crude steel,5550000,t/y,2025,ln,
+Linz,ore,7050000,t/y,2025,ln,
+Linz,coal,1710000,t/y,2025,ln,
+Linz,crude steel calendar mean,15205,t/day,2025,ln,estimate annual /365
+Linz,ore calendar mean,19315,t/day,2025,ln,estimate annual /365
+Linz,coal calendar mean,4685,t/day,2025,ln,estimate annual /365
+Linz,water intake,597400000,m3/y,2025,ln,
+Linz,Danube water,571300000,m3/y,2025,ln,
+Linz,wastewater,62400000,m3/y,2025,ln,excludes once-through cooling
+Pecém port,nominal iron ore unloading,2400,t/h,2016,ul,
+Pecém port,elevator height,35,m,2016,ul,approximate
+Pecém port,boom,42,m,2016,ul,
+Baoshan,stacking,1500,t/h,2018,yard,
+Baoshan,reclaiming,1500,t/h,2018,yard,
+Sishen ore yard,stacking,3710,t/h,2004,yard,
+Sishen ore yard,reclaiming,6250,t/h,2004,yard,
+Schwelgern,blending bed,82000,t coal/bed,2026,kc,two beds; access year
+Schwelgern,coal tower,3000,t coal,2026,kc,access year
+Schwelgern,coal tower height,71,m,2026,kc,access year
+Linz,generating block 07,164,MW,2010,pw,capacity
+Linz,power station lower bound,300,MW,2010,pw,strictly greater
+Oita 1,strand length,80,m,2006,sn2,
+Oita 1,strand width,5,m,2006,sn2,
+Oita 1,wind boxes,21,count,2006,sn2,
+BREF 330 m2,dry sinter,10000,t/day,2012,jrc,earlier example
+BREF 210 m2,dry sinter,9600,t/day,2012,jrc,earlier example
+ISIJ pot A,front speed,24.7,mm/min,2025,ff2,laboratory
+ISIJ pot B,front speed,24.1,mm/min,2025,ff2,laboratory
+ISIJ pot C,front speed,21.5,mm/min,2025,ff2,laboratory
+ISIJ pot A,productivity,37.9,t sinter/m2/day,2025,ff2,laboratory
+ISIJ pot B,productivity,36.7,t sinter/m2/day,2025,ff2,laboratory
+ISIJ pot C,productivity,32.7,t sinter/m2/day,2025,ff2,laboratory
+Duisburg,shipborne inputs low,50000,t/day,2026,dpa0,reported range
+Duisburg,shipborne inputs high,60000,t/day,2026,dpa0,reported range
+Port Talbot,stove height,45,m,2023,st,approximate historical
+Port Talbot,stove diameter,8,m,2023,st,approximate historical
+Kalinganagar,TRT average,15,MW,2019,gas,FY 2018-19
+IEAGHG reference,coke plant staff,240,people,2012,mill,model
+IEAGHG reference,sinter staff,270,people,2012,mill,model
+IEAGHG reference,ironmaking staff,321,people,2012,mill,model
+IEAGHG reference,power station staff,40,people,2012,mill,model
+Linz,employees lower bound,11000,people,2024,lf,strictly greater including headquarters
+Linz,Erzberg ore trains low,3,round trips/day,2026,load1,one route
+Linz,Erzberg ore trains high,4,round trips/day,2026,load1,one route
+Linz,Erzberg ore,1800000,t/y,2026,load1,approximate
+Linz,Erzberg ore double wagon,138,t payload,2026,load1,
+Linz,Erzberg ore train,2070,t payload,2026,load1,calculated 15 x 138 maximum
+Linz,products shipped,4785676,t/y,2025,ln,LogServ and CargoServ
+Linz,products calendar mean,13111,t/day,2025,ln,estimate annual /365
+Linz,outbound rail,56.5,percent delivered mass,2025,ln,
+Linz,outbound ship,10.7,percent delivered mass,2025,ln,
+Linz,outbound truck,32.8,percent delivered mass,2025,ln,
+Torpedo study cycle 1,loaded iron,297,t HM,2025,tor2,table 3
+Torpedo study cycle 1,01 filling,65,min,2025,tor2,table 3
+Torpedo study cycle 1,02 transport and waiting,58,min,2025,tor2,table 3
+Torpedo study cycle 1,03 first pour,6,min,2025,tor2,table 3 rounded
+Torpedo study cycle 1,04 between pours,13,min,2025,tor2,table 3
+Torpedo study cycle 1,05 second pour,8,min,2025,tor2,table 3
+Torpedo study first ladle,initial temperature,1350,degC,2025,tor2,cycle 1
+Torpedo study first ladle,final temperature,1327,degC,2025,tor2,cycle 1
+Torpedo study first ladle,initial sulphur,0.060,mass percent,2025,tor2,cycle 1
+Torpedo study first ladle,final sulphur,0.002,mass percent,2025,tor2,cycle 1
+Torpedo study first ladle,injection,16.5,min,2025,tor2,cycle 1
+Torpedo study first ladle,slag removal,3.3,min,2025,tor2,cycle 1
+Torpedo study wall,layer 1,252,mm,2025,tor2,hot side
+Torpedo study wall,layer 2,204,mm,2025,tor2,
+Torpedo study wall,layer 3,20,mm,2025,tor2,
+Torpedo study wall,layer 4,10,mm,2025,tor2,
+Torpedo study wall,layer 5,30,mm,2025,tor2,steel shell
+IEA efficient BF,in coke,8.6,GJ/t HM,2007,iea,estimate Fig 5.6
+IEA efficient BF,in coal,4.9,GJ/t HM,2007,iea,estimate Fig 5.6
+IEA efficient BF,in hot blast,3,GJ/t HM,2007,iea,estimate Fig 5.6
+IEA efficient BF,out molten iron,9.8,GJ/t HM,2007,iea,estimate Fig 5.6
+IEA efficient BF,out top gas,4.8,GJ/t HM,2007,iea,estimate Fig 5.6
+IEA efficient BF,out slag,0.6,GJ/t HM,2007,iea,estimate Fig 5.6
+IEA efficient BF,out losses,1.2,GJ/t HM,2007,iea,estimate Fig 5.6

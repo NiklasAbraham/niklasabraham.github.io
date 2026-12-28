@@ -1,0 +1,8 @@
+ROUND 2 (27 December 2026). The article exists (../../_posts/2026-12-26-steel.md, text in prose/). This round adds more history, more explanation of the plant itself, and more numbers that can be DRAWN. Before you start, skim the notes that exist (notes/10_*.md, 20_*.md, 30_*.md) and do not repeat what they already hold; correct them where you find them wrong and say so.
+Extra rules for this round:
+- Numbers that can become a diagram matter most. For every chart series write a CSV into notes/data/<name>.csv (first line: header; a column "source" with the ref key per row; no invented or interpolated values; mark estimates in a column "note") and list the CSVs with one line each at the top of your Markdown file.
+- History: dates with their uncertainty, who found it, how it is known (radiocarbon, slag, metallography), and where scholars disagree. Prefer peer-reviewed papers, museum pages and excavation reports to popular pages. Say plainly when a familiar story is a legend.
+- Plant facts: say for which real plant or which range a number holds. Plain physical sizes (metres, tonnes, minutes, degrees, people) are worth more than adjectives.
+- For the history topics add a section "## Pictures": up to 15 images on Wikimedia Commons or museum open-access pages (exact file page URL, author, licence, what it shows) that would illustrate the section.
+- Requests to outside sites carry no personal name, project name or mail address.
+- Time limit 30 minutes. Ref keys must be unique inside your file.

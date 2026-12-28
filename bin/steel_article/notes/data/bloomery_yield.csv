@@ -1,0 +1,14 @@
+experiment,ore_kg,charcoal_kg,bloom_kg,stock_in_kg,product_kg,elapsed_h,person_h,source,note
+Loděnice model 1,20,45,,,2.2,4.5,,newb,approximate inputs and recovered pieces
+Interrupted experiment 2,19,30,3.8,,1.7,,,newb,estimated 13 kg ore reached blast plus wood
+80 cm bed,1.6,22.8,,,,2,,ty,smelting time alone
+50 cm bed,1.6,23.6,,,,2,,ty,smelting time alone
+Smelt 25 table 1,40.5,91,14,,,5.5,,sa,burn total as printed plus recycled solids
+Smelt 25 table 4,40.5,94,14,,,5.5,,sa,same run alternative fuel total
+Smelt 26 to billet,40.9,,13.5,,8.55,,,sa,estimated whole bloom equivalent
+Smelt 26 to bars,40.9,,13.5,,4.95,,,sa,estimated whole bloom equivalent
+Smelt 26 section to billet,,,,7.7,5,,11,sa,actual portion
+Billet portion to bar,,20.5,,0.538,0.312,,,sa,actual 155 minutes
+Whole chain to bars,,410,,,5,,115.3,sa,extrapolated model
+Modern Nittōho average,10000,12000,,,,70,,ta,estimated inputs and time for mixed kera
+Modern Nittōho average,,,3200,,,,,ke,estimated mixed kera output for corresponding tatara process

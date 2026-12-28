@@ -1,0 +1,255 @@
+year,pig_iron_Mt,crude_steel_Mt,pig_iron_original_long_tons,source,note
+1800,0.838239,,825000,mr,estimate converted from long tons
+1830,1.854286,,1825000,mr,estimate converted from long tons
+1850,4.826223,,4750000,mr,estimate converted from long tons
+1856,7.112328,,7000000,mr,estimate converted from long tons
+1865,9.398434,,9250000,mr,estimate converted from long tons
+1866,9.449236,,9300000,mr,estimate converted from long tons
+1867,10.008062,,9850000,mr,estimate converted from long tons
+1868,10.566888,,10400000,mr,estimate converted from long tons
+1869,11.760743,,11575000,mr,estimate converted from long tons
+1870,12.090958,,11900000,mr,estimate converted from long tons
+1870,12.15,,,gas2,includes BF ferroalloys; partly estimated
+1871,12.700586,,12500000,mr,estimate converted from long tons
+1872,14.148453,,13925000,mr,estimate converted from long tons
+1873,14.910488,,14675000,mr,estimate converted from long tons
+1874,13.716633,,13500000,mr,estimate converted from long tons
+1875,13.894441,,13675000,mr,estimate converted from long tons
+1875,14.0,,,gas2,includes BF ferroalloys; partly estimated
+1876,13.691232,,13475000,mr,estimate converted from long tons
+1877,13.894441,,13675000,mr,estimate converted from long tons
+1878,14.148453,,13925000,mr,estimate converted from long tons
+1879,14.173854,,13950000,mr,estimate converted from long tons
+1880,18.238042,,17950000,mr,estimate converted from long tons
+1880,18.55,,,gas2,includes BF ferroalloys; partly estimated
+1881,19.71131,,19400000,mr,estimate converted from long tons
+1882,21.082973,,20750000,mr,estimate converted from long tons
+1883,21.336985,,21000000,mr,estimate converted from long tons
+1884,19.787514,,19475000,mr,estimate converted from long tons
+1885,19.406496,,19100000,mr,estimate converted from long tons
+1885,19.55,,,gas2,includes BF ferroalloys; partly estimated
+1886,20.571375,,20246482,mr,estimate converted from long tons
+1890,27.87,,,gas2,includes BF ferroalloys; partly estimated
+1895,29.45,,,gas2,includes BF ferroalloys; partly estimated
+1900,41.16,,,gas2,includes BF ferroalloys; partly estimated
+1900,,28.3,,yrb,historical vintage
+1901,,31.0,,yrb,historical vintage
+1902,,34.5,,yrb,historical vintage
+1903,,36.1,,yrb,historical vintage
+1904,,36.3,,yrb,historical vintage
+1905,54.03,,,gas2,includes BF ferroalloys; partly estimated
+1905,,44.9,,yrb,historical vintage
+1906,,51.2,,yrb,historical vintage
+1907,,53.0,,yrb,historical vintage
+1908,,41.4,,yrb,historical vintage
+1909,,54.2,,yrb,historical vintage
+1910,,60.3,,yrb,historical vintage
+1910,66.5,,,dsi,rounded world production
+1911,,60.5,,yrb,historical vintage
+1911,64.4,,,dsi,rounded world production
+1912,,72.8,,yrb,historical vintage
+1912,73.7,,,dsi,rounded world production
+1913,,76.4,,yrb,historical vintage
+1913,79.0,,,dsi,rounded world production
+1914,,60.4,,yrb,historical vintage
+1914,56.3,,,dsi,rounded world production
+1915,,66.6,,yrb,historical vintage
+1915,50.5,,,dsi,rounded world production
+1916,,78.2,,yrb,historical vintage
+1916,74.3,,,dsi,rounded world production
+1917,,82.0,,yrb,historical vintage
+1917,71.9,,,dsi,rounded world production
+1918,,77.2,,yrb,historical vintage
+1918,65.2,,,dsi,rounded world production
+1919,,58.5,,yrb,historical vintage
+1919,50.9,,,dsi,rounded world production
+1920,,72.5,,yrb,historical vintage
+1920,61.3,,,dsi,rounded world production
+1921,,45.2,,yrb,historical vintage
+1921,36.7,,,dsi,rounded world production
+1922,,68.8,,yrb,historical vintage
+1922,70.0,,,dsi,rounded world production
+1923,,78.3,,yrb,historical vintage
+1923,68.5,,,dsi,rounded world production
+1924,,78.5,,yrb,historical vintage
+1924,76.9,,,dsi,rounded world production
+1925,,90.4,,yrb,historical vintage
+1925,76.9,,,dsi,rounded world production
+1926,,93.4,,yrb,historical vintage
+1926,78.9,,,dsi,rounded world production
+1927,,101.8,,yrb,historical vintage
+1927,86.8,,,dsi,rounded world production
+1928,,110.0,,yrb,historical vintage
+1928,88.9,,,dsi,rounded world production
+1929,,120.8,,yrb,historical vintage
+1929,98.5,,,dsi,rounded world production
+1930,,95.1,,yrb,historical vintage
+1930,80.2,,,dsi,rounded world production
+1931,,69.6,,yrb,historical vintage
+1931,55.7,,,dsi,rounded world production
+1932,,50.7,,yrb,historical vintage
+1932,39.8,,,dsi,rounded world production
+1933,,68.0,,yrb,historical vintage
+1933,49.4,,,dsi,rounded world production
+1934,,82.4,,yrb,historical vintage
+1934,63.0,,,dsi,rounded world production
+1935,,99.5,,yrb,historical vintage
+1935,74.4,,,dsi,rounded world production
+1936,,124.3,,yrb,historical vintage
+1936,91.6,,,dsi,rounded world production
+1937,,135.7,,yrb,historical vintage
+1937,104.0,,,dsi,rounded world production
+1938,,110.0,,yrb,historical vintage
+1938,82.9,,,dsi,rounded world production
+1939,,137.1,,yrb,historical vintage
+1939,102.0,,,dsi,rounded world production
+1940,,140.6,,yrb,historical vintage
+1940,110.0,,,dsi,rounded world production
+1941,,153.8,,yrb,historical vintage
+1941,110.0,,,dsi,rounded world production
+1942,,151.4,,yrb,historical vintage
+1942,103.0,,,dsi,rounded world production
+1943,,159.6,,yrb,historical vintage
+1943,105.0,172.0,,dsi,rounded world production
+1944,,151.2,,yrb,historical vintage
+1944,98.0,164.0,,dsi,rounded world production
+1945,,113.1,,yrb,historical vintage
+1945,71.7,101.0,,dsi,rounded world production
+1946,,111.6,,yrb,historical vintage
+1946,71.7,123.0,,dsi,rounded world production
+1947,,136.0,,yrb,historical vintage
+1947,90.7,123.0,,dsi,rounded world production
+1948,,155.3,,yrb,historical vintage
+1948,103.0,141.0,,dsi,rounded world production
+1949,,160.0,,yrb,historical vintage
+1949,105.0,145.0,,dsi,rounded world production
+1950,,191.6,,yrb,historical vintage
+1950,134.0,189.0,,dsi,rounded world production
+1950,,189,,ws26,includes estimates; crude rounded before 2024
+1951,,211.1,,yrb,historical vintage
+1951,151.0,211.0,,dsi,rounded world production
+1952,,211.6,,yrb,historical vintage
+1952,153.0,211.0,,dsi,rounded world production
+1953,,234.8,,yrb,historical vintage
+1953,169.0,235.0,,dsi,rounded world production
+1954,,223.8,,yrb,historical vintage
+1954,159.0,224.0,,dsi,rounded world production
+1955,,270.0,,yrb,historical vintage
+1955,193.0,269.0,,dsi,rounded world production
+1955,,270,,ws26,includes estimates; crude rounded before 2024
+1956,,283.5,,yrb,historical vintage
+1956,201.0,284.0,,dsi,rounded world production
+1957,,292.5,,yrb,historical vintage
+1957,212.0,293.0,,dsi,rounded world production
+1958,,274.3,,yrb,historical vintage
+1958,197.0,271.0,,dsi,rounded world production
+1959,,305.7,,yrb,historical vintage
+1959,224.0,305.0,,dsi,rounded world production
+1960,,346.4,,yrb,historical vintage
+1960,259.0,346.0,,dsi,rounded world production
+1960,,347,,ws26,includes estimates; crude rounded before 2024
+1961,,351.3,,yrb,historical vintage
+1961,256.0,352.0,,dsi,rounded world production
+1962,,360.1,,yrb,historical vintage
+1962,266.0,361.0,,dsi,rounded world production
+1963,,387.1,,yrb,historical vintage
+1963,281.0,387.0,,dsi,rounded world production
+1964,,433.4,,yrb,historical vintage
+1964,317.0,437.0,,dsi,rounded world production
+1965,,454.0,,yrb,historical vintage
+1965,335.0,459.0,,dsi,rounded world production
+1965,,456,,ws26,includes estimates; crude rounded before 2024
+1966,,472.7,,yrb,historical vintage
+1966,347.0,475.0,,dsi,rounded world production
+1967,,497.2,,yrb,historical vintage
+1967,350.0,494.0,,dsi,rounded world production
+1968,,530.0,,yrb,historical vintage
+1968,379.0,530.0,,dsi,rounded world production
+1969,,574.7,,yrb,historical vintage
+1969,411.0,574.0,,dsi,rounded world production
+1970,,595.4,,yrb,historical vintage
+1970,431.0,594.0,,dsi,rounded world production
+1970,,595,,ws26,includes estimates; crude rounded before 2024
+1971,,582.6,,yrb,historical vintage
+1971,430.0,581.0,,dsi,rounded world production
+1972,,630.3,,yrb,historical vintage
+1972,454.0,629.0,,dsi,rounded world production
+1973,,698.4,,yrb,historical vintage
+1973,501.0,698.0,,dsi,rounded world production
+1974,,708.9,,yrb,historical vintage
+1974,512.0,708.0,,dsi,rounded world production
+1975,,645.6,,yrb,historical vintage
+1975,479.0,644.0,,dsi,rounded world production
+1975,,644,,ws26,includes estimates; crude rounded before 2024
+1976,,676.7,,yrb,historical vintage
+1976,498.0,674.0,,dsi,rounded world production
+1977,,672.3,,yrb,historical vintage
+1977,488.0,673.0,,dsi,rounded world production
+1978,506.0,715.0,,dsi,rounded world production
+1979,532.0,745.0,,dsi,rounded world production
+1980,514.0,716.0,,dsi,rounded world production
+1980,,717,,ws26,includes estimates; crude rounded before 2024
+1981,502.0,707.0,,dsi,rounded world production
+1982,457.0,644.0,,dsi,rounded world production
+1983,463.0,663.0,,dsi,rounded world production
+1984,495.0,711.0,,dsi,rounded world production
+1985,499.0,718.0,,dsi,rounded world production
+1985,,719,,ws26,includes estimates; crude rounded before 2024
+1986,495.0,713.0,,dsi,rounded world production
+1987,509.0,734.0,,dsi,rounded world production
+1988,539.0,780.0,,dsi,rounded world production
+1989,546.0,784.0,,dsi,rounded world production
+1990,531.0,771.0,,dsi,rounded world production
+1990,,770,,ws26,includes estimates; crude rounded before 2024
+1991,509.0,737.0,,dsi,rounded world production
+1992,503.0,724.0,,dsi,rounded world production
+1993,507.0,730.0,,dsi,rounded world production
+1994,516.0,730.0,,dsi,rounded world production
+1995,536.0,752.0,,dsi,rounded world production
+1995,,753,,ws26,includes estimates; crude rounded before 2024
+1996,516.0,751.0,,dsi,rounded world production
+1997,540.0,797.0,,dsi,rounded world production
+1998,535.0,770.0,,dsi,rounded world production
+1999,539.0,784.0,,dsi,rounded world production
+2000,573.0,850.0,,dsi,rounded world production
+2000,,850,,ws26,includes estimates; crude rounded before 2024
+2001,585.0,852.0,,dsi,rounded world production
+2002,608.0,907.0,,dsi,rounded world production
+2003,673.0,974.0,,dsi,rounded world production
+2004,720.0,1060.0,,dsi,rounded world production
+2005,802.0,1140.0,,dsi,rounded world production
+2005,,1148,,ws26,includes estimates; crude rounded before 2024
+2006,881.0,1250.0,,dsi,rounded world production
+2007,956.0,1350.0,,dsi,rounded world production
+2008,931.0,1330.0,,dsi,rounded world production
+2009,919.0,1230.0,,dsi,rounded world production
+2010,1040.0,1430.0,,dsi,rounded world production
+2010,,1435,,ws26,includes estimates; crude rounded before 2024
+2011,1100.0,1520.0,,dsi,rounded world production
+2011,,1540,,ws26,includes estimates; crude rounded before 2024
+2012,1120.0,1520.0,,dsi,rounded world production
+2012,,1563,,ws26,includes estimates; crude rounded before 2024
+2013,1170.0,1620.0,,dsi,rounded world production
+2013,,1654,,ws26,includes estimates; crude rounded before 2024
+2014,1190.0,1670.0,,dsi,rounded world production
+2014,,1676,,ws26,includes estimates; crude rounded before 2024
+2015,1160.0,1610.0,,dsi,rounded world production
+2015,,1626,,ws26,includes estimates; crude rounded before 2024
+2016,1170.0,1630.0,,dsi,rounded world production
+2016,,1634,,ws26,includes estimates; crude rounded before 2024
+2017,1190.0,1740.0,,dsi,rounded world production
+2017,,1738,,ws26,includes estimates; crude rounded before 2024
+2018,1260.0,1820.0,,dsi,rounded world production
+2018,,1831,,ws26,includes estimates; crude rounded before 2024
+2019,1280.0,1870.0,,dsi,rounded world production
+2019,,1879,,ws26,includes estimates; crude rounded before 2024
+2020,1320.0,1880.0,,dsi,rounded world production
+2020,,1883,,ws26,includes estimates; crude rounded before 2024
+2021,1350.0,1950.0,,dsi,rounded world production
+2021,,1963,,ws26,includes estimates; crude rounded before 2024
+2022,,1889,,ws26,includes estimates; crude rounded before 2024
+2022,1300.7,,,ws24,includes estimates
+2023,,1904,,ws26,includes estimates; crude rounded before 2024
+2023,1311.0,,,ws25,includes estimates
+2024,1293.4,1886.8,,ws26,includes estimates; crude rounded before 2024
+2025,1271.2,1848.9,,ws26,includes estimates; crude rounded before 2024

@@ -1,0 +1,6 @@
+name,country,start,inner_volume_m3,hearth_m,t_per_day,tuyeres,source,note
+Jamshedpur H,India,2008-05-31,3814,13,7150,34,h,Design average t HM per operating day; peak 7850; working volume 3230 m3
+Jamshedpur I,India,2012-04-04,3814,13,8700,34,i,Design average t HM per operating day; peak 9100; working volume 3230 m3
+Dangjin 1,South Korea,2010-01-05,5250,14.8,11650,42,hy,Design average t HM per operating day; working volume 4525 m3
+Dangjin 2,South Korea,2010-11-23,5250,14.8,11650,42,hy,Design average t HM per operating day; working volume 4525 m3
+Dangjin 3,South Korea,2013-09-13,5250,14.8,12230,42,hy,Design average t HM per operating day; working volume 4525 m3

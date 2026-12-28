@@ -1,0 +1,8 @@
+stand,exit_thickness_mm,speed_m_s,force_MN,temp_C,source,note
+F1,22.91,0.89,22.425,1034,hp295,Table 2. Roll speed. Strip temperature estimated by online model.
+F2,13.02,1.56,19.074,994,hp295,Table 2. Roll speed. Strip temperature estimated by online model.
+F3,8.32,2.37,17.825,970,hp295,Table 2. Roll speed. Strip temperature estimated by online model.
+F4,5.68,3.46,15.474,956,hp295,Table 2. Roll speed. Strip temperature estimated by online model.
+F5,4.18,4.72,13.157,946,hp295,Table 2. Roll speed. Strip temperature estimated by online model.
+F6,3.16,6.25,11.524,933,hp295,Table 2. Roll speed. Strip temperature estimated by online model.
+F7,2.67,7.58,8.775,917,hp295,Table 2. Roll speed. Strip temperature estimated by online model.

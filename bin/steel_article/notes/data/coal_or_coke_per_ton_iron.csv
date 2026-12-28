@@ -1,0 +1,19 @@
+year,place,fuel,t_per_t_iron,source,note
+1721,Coalbrookdale New Furnace,coke,3.7,co,estimate Jan-Feb comparison from accounts
+1776,Horsehay,coal for coke,5.75,co,approximate period of comparison with Willey; excludes steam and roasting
+1829,Clyde,coal for coke,8.0625,cly,cold blast; printed specific rate; weekly numbers give 8.00
+1829,Clyde,coke,3.630631,cly,403/111 weekly
+1830,Clyde,coal for coke,5.1625,cly,hot blast; printed specific rate
+1830,Clyde,coke,2.320988,cly,376/162 weekly
+1833,Clyde,raw coal,2.2625,cly,hot blast; direct charge; printed specific rate
+1950,Japan,coke,0.912,jp,national
+1955,Japan,coke,0.713,jp,national
+1960,Japan,coke,0.617,jp,national
+1965,Japan,coke,0.507,jp,national
+1971,Japan,coke,0.447,jp,national; oil injection among changes
+2023,Tata Steel India standalone,coke,0.348,t26,FY23
+2024,Tata Steel India standalone,coke,0.339,t26,FY24
+2025,Tata Steel India standalone,coke,0.356,tat,FY25 originally reported; later comparative differs
+2025,Tata Steel India standalone,coke,0.365,t26,FY25 comparative; earlier presentation shows 0.356
+2026,Tata Steel India standalone,coke,0.354,t26,FY26
+2026,Tata Steel India standalone,coke,0.365,t26,estimate 1HFY27 ending September 2026

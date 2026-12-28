@@ -1,0 +1,91 @@
+year,geography,series,GJ_per_t_crude_steel,kgce_per_t_crude_steel,source,note
+1960,DE,WV,29.4,,gas2,
+1965,DE,WV,26.1,,gas2,
+1970,DE,WV,24.7,,gas2,
+1975,DE,WV,24.7,,gas2,
+1976,DE,WV,24.2,,gas2,
+1977,DE,WV,24.0,,gas2,
+1978,DE,WV,22.8,,gas2,
+1979,DE,WV,22.8,,gas2,
+1980,DE,WV,22.8,,gas2,
+1981,DE,WV,22.8,,gas2,
+1982,DE,WV,22.6,,gas2,
+1983,DE,WV,21.6,,gas2,
+1984,DE,WV,21.8,,gas2,
+1985,DE,WV,22.4,,gas2,
+1986,DE,WV,21.6,,gas2,
+1987,DE,WV,21.1,,gas2,
+1988,DE,WV,20.9,,gas2,
+1989,DE,WV,20.8,,gas2,
+1990,DE,WV,20.6,,gas2,
+1991,DE,WV,20.5,,gas2,
+1992,DE,WV,20.2,,gas2,
+1993,DE,WV,19.9,,gas2,
+1994,DE,WV,19.5,,gas2,
+1995,DE,WV,19.3,,gas2,
+1996,DE,WV,19.4,,gas2,
+1997,DE,WV,18.9,,gas2,
+1998,DE,WV,19.0,,gas2,
+1999,DE,WV,18.7,,gas2,
+2000,DE,WV,18.4,,gas2,
+2001,DE,WV,18.4,,gas2,
+2002,DE,WV,18.1,,gas2,
+2003,DE,WV,18.1,,gas2,
+2004,DE,WV,18.0,,gas2,
+2005,DE,WV,17.7,,gas2,
+2006,DE,WV,17.4,,gas2,
+2007,DE,WV,17.5,,gas2,
+2008,DE,WV,18.0,,gas2,
+2009,DE,WV,18.7,,gas2,
+2010,DE,WV,18.1,,gas2,
+2011,DE,WV,17.4,,gas2,
+2012,DE,WV,17.6,,gas2,
+2013,DE,WV,17.4,,gas2,
+2014,DE,WV,17.6,,gas2,
+2015,DE,WV,17.9,,gas2,
+2016,DE,WV,17.7,,gas2,
+2017,DE,WV,17.6,,gas2,
+2018,DE,WV,17.9,,gas2,
+2019,DE,WV,18.0,,gas2,
+2020,DE,WV,18.1,,gas2,
+2021,DE,WV,18.3,,gas2,
+2022,DE,WV,18.2,,gas2,p. 4
+2025,DE,WV,17.96,,wv26,excludes coke plants
+1960,DE-West,IISI,27.542,940,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1965,DE-West,IISI,25.0222,854,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1970,DE-West,IISI,23.7623,811,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1973,DE-West,IISI,22.4731,767,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1976,DE-West,IISI,23.4107,799,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1977,DE-West,IISI,23.4107,799,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1978,DE-West,IISI,21.9164,748,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1979,DE-West,IISI,21.8285,745,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1960,JP,IISI,21.2425,725,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1965,JP,IISI,19.7482,674,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1970,JP,IISI,19.5431,667,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1973,JP,IISI,20.3928,696,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1976,JP,IISI,21.3597,729,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1960,US,IISI,30.7943,1051,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1965,US,IISI,26.3993,901,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1970,US,IISI,27.1318,926,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1973,US,IISI,25.8133,881,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1976,US,IISI,26.5458,906,y1980,converted using 29.3 MJ/kgce per IISI 1978
+1978,US,IISI,26.1942,894,y1980,converted using 29.3 MJ/kgce per IISI 1978
+2007,World,worldsteel,20.27,,sall,route weighted
+2008,World,worldsteel,20.07,,sall,route weighted
+2009,World,worldsteel,20.71,,sall,route weighted
+2010,World,worldsteel,20.78,,sall,route weighted
+2011,World,worldsteel,20.11,,sall,route weighted
+2012,World,worldsteel,20.06,,sall,route weighted
+2013,World,worldsteel,20.57,,sall,route weighted
+2014,World,worldsteel,20.28,,sall,route weighted
+2015,World,worldsteel,20.54,,sall,route weighted
+2016,World,worldsteel,20.43,,sall,route weighted
+2017,World,worldsteel,19.84,,sall,route weighted
+2018,World,worldsteel,19.52,,sall,route weighted
+2019,World,worldsteel,19.82,,sall,route weighted
+2020,World,worldsteel,20.40,,sall,route weighted
+2021,World,worldsteel,21.00,,sall,route weighted
+2022,World,worldsteel,20.98,,sall,route weighted
+2023,World,worldsteel,21.23,,sust,route weighted
+2024,World,worldsteel,20.89,,sust,route weighted
+2025,World,worldsteel,21.19,,sust,route weighted

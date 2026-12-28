@@ -1,0 +1,52 @@
+year,place,tonnes_per_day_or_year,unit,source,note
+-1600,Great Orme,1,t copper/year district,go,lower estimate c. 1600–1400 BCE
+-1600,Great Orme,4,t copper/year district,go,upper estimate c. 1600–1400 BCE
+-320,Oberpullendorf,40,t iron/year basin,bur4,lower estimate Celtic peak c. 320–35 BCE
+-320,Oberpullendorf,60,t iron/year basin,bur4,upper estimate Celtic peak c. 320–35 BCE
+Roman,Bardown,0.03,t bloomery iron/day furnace,we2,model assumption converted from 30 kg
+Roman,Bardown,40,t iron/year settlement,we2,lower estimate
+Roman,Bardown,45,t iron/year settlement,we2,upper estimate
+Roman,Britain,2250,t iron/year province,po3,Healy model
+7th–11th centuries CE,Samanalawewa region,10,original tons steel/year region,sr,speculative estimate mass convention unstated
+Han,Guxingzhen,1,t pig iron/day furnace,gux1,disputed reconstruction see chi0
+1078,Song China,3300,t iron/year government receipts,so,approximate receipts only
+1078,Song China,114000,t iron/year empire,so,disputed Hartwell estimate using multiple years conversion as published
+1150–1350,Lapphyttan,0.1,original ton pig iron/day furnace,lpe,very approximate medieval reconstruction
+1543,Robertsbridge,210,original tons pig iron/year furnace,we2,inferred from forge accounts
+17th century,Saugus,1,original ton pig iron/day furnace,sau1b,historical letter
+1530,England,200,original tons pig iron/year furnace,nef,estimated decade average across 6 occupied furnaces
+1530,England,1200,original tons pig iron/year national,nef,estimated decade average as published
+1540,England,200,original tons pig iron/year furnace,nef,estimated decade average across 22 occupied furnaces
+1540,England,4400,original tons pig iron/year national,nef,estimated decade average as published
+1550,England,200,original tons pig iron/year furnace,nef,estimated decade average across 26 occupied furnaces
+1550,England,5200,original tons pig iron/year national,nef,estimated decade average as published
+1560,England,200,original tons pig iron/year furnace,nef,estimated decade average across 44 occupied furnaces
+1560,England,8800,original tons pig iron/year national,nef,estimated decade average as published
+1570,England,200,original tons pig iron/year furnace,nef,estimated decade average across 67 occupied furnaces
+1570,England,13400,original tons pig iron/year national,nef,estimated decade average as published
+1580,England,200,original tons pig iron/year furnace,nef,estimated decade average across 76 occupied furnaces
+1580,England,15200,original tons pig iron/year national,nef,estimated decade average as published
+1590,England,200,original tons pig iron/year furnace,nef,estimated decade average across 82 occupied furnaces
+1590,England,16400,original tons pig iron/year national,nef,estimated decade average as published
+1600,England,200,original tons pig iron/year furnace,nef,estimated decade average across 89 occupied furnaces
+1600,England,17800,original tons pig iron/year national,nef,estimated decade average as published
+1610,England,215,original tons pig iron/year furnace,nef,estimated decade average across 79 occupied furnaces
+1610,England,17000,original tons pig iron/year national,nef,estimated decade average as published
+1620,England,230,original tons pig iron/year furnace,nef,estimated decade average across 82 occupied furnaces
+1620,England,19000,original tons pig iron/year national,nef,estimated decade average as published
+1630,England,250,original tons pig iron/year furnace,nef,estimated decade average across 79 occupied furnaces
+1630,England,20000,original tons pig iron/year national,nef,estimated decade average as published
+1640,England,260,original tons pig iron/year furnace,nef,estimated decade average across 82 occupied furnaces
+1640,England,21000,original tons pig iron/year national,nef,estimated decade average as published
+1650,England,270,original tons pig iron/year furnace,nef,estimated decade average across 86 occupied furnaces
+1650,England,23000,original tons pig iron/year national,nef,estimated decade average as published
+1660,England,270,original tons pig iron/year furnace,nef,estimated decade average across 81 occupied furnaces
+1660,England,22000,original tons pig iron/year national,nef,estimated decade average as published
+1670,England,270,original tons pig iron/year furnace,nef,estimated decade average across 71 occupied furnaces
+1670,England,19000,original tons pig iron/year national,nef,estimated decade average as published
+1680,England,300,original tons pig iron/year furnace,nef,estimated decade average across 68 occupied furnaces
+1680,England,21000,original tons pig iron/year national,nef,estimated decade average as published
+1690,England,300,original tons pig iron/year furnace,nef,estimated decade average across 78 occupied furnaces
+1690,England,23000,original tons pig iron/year national,nef,estimated decade average as published
+1700,England,315,original tons pig iron/year furnace,nef,estimated decade average across 76 occupied furnaces
+1700,England,24000,original tons pig iron/year national,nef,estimated decade average as published

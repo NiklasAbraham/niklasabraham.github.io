@@ -1,0 +1,39 @@
+works,item,value,unit,year,source,note
+Schwelgern,batteries,2,count,2026,kc,access year design
+Schwelgern,chambers per battery,70,count,2026,kc,access year design
+Schwelgern,length,20.8,m,2026,kc,access year design
+Schwelgern,height,8.43,m,2026,kc,access year design
+Schwelgern,mean width,0.59,m,2026,kc,access year design
+Schwelgern,usable volume,93,m3,2026,kc,access year design
+Schwelgern,charge,79,t coal,2026,kc,access year as charged
+Schwelgern,coking,25,h,2026,kc,access year design
+Schwelgern,coke per push,55,t,2026,kc,approximate design; access year
+Schwelgern,pushes,133,pushes/day,2026,kc,planned plant total; access year
+Schwelgern,interval,10.83,min/push,2026,kc,estimate 1440/133; plant average
+Schwelgern,oven heating,1300,degC,2004,jrc,table 5.20 heating temperature
+Schwelgern,coke per push,56.6,t,2004,jrc,mean 
+Schwelgern,pushes,135,pushes/day,2004,jrc,table 5.20
+Schwelgern,output,7600,t coke/day,2004,jrc,reported
+Schwelgern,quench water,98,m3/batch,2004,jrc,gross
+Schwelgern,specific quench water,1.73,t water/t coke,2004,jrc,estimate 98/56.6 at 1 t/m3
+Schwelgern,tower height,70,m,2004,jrc,
+Schwelgern,outlet area,256,m2,2004,jrc,
+Schwelgern,tower dust mean,9,g/t coke,2004,jrc,March to April
+Schwelgern,tower dust maximum,12,g/t coke,2004,jrc,March to April
+Schwelgern,staff,320,people,2017,kl,whole plant
+Schwelgern,clean gas,155000,m3/h,2026,kc,access year conditions unspecified
+Schwelgern,gas gauge pressure,120,mbar,2026,kc,access year
+Dangjin,gross coking time,28.3,h,2015,kdy,design phases 1 and 2
+Dangjin,heating flue,1245,degC,2015,kdy,design average
+China Steel Taiwan,mean oven setting for 17 h,1240,degC,2023,tem,suggested
+China Steel Taiwan,mean oven setting for 18 h,1215,degC,2023,tem,suggested
+China Steel Taiwan,mean oven setting for 19 h,1190,degC,2023,tem,suggested
+IEAGHG reference,dry tar with naphthalene,41.1,kg/t dry coke,2012,mill,model
+IEAGHG reference,crude benzole,12.1,kg/t dry coke,2012,mill,model
+IEAGHG reference,sulphur,3,kg/t dry coke,2012,mill,model
+BREF dry quench,steam recovered,0.5,t steam/t coke,2012,jrc,approximate
+BREF wet CSQ,applied water,2,m3/t coke,2012,jrc,example
+BREF wet CSQ,recirculated water,1.5,m3/t coke,2012,jrc,example
+IEAGHG reference,batteries,3,count,2012,mill,model D1
+IEAGHG reference,chambers per battery,48,count,2012,mill,model D1
+IEAGHG reference,dry coal,1285.2,kg/t dry coke,2012,mill,model D1

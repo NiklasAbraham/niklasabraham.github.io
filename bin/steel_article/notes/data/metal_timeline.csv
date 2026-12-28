@@ -1,0 +1,27 @@
+year_start,year_end,region,event,source,note
+-8200,-7500,Çayönü,Worked copper,anat,site range
+-7800,-7600,Aşıklı Höyük,Copper beads,anat,site range
+-6000,-6000,Can Hasan,Hammered mace head,asi,approximate
+-5000,-4400,Vinča sites,Copper smelting residues,bel,approximate production window
+-1600,-1400,Great Orme,High copper output,go,estimated interval
+-1300,-1300,Uluburun,Copper and tin cargo,tl,approximate wreck date
+-3200,-3200,Gerzeh,Meteoritic iron,jam,approximate
+-2500,-2500,Alaca Höyük,Iron dagger,jam,approximate and origin debated
+-1400,-1301,Egypt,Tutankhamun dagger,eg,century label
+-1300,-1201,Anatolia,Hattušili letter on good iron,er2,century label
+-1000,-900,Tell Hammeh,Smelting charcoal sample A,ha,calibrated one sigma
+-940,-850,Tell Hammeh,Smelting charcoal sample B,ha,calibrated one sigma
+-1100,-901,Idalion,Probable quenched knives,er2,assemblage date
+375,415,India,Delhi pillar,del1,attributed reign
+601,1100,Sri Lanka,Monsoon furnaces,sr2,century bounds
+801,1200,Ferghana,Crucible steel,ak1,broad production horizon
+-117,-117,Han Empire,Iron monopoly approved,cn,textual date
+31,31,Nanyang,Du Shi appointed,chi0,bellows credited during tenure
+501,600,Northern China,Qiwu Huaiwen steel account,chi0,century of activity
+953,953,Cangzhou,Cast lion,li,dated casting
+967,967,Guangzhou,Eastern Iron Pagoda,li,dated casting
+1150,1350,Lapphyttan,Water-blown furnace and fineries,lpe,approximate mid-century dates
+1201,1300,Dürstel,Furnace II indirect ironmaking,du,century label
+1490,1490,Weald,Blast furnace adoption,we,regional chronology
+1543,1543,Buxted,Cannon casting,we2,renewal after earlier attempts
+1663,1663,Ouzom,Hydraulic trompes,cat2,approximate

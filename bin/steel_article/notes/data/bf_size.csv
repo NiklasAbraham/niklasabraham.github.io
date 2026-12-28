@@ -1,0 +1,20 @@
+year,furnace,volume_m3,volume_upper_m3,definition,hot_metal_t_day,capacity_Mt_year,source,note
+1550s,Panningridge UK,,,,0.762,,weald,estimate; accounting standard 15 imperial cwt/day
+1744-45 and 1754-56,Waldron UK,,,,1.422,,weald,estimate; assumes long tons; two campaigns
+1870s,largest US,283.2,424.8,unspecified,,,haer,estimate; ft3 converted to m3
+1901,Yawata Higashida 1 JP,495,,inner,,,jp,construction or start
+1916,Yawata 5 JP,595,,inner,,,jp,construction or start
+1937,Yawata Kukioka 3 JP,1112,,inner,,,jp,construction or start
+1940s,largest US,849.5,1132.7,unspecified,,,haer,estimate; ft3 converted to m3
+1970,UK mean installed,900,,working,865.8,,ifn,estimate; annual mean per existing furnace /365; metric assumed
+1971,Fukuyama 4 JP,4197,,inner,,,jp,construction or start
+1972,JP mean installed,2120,,working,4030.1,,ifn,estimate; annual mean per existing furnace /365; metric assumed; date conflict with IISI Table 27; omit from trend
+1973,SE mean installed,345,,working,534.2,,ifn,estimate; annual mean per existing furnace /365; metric assumed
+1973,West DE mean installed,1007,,working,1147.9,,ifn,estimate; annual mean per existing furnace /365; metric assumed
+1973,US mean installed,1100,,working,1183.6,,ifn,estimate; annual mean per existing furnace /365; metric assumed
+1976,Kashima 3 JP,5050,,inner,,,jp,construction or start
+1981,Fukuyama 3 JP,3220,,inner,,,jp,operating example
+1994,Oita 2 JP,5245,,inner,,,jp,operating example
+2011,Nagoya 3 JP,4300,,inner,,,jp,operating example
+2025,Angul II IN,5499,,useful,,5,ang,annual nameplate
+2025,Shagang 4 CN,5800,,reported,14000,,shan,December achieved rate

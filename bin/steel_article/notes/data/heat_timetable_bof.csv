@@ -1,0 +1,11 @@
+minute_start,minute_end,step,source,note
+0,5.2,Charge scrap and hot metal,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+5.2,20,Blow oxygen,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+20,20.3,First sample,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+20.3,20.8,Interval marked 0.5 min,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+20.8,22.6,Blow continues,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+22.6,22.9,Second sample,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+22.9,24.9,Post-stir,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+24.9,30.9,Tap into ladle,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+30.9,32.4,Wash lining with slag,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.
+32.4,33.6,Empty vessel,cip,Fig. 5-27. Cumulative rounded durations. Sum 33.6 vs stated 33.7 min. No correction added.

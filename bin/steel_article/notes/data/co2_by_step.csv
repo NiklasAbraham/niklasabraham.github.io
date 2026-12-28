@@ -1,0 +1,15 @@
+model_year,unit,step,kg_CO2_per_t_hot_rolled_coil,t_CO2_per_year,source,note
+2013,100,Flue Gas – Coke Oven,191.37,765495,refmill,model reference mill
+2013,100,Flare – Coke Oven,3.30,13196,refmill,model reference mill
+2013,200,Flue Gas – Sinter Plant (incl. CO emissions as CO2),289.46,1157825,refmill,model reference mill
+2013,300,Flue Gas – Hot Stoves,415.19,1660769,refmill,model reference mill
+2013,400/1300,HM Desulphurisation & Ancillaries (PCI Drying et. al.),7.76,31042,refmill,model reference mill
+2013,300,Flare – Blast Furnace,19.73,78931,refmill,model reference mill
+2013,500/600,"Flare (incl. losses) - BOF, Diffuse Emissions from SM",51.02,204089,refmill,model reference mill
+2013,700,Diffuse Emissions – Continuous Casting,0.80,3188,refmill,model reference mill
+2013,800,Flue Gas – Reheating Furnaces,57.71,230833,refmill,model reference mill
+2013,900,Diffuse Emissions – Hot Rolling Mills,0.04,179,refmill,model reference mill
+2013,1000,Flue Gas – Lime Plant,71.62,286493,refmill,model reference mill
+2013,1200,Flue Gas – Power Plant,982.13,3928513,refmill,model reference mill
+2013,1300,Ancillaries transport fuel emissions (trucks and rails),4.00,16000,refmill,model reference mill
+2013,,Total Emissions,2094.14,8376554,refmill,model reference mill; total is non-additive

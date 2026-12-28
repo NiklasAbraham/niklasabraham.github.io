@@ -23,6 +23,8 @@ The second ingredient is the one everybody would like to be rid of.
 
 Coal straight from the mine is no use at the top of a blast furnace. It softens and it smokes, and the weight above would crush it into a dense mass. So it is first baked without air. In a **coke oven**, a narrow chamber heated through its walls, the coal reaches 1,000 to 1,100 °C over 14 to 28 hours {% ref o:bref %}. Tar, gas and benzene leave. What stays is **coke**, a hard, porous, silvery-grey foam that is mostly carbon, with some ash. It takes about 1.3 kg of coal to make 1 kg {% ref o:bref %}. Only certain coals melt and set in this way. They are called coking or metallurgical coal and cost more than the kind burnt in power plants.
 
+{% include st-iso.html id="works-2" name="coke" title="From coal to coke: <em>push the oven</em>" caption="When the coal is done, the doors at both ends come off, a ram pushes the glowing cake out and the wagon takes it under the quenching tower. The ovens are drawn to scale after those at Schwelgern in Duisburg, 20.8 metres long, 8.43 metres high and 59 centimetres wide, but only twelve of the 70 in one battery. Hours are pressed into seconds, the machines around the ovens are simplified, and the 70 metre tower is drawn far too small." %}
+
 Coke does three jobs in the furnace, and it pays to keep them apart, because the whole question of coal-free steel is about replacing them one by one.
 
 1. **Chemistry.** It turns into carbon monoxide, which pulls the oxygen out of the ore.
@@ -39,6 +41,8 @@ The third raw material has been steel before.
 <h2 id="scrap" data-rail="Scrap">Scrap, the ore of rich countries</h2>
 
 Steel can be melted again and again. Between 630 and 700 million tonnes of scrap are used each year, depending on who counts {% ref m:bir m:facts %}. The trade sorts it by origin: **home scrap** from the steelworks itself, **prompt scrap** from factories that punch parts out of sheet, and **obsolete scrap** from things at the end of their life {% ref m:raw %}. The first two are clean and well known. The third is a mix of cars, washing machines and demolished buildings.
+
+{% include st-photo.html id="520_scrap_yard_port" title="A scrap yard on the Neckar" caption="The river harbour of Plochingen near Stuttgart, 2018. The scrap travels on by barge." %}
 
 Collection is good already. About 85 % of the steel in buildings and 90 % of that in cars is recovered at the end, though only half of that in household appliances and electronics {% ref m:sector %}. So the amount of scrap cannot simply be raised by trying harder. It is set by how much steel was put to use a generation or more ago. Mean lifetime is around 40 years {% ref c:scrb %}, which means that the steel poured into China's cities since 2000 will start to come back in large amounts from the 2040s.
 

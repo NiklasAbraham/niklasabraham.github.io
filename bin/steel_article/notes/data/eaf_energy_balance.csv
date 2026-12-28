@@ -1,0 +1,14 @@
+side,item,kWh_per_t,source,note
+in,electricity,351,teri,JICA 2009 via Table 9. Mass basis unspecified.
+in,oxidation of charge,229,teri,JICA 2009 via Table 9. Mass basis unspecified.
+in,fuel combustion,48,teri,JICA 2009 via Table 9. Mass basis unspecified.
+in,slag formation,14,teri,JICA 2009 via Table 9. Mass basis unspecified.
+in,electrode oxidation,23,teri,JICA 2009 via Table 9. Mass basis unspecified.
+in,other,35,teri,JICA 2009 via Table 9. Mass basis unspecified.
+out,liquid metal,397,teri,JICA 2009 via Table 9. Mass basis unspecified.
+out,exhaust gas,83,teri,JICA 2009 via Table 9. Mass basis unspecified.
+out,slag,59,teri,JICA 2009 via Table 9. Mass basis unspecified.
+out,transformer,26,teri,JICA 2009 via Table 9. Mass basis unspecified.
+out,cooling water,72,teri,JICA 2009 via Table 9. Mass basis unspecified.
+out,roof,4,teri,JICA 2009 via Table 9. Mass basis unspecified.
+out,other,59,teri,JICA 2009 via Table 9. Mass basis unspecified.

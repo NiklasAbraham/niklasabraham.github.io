@@ -1,0 +1,18 @@
+step,minutes_low,minutes_high,source,note
+No. 60 BOF cycle,33.7,33.7,cip,"Reported mean, Fig. 5-27"
+No. 50 top blown cycle,44,44,cip,
+RH decarburisation model,25,25,rh2,Simulation horizon
+SSAB DC EAF full shell cycle,87,87,cycle2,
+SSAB DC EAF powered interval,37,37,cycle2,
+Nominal tundish turnover,14.1,14.1,tu,"Estimate from casting volume rate and nominal fill, neglecting shrinkage"
+Thin slab inside active mould,0.233,0.233,k,Calculated 1 m / 4.29 m per min
+Ipatinga No. 4 record sequence,30733,30733,seq2,"512 h 13 min, 1059 heats"
+Yolbulan Baştuğ after revamp,41,41,energy,
+Walking beam Fig. 9,180,180,reheat2,Model case
+Kraków slab reheating,140,220,kr,Approximate. Same account gives 2.5 to 4 h.
+DP980 run-out travel,0.171,0.171,rot,Estimate from 118 m at constant 11.5 m/s
+Batch anneal and following steps,4320,10080,fmp22,3 to 7 days converted
+Hydrogen batch route,2880,4320,fmp22,2 to 3 days converted
+Continuous annealing and processing line,10,10,fmp22,Approximate
+Shougang Qian’an industrial reheat,120,120,cooling,
+Cubatão hot mill roll change,11.2,11.2,change,Mean after improvements

@@ -6,3 +6,49 @@ article.da figure[data-st]:not(.concept) { counter-increment: figno; min-height:
 @media (max-width: 640px) { .stl table { display: block; overflow-x: auto; font-size: 0.8rem; } .stl table td, .stl table th { min-width: 6.5rem; } }
 // phones: the title gets a line of its own under the number and the buttons
 @media (max-width: 640px) { article.da.stl figure.concept > header { flex-wrap: wrap; row-gap: 0.35rem; .concept-title { order: 9; flex: 1 1 100%; } } }
+// photographs: one picture, or two and three side by side at the same height
+.st-photo .media-stage { gap: 6px; background: #f4f6f9; img { flex: var(--ar) 1 0; min-width: 0; width: 100%; height: auto; max-height: 620px; object-fit: contain; } }
+.da .st-photo .media-stage img:only-child { flex: 0 1 auto; width: auto; max-width: 100%; max-height: 440px; }
+.st-credit { display: block; margin-top: 0.3rem; font-size: 0.86em; opacity: 0.78; }
+// phones: a chart keeps a readable size and scrolls inside its card, like the maps
+@media (max-width: 640px) { .st-chart .media-stage { overflow-x: auto; justify-content: flex-start; -webkit-overflow-scrolling: touch; img { width: 640px; max-width: none; max-height: none; flex: none; } } }
+// wide diagrams keep their size on a phone and scroll inside the card
+.st-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; svg { min-width: 700px; } }
+// the drawn steelworks: whole run (.st-works) and single units (.st-works.solo). The poster shows until the drawing is complete
+.st-works {
+  color: #04204b;
+  .w-nav { display: inline-flex; gap: 0.35rem; } .w-play { min-width: 7.6rem; } .w-flowwrap { display: inline-flex; align-items: center; gap: 0.5rem; min-width: 0; }
+  button:focus-visible, .w-stage:focus-visible { outline: 2px solid #0b4fc0; outline-offset: -2px; }
+  .w-stage { position: relative; overflow: hidden; height: clamp(400px, 34rem, 560px); background: #b9c4d2 center / cover no-repeat; cursor: grab; touch-action: pan-y; user-select: none; -webkit-user-select: none; &.drag { cursor: grabbing; } }
+  .w-stage canvas { display: block; opacity: 0; transition: opacity 0.35s; } .w-stage.ready canvas { opacity: 1; }
+  .w-labels { position: absolute; inset: 0; pointer-events: none; overflow: hidden; opacity: 0; } .w-stage.ready .w-labels { opacity: 1; }
+  .w-lab { position: absolute; left: 0; top: 0; background: #fff; border: 1px solid #04204b; border-radius: 6px; padding: 0.22rem 0.5rem 0.26rem; font-size: 0.78rem; line-height: 1.25; white-space: nowrap; b { display: block; font-weight: 600; } i { display: block; font-style: normal; font-size: 0.72rem; color: #5b6475; } }
+  .w-lab[hidden], .w-tip[hidden] { display: none; }
+  .w-tip { position: absolute; left: 0; top: 0; pointer-events: none; background: #04204b; color: #fff; font-size: 0.74rem; border-radius: 5px; padding: 0.18rem 0.45rem; white-space: nowrap; }
+  .w-zoom { position: absolute; right: 10px; bottom: 10px; display: flex; flex-direction: column; border: 1px solid rgba(15, 23, 42, 0.2); border-radius: 8px; overflow: hidden; button { width: 34px; height: 32px; border: 0; background: rgba(255, 255, 255, 0.94); color: #04204b; font-size: 1rem; cursor: pointer; } button + button { border-top: 1px solid rgba(15, 23, 42, 0.14); } }
+  .w-strip { position: relative; border-top: 1px solid rgba(15, 23, 42, 0.14); border-bottom: 1px solid var(--global-card-border); padding-bottom: 26px; canvas { display: block; cursor: ew-resize; touch-action: pan-y; } }
+  .w-ticks { position: absolute; left: 0; right: 0; bottom: 2px; height: 22px; }
+  .w-tick { position: absolute; transform: translateX(-50%); width: 23px; height: 21px; border: 1px solid rgba(15, 23, 42, 0.14); border-radius: 6px; background: #fff; color: #04204b; font-size: 0.68rem; padding: 0; cursor: pointer; &:hover { border-color: #0b4fc0; } &.on { background: #0b4fc0; border-color: #0b4fc0; color: #fff; } }
+  .w-text { padding: 0.7rem 0.9rem 0.75rem; min-height: 6.6rem; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 0.1rem 1.8rem; align-content: start;
+    h4 { grid-column: 1 / -1; margin: 0 0 0.2rem; font-size: 1.02rem; font-weight: 650; display: flex; gap: 0.55rem; align-items: baseline; em { font-style: normal; font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.78rem; color: #b4552f; } }
+    p { margin: 0; font-size: 0.88rem; line-height: 1.55; color: #2b2f36; } dl { margin: 0; display: grid; grid-template-columns: 2.2rem 1fr; gap: 0.12rem 0.4rem; font-size: 0.82rem; line-height: 1.45; align-content: start; } dt { color: #6b7280; font-weight: 400; } dd { margin: 0; color: #2b2f36; } }
+  &.solo .w-stage { height: clamp(330px, 27rem, 430px); }
+  .w-steps { display: flex; flex-wrap: wrap; border-bottom: 1px solid var(--global-card-border); font-size: 0.8rem; color: #5b6475; span { flex: 1 1 auto; padding: 0.45rem 0.8rem; border-top: 3px solid #e4e9f1; transition: color 0.25s, border-color 0.25s; } b { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 0.72rem; font-weight: 600; margin-right: 0.15rem; } span.on { color: #04204b; border-color: #b4552f; background: #fbf7f4; } }
+}
+html.w-lock { overflow: hidden; } .st-works.big { position: fixed; inset: 0; z-index: 5000; margin: 0; border: 0; border-radius: 0; background: #fff; overflow: hidden; max-width: none; display: flex; flex-direction: column; > header, > figcaption { display: none; } .w-stage { flex: 1 1 0; min-height: 200px; height: auto; canvas { position: absolute; left: 0; top: 0; } } .w-text { height: 8.2rem; flex: none; overflow-y: auto; max-width: 1100px; } }
+@media (max-width: 700px) { .st-works { .w-stage { height: 430px; } &.solo .w-stage { height: 380px; } .w-flowwrap { order: 3; width: 100%; .bx-lbl { display: none; } } .w-flow { flex-wrap: wrap; button { white-space: nowrap; flex: 1 1 auto; border-bottom: 1px solid var(--global-card-border); } } .w-play { min-width: 6.6rem; } .bx-play, .bx-seg button, .bx-chip { padding-top: 0.42rem; padding-bottom: 0.42rem; }
+  .w-text { grid-template-columns: 1fr; gap: 0.45rem; min-height: 14rem; } .w-ticks { height: 26px; display: flex; justify-content: space-between; padding: 0 3px; } .w-tick { position: static; transform: none; width: 25px; height: 24px; border-radius: 5px; } .w-strip { padding-bottom: 32px; } .w-lab { font-size: 0.74rem; } &.big .w-stage { height: auto; } &.big .w-text { height: 13.4rem; min-height: 0; } } }
+// --- one style for all moving figures (bin/steel_article/anatomy/steel-anatomy.css) ---
+// House style of the moving figures inside the article: controls and small text like the machines' frame. Goes into _sass/_steel_article.scss when published
+.stl .st-num { font-family: 'JetBrains Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; }
+.stl .concept.tb .bx-ctrl .bx-lbl { text-transform: none; letter-spacing: 0; font-size: 0.72rem; color: #5a667d; }
+.stl .concept.tb .tb-out { font-weight: 500; font-variant-numeric: tabular-nums; }
+.stl .concept.tb .bx-range { accent-color: #04204b; }
+.stl .concept.tb .bx-chip, .stl .concept.tb .bx-play { font-size: 0.72rem; color: #04204b; border: 1px solid #cfd6e2; border-radius: 8px; padding: 0.3rem 0.7rem; background: #fff; }
+.stl .concept.tb .bx-chip:hover, .stl .concept.tb .bx-play:hover { border-color: #04204b; color: #04204b; }
+.stl .concept.tb .bx-seg { border-color: #cfd6e2; } .stl .concept.tb .bx-seg button { color: #04204b; border-color: #cfd6e2; padding: 0.3rem 0.7rem; } .stl .concept.tb .bx-seg button.on { background: #04204b; color: #fff; }
+.stl .concept.tb .concept-kind, .stl .st-iso .concept-kind { color: #5a667d; }
+// the machines
+.stl .st-iso .si-slot { min-height: 420px; } .stl .st-iso.on .si-slot { min-height: 0; } .stl .st-iso .si-slot > img { display: block; width: 100%; height: auto; }
+.stl .st-iso .iso button { font-family: inherit; }
+.stl .st-iso .iso label, .stl .st-iso .iso output { margin: 0; } .stl .st-iso .iso label { color: #5a667d; }

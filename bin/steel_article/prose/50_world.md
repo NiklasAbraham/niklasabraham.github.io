@@ -4,11 +4,13 @@
 
 In 1970 the largest producers were the United States, the Soviet Union and Japan. China made 18 million tonnes {% ref w:y1980 %}. In 2020 it made 1,065 million, more than the rest of the world together {% ref w:w21 %}. Few industries of this size have ever moved so fast.
 
-{% include st.html kind="race" title="The race, 1970 to 2025: <em>press play</em>" caption="Crude steel by country. Between the years with data (every five or ten years, yearly from 2020) the bars are interpolated. The Soviet Union is shown until 1990 and Russia after that, West and East Germany are added together. The numbers come from successive yearbooks and may differ slightly from later revisions." %}
+{% include st.html kind="race" title="The race, 1970 to 2025: <em>press play</em>" caption="Crude steel by country. The data come every five or ten years, and yearly from 2020; Play goes from one of these years to the next. The Soviet Union is shown until 1990 and Russia after that, West and East Germany are added together. The numbers come from successive yearbooks and may differ slightly from later revisions." %}
 
 In 2025 China made 961 million tonnes, 52 % of the total. India follows with 165, the USA with 82, Japan with 81, Russia with 68 and South Korea with 62. Germany is eighth with 34, behind Türkiye {% ref w:ws %}. In the first eleven months of 2026 India was up another 5 % and the USA 6 %, while China was down 3 % {% ref w:nov %}.
 
 {% include st-map.html file="steel-article/map_world.svg" title="Where steel is made" wide=true caption="Crude steel production in 2025, circle area in proportion to tonnes. Data: World Steel in Figures 2026." %}
+
+{% include st-fig.html src="steel-article/media/r2_companies.webp" title="The twenty largest steelmakers" caption="Crude steel in 2025, in million tonnes, counted by ownership. Warm: Chinese companies, eleven of the twenty. Data: World Steel in Figures 2026." %}
 
 The largest company, China Baowu, makes 125 million tonnes, nearly four times as much as all of Germany. ArcelorMittal is second with 63, Nippon Steel third with 58, now including U.S. Steel, which it bought in 2025 for 14 billion dollars {% ref w:ws w:nipclean %}. Washington let the sale pass only in exchange for a "golden share", which gives the government a say in closures, relocation and even the name {% ref w:nipclean %}. That should be read as a sign of how states look at steel. The mood is similar elsewhere: in July 2026 the United Kingdom took British Steel into public ownership {% ref w:brit %}.
 
@@ -19,7 +21,22 @@ How steel is made differs a great deal between countries.
 Three things decide the share: how much old steel a country has, what electricity and gas cost, and how old its furnaces are. China built its blast furnaces recently, and they have decades left. Beijing wanted 15 % electric steel by the end of 2025 {% ref c:ce %}. It got about 11 {% ref c:chn %}.
 
 {: .da-bridge}
-One country making half of everything has consequences for all the others.
+So much for the makers. Who uses it, and for what?
+
+<h2 id="use" data-rail="Who uses it">Four tonnes for everybody</h2>
+
+A country's need for steel follows a curve. Poor countries use little. When they build cities, roads and factories, consumption shoots up, and once these are standing it falls back to what is needed for replacement and machines. Germany used 347 kilograms per head in 2025, the USA 262, South Korea 844 {% ref d:ws26 %}. Korea's figure is so high because much of that steel leaves the country again, as ships and cars.
+
+{% include st-fig.html src="steel-article/media/r2_usegdp.webp" title="Rich countries do not use the most" caption="Finished steel used per head in 2025 against income per head, one dot per country. Exported goods count where the steel was worked and not where they are used. GDP at current dollars, without correction for price levels." %}
+
+{% include st-fig.html src="steel-article/media/r2_things.webp" title="From a paper clip to a ship" caption="Steel in single things, on a logarithmic scale, each from one published example or range. The paper clip is the weight of the whole object. For the Burj Khalifa only the reinforcing bars are counted." %}
+
+What has been built stays for a long time, and this is what makes the industry so slow to change. A model of Europe's steel assumes that a tin is in use for two years, a car for about 15 and a building for some fifty {% ref d:mfa %}. The steel for tomorrow's scrap has already been made.
+
+{% include st-fig.html src="steel-article/media/r2_life.webp" title="How long steel stays in use" caption="Mean life by use as assumed in a model of European steel flows, with the spread as a band. For buildings the model assumes 50 years, with a standard deviation of 23." %}
+
+{: .da-bridge}
+Still, one country makes half of everything, and that has consequences for all the others.
 
 <h2 id="overcapacity" data-rail="Too much of it">Too much of it</h2>
 

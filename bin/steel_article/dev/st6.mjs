@@ -1,0 +1,5 @@
+import { createRequire } from 'module'; const q = createRequire(process.env.HOME + '/code/Website/package.json'); const { chromium } = q('playwright'); const out = process.env.HOME + '/code/NiklasOS/040_desk/shots/steel/';
+const b = await chromium.launch({ executablePath: process.env.HOME + '/.cache/ms-playwright/chromium-1228/chrome-linux64/chrome' }), p = await b.newPage({ viewport: { width: 1280, height: 1000 } }); const err = []; p.on('pageerror', (e) => err.push(e.message)); p.on('console', (m) => m.type() === 'error' && err.push(m.text()));
+await p.goto('http://127.0.0.1:4013/blog/2026/steel/', { waitUntil: 'load' }); await p.evaluate(() => document.getElementById('works-run').scrollIntoView({ block: 'center' })); await p.waitForFunction(() => document.querySelector('#works-run .w-stage').classList.contains('ready'));
+await p.locator('#works-run .w-tick').nth(5).click(); for (const [k, ms] of [[0, 4500], [1, 14000], [2, 6000]]) { await p.waitForTimeout(ms); await p.locator('#works-run .w-stage').screenshot({ path: out + `st6_${k}.png` }); }
+console.log(err); await b.close();

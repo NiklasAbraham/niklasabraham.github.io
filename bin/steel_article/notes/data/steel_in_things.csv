@@ -1,0 +1,13 @@
+reference_year,object,steel_kg_or_low,steel_kg_high,source,note
+2012,Paper clip,0.0013,,clip,estimate; gross object mass as proxy
+2018,425 ml food can,0.05,,can,estimate; European steel can gross empty mass
+2018,Domestic refrigerator,32,,fridge2,estimate; average
+2018,Refrigerator LCI,47.6,,fridge,model; primary steel input
+2010,Bicycle,6.49,,bike,model; steel inputs 4.90 + 1.59 kg
+2025,EU passenger car,800,900,auto,estimate
+2023,4 MW onshore wind turbine,300000,600000,facts23,estimate
+2013,Maersk Triple-E container ship,60000000,,maersk,design estimate
+2026,Golden Gate Bridge,75293000,,gg,structural steel only; access year
+2026,Burj Khalifa,39000000,,burjh,reinforcement; access year
+2026,1 km single track,120420,,rail,two 60E1 rails only
+2010,1 km Nord Stream single pipeline,907680,,pipe,estimate; steel pipe before concrete coating

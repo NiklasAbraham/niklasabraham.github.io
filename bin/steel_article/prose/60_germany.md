@@ -4,7 +4,11 @@
 
 {% include st-fig.html src="steel-article/media/germany.webp" title="German crude steel since 2000" caption="Million tonnes a year, by process. The dip in 2009 was the financial crisis. Data: worldsteel yearbooks and the German steel association." %}
 
-Germany made 48.5 million tonnes in 2007 {% ref e:hist %} and 34.1 in 2025 {% ref e:ng %}. That is a loss of 30 %, most of it since 2018. In the first eleven months of 2026 production rose slightly, by 1.7 % {% ref e:de %}. About 74,400 people work in the industry {% ref e:eu %}.
+Germany made 48.5 million tonnes in 2007 {% ref e:hist %} and 34.1 in 2025 {% ref e:ng %}. That is a loss of 30 %, most of it since 2018. In the first eleven months of 2026 production rose slightly, by 1.7 % {% ref e:de %}. About 74,400 people work in the industry {% ref e:eu %}. In 1960 it was 417,000 in the west alone {% ref d:gas2 %}.
+
+{% include st-fig.html src="steel-article/media/r2_jobs.webp" title="Work in German steel" caption="Employees in the German steel industry in thousands, from the yearbook of its association. Until 1990 West Germany. Dots: single years before 1976, joined by straight lines. The series ends in 2022; the figure of 74,400 in the text is from a different count." %}
+
+Most of these jobs did not go to China. They went to machines. In 1960 West Germany made 34.1 million tonnes of steel {% ref w:wb %}, exactly as much as the whole country in 2025, with more than five times as many people.
 
 {% include st-map.html file="steel-article/map_germany.svg" title="German steelworks" caption="Large dots: works with blast furnaces. Small dots: larger electric steelworks. A selection. In Völklingen on the Saar steel is made in converters from hot metal that comes from Dillingen by rail." %}
 

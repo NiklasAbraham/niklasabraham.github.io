@@ -1,0 +1,111 @@
+year,region,percent,source,note
+1972,Listed countries,8.2,y1980,"Table 4, limited country coverage"
+1973,Listed countries,10,y1980,"Table 4, limited country coverage"
+1974,Listed countries,12.1,y1980,"Table 4, limited country coverage"
+1975,Listed countries,14.5,y1980,"Table 4, limited country coverage"
+1976,Listed countries,16.7,y1980,"Table 4, limited country coverage"
+1977,Listed countries,19.9,y1980,"Table 4, limited country coverage"
+1978,Listed countries,22.9,y1980,"Table 4, limited country coverage"
+1979,Listed countries,25.7,y1980,"Table 4, limited country coverage"
+1980,East Germany,14.2,y1990,"German Democratic Republic, Table 5"
+1980,Listed countries,30.1,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1980,West Germany,46,y1990,"FR Germany, Table 5"
+1981,East Germany,15.8,y1990,"German Democratic Republic, Table 5"
+1981,Listed countries,33.8,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1981,West Germany,53.6,y1990,"FR Germany, Table 5"
+1982,East Germany,17.2,y1990,"German Democratic Republic, Table 5"
+1982,Listed countries,39.6,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1982,West Germany,61.9,y1990,"FR Germany, Table 5"
+1983,East Germany,18.1,y1990,"German Democratic Republic, Table 5"
+1983,Listed countries,43,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1983,West Germany,71.8,y1990,"FR Germany, Table 5"
+1984,East Germany,25.6,y1990,"German Democratic Republic, Table 5"
+1984,Listed countries,46.9,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1984,West Germany,76.9,y1990,"FR Germany, Table 5"
+1985,East Germany,33.7,y1990,"German Democratic Republic, Table 5"
+1985,Listed countries,49.7,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1985,West Germany,79.5,y1990,"FR Germany, Table 5"
+1986,East Germany,36.5,y1990,"German Democratic Republic, Table 5"
+1986,Listed countries,52.4,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1986,West Germany,84.6,y1990,"FR Germany, Table 5"
+1987,East Germany,37.6,y1990,"German Democratic Republic, Table 5"
+1987,Listed countries,55.2,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1987,West Germany,88,y1990,"FR Germany, Table 5"
+1988,East Germany,39.6,y1990,"German Democratic Republic, Table 5"
+1988,Listed countries,58.5,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1988,West Germany,88.5,y1990,"FR Germany, Table 5"
+1989,East Germany,41,y1990,"German Democratic Republic, Table 5"
+1989,Listed countries,61.1,y1990,"Table 5, coverage differs from 1980 and 2000 editions"
+1989,West Germany,89.8,y1990,"FR Germany, Table 5"
+1990,FR Germany (transition year),91.3,y2000,"FR Germany as printed in Table 7, transition year"
+1990,World,59.1,y2000,Table 7
+1991,Germany,89.5,y2001,Table 7
+1991,World,62.9,y2001,Table 7
+1992,Germany,92,y2001,Table 7
+1992,World,65.3,y2001,Table 7
+1993,Germany,93.9,y2001,Table 7
+1993,World,69.1,y2001,Table 7
+1994,Germany,95.6,y2001,Table 7
+1994,World,72.7,y2001,Table 7
+1995,Germany,95.4,y2001,Table 7
+1995,World,75.8,y2001,Table 7
+1996,Germany,95.8,y2001,Table 7
+1996,World,78.6,y2001,Table 7
+1997,Germany,96,y2001,Table 7
+1997,World,80.8,y2001,Table 7
+1998,Germany,95.7,y2001,Table 7
+1998,World,83.3,y2001,Table 7
+1999,Germany,96.3,y2001,Table 7
+1999,World,84.5,y2001,Table 7
+2000,Germany,96.3,y2010,Table 4
+2000,World,87,y2010,Table 4
+2001,Germany,96,y2010,Table 4
+2001,World,87.3,y2010,Table 4
+2002,Germany,96.4,y2010,Table 4
+2002,World,89.2,y2010,Table 4
+2003,Germany,96.2,y2010,Table 4
+2003,World,90,y2010,Table 4
+2004,Germany,96.8,y2010,Table 4
+2004,World,90.2,y2010,Table 4
+2005,Germany,96.4,y2010,Table 4
+2005,World,91.7,y2010,Table 4
+2006,Germany,96.3,y2010,Table 4
+2006,World,92.2,y2010,Table 4
+2007,Germany,96.2,y2010,Table 4
+2007,World,92.4,y2010,Table 4
+2008,Germany,95.9,y2018,Table 4
+2008,World,93.4,y2018,Table 4
+2009,Germany,96.7,y2018,Table 4
+2009,World,94.7,y2018,Table 4
+2010,Germany,96.7,y2018,Table 4
+2010,World,94.9,y2018,Table 4
+2011,Germany,96.3,y2018,Table 4
+2011,World,95.1,y2018,Table 4
+2012,Germany,96.7,y2018,Table 4
+2012,World,95.5,y2018,Table 4
+2013,Germany,96.9,y2018,Table 4
+2013,World,95.7,y2018,Table 4
+2014,Germany,96.8,y2018,Table 4
+2014,World,96.1,y2018,Table 4
+2015,Germany,97,y2018,Table 4
+2015,World,96.3,y2018,Table 4
+2016,Germany,95.3,y2018,Table 4
+2016,World,96.2,y2018,Table 4
+2017,Germany,95.4,y2018,Table 4
+2017,World,96.2,y2018,Table 4
+2018,Germany,97.1,w2021,"estimate, e flag in source"
+2018,World,96.5,w2021,Total of above countries
+2019,Germany,95.3,w2022,"estimate, e flag in source"
+2019,World,96.6,w2022,Total of above countries
+2020,Germany,96.1,w2022,"estimate, e flag in source"
+2020,World,97,w2022,Total of above countries
+2021,Germany,97.5,w2024,"estimate, e flag in source"
+2021,World,96.4,w2024,Total of above countries
+2022,Germany,97.5,w2024,"estimate, e flag in source"
+2022,World,96.9,w2024,Total of above countries
+2023,Germany,97.7,w2026,"estimate, e flag in source"
+2023,World,97.5,w2026,Total of above countries
+2024,Germany,98,w2026,"estimate, e flag in source"
+2024,World,97.5,w2026,Total of above countries
+2025,Germany,98,w2026,"estimate, e flag in source"
+2025,World,97.4,w2026,Total of above countries

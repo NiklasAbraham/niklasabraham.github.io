@@ -1,0 +1,14 @@
+TOPIC 120 -> write notes/120_long_series.md. Data for diagrams that the article does not have yet. The CSVs are the product; the Markdown explains scope, definitions, breaks and sources.
+1. World crude steel by process, 1950 or earlier to 2025 (Bessemer/Thomas, open hearth, basic oxygen, electric; per cent) -> process_share.csv.
+2. World pig iron and crude steel output from 1800 or earlier to 2025 -> world_iron_steel_long.csv (USGS historical statistics DS 140, Mitchell, worldsteel yearbooks).
+3. Size of the largest or typical blast furnaces over time (inner volume m3 and t/day), 1500 to today -> bf_size.csv.
+4. Fuel or reductant rate of blast furnaces per tonne of hot metal over time (coke, coal, oil), 1750 to today, Germany (VDEh/Stahlinstitut series 1950-2023) and world -> bf_fuel_rate.csv.
+5. Energy per tonne of crude steel over time (IISI/worldsteel, USA, Germany, Japan) -> energy_intensity.csv.
+6. Hours of work per tonne over time (USA, Germany) and employment in steel (Germany since 1960, UK, USA, EU) -> steel_jobs.csv.
+7. Steel use per person against GDP per person, latest year, at least 30 countries, same source year for both (worldsteel, World Bank) -> use_vs_gdp.csv.
+8. Largest steel producers (companies) 2024 or 2025 top 20 with Mt -> top_companies.csv.
+9. CO2 per tonne and total by step of the integrated route (coke ovens, sinter, blast furnace, converter, casting, rolling, power plant) -> co2_by_step.csv.
+10. What a tonne of steel becomes: average lifetimes of steel in buildings, machinery, cars, packaging, and recycling rates by product -> lifetimes.csv.
+11. World scrap: how much is generated and used, split into home, prompt, obsolete, latest and forecast 2050 -> scrap.csv.
+12. Everyday objects: mass of steel in things (paper clip, food can, fridge, bicycle, car, wind turbine, container ship, Golden Gate Bridge, Burj Khalifa rebar, a kilometre of track, a kilometre of pipeline) -> steel_in_things.csv.
+Give for each file the exact table or page and check two or three values against a second source.

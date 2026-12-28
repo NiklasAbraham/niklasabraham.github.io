@@ -1,0 +1,411 @@
+# written by bin/steel_article/photos.py
+010_old_copper_tools:
+  w: 1400
+  h: 1182
+  ar: 1.184
+  by: Daderot
+  lic: CC0
+  lurl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Copper_knife,_spearpoints,_awls,_and_spud,_Late_Archaic_period,_Wisconsin,_3000_BC-1000_BC_-_Wisconsin_Historical_Museum_-_DSC03436.JPG
+  cut: false
+  alt: Hammered copper knife, spearpoints, awls and spud of the Late Archaic Old Copper Complex, laid out in a museum case with labels.
+040_oxhide_ingot:
+  w: 1400
+  h: 798
+  ar: 1.754
+  by: Zunkir
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Uluburun_copper_ingot_oxhide_shaped.jpg
+  cut: false
+  alt: A copper ingot of oxhide shape recovered from the Late Bronze Age Uluburun shipwreck.
+050_houmuwu_ding:
+  w: 1076
+  h: 1400
+  ar: 0.769
+  by: Mlogic
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:HouMuWuDingFullView.jpg
+  cut: false
+  alt: The Houmuwu ding, a very large rectangular bronze cauldron on four legs cast in the late Shang dynasty.
+060_tutankhamun_iron_dagger:
+  w: 1400
+  h: 318
+  ar: 4.403
+  by: Olaf Tausch
+  lic: CC BY 3.0
+  lurl: https://creativecommons.org/licenses/by/3.0
+  page: https://commons.wikimedia.org/wiki/File:Kairo_Museum_Eisendolch_Tutanchamun_01.jpg
+  cut: true
+  alt: The iron-bladed dagger of Tutankhamun with its gold handle, seen from the side.
+070_iron_bloom:
+  w: 1400
+  h: 1166
+  ar: 1.201
+  by: Morgan Riley
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Iron_bloom.jpg
+  cut: false
+  alt: A glowing iron bloom on a block being worked with a large hammer to drive out slag.
+075_bloomery_experiment:
+  w: 1196
+  h: 1400
+  ar: 0.854
+  by: Przykuta
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:%C5%9Awi%C4%99to_%C5%9Al%C4%85ska_piec_p.jpg
+  cut: true
+  alt: A reconstructed clay shaft furnace smoking during a smelting demonstration at a festival.
+080_delhi_iron_pillar:
+  w: 1400
+  h: 1383
+  ar: 1.012
+  by: Sujit kumar
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Iron_Pillar,_Delhi.jpg
+  cut: false
+  alt: The Iron Pillar of Delhi standing in front of a ruined arch in the Qutb complex, with a low fence around its base.
+095_hamon_edge:
+  w: 1400
+  h: 1191
+  ar: 1.175
+  by: Zaereth
+  lic: CC0
+  lurl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Katana_hardened_edge_pic_with_inset_of_nioi.JPG
+  cut: false
+  alt: A Japanese blade with its hardened edge (hamon) visible along its length, with an inset magnifying the fine structure.
+100_tatara_woodcut:
+  w: 1400
+  h: 1162
+  ar: 1.205
+  by: Redrawn by A. Ledebur
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Japanischer_Tatara-Ofen_mit_Fl%C3%BCgelgebl%C3%A4se_(18_Jahrhundert).jpg
+  cut: false
+  alt: Drawing of a Japanese tatara furnace with workers at the board bellows and feeding the fire.
+102_tamahagane:
+  w: 1305
+  h: 1023
+  ar: 1.276
+  by: さぱしあ
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Tamahagane_yao.jpg
+  cut: true
+  alt: A piece of tamahagane, the steel from a tatara furnace, displayed with a label.
+105_cangzhou_lion:
+  w: 1400
+  h: 892
+  ar: 1.57
+  by: ScareCriterion12
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:%E6%B2%A7%E5%B7%9E%E9%93%81%E7%8B%AE%E5%AD%902020_(4).jpg
+  cut: false
+  alt: The Iron Lion of Cangzhou, a large casting of 953 AD, propped by a steel support frame outdoors.
+130_charcoal_blast_furnace_sweden:
+  w: 1400
+  h: 933
+  ar: 1.501
+  by: Masugn
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Treh%C3%B6rnings_masugn_2015.JPG
+  cut: false
+  alt: A restored charcoal blast furnace with a red timber charging house above a stone base, beside a stream.
+160_coalbrookdale_by_night:
+  w: 1400
+  h: 895
+  ar: 1.564
+  by: Philip James de Loutherbourg
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Philipp_Jakob_Loutherbourg_d._J._002.jpg
+  cut: false
+  alt: 'Loutherbourg''s painting Coalbrookdale by Night: furnace fire lights the sky above dark buildings, with carts and iron castings in the foreground.'
+165_iron_bridge:
+  w: 1400
+  h: 907
+  ar: 1.544
+  by: Gordon Spicer
+  lic: CC BY-SA 2.0
+  lurl: https://creativecommons.org/licenses/by-sa/2.0
+  page: https://commons.wikimedia.org/wiki/File:Iron_Bridge_Telford_1970_-_geograph.org.uk_-_2276418.jpg
+  cut: false
+  alt: The cast-iron arch of the Iron Bridge over the River Severn, seen from the side.
+180_agricola_rennwerk:
+  w: 844
+  h: 1400
+  ar: 0.603
+  by: G. Agricola
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Rennwerk_(Kupferstich)_-_1556.jpg
+  cut: false
+  alt: A woodcut from Agricola's De re metallica of an iron hearth with water-driven bellows and workers handling the iron.
+190_midvale_crucible_shop:
+  w: 1400
+  h: 1038
+  ar: 1.349
+  by: Unknown photographer
+  lic: CC BY 2.0
+  lurl: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Workers_in_the_Midvale_Steel_Company_crucible_melting_shop,_ca._1887.jpg
+  cut: false
+  alt: Workers in the crucible melting shop of the Midvale Steel Company with crucibles and moulds on the floor.
+200_puddling_furnace_drawing:
+  w: 1400
+  h: 1069
+  ar: 1.31
+  by: Unknown engraver
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Four_puddler_t2p370.jpg
+  cut: false
+  alt: An engraved technical drawing of a simple puddling furnace in vertical sections and plan.
+211_turrach_bessemer:
+  w: 1400
+  h: 1025
+  ar: 1.366
+  by: Naturpuur
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Montanmuseum_Turrach,_Bessemer_Birne,_Seitenansicht,_Steiermark,_Austria_01.jpg
+  cut: false
+  alt: A preserved Bessemer converter tilted on its trunnions inside the Turrach mining museum.
+220_open_hearth_tapping:
+  w: 918
+  h: 1400
+  ar: 0.656
+  by: Pål-Nils Nilsson
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Tappning_av_martinugn.jpg
+  cut: true
+  alt: 'Tapping of an open-hearth (Martin) furnace: steel pours into a ladle with a bright glow.'
+230_menzel_eisenwalzwerk:
+  w: 1400
+  h: 869
+  ar: 1.611
+  by: Adolph von Menzel
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Adolph_Menzel_-_Eisenwalzwerk_-_Google_Art_Project.jpg
+  cut: false
+  alt: 'Menzel''s painting of an iron rolling mill: workers with tongs handle a glowing bloom at the rolls in a crowded hall.'
+320_coking_plant_quench_steam:
+  w: 1400
+  h: 880
+  ar: 1.591
+  by: Tbachner
+  lic: CC BY 3.0
+  lurl: https://creativecommons.org/licenses/by/3.0
+  page: https://commons.wikimedia.org/wiki/File:Kokerei_Schwelgern_Duisburg_2010.jpg
+  cut: false
+  alt: The Schwelgern coking plant with tall chimneys and a large white steam cloud from quenching.
+330_coke_oven_glow:
+  w: 1400
+  h: 984
+  ar: 1.423
+  by: Velela
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Coke_Ovens_Abercwmboi.jpg
+  cut: false
+  alt: A coke oven battery with stairs and platforms; one narrow oven opening glows orange.
+410_hot_stoves_duisburg:
+  w: 1292
+  h: 1400
+  ar: 0.923
+  by: DerHexer
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Cowper-Winderhitzer_Landschaftspark_Duisburg-Nord_(DerHexer).jpg
+  cut: true
+  alt: The Cowper hot stoves of the disused Duisburg-Nord ironworks seen from above.
+420_tuyeres:
+  w: 1400
+  h: 822
+  ar: 1.703
+  by: Mohanrajnp
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Blast_furnace_tuyeres.jpg
+  cut: true
+  alt: Tuyere stocks connect the blast main to the lower part of a blast furnace, seen on the furnace platform.
+431_torpedo_wagon_train:
+  w: 1400
+  h: 509
+  ar: 2.75
+  by: HarveyHenkelmann
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:Torpedowagen2.jpg
+  cut: false
+  alt: A torpedo ladle car on multiple bogies standing on rails.
+460_hkm_310:
+  w: 1400
+  h: 1050
+  ar: 1.333
+  by: Rainer Halama
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:HKM116310.jpg
+  cut: false
+  alt: 'Inside the HKM steel plant: a glowing furnace or converter area behind a crane hook, with a worker in protective clothing.'
+500_arc_furnace_georgsmarienhuette:
+  w: 1400
+  h: 1050
+  ar: 1.333
+  by: GMH official
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Elektrolichtbogen-Ofen_Georgsmarienh%C3%BCtte_GmbH.JPG
+  cut: false
+  alt: An electric arc furnace in operation with flames and fume rising from its roof and bright metal at the side.
+502_electric_furnace_pour:
+  w: 1400
+  h: 1084
+  ar: 1.292
+  by: Alfred T. Palmer
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:White-hot_steel_pours_like_water_from_a_35-ton_electric_furnace,_Allegheny_Ludlum_Steel_cropped_high_contrast.jpg
+  cut: false
+  alt: An electric furnace tilts and white-hot steel pours from its spout into a ladle.
+520_scrap_yard_port:
+  w: 1400
+  h: 931
+  ar: 1.504
+  by: Pjt56
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:HafenPlochingen-pjt1.jpg
+  cut: false
+  alt: A scrap yard on a river quay with large heaps of scrap, a material handler and a barge.
+540_hbi:
+  w: 1400
+  h: 1041
+  ar: 1.345
+  by: Borvan53
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Hot-briquetted_iron.JPG
+  cut: false
+  alt: Several pieces of hot-briquetted iron, the compacted form of direct-reduced iron.
+600_caster_model:
+  w: 1400
+  h: 933
+  ar: 1.501
+  by: Rama
+  lic: CC BY-SA 2.0 fr
+  lurl: https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en
+  page: https://commons.wikimedia.org/wiki/File:CNAM_maquette_d%27une_coul%C3%A9e_continue.jpg
+  cut: false
+  alt: A museum model of a continuous caster showing the curved strand between rollers.
+700_roughing_stand_witten:
+  w: 1400
+  h: 963
+  ar: 1.454
+  by: Schmimi1848
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Block-Grobstrasse_Witten.tif
+  cut: false
+  alt: A glowing bloom or slab runs on a roller table into a heavy rolling stand in a mill hall.
+750_coil_train_schwelgern:
+  w: 1400
+  h: 847
+  ar: 1.653
+  by: Maschinenjunge
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:1210-10~082_-_Pott_Duisburg_Stahlwerk_Hochofenbetrieb_Schwelgern.jpg
+  cut: true
+  alt: A long train of steel coils on wagons curves past the Schwelgern blast furnaces.
+440_cast_house_dabrowa:
+  w: 1400
+  h: 717
+  ar: 1.953
+  by: Borvan53
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:D%C4%85browa_G%C3%B3rnicza_Blast_Furnace_2_panoramic_2014_1.jpg
+  cut: false
+  alt: 'Inside a blast furnace cast house: glowing iron runs from the tapping area under a large roof.'
+450_converter_charging_duisburg:
+  w: 1400
+  h: 1050
+  ar: 1.333
+  by: Katpatuka
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:ThyssenKrupp_Duisburg_016.jpg
+  cut: false
+  alt: A tilted converter in a steel plant hall with flame and glow at its mouth.
+720_rod_mill_allevard:
+  w: 1400
+  h: 882
+  ar: 1.587
+  by: European Coal and Steel Community
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:ECSC_Financial_report_1989_Allevard_Laminoir_%C3%A0_rond.jpg
+  cut: false
+  alt: A glowing steel bar loops through guides at a rod rolling mill.
+760_galvanising_line_bochum:
+  w: 990
+  h: 1400
+  ar: 0.707
+  by: European Coal and Steel Community
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:ECSC_Financial_report_1991_Bochum_hot-dip_galvanizing_line.jpg
+  cut: false
+  alt: Tower section of a hot-dip galvanising line with steel strip and platforms.
+800_port_talbot_works:
+  w: 1400
+  h: 933
+  ar: 1.501
+  by: Lewis Clarke
+  lic: CC BY-SA 2.0
+  lurl: https://creativecommons.org/licenses/by-sa/2.0
+  page: https://commons.wikimedia.org/wiki/File:Neath_Port_Talbot_,_Steel_Works_-_geograph.org.uk_-_5502264.jpg
+  cut: false
+  alt: The Port Talbot steelworks with blast furnaces, chimney and sheds in front of the sea.
+d_glow:
+  w: 1400
+  h: 788
+  ar: 1.777
+  by: NatiSythen
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:KokereiProsper2011_20.jpg
+  cut: true
+  alt: A wagon full of glowing coke on its way to be quenched.
+d_ignition:
+  w: 1400
+  h: 788
+  ar: 1.777
+  by: Vyacheslav Bukharov
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0/
+  page: https://commons.wikimedia.org/wiki/File:%D0%93%D0%BE%D1%80%D0%BD_%D0%B0%D0%B3%D0%BB%D0%BE%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D1%8B.jpg
+  cut: true
+  alt: Sinter strand entering the ignition hood.
+d_castru:
+  w: 1400
+  h: 788
+  ar: 1.777
+  by: DDEKK
+  lic: CC0
+  lurl: https://creativecommons.org/publicdomain/zero/1.0/
+  page: https://commons.wikimedia.org/wiki/File:%D0%9F%D1%80%D0%BE%D0%B8%D0%B7%D0%B2%D0%BE%D0%B4%D1%81%D1%82%D0%B2%D0%BE_%D1%81%D0%BB%D1%8F%D0%B1%D0%BE%D0%B2_%D0%BD%D0%B0_%D0%9C%D0%9D%D0%9B%D0%97-1.jpg
+  cut: true
+  alt: Two glowing slabs leaving a continuous caster, with torch cutting.

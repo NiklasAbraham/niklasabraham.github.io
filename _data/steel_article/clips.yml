@@ -1,0 +1,27 @@
+# written by bin/steel_article/clips.py
+tap:
+  w: 1280
+  h: 720
+  by: "Vyacheslav Bukharov"
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:%D0%92%D1%8B%D0%BF%D1%83%D1%81%D0%BA_%D1%87%D1%83%D0%B3%D1%83%D0%BD%D0%B0_%D0%B8%D0%B7_%D0%B4%D0%BE%D0%BC%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D0%BF%D0%B5%D1%87%D0%B8.webm
+  cut: excerpt, cropped, tones evened
+  alt: Liquid iron shoots out of the taphole of a blast furnace, sparks fly to all sides
+ladlepour:
+  w: 1280
+  h: 720
+  by: "Damien Vicart"
+  lic: CC BY 3.0
+  lurl: https://creativecommons.org/licenses/by/3.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Vicart_-_Aci%C3%A9rie.webm
+  cut: excerpt, cropped, tones evened
+  alt: Liquid steel runs down a launder into a ladle under a crane hook
+slab:
+  w: 1280
+  h: 720
+  by: "Steel: A Symphony of Industry, American Iron and Steel Institute, 1936"
+  lic: public domain
+  page: https://archive.org/details/SteelASy1936
+  cut: excerpt, cropped, tones evened
+  alt: A white hot slab comes out of the reheating furnace onto a roller table in a cloud of steam, black and white

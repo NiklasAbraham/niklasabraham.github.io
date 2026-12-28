@@ -1,0 +1,6 @@
+process,charge_t,minutes,tonnes_per_hour,year,source,note
+Puddling,0.226796,120,0.113398,1908,fitch,estimate low input per furnace; wrought iron; Allegheny
+Puddling,0.272155,120,0.136078,1908,fitch,estimate high input same range; wrought iron
+Crucible four pots,0.181437,240,0.045359,1917,ch,illustrative US nominal batch output; actual input unspecified
+Bessemer,13.607771,20,40.823313,1917,ch,illustrative US nominal batch; heat interval not blow
+Open hearth,45.359237,480,5.669905,1917,ch,illustrative US nominal batch output; actual input unspecified
