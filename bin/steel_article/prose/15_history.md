@@ -4,7 +4,7 @@
 
 The first metal that people worked had never seen a furnace. It lay on the ground. Copper occurs here and there as pure lumps and sheets, and a stone hammer is enough to shape it. The oldest finds in any number come from Çayönü in south-eastern Anatolia: 113 small tools and beads, made between 8200 and 7500 BCE {% ref h:anat %}. Hammering makes copper hard and in the end brittle. Somebody at Aşıklı Höyük in central Anatolia knew the cure almost ten thousand years ago: the sheets for beads were heated between one round of blows and the next {% ref h:asi %}. This is annealing, the treatment that a [cold mill](#finishing) gives to car sheet today.
 
-{% include st-fig.html src="steel-article/media/r2_timeline.webp" title="From the first copper bead to 1,849 million tonnes" wide=true caption="A selection of dated finds and inventions in five overlapping traditions. The time axis is stretched towards the present: the first quarter of the picture covers nearly seven thousand years, the last quarter two hundred. Dots sit at the middle of the dated interval where only an interval is known." %}
+{% include st-fig.html src="steel-article/media/r2_timeline.webp" title="From the first copper bead to 1,849 million tonnes" wide=true caption="A selection of dated finds and inventions in five overlapping traditions. The time axis is stretched towards the present: the first quarter of the picture covers nearly seven thousand years, the last quarter two hundred. Dots sit at the middle of the dated interval where only an interval is known; orange marks liquid iron." %}
 
 About three thousand years went by before stone was turned into metal. In villages of the Vinča culture in today's Serbia, between about 5000 and 4400 BCE, potsherds were left covered in slag with frozen droplets of copper in it. The metal had been liquid, so the fire had reached about 1,083 °C {% ref h:bel %}. How hard is that? In a rebuilt furnace in Moravia, six blowpipes cut from elder wood brought 1,000 to 1,100 °C, just short of enough. A pair of lever bellows brought 1,200 and more, and the copper ran together {% ref h:bo %}.
 
@@ -18,7 +18,7 @@ Mining was an industry by then. The Great Orme mine in Wales gave between 232 an
 
 Iron ore is far more common than copper ore. That iron came thousands of years later has two reasons. Iron holds on to its oxygen more tightly, so the fire has to be richer in carbon monoxide {% ref h:elling %}. And pure iron melts at 1,538 °C, some 450 degrees above copper {% ref s:fe %}.
 
-{% include st-fig.html src="steel-article/media/r2_heat.webp" title="How hot people could make a fire" caption="Temperatures measured in rebuilt ancient furnaces and given for later ones, against three melting points. The bloomery reaches the melting point of iron only in a small spot in front of its air nozzle. Iron that has soaked up 4.3 per cent of carbon melts almost 400 degrees lower, which is the back door that China found first." %}
+{% include st-fig.html src="steel-article/media/r2_heat.webp" title="How hot people could make a fire" caption="Temperatures measured in rebuilt ancient furnaces and given for later ones, against three melting points; the bars have the colour of their heat. The bloomery reaches the melting point of iron only in a small spot in front of its air nozzle. Iron that has soaked up 4.3 per cent of carbon melts almost 400 degrees lower, which is the back door that China found first." %}
 
 {: .da-bridge}
 So for well over a thousand years people made iron without ever seeing it flow.

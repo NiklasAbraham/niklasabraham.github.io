@@ -8,7 +8,7 @@ That iron lies in thick beds is the work of early oceans. For a long time seawat
 
 The mines of the world produced about 2,600 million tonnes of usable ore in 2025: Australia 980, Brazil 420, India 310, China 290 {% ref o:usgs-ore %}. About 1,770 million tonnes were traded between countries, nearly all by sea, and China bought 1,260 of them {% ref o:req %}. It is one of the largest flows of any solid good, moved in ships of up to 400,000 tonnes {% ref o:valemax %}.
 
-{% include st-map.html file="steel-article/map_trade.svg" title="Where the ore and the coal travel" wide=true caption="The main sea routes of iron ore (warm) and metallurgical coal (dark). Arrows show the direction between large exporters and importers and are schematic: their width and course do not measure a flow. Quantities are in the text." %}
+{% include st-map.html file="steel-article/map_trade.svg" title="Where the ore and the coal travel" wide=true caption="The main sea routes of iron ore (grey) and metallurgical coal (dark). Arrows show the direction between large exporters and importers and are schematic: their width and course do not measure a flow. Quantities are in the text." %}
 
 A new name has joined the list. **Simandou** in Guinea holds ore with 65 % iron, needed more than 600 km of new railway, and started in November 2025 {% ref o:simstart o:winning %}. The two consortia together are designed for up to 120 million tonnes a year {% ref o:simstart %}. One of them ran at a rate of about 10 million in the third quarter of 2026 {% ref o:req %}. High-grade ore matters more than it used to, for a reason that comes up under [hydrogen](#hydrogen).
 

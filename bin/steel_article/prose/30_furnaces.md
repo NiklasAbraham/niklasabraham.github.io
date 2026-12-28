@@ -98,7 +98,7 @@ A tonne of steel takes 340 to 390 kilowatt-hours of electricity this way {% ref 
 
 The electrodes burn away as they work. And the furnace does not melt all the time. In the example below, two vessels share one electrode, and for almost half of its cycle a vessel stands without power while it is filled with scrap and waits for the electrode.
 
-{% include st-fig.html src="steel-article/media/r2_clocks.webp" title="One heat in a converter and in an arc furnace" wide=true caption="Two documented cycles on one clock, from the start of charging to the next. Gold: samples. They come from different works. The arc furnace is a slow one, because it waits for an electrode that is busy next door." %}
+{% include st-fig.html src="steel-article/media/r2_clocks.webp" title="One heat in a converter and in an arc furnace" wide=true caption="Two documented cycles on one clock, from the start of charging to the next. Dark: samples. The orange and yellow follow the heat of the bath, roughly. The two come from different works. The arc furnace is a slow one, because it waits for an electrode that is busy next door." %}
 
 For the grid an arc furnace is a difficult customer. A large one draws well over 100 megawatts, and because arcs flicker, so does the voltage of everybody nearby. One installation in Abu Dhabi, a furnace of 130 MVA, needed its own electronic compensation to meet the grid code {% ref m:grid %}. The [companion article on the grid](/blog/2026/electrical-grid/) explains why a strong connection matters here.
 

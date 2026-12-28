@@ -14,7 +14,7 @@ Post: `_posts/2026-12-26-steel.md` → `/blog/2026/steel/`. **Never edit the pos
 | Short clips of real film | `python3 clips.py` → `assets/steel-article/clips/`, `_data/steel_article/clips.yml`; shown by `{% include st-clip.html id="…" %}` |
 | Old 3D stills (Blender, in no figure since 27 Dec 2026) | `steel3d.sh`, `steel3d.py`, labels `steel3d_label.py` → `assets/steel-article/media/scene_*.webp` |
 | Maps (ConceptsPlots map kit) | `python3 maps.py [world trade germany early]` → `_includes/steel-article/` |
-| Data plots, the race and the cost table | `python3 plots.py [data strength rails electric prices germany ets supply stops co2]` |
+| Data plots (look: `figkit.anatomy` in `~/code/FigKit`, `STEEL_PLOTS=<folder>` writes a preview), the race and the cost table | `python3 plots.py [data strength rails electric prices germany ets supply stops co2]` |
 | Data plots of the second round (history, plant, market) | `python3 plots_r2.py [name ...]` (`plots_r2b.py` is its second half) → `media/r2_<name>.webp`; the sources are named in each function |
 | One tonne through the works (figure `flow`) | `python3 flow.py` sums the reference mill's tables → `assets/steel-article/flow.json` |
 | Photographs | `python3 photos.py`: the chosen ones of `photos/candidates.json` → `assets/steel-article/photos/` and `_data/steel_article/photos.yml` (author, licence, address), shown by `{% include st-photo.html id="…" %}` or `ids="a b"`; `photosheet.py` makes a contact sheet of the candidates |

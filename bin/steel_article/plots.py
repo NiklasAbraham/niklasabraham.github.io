@@ -1,13 +1,16 @@
 #!/usr/bin/env python3
-"""Data figures (matplotlib, style of bin/energy_article/style.py) -> assets/steel-article/media/*.webp, and the data file of the interactive
+"""Data figures (matplotlib, look: figkit.anatomy) -> assets/steel-article/media/*.webp, and the data file of the interactive
 figures -> assets/steel-article/steel.json. Numbers from notes/ (key in the comment).
     python3 bin/steel_article/plots.py [data strength rails electric prices germany ets supply stops co2]"""
-import importlib.util, json, pathlib, sys
+import json, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent
-sp = importlib.util.spec_from_file_location("st", H.parent / "energy_article" / "style.py"); s = importlib.util.module_from_spec(sp); sp.loader.exec_module(s)
-s.OUT = H.parents[1] / "assets" / "steel-article" / "media"
+sys.path.insert(0, str(pathlib.Path.home() / "code/FigKit"))      # the chart look of the anatomy figures, shared with the desk's reports
+from figkit import anatomy as an
+an.use(); plt = an.plt
+import os
 import numpy as np
-plt, INK, INK2, MUTED, RULE, BLUE, WARM, TEAL, VIOLET, GOLD = s.plt, s.INK, s.INK2, s.MUTED, s.RULE, s.BLUE, s.WARM, s.TEAL, s.VIOLET, "#C99A1E"
+OUT = pathlib.Path(os.environ.get("STEEL_PLOTS", H.parents[1] / "assets/steel-article/media"))      # STEEL_PLOTS=/tmp/x writes a preview
+def save(f, n): print("wrote", an.save(f, OUT / n))
 
 def data():
     """race: worldsteel yearbooks (w: table of selected years); cost: consumption table of the notes (c: calculator, after IEAGHG 2024 and Vogl 2018)"""
@@ -22,49 +25,39 @@ def data():
     p = H.parents[1] / "assets/steel-article/steel.json"; p.write_text(json.dumps(dict(race=race, cost=cost), ensure_ascii=False, separators=(",", ":")))
     n = cost["now"]; print({r["id"]: round(r["ore"] * n["ore"] + r.get("pellet", 0) * 140 + sum(r[k] * n[k] for k in ("scrap", "coal", "gas", "el", "h2", "co2")) + r["fix"], 1) for r in cost["routes"]})
 
-def hbar(rows, name, xlabel, fmt, size, xmax, col=BLUE):
-    f, a = plt.subplots(figsize=size)
-    for i, r in enumerate(rows[::-1]): a.barh(i, r[1], color=r[2] if len(r) > 2 else col, height=.62); a.text(r[1] + xmax * .008, i, fmt(r[1]), va="center", weight="semibold", fontsize=10.5)
-    a.set_yticks(range(len(rows)), [r[0] for r in rows[::-1]], fontsize=10.5, color=INK); a.tick_params(left=False); a.set_xlim(0, xmax); a.set_xlabel(xlabel); s.grid(a, "x"); s.save(f, name)
 def strength():  # s:tube, s:dp, s:press, s:wire, s:al2, s:conc
-    hbar([("Concrete C30/37", 2.9, MUTED), ("Aluminium 6082-T6", 310, MUTED), ("Structural steel S235", 360), ("Structural steel S355", 510), ("Dual-phase sheet, car body", 600), ("Press-hardened 22MnB5, door pillar", 1500), ("Piano wire, 1 mm", 2060, WARM)], "strength.webp", "Tensile strength, MPa", lambda v: f"{v:,.0f}" if v > 5 else f"{v}", (8.8, 3.3), 2350)
+    f, a = an.figure(8.8, 3.3); an.hbars(a, [("Concrete C30/37", 2.9, "white"), ("Aluminium 6082-T6", 310, "white"), ("Structural steel S235", 360), ("Structural steel S355", 510), ("Dual-phase sheet, car body", 600), ("Press-hardened 22MnB5, door pillar", 1500), ("Piano wire, 1 mm", 2060, "navy")], kind="mid", fmt=lambda v: f"{v:,.0f}" if v > 5 else f"{v}", unit_text="Tensile strength, MPa", xmax=2300); save(f, "strength.webp")
 def rails():  # s:price
-    f, a = plt.subplots(figsize=(8, 3.3)); D = [(1867, 166), (1870, 106.79), (1880, 67.52), (1890, 31.78), (1898, 17.62), (1899, 28.12)]; x, y = zip(*D); a.plot(x, y, "-o", color=WARM, lw=2.6, ms=6)
-    for (u, v), (dx, dy) in zip(D, [(8, 2), (8, 4), (8, 4), (4, 9), (-4, -17), (7, 5)]): a.annotate(f"${v:.0f}" , (u, v), (dx, dy), textcoords="offset points", weight="semibold")
-    a.set_ylim(0, 185); a.set_xlim(1865, 1903); a.set_ylabel("US dollars per long ton"); s.grid(a); s.save(f, "rails.webp")
+    f, a = an.figure(8.4, 3.4); D = [(1867, 166), (1870, 106.79), (1880, 67.52), (1890, 31.78), (1898, 17.62), (1899, 28.12)]; x, y = zip(*D); a.set_ylim(0, 185); a.set_xlim(1865, 1901); an.slab(a); an.line(a, x, y, dots="open", last=True)
+    for (u, v), (dx, dy) in zip(D, [(9, 3), (9, 6), (8, 8), (4, 11), (-12, -13), (-5, 13)]): an.num(a, u, v, f"${v:.0f}", dx, dy)
+    an.unit(a, "US dollars per long ton"); save(f, "rails.webp")
 def electric():  # w: process table 2025
-    R = [("Iran", 91.9), ("Italy", 90.1), ("Türkiye", 72.2), ("Spain", 71.7), ("United States", 71.3), ("India", 57.7), ("European Union", 45.8), ("Germany", 30.6, WARM), ("World", 30.3, INK2), ("South Korea", 27.0), ("Japan", 25.8), ("Brazil", 22.9), ("China", 10.6)]
-    hbar(R, "electric.webp", "Share of crude steel made in electric furnaces, 2025, %", lambda v: f"{v:.0f} %", (8.4, 4.4), 102)
+    R = [("Iran", 91.9), ("Italy", 90.1), ("Türkiye", 72.2), ("Spain", 71.7), ("United States", 71.3), ("India", 57.7), ("European Union", 45.8), ("Germany", 30.6, "navy"), ("World", 30.3, "mid"), ("South Korea", 27.0), ("Japan", 25.8), ("Brazil", 22.9), ("China", 10.6)]
+    f, a = an.figure(8.4, 4.9); an.hbars(a, R, fmt="{:.0f} %", unit_text="Share of crude steel made in electric furnaces, 2025", xmax=102); save(f, "electric.webp")
 def prices():  # w:pr21 pr24 pr26; own index-free plot in each market's currency would mislead, so only the two dollar series and the euro series, labelled
-    Y = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]; f, a = plt.subplots(figsize=(8.8, 3.8))
-    for v, c, n, dy in (([663, 647, 1769, 1122, 1015, 856, 937, 1136], WARM, "United States, $", 0), ([474, 471, 982, 907, 712, 627, 598, 677], BLUE, "Northern Europe, €", 0), ([483, 490, 728, 588, 504, 454, 413, 428], TEAL, "China, $", 0)): a.plot(Y, v, "-o", color=c, lw=2.6, ms=5); a.text(2026.12, v[-1] + dy, n, color=c, weight="bold", va="center"); a.text(2021, v[2] + 45, f"{v[2]:,}", ha="center", color=c, weight="semibold")
-    a.set_xlim(2018.8, 2027.9); a.set_ylim(0, 1950); a.set_xticks(Y, [str(y) for y in Y[:-1]] + ["H1 2026"]); a.set_ylabel("Hot-rolled coil, per tonne"); s.grid(a); s.save(f, "prices.webp")
+    Y = [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]; f, a = an.figure(8.8, 4); a.set_xlim(2018.8, 2026.2); a.set_ylim(0, 1950); a.set_xticks(Y, [str(y) for y in Y[:-1]] + ["H1 2026"]); a.set_yticks(range(0, 1801, 300), [f"{v:,}" for v in range(0, 1801, 300)]); an.slab(a)
+    for v, k, n, d in (([663, 647, 1769, 1122, 1015, 856, 937, 1136], "navy", "United States, $", "open"), ([474, 471, 982, 907, 712, 627, 598, 677], "slate", "Northern Europe, €", "full"), ([483, 490, 728, 588, 504, 454, 413, 428], "dash", "China, $", "full")): an.line(a, Y, v, k, d, n, dx=22); an.num(a, 2021, v[2], f"{v[2]:,}", 0, 12, ha="center")
+    an.unit(a, "Hot-rolled coil, per tonne"); save(f, "prices.webp")
 def germany():  # e: series 2000-2025
     B = [33.052, 31.654, 31.809, 31.377, 32.158, 30.857, 32.55, 33.535, 31.193, 21.335, 30.615, 30.079, 28.872, 29.185, 29.881, 30.054, 29.486, 30.29, 29.732, 27.722, 24.1, 28.1, 25.9, 25.6, 26.5, 23.6]; E = [13.324, 13.149, 13.206, 13.432, 14.216, 13.667, 14.674, 15.015, 14.639, 11.336, 13.215, 14.204, 13.789, 13.459, 13.062, 12.622, 12.594, 13.007, 12.703, 11.905, 11.5, 12.1, 11.0, 9.8, 10.8, 10.4]
-    x = np.arange(2000, 2026); f, a = plt.subplots(figsize=(9, 3.7)); a.bar(x, B, color=INK2, width=.78); a.bar(x, E, bottom=B, color=TEAL, width=.78); a.text(2025.9, B[-1] / 2, "blast furnace\nand converter", color=INK2, weight="semibold", ha="left", va="center", fontsize=11); a.text(2025.9, B[-1] + E[-1] / 2, "electric\nfurnace", color=TEAL, weight="semibold", fontsize=11, ha="left", va="center")
-    for y in (2007, 2009, 2025): t = B[y - 2000] + E[y - 2000]; a.text(y, t + .8, f"{t:.1f}", ha="center", weight="semibold")
-    a.set_ylim(0, 54); a.set_xlim(1999.3, 2025.7); a.set_ylabel("Crude steel, million tonnes"); s.grid(a); s.save(f, "germany.webp")
+    x = np.arange(2000, 2026); f, a = an.figure(9, 3.9); a.set_xlim(1999.3, 2025.7); a.set_ylim(0, 52); a.set_yticks(range(0, 51, 10)); a.grid(axis="y", color=an.GRID, lw=.8); an.columns(a, x, [[(b, "mid"), (e, "plain")] for b, e in zip(B, E)], width=.72, depth=3.6); a.set_xticks(range(2000, 2026, 5)); a.tick_params(axis="y", length=0)
+    an.name(a, 2025.36, B[-1] / 2, "blast furnace\nand converter", dx=11); an.name(a, 2025.36, B[-1] + E[-1] / 2, "electric\nfurnace", dx=11)
+    for y in (2007, 2009, 2025): t = B[y - 2000] + E[y - 2000]; an.num(a, y, t, f"{t:.1f}", 8 if y == 2025 else 1, 9, ha="center", halo=True)
+    an.unit(a, "Crude steel, million tonnes", dy=0); save(f, "germany.webp")
 def ets():  # e:ets
-    Y = list(range(2026, 2035)); V = [97.5, 95, 90, 77.5, 51.5, 39, 26.5, 14, 0]; f, a = plt.subplots(figsize=(8.4, 3.2)); a.bar(Y, V, color=BLUE, width=.7); a.bar(Y, [100 - v for v in V], bottom=V, color=WARM, alpha=.35, width=.7)
-    for y, v in zip(Y, V): a.text(y, v + 2 if v < 90 else v - 9, f"{v:g}", ha="center", weight="semibold", color=INK if v < 90 else "white")
-    a.text(2033.95, 60, "to be paid", ha="center", color=WARM, weight="bold", rotation=90, va="center"); a.text(2027.0, 40, "free", ha="center", color="white", weight="bold"); a.set_xticks(Y); a.set_ylim(0, 100); a.set_ylabel("% of the benchmark"); s.save(f, "ets.webp")
+    Y = list(range(2026, 2035)); V = [97.5, 95, 90, 77.5, 51.5, 39, 26.5, 14, 0]; f, a = an.figure(8.4, 3.5); a.set_ylim(0, 100); a.set_xlim(2025.5, 2034.55); a.set_yticks([]); an.columns(a, Y, [[(v, "mid"), (100 - v, "diag")] for v in V], width=.72, depth=5); a.set_xticks(Y)
+    for y, v in zip(Y, V): an.num(a, y, min(v, 91) if v else 0, f"{v:g}", 0, -10 if v > 12 else 11, ha="center", bbox=dict(facecolor="white", edgecolor="none", pad=1.6) if not v else None)
+    an.name(a, 2032.0, 62, "to be paid for", ha="center", halo=True, size=11); an.name(a, 2027.0, 45, "free", ha="center", size=11); an.unit(a, "% of the benchmark", dy=2); save(f, "ets.webp")
 def supply():  # f:eu-crm
-    hbar([("Niobium, processed", 100), ("Vanadium, processed", 100), ("Manganese ore", 96), ("Iron ore", 77, WARM), ("Nickel, processed", 75), ("Coking coal", 66, WARM), ("Chromium, processed", 42)], "supply.webp", "Share of EU demand that is imported, % (2023 assessment, mostly 2016 to 2020 data)", lambda v: f"{v} %", (8.4, 3.1), 112)
+    f, a = an.figure(8.4, 3.2); an.hbars(a, [("Niobium, processed", 100), ("Vanadium, processed", 100), ("Manganese ore", 96), ("Iron ore", 77, "navy"), ("Nickel, processed", 75), ("Coking coal", 66, "navy"), ("Chromium, processed", 42)], fmt="{} %", unit_text="Share of EU demand that is imported (2023 assessment, mostly 2016 to 2020 data)", xmax=112); save(f, "supply.webp")
 def stops():  # f:banking cosipa pohang-restart pohang
-    f, a = plt.subplots(figsize=(9.6, 3.5)); R = [("Hearth still hot", 3, 7, "#E8792F"), ("Hearth solid but warm", 14, 21, WARM), ("Better to lower the charge", 21, 730, INK2)]
-    for i, (n, x0, x1, c) in enumerate(R): y = 6.6 - i; a.barh(y, x1 - x0, left=x0, height=.6, color=c); a.text(x1 * 1.12 if i < 2 else x0 * 1.15, y, n, va="center", weight="semibold", color=INK if i < 2 else "white")
-    P = [("Cosipa, Brazil, 2007: off for 2.2 days, hearth chilled, normal again after 10 more", 2.2, 12.2), ("Pohang no. 3, Korea, 2022: flooded, back after 4 days", .15, 4), ("The whole Pohang works: 135 days", .15, 135), ("Tubarão no. 2, Brazil: restarted after 2 years, an exception", .15, 730)]
-    for i, (n, x0, x1) in enumerate(P):
-        y = 3.4 - i; a.plot([.15, x1], [y, y], color=BLUE, lw=2); a.plot(x1, y, "o", color=BLUE, ms=8); 
-        if i == 0: a.plot([.15, 2.2], [y, y], color=BLUE, lw=6, solid_capstyle="butt")
-        a.text(.16, y + .24, n, fontsize=9.8, color=INK, bbox=dict(facecolor="white", edgecolor="none", pad=.6), va="bottom")
-    a.set_xscale("log"); a.set_xlim(.14, 1100); a.set_ylim(-.3, 7.2); a.set_yticks([]); a.spines["left"].set_visible(False); a.set_xticks([1, 3, 7, 21, 90, 365, 730], ["1 day", "3 days", "1 week", "3 weeks", "3 months", "1 year", "2 years"]); a.minorticks_off(); a.grid(axis="x", color="#e6eaf1", lw=.8); a.set_axisbelow(True); s.save(f, "stops.webp")
+    f, a = an.figure(9.6, 3.9); a.set_xscale("log"); a.set_xlim(.14, 900); a.set_ylim(-.5, 7.3); a.set_yticks([]); a.spines["left"].set_visible(False); an.ruler(a, [1, 3, 7, 21, 90, 730], ["1 day", "3 days", "1 week", "3 weeks", "3 months", "2 years"])
+    for y, n, x0, x1, k in ((6.6, "Hearth still hot", 3, 7, 1250), (5.6, "Hearth solid but warm", 14, 21, 640), (4.6, "Better to lower the charge", 21, 730, "plain")): an.Block(a, x0, y - .29, x1, y + .29, k); an.name(a, x1 if x1 < 100 else x0, y, n, dx=13 if x1 < 100 else 9)
+    P = [("Cosipa, Brazil, 2007: off for 2.2 days, hearth chilled, normal again after 10 more", 2.2, 12.2), ("Pohang no. 3, Korea, 2022: flooded, back after 4 days", 4, 4), ("The whole Pohang works: 135 days", 135, 135), ("Tubarão no. 2, Brazil: restarted after 2 years, an exception", 730, 730)]
+    for i, (n, x1, x2) in enumerate(P): y = 3.2 - i; an.Block(a, .15, y - .12, x2, y + .12, depth=5, parts=[(x1, "slate" if i == 0 else "mid")] + ([(x2, "white")] if x2 > x1 else [])); a.annotate(n, (.15, y + .12), (3, 5), textcoords="offset points", fontsize=9.6, color=an.INK, va="bottom", bbox=dict(facecolor="white", edgecolor="none", pad=.8), zorder=6)
+    save(f, "stops.webp")
 def co2():  # c:ws (routes) c:bfs (stacks of a reference works, 2,090 kg per t of coil)
-    f, (a, b) = plt.subplots(1, 2, figsize=(10.4, 3.3), width_ratios=(1, 1.25)); R = [("Blast furnace", 2.38, WARM), ("Direct reduction,\nmostly natural gas", 1.47, GOLD), ("Scrap, electric", .73, TEAL)]
-    for i, (n, v, c) in enumerate(R[::-1]): a.barh(i, v, color=c, height=.6); a.text(v + .04, i, f"{v}", va="center", weight="semibold")
-    a.set_yticks(range(3), [r[0] for r in R[::-1]], color=INK, fontsize=10.5); a.set_xlim(0, 2.8); a.tick_params(left=False); a.set_xlabel("t CO₂ per t of crude steel, world 2025"); s.grid(a, "x")
-    Q = [("Power plant, burning furnace gas", 47.0), ("Hot stoves of the blast furnace", 21.2), ("Sinter plant", 13.9), ("Coke ovens", 9.3), ("Lime, rolling, casting", 6.2), ("Converter", 2.4)]
-    for i, (n, v) in enumerate(Q[::-1]): b.barh(i, v, color=INK2, height=.6); b.text(v + .8, i, f"{v:.0f} %", va="center", weight="semibold")
-    b.set_yticks(range(6), [q[0] for q in Q[::-1]], color=INK, fontsize=10.5); b.set_xlim(0, 56); b.tick_params(left=False); b.set_xlabel("Which chimney it leaves by, integrated works"); s.grid(b, "x"); f.tight_layout(w_pad=2.5); s.save(f, "co2.webp")
+    f, (a, b) = an.figure(10.8, 3.4, 1, 2, width_ratios=(1, 1.2)); an.hbars(a, [("Blast furnace", 2.38, "navy"), ("Direct reduction,\nmostly natural gas", 1.47, "mid"), ("Scrap, electric", .73)], fmt="{}", unit_text="t CO₂ per t of crude steel, world 2025", xmax=2.9, height=.5)
+    an.hbars(b, [("Power plant, burning furnace gas", 47.0), ("Hot stoves of the blast furnace", 21.2), ("Sinter plant", 13.9), ("Coke ovens", 9.3), ("Lime, rolling, casting", 6.2), ("Converter", 2.4)], fmt="{:.0f} %", unit_text="Which chimney it leaves by, integrated works", xmax=57); f.tight_layout(w_pad=2.5); save(f, "co2.webp")
 if __name__ == "__main__":
     for n in sys.argv[1:] or ["data", "strength", "rails", "electric", "prices", "germany", "ets", "supply", "stops", "co2"]: globals()[n]()

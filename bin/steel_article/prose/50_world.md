@@ -10,7 +10,7 @@ In 2025 China made 961 million tonnes, 52 % of the total. India follows with 165
 
 {% include st-map.html file="steel-article/map_world.svg" title="Where steel is made" wide=true caption="Crude steel production in 2025, circle area in proportion to tonnes. Data: World Steel in Figures 2026." %}
 
-{% include st-fig.html src="steel-article/media/r2_companies.webp" title="The twenty largest steelmakers" caption="Crude steel in 2025, in million tonnes, counted by ownership. Warm: Chinese companies, eleven of the twenty. Data: World Steel in Figures 2026." %}
+{% include st-fig.html src="steel-article/media/r2_companies.webp" title="The twenty largest steelmakers" caption="Crude steel in 2025, in million tonnes, counted by ownership. Dark: Chinese companies, eleven of the twenty. Data: World Steel in Figures 2026." %}
 
 The largest company, China Baowu, makes 125 million tonnes, nearly four times as much as all of Germany. ArcelorMittal is second with 63, Nippon Steel third with 58, now including U.S. Steel, which it bought in 2025 for 14 billion dollars {% ref w:ws w:nipclean %}. Washington let the sale pass only in exchange for a "golden share", which gives the government a say in closures, relocation and even the name {% ref w:nipclean %}. That should be read as a sign of how states look at steel. The mood is similar elsewhere: in July 2026 the United Kingdom took British Steel into public ownership {% ref w:brit %}.
 

@@ -13,6 +13,11 @@ al-folio Jekyll site, self-hosted on niklas-abraham.de. Deploy from this folder 
 - **The post is about the subject, not about what prompted it.** No opener, section, note or caption about the reel, video or
   post Niklas sent (no "I saw a short video", no claim-by-claim check) unless he asks for one; keep the facts worth keeping in the
   normal sections. Niklas, 22 Dec 2026, on the tunnel-boring-machine post.
+- **A new post with anatomy figures has its plots, charts and maps in the anatomy chart style** (Niklas, 28 Dec 2026): shallow solids in
+  navy-grey, one navy item, colour only for heat. `~/code/FigKit/figkit/anatomy.py` for pictures, `~/code/FigKit/web/anatomy-charts.js` (copied
+  into `assets/js/`) for charts that move; how-to in `~/code/FigKit/SKILL.md`, "Charts beside anatomy figures"; worked example
+  `bin/steel_article/plots*.py` and `maps.py`. Figure labels then turn grey as in `_sass/_steel_article.scss` (`.stl .concept[class] .concept-kind`).
+  Older posts keep their colours, and posts without anatomy figures keep the blue, warm and teal cards above.
 - **The blog index is newest first.** Do not set `pinned: true` on a post unless Niklas asks for it.
 
 - **No stat-tile row at the top.** No grid of headline numbers ("2,925 TWh / 59.8 % / 89 EUR/MWh …")
@@ -120,4 +125,4 @@ energy-market post, whose scenes, map and concept cards it reuses: check both wh
 ## Steel post
 `_posts/2026-12-26-steel.md` is generated: edit `bin/steel_article/prose/*.md` and run `python3 bin/steel_article/assemble.py --publish`
 (README there). Charts are `{% include st.html kind="phase|quench|copper|cost|race|flow" %}` (`assets/js/steel-charts.js`, physics in
-`steel-phys-core.js`), pictures `st-fig.html`, photos `st-photo.html`, film clips `st-clip.html`, maps `st-map.html`, the nine drawn machines `st-iso.html` (sources and build in `bin/steel_article/anatomy/`, README there; `st-walk.html` and `works/` are the older drawing, no longer used); sources `_data/steel_article/refs.yml` are written by the script.
+`steel-phys-core.js`), pictures `st-fig.html`, photos `st-photo.html`, film clips `st-clip.html`, maps `st-map.html`, the nine drawn machines `st-iso.html` (sources and build in `bin/steel_article/anatomy/`, README there; `st-walk.html` and `works/` are the older drawing, no longer used); sources `_data/steel_article/refs.yml` are written by the script. Its plots and maps are in the anatomy chart style; draw a preview with `STEEL_PLOTS=/tmp/x python3 bin/steel_article/plots_r2.py <name>`.

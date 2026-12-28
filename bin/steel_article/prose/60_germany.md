@@ -62,7 +62,7 @@ Clean or not, a German steelworks depends on ships. How badly?
 
 <h2 id="supply" data-rail="Dependence">What Europe has to import</h2>
 
-{% include st-fig.html src="steel-article/media/supply.webp" title="How much of its steel ingredients the EU imports" caption="Import reliance at the stage named, from the European Commission's assessment of 2023, which mostly uses data from 2016 to 2020. Warm: the two bulk materials. Blue: alloying elements." %}
+{% include st-fig.html src="steel-article/media/supply.webp" title="How much of its steel ingredients the EU imports" caption="Import reliance at the stage named, from the European Commission's assessment of 2023, which mostly uses data from 2016 to 2020. Dark: the two bulk materials. Light: alloying elements." %}
 
 In the Commission's last assessment the EU imported 77 % of its iron ore and 66 % of its coking coal {% ref f:eu-crm %}. That sounds alarming and is mostly manageable, since both come from several suppliers with whom Europe gets along. Russian coal has been replaced: between 2022 and early 2026 Australia and the USA together supplied over 80 % of imports by value {% ref f:coal-origin %}.
 
