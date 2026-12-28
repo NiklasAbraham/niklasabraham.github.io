@@ -128,17 +128,21 @@
   // ---------------------------------------------------------------- enlarge
   const box = document.createElement('div');
   box.id = 'da-zoom';
-  box.innerHTML = '<div class="zbar"><span class="zt"></span><span class="zh">click the figure for full size · Esc to close</span><button type="button" class="zx" aria-label="Close">✕</button></div><div class="zstage"></div>';
+  box.innerHTML = '<div class="zbar"><span class="zt"></span><span class="zh">click the figure for full size · Esc to close</span><button type="button" class="zx zn" hidden>next picture</button><button type="button" class="zx" aria-label="Close">✕</button></div><div class="zstage"></div>';
   document.body.appendChild(box);
   const stage = box.querySelector('.zstage');
   const close = () => { box.classList.remove('open'); document.body.classList.remove('da-zoom-open'); stage.innerHTML = ''; };
-  box.querySelector('.zx').addEventListener('click', close);
+  box.querySelector('.zx:not(.zn)').addEventListener('click', close);
+  let next = null; // figures with several pictures: the one after this
+  box.querySelector('.zn').addEventListener('click', () => { if (next) next(); });
   box.addEventListener('click', (e) => { if (e.target === box) close(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { close(); setOpen(false); } });
   stage.addEventListener('click', () => stage.classList.toggle('full'));
-  const open = (fig) => {
-    const src = fig.querySelector('.media-stage img, .da-svgstage svg');
+  const open = (fig, pick) => {
+    const all = [...fig.querySelectorAll('.media-stage img, .da-svgstage svg')], src = pick || all[0];
     if (!src) return;
+    next = all.length > 1 && src.tagName === 'IMG' ? () => open(fig, all[(all.indexOf(src) + 1) % all.length]) : null;
+    box.querySelector('.zn').hidden = !next;
     const node = src.cloneNode(true);
     node.removeAttribute('loading');
     if (node.tagName.toLowerCase() === 'svg') {
@@ -161,7 +165,10 @@
     if (fig.querySelector('video')) return;
     const b = fig.querySelector('[data-zoom]');
     if (b) b.addEventListener('click', () => open(fig));
-    const target = fig.querySelector('.media-stage img, .da-svgstage svg');
-    if (target) { target.style.cursor = 'zoom-in'; target.addEventListener('click', () => open(fig)); }
+    const pics = fig.querySelectorAll('.media-stage img');
+    (pics.length ? pics : fig.querySelectorAll('.da-svgstage svg')).forEach((target, i) => {
+      if (!pics.length && i) return;
+      target.style.cursor = 'zoom-in'; target.addEventListener('click', () => open(fig, target));
+    });
   });
 })();
