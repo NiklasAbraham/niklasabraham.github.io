@@ -12,7 +12,7 @@ The change is hidden one floor down. **Fewer areas share the visits.** 735 were 
 
 {% include sk-fig.html src="ski-article/media/usareas.webp" title="A third of the areas are gone" caption="Ski areas in operation in the USA. Until 1993 read from a graph. Source: Kottke/NSAA." %}
 
-And **fewer people do the skiing**. In 1987 47 % of Austrians said that they never ski, in 2011 it was 66 % and in 2017 62 % {% ref e:kfv %}. The gap is filled by guests from abroad. They make 66 % of the skier-days in Austria and 30 % in France {% ref e:a1 %}.
+And at least in Austria **fewer of the locals do the skiing**. In 1987 47 % of Austrians said that they never ski, in 2011 it was 66 % and in 2017 62 % {% ref e:kfv %}. The gap is filled by guests from abroad. They make 66 % of the skier-days in Austria and 30 % in France {% ref e:a1 %}.
 
 {% include sk-fig.html src="ski-article/media/nonski.webp" title="A national sport loses the nation" caption="Share of Austrians who say that they never ski. Source: Austrian Road Safety Board KFV, surveys." %}
 
@@ -33,7 +33,7 @@ The longest price series I found is from two resorts in Vermont. In 1936 a weeke
 
 {% include sk-fig.html src="ski-article/media/prices.webp" title="Ninety years of day tickets" caption="Full price of an adult weekend day ticket, bought at the window, in dollars of 2025. Own conversion with the US consumer price index. Sources: New England Ski History, Minneapolis Fed." %}
 
-For fifty years the price rose slowly. After 2010 it shoots up. What changed is probably the system of selling more than the cost of the day. Vail Resorts and its rival sell **season passes** for dozens of areas. The Epic Pass costs 1,089 dollars for 2026/27 {% ref e:ai0 %}. Those who buy it in spring lend the company money and carry the risk of a bad winter. The window price is there to make the pass look cheap. On average a visit brought Vail 94.85 dollars in its last business year {% ref e:ag0 %}, although a peak day at the window in Vail is announced at up to 374 {% ref e:v1 %}.
+For fifty years the price rose slowly. After 2010 it shoots up. What changed is probably the system of selling more than the cost of the day. Vail Resorts and its rival sell **season passes** for dozens of areas. The Epic Pass costs 1,089 dollars for 2026/27 {% ref e:ai0 %}. Those who buy it in spring lend the company money and carry the risk of a bad winter. A high window price also makes the pass look cheap. On average a visit brought Vail 94.85 dollars in its last business year {% ref e:ag0 %}, although a peak day at the window in Vail is announced at up to 374 {% ref e:v1 %}.
 
 Europe shows a milder version. In Austria day tickets rose by 44 % between 2004/05 and 2016/17 while prices in general rose by 25 % {% ref e:aw0 %}. In Switzerland the full price averages 75.85 francs, but the lift company gets 37.65 per visitor and day {% ref e:ch e:sbs %}. Children, season tickets, groups, free tickets and early bookers account for the rest.
 

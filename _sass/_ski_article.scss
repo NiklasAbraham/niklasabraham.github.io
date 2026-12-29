@@ -1,3 +1,8 @@
 // The skiing long read (/blog/2026/skiing/). It wears the class .stl as well: cards, charts, photographs and machines come from _steel_article.scss.
 article.da figure[data-sk]:not(.concept) { counter-increment: figno; min-height: 480px; }
-.ski .media-stage img[src*="map_"] { max-height: none; }
+.ski .media-stage img[src*="map_"], .ski .media-stage img[src*="who_map"] { max-height: none; }
+// maps on a phone: as wide as the charts and moved sideways, since their names cannot be read at 360 px
+@media (max-width: 640px) { .ski .media-stage:has(> img[src*="map_"]), .ski .media-stage:has(> img[src*="who_map"]) { overflow-x: auto; justify-content: flex-start; -webkit-overflow-scrolling: touch; img { width: 640px; max-width: none; flex: none; } } }
+// subheadings: air above, and the weight of the section titles (the site's default is thin and sits on the paragraph before)
+.da.ski h3 { margin: 2.4rem 0 0.7rem; font-weight: 600; font-size: 1.22rem; letter-spacing: -0.01em; }
+.da.ski h2 + h3 { margin-top: 1rem; }

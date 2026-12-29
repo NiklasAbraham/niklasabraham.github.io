@@ -2,8 +2,8 @@
 // machines  <figure data-iso="name">  drawing, model and controls in one piece, assets/ski-article/iso/<name>.html, built in bin/ski_article/anatomy/
 // charts    <figure data-sk="kind">   ski-charts.js; card and controls are shared with the tunnel post (tbm-ui.js), the physics is in ski-phys-core.js
 import { h } from './tbm-ui.js?v=2';
-import { CHART } from './ski-charts.js?v=3';
-const V = 3; // count up when a file in ski-article/iso/ changes
+import { CHART } from './ski-charts.js?v=4';
+const V = 4; // count up when a file in ski-article/iso/ changes
 const near = (list, margin, fn) => { const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); fn(e.target); } }), { rootMargin: margin + 'px 0px' }); list.forEach((f) => io.observe(f)); };
 near(document.querySelectorAll('figure[data-iso]'), 1400, async (f) => {
   const slot = f.querySelector('.si-slot');

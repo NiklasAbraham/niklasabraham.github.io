@@ -102,9 +102,9 @@ Other estimates exist, and they measure different things:
 
 <h3>Who wins</h3>
 
-If the low area closes, its guests go to the high one, as long as there are any left. That is how I read the numbers so far: fewer areas, the same number of visits, higher prices. High areas such as Zermatt may even gain guests for a while, though no study I found puts a number on it. In a country with half the areas, skiing could become what it was a hundred years ago, a holiday for people with money.
+If the low area closes, its guests go to the high one, as long as there are any left. That is how I read the numbers so far: fewer areas, the same number of visits, higher prices. High areas such as Zermatt may even gain guests for a while, though no study I found puts a number on it. In a country with half the areas, skiing could become again what it was a hundred years ago, a holiday for people with money only.
 
-But every closed area on the edge of a city also takes something from the high ones. Children learn to ski on the small hill at home. Nobody starts in Zermatt. The industry lives on people who learned it once, and in Austria, where fewer and fewer do, that has already begun to show {% ref e:kfv %}.
+But every closed area on the edge of a city also takes something from the high ones. Children learn to ski on the small hill at home. Few people start in Zermatt. The industry lives on people who learned it once, and in Austria the share who ski at all is smaller than it was in the 1980s {% ref e:kfv %}.
 
 {% include sk-photo.html id="abandoned_01" title="After the last season" caption="The station of an abandoned lift near the Bocchetta di Val Verde in northern Italy." %}
 

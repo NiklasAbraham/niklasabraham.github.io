@@ -2043,12 +2043,12 @@
   date: '2018'
   url: https://www.stiftung.ski/fileadmin/Forschung_und_Entwicklung/Wintersportstudie_2018_05.pdf
   status: primary
-- key: n-pl-gus
+- key: n-pl-x
   short: GUS Poland
   pub: Główny Urząd Statystyczny
-  title: Uczestnictwo w sporcie i rekreacji ruchowej w 2025 r.
+  title: Uczestnictwo w sporcie i rekreacji ruchowej w 2025 r. Tablice w formacie XLSX
   date: 2026-05
-  url: https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5495/5/3/1/uczestnictwo_w_sporcie_i_rekreacji_ruchowej_w_2025r.pdf
+  url: https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5495/5/3/1/uczestnictwo_w_sporcie_i_rekreacji_ruchowej_w_2025r_tab.xlsx
   status: primary
 - key: n-dk-idan
   short: Idan 2024
@@ -2148,19 +2148,26 @@
   date: '2026'
   url: https://www.baspo.admin.ch/dam/de/sd-web/2dI5D4Dk92Om/Bro-Sport-Schweiz-2026_FR.pdf
   status: primary
+- key: a-f08
+  short: Sport Schweiz 2008
+  pub: BASPO
+  title: Sport Schweiz 2008 – Factsheets Sportarten
+  date: 2009-11
+  url: https://www.baspo.admin.ch/dam/de/sd-web/kQFS-Kox1fPE/sport-schweiz-2008-factsheets-sportarten_DE.pdf
+  status: primary
+- key: a-f14
+  short: Sport Schweiz 2014
+  pub: BASPO
+  title: Sport Schweiz 2014 – Factsheets Sportarten
+  date: '2015'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/S4eg8YCG6YMr/sport-schweiz2014-factsheets_DE.pdf
+  status: primary
 - key: f-od
   short: Odoxa 2025
   pub: Odoxa
   title: Baromètre sport – Les Français et le ski
   date: 2025-02
   url: https://www.odoxa.fr/wp-content/uploads/2025/02/Barometre-Sport-Odoxa_Winamax_RTL-Les-Francais-et-le-ski.pdf
-  status: primary
-- key: f-bn
-  short: BNPS 2020
-  pub: INJEP
-  title: Les sports de nature en France. Points de repère et tendances 2020
-  date: 2022-02
-  url: https://injep.fr/wp-content/uploads/2022/02/rapport-2022-06-Sports-de-nature.pdf#page=6
   status: primary
 - key: v-nl
   short: Snowplaza
@@ -2183,6 +2190,13 @@
   date: '2024'
   url: https://www.ifd-allensbach.de/fileadmin/AWA/AWA_Praesentationen/2024/AWA2024_Sommer_Mehr_als_nur_Fussball.pdf
   status: primary
+- key: f-ineq
+  short: Holiday inequalities
+  pub: Observatoire des inégalités
+  title: Les sports d’hiver, une pratique de privilégiés
+  date: 2026-02
+  url: https://www.inegalites.fr/les-sports-d-hiver-une-pratique-de-privilegies
+  status: opened
 - key: v-cost
   short: Post Office
   pub: Post Office Travel Money and Crystal Ski Holidays
@@ -2225,19 +2239,12 @@
   date: 2019-04
   url: https://www.naturvardsverket.se/globalassets/media/publikationer-pdf/6800/978-91-620-6887-5.pdf
   status: primary
-- key: a-f08
-  short: Sport Schweiz 2008
-  pub: BASPO
-  title: Sport Schweiz 2008 – Factsheets Sportarten
-  date: 2009-11
-  url: https://www.baspo.admin.ch/dam/de/sd-web/kQFS-Kox1fPE/sport-schweiz-2008-factsheets-sportarten_DE.pdf
-  status: primary
-- key: a-f14
-  short: Sport Schweiz 2014
-  pub: BASPO
-  title: Sport Schweiz 2014 – Factsheets Sportarten
-  date: '2015'
-  url: https://www.baspo.admin.ch/dam/de/sd-web/S4eg8YCG6YMr/sport-schweiz2014-factsheets_DE.pdf
+- key: n-se18a
+  short: Friluftsliv 2018
+  pub: Naturvårdsverket
+  title: Bilagor till rapporten ”Friluftsliv 2018 – Nationell undersökning av svenska folkets friluftsvanor”
+  date: 2019-04
+  url: https://www.naturvardsverket.se/49cfa9/contentassets/04aa2fe38f8e41f6a6e89d54b8f6cd9a/bilagor-till-rapporten-friluftsliv-2018.pdf
   status: primary
 - key: v-at18
   short: Ministry 2018

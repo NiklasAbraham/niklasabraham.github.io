@@ -9,11 +9,11 @@ export const CONTROLS = [];
 export const format = (k, v) => String(v);
 export const PARTS = { row0: ['', ''], row1: ['', ''], row2: ['', ''], row3: ['', ''], row4: ['', ''], row5: ['', ''],
   office: ['Ticket office', 'a hut with a counter. Skis lean in the rack beside it'], gate: ['Turnstile', 'the way from the square to the lift'], fountain: ['Village fountain', 'a round basin with two spouts'], bench: ['Bench', 'on the square, for those who only came to watch'], lift: ['Platter lift', 'drawn running empty, so that everybody you can count stands in a row'], slope: ['Snow slope', 'the foot of the run, combed by a groomer'], fence: ['Fence', 'marks the edge of the run'], trees: ['Spruce trees', 'about 4 m tall'], ground: ['Cut through the ground', 'snow, soil and layers of rock'] };
-const pct = (v) => `${v}%`, count = (v) => Math.round((v / 100) * N), UNIT_ = /\s+(\S+ a month)$/;
+const pct = (v) => `${v}\u00a0%`, count = (v) => Math.round((v / 100) * N), UNIT_ = /\s+(\S+ a month)$/;
 const rowsOf = (c, view) => (view === 'income' ? c.income.map(([l, v]) => [l.replace(UNIT_, ''), v]) : c.age);
 
 export function init(args) {
-  const who = args.who; CONTROLS.length = 0; for (const c of who) CONTROLS.push({ type: 'button', key: 'c' + c.id, label: c.name }); CONTROLS.push({ type: 'button', key: 'age', label: 'By age' }, { type: 'button', key: 'income', label: 'By income' });
+  const who = args.who; place(Math.min(1.62, 10.6 / Math.ceil(Math.max(...who.flatMap((c) => [...c.age, ...(c.income ?? [])].map((q) => count(q[1])))) / 2))); CONTROLS.length = 0; for (const c of who) CONTROLS.push({ type: 'button', key: 'c' + c.id, label: c.name }); CONTROLS.push({ type: 'button', key: 'age', label: 'By age' }, { type: 'button', key: 'income', label: 'By income' });
   const s = { set: {}, who, i: 0, wish: 'age', run: 0, w: Array(MAX).fill(0), p: Array.from({ length: MAX }, () => Array.from({ length: N }, () => ({ s: 0, v: 0, wait: 0 }))) }; plan(s); return s;
 }
 export const viewOf = (s) => (s.wish === 'income' && s.who[s.i].income ? 'income' : 'age');
@@ -26,8 +26,9 @@ function plan(s) {
 export function act(s, key) { if (key === 'age' || key === 'income') s.wish = key; else { const i = s.who.findIndex((c) => 'c' + c.id === key); if (i < 0) return; s.i = i; } plan(s); }
 
 // where the twenty stand: on the square filled from the far left, on the snow from the fence; the way leads along the free lane behind the ranks
-const slot = (p) => { const q = N - 1 - p; return [[SQ + Math.floor(q / 2) * COL + (q % 2) * COL / 2, q % 2], [SN + Math.floor(p / 2) * COL + (p % 2) * COL / 2, p % 2]]; };
-const SLOT = Array.from({ length: N }, (_, p) => slot(p)), LANE = 1, way = (p) => { const [a, b] = SLOT[p]; return [LANE + a[1] * RANK, b[0] - a[0], LANE + b[1] * RANK]; }, LEN = SLOT.map((_, p) => way(p).reduce((a, v) => a + v, 0));
+// on the snow they need room for skis and poles: as wide apart as the fullest row of all countries allows
+const slot = (p, w) => { const q = N - 1 - p; return [[SQ + Math.floor(q / 2) * COL + (q % 2) * COL / 2, q % 2], [SN + Math.floor(p / 2) * w + (p % 2) * w / 2, p % 2]]; };
+let SLOT = [], LEN = []; const LANE = 1, place = (w) => { SLOT = Array.from({ length: N }, (_, p) => slot(p, w)); LEN = SLOT.map((_, p) => way(p).reduce((a, v) => a + v, 0)); }, way = (p) => { const [a, b] = SLOT[p]; return [LANE + a[1] * RANK, b[0] - a[0], LANE + b[1] * RANK]; };
 export function step(s, dt, jump) {
   s.run += dt; for (let r = 0; r < MAX; r++) { const g = r < s.rows.length ? 1 : 0; s.w[r] = jump ? g : clamp(s.w[r] + Math.sign(g - s.w[r]) * Math.min(Math.abs(g - s.w[r]), dt * 1.1)); }
   s.p.forEach((row) => row.forEach((p, i) => { const L = LEN[i], to = p.g * L; if (jump) { p.s = to; p.v = 0; return; } if (p.wait > 0) { p.wait -= dt; return; } const d = to - p.s; if (Math.abs(d) < 0.015) { p.s = to; p.v = 0; return; } const top = Math.min(SPEED, Math.sqrt(2 * 3.4 * Math.abs(d)) + 0.08); p.v = Math.min(top, Math.abs(p.v) + 4 * dt); p.s += Math.sign(d) * Math.min(Math.abs(d), p.v * dt); }));
@@ -81,7 +82,7 @@ function terrace(m, r, o, q, view, len) {
   s += area(m.poly([[0, b, z], [XE, b, z], [XE, b, low], [0, b, low]], true), 3) + `<path class="pp-snow" d="${m.poly([[XM, b, z], [XE, b, z], [XE, b, low], [XM, b, low]], true)}"/>`;
   let wall = ''; const h = 0.43, n = Math.max(1, Math.round(rise / h)); for (let i = 1; i <= n; i++) { const v = low + (rise * i) / n; if (i < n) wall += m.poly([[0, b, v], [XM, b, v]]); for (let x = i % 2 ? 0.5 : 0.95; x < XM - 0.2; x += 0.95) wall += m.poly([[x, b, v], [x, b, v - rise / n]]); } s += line(wall, 'faint');
   let fl = ''; for (let i = 0; i < 46; i++) { const p = m.S([mix(XM + 0.2, XE - 0.2, rnd(i, r + 60)), b, mix(low + 0.1, z - 0.25, rnd(i, r + 70))]); fl += `M${r1(p[0])} ${r1(p[1])}h.01`; } s += `<path class="pp-grain" d="${fl}"/>`;
-  s += line(m.poly([[0, b, z - 0.12], [XM, b, z - 0.12]]) + m.poly([[XM, b, z], [XM, b, low]]), 'mid') + line(m.poly([[0, b, low], [XE, b, low]]), 'mid') + line(m.poly([[0, b, z], [XE, b, z]]), 'hi');
+  s += line(m.poly([[0, b, z - 0.12], [XM, b, z - 0.12]]) + m.poly([[XM, b, z], [XM, b, low]]), 'mid') + line(m.poly([[0, b, low], [XE, b, low]]), 'mid') + line(m.poly([[0, a, z], [0, b, z], [0, b, low]]) + m.poly([[0, b, z], [XE, b, z]]), 'hi');
   if (q && rise > 0.6) { // boards with the name of the group and its true share
     const t = view === 'age' ? `age ${q[0]}` : q[0], size = Math.min(1.45, rise * 0.78, 11.3 / (len * 0.6)), num = Math.min(1.6, rise * 0.84), mid = (z + low) / 2 + (rise < 1.4 ? 0.05 : -0.02), board = (x0, x1, hh) => `<path class="pp-board" d="${m.poly([[x0, b, mid - hh], [x1, b, mid - hh], [x1, b, mid + hh], [x0, b, mid + hh]], true)}"/>`, half = Math.min(rise / 2 - 0.1, num * 0.55), L = t.length * size * 0.6, M = pct(q[1]).length * num * 0.6;
     s += board(0.45, 0.45 + L + 0.5, half) + board(XM + 0.75, XM + 0.75 + M + 0.5, half) + words(m, 0.7, mid - size * 0.35, b, size, t, 'pp-word') + words(m, XM + 1, mid - num * 0.36, b, num, pct(q[1]), 'pp-num');

@@ -59,9 +59,9 @@ def gunshare():  # u:cip u:ns1 u:can
     f, a = an.figure(8.8, 6.2); an.hbars(a, [("Italy", 90, "navy"), ("Austria", 75, "navy"), ("Slovenia", 75, "navy"), ("Switzerland", 54, "navy"), ("France", 40, "navy"), ("German Alps", 25, "navy"), ("Ontario", 95), ("Québec", 76), ("Alberta", 31), ("British Columbia", 14), ("US Midwest", 79), ("US Northeast", 56.3), ("US Rocky Mountains", 10.4), ("US Pacific Northwest", 1.7)], fmt="{:.0f} %", unit_text="Share of the ski terrain equipped with snowmaking", xmax=106); save(f, "gunshare")
 @plot
 def bavaria():  # u:ba15 u:ba u:ba20 u:ba24 u:ba22
-    B = {1987: 10, 2000: 284, 2005: 382, 2009: 588, 2010: 698, 2011: 714, 2012: 767, 2013: 774, 2014: 889, 2015: 946, 2016: 961, 2017: 944, 2018: 958, 2019: 960, 2020: 961, 2021: 974, 2022: 970}; W = {int(r["year"][:4]): float(r["water_million_m3"]) for r in rows("snowmaking_water.csv") if r["region"] == "South Tyrol" and "/" in r["year"] and r["year"] < "2021"}
-    f, (a, b) = an.figure(11, 3.6, 1, 2, width_ratios=(1.25, 1)); a.set_xlim(1985.8, 2023.4); a.set_ylim(0, 1100); a.set_yticks(range(0, 1001, 250), [f"{v:,}" for v in range(0, 1001, 250)]); a.grid(axis="y", color=an.GRID, lw=.8); an.columns(a, list(B), list(B.values()), ["navy" if y == 2022 else "plain" for y in B], width=.72, depth=3)
-    for y in (1987, 2000, 2022): an.num(a, y, B[y], f"{B[y]}", 1, 9, ha="center", halo=True)
+    B = {1987: 10, 2000: 284, 2005: 382, 2009: 588, 2010: 698, 2011: 714, 2012: 767, 2013: 774, 2014: 889, 2015: 946, 2016: 961, 2017: 944, 2018: 958, 2019: 960, 2020: 961, 2021: 974, 2022: 970, 2023: 971}; W = {int(r["year"][:4]): float(r["water_million_m3"]) for r in rows("snowmaking_water.csv") if r["region"] == "South Tyrol" and "/" in r["year"] and r["year"] < "2021"}
+    f, (a, b) = an.figure(9.4, 3.6, 1, 2, width_ratios=(1.25, 1)); a.set_xlim(1985.8, 2024.2); a.set_ylim(0, 1100); a.set_yticks(range(0, 1001, 250), [f"{v:,}" for v in range(0, 1001, 250)]); a.grid(axis="y", color=an.GRID, lw=.8); an.columns(a, list(B), list(B.values()), ["navy" if y == 2023 else "plain" for y in B], width=.72, depth=3)
+    for y in (1987, 2000, 2023): an.num(a, y, B[y], f"{B[y]}", 1, 9, ha="center", halo=True)
     a.set_xticks(range(1990, 2021, 10)); an.mono_ticks(a); an.unit(a, "Bavaria: hectares of slope with snow guns", dy=2); b.set_xlim(1999.3, 2020.9); b.set_ylim(0, 11.5); b.set_yticks(range(0, 11, 2)); b.grid(axis="y", color=an.GRID, lw=.8); an.columns(b, list(W), list(W.values()), "plain", width=.7, depth=3); b.set_xticks(range(2000, 2021, 5)); an.mono_ticks(b)
     for y, dx in ((2000, -2), (2018, 1), (2020, 6)): an.num(b, y, W[y], f"{W[y]:g}", dx, 9 if y != 2020 else 14, ha="center", halo=True)
     an.unit(b, "South Tyrol: water for snow guns, million m³ per winter", dy=2); f.tight_layout(w_pad=2.4); save(f, "bavaria")
@@ -92,7 +92,7 @@ def dayspend():  # e:tirol
 @plot
 def franceguns():  # u:sdes
     D = {int(r["year"]): float(r["snowmaking_million"]) for r in rows("snowmaking_investment.csv") if r["country"] == "France" and r["snowmaking_million"] and r["year"].isdigit()}; f, a = an.figure(8.8, 3.3); a.set_xlim(1989.2, 2022); a.set_ylim(0, 90); a.set_yticks(range(0, 81, 20)); a.set_xticks(range(1990, 2021, 5)); a.grid(axis="y", color=an.GRID, lw=.8)
-    an.columns(a, list(D), list(D.values()), ["navy" if y == 2007 else "plain" for y in D], width=.7, depth=3.4); an.mono_ticks(a); [an.num(a, y, D[y], f"{D[y]:.0f}", 1, 9, ha="center", halo=True) for y in (1991, 2007, 2016, 2021)]; an.unit(a, "France: money put into snowmaking, million euros a year", dy=2); save(f, "franceguns")
+    an.columns(a, list(D), list(D.values()), ["navy" if y == 2007 else "plain" for y in D], width=.7, depth=3.4); an.mono_ticks(a); [an.num(a, y, D[y], f"{D[y]:.0f}", 1, 9, ha="center", halo=True) for y in (1991, 2007, 2017, 2021)]; an.unit(a, "France: money put into snowmaking, million euros a year", dy=2); save(f, "franceguns")
 @plot
 def swe():  # c:ch25
     R = rows("ch2025_snow.csv"); H_ = ["500–1000", "1000–1500", "1500–2000", "2000–2500"]; f, axs = an.figure(10.4, 3.2, 1, 3, sharey=True); K = {"1.5": "plain", "2": "mid", "3": "navy"}
@@ -163,7 +163,7 @@ def orogenies():  # m: ages of the range profiles; where a note names stages onl
     f, a = an.figure(9.6, 5.6); D = [("Scottish Highlands", 480, 460, "navy"), ("Scandinavian Mountains", 430, 410, "navy"), ("Black Forest, Vosges, Harz,\nBohemia, Massif Central", 380, 280, "mid"), ("Urals", 323, 251, "mid"), ("Dinarides, Pindos", 80, 28, "white"), ("Alps", 84, 0, "white"), ("Pyrenees, Cantabrians", 75, 15, "white"), ("Carpathians", 34, 12, "white"), ("Apennines", 23, 0, "white"), ("Greater Caucasus", 23, 0, "white"), ("Jura", 12, 4, "white")]
     an.rows(a, [d[0] for d in D]); n = len(D); a.set_xlim(495, -8)
     for i, (t, u, v, k) in enumerate(D): an.Block(a, u, n - 1 - i - .27, v, n - 1 - i + .27, k, depth=5)
-    a.axvspan(200, 130, color=an.GRID, alpha=.55, zorder=0, lw=0); a.set_ylim(-.7, n + .35); an.name(a, 165, n - .75, "the Alpine ocean\nopens", ha="center", dy=2, size=9, color=an.TEXT); an.ruler(a, [400, 300, 200, 100, 0], text="million years ago"); save(f, "orogenies")
+    a.axvspan(200, 130, color=an.GRID, alpha=.55, zorder=0, lw=0); a.set_ylim(-.7, n + .35); an.name(a, 165, n - .75, "the Alpine\nocean opens", ha="center", dy=2, size=9, color=an.TEXT); an.ruler(a, [400, 300, 200, 100, 0], text="million years ago"); save(f, "orogenies")
 @plot
 def dailycost():  # e:al3
     f, axs = an.figure(10.4, 3.2, 1, 2); P = ("Lifts", "Snowmaking", "Grooming", "Slope safety", "Office, sales, marketing")
@@ -201,8 +201,8 @@ def prices():  # h:uspr2 h:uspr3 h:cpus; day ticket at the window in two resorts
     C = {int(r["year"]): float(r["value"]) for r in rows("cpi.csv") if r["country"] == "USA"}; f, a = an.figure(8.8, 3.9); a.set_xlim(1935, 2026.5); a.set_ylim(0, 265); a.set_yticks(range(0, 251, 50)); a.set_xticks(range(1940, 2021, 20)); an.slab(a)
     for pl, k, lab in (("Killington", "slate", "Killington"), ("Stowe Mountain Resort", "navy", "Stowe")):
         N = {int(r["season"][:4]): float(r["price"]) for r in rows("long_prices.csv") if r["place"] == pl}; R = {y: v * C[2025] / C[y] for y, v in N.items() if y in C}
-        if pl[0] == "S": gapline(a, dict(sorted(R.items())), k, step=4, label="Stowe"); an.num(a, 1936, R[1936], f"{R[1936]:.0f}", 0, 9, ha="center", halo=True); print(pl, {y: round(v) for y, v in R.items() if y in (1936, 1959, 1980, 2000, 2010, 2015, 2025)}, N[1936], N[2025])
-        else: gapline(a, dict(sorted(R.items())), k, step=4, label="Killington"); print(pl, {y: round(v) for y, v in R.items() if y in (1959, 1980, 2000, 2010, 2015, 2025)}, N[2025])
+        if pl[0] == "S": gapline(a, dict(sorted(R.items())), k, step=4, label="Stowe", dx=21); an.num(a, 1936, R[1936], f"{R[1936]:.0f}", -3, 8, ha="left", halo=True); print(pl, {y: round(v) for y, v in R.items() if y in (1936, 1959, 1980, 2000, 2010, 2015, 2025)}, N[1936], N[2025])
+        else: gapline(a, dict(sorted(R.items())), k, step=4, label="Killington", dx=21); print(pl, {y: round(v) for y, v in R.items() if y in (1959, 1980, 2000, 2010, 2015, 2025)}, N[2025])
     an.unit(a, "Dollars of 2025 for one day, adult, bought at the window"); save(f, "prices")
 @plot
 def japan():  # h:jp participants; e China visits

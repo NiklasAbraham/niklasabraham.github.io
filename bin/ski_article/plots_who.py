@@ -15,7 +15,7 @@ def who_map():  # v: Vanat 2022 country sheets, nominal participation (own estim
     from matplotlib.patches import PathPatch; from matplotlib.path import Path as MP
     from shapely.geometry import box as bx
     V = dict(VANAT); P = Laea(15, 52); f, a = plt.subplots(figsize=(11, 8.6)); a.set_facecolor("#eceff4"); B = [0, 3, 6, 11, 16, 25, 40]; C = ["#ffffff", "#e3e7ee", "#c5ccd8", "#97a3b8", "#5b6b8a", "#04204b"]
-    clip = bx(-32, 30, 66, 75); al = {"Czech Republic": "Czechia", "Republic of Serbia": "Serbia", "Macedonia": "North Macedonia"}; miss = set(V)
+    clip = bx(-32, 28, 90, 78); al = {"Czech Republic": "Czechia", "Republic of Serbia": "Serbia", "Macedonia": "North Macedonia"}; miss = set(V)
     for p, g in geodata.natural_earth("admin_0_countries", "50m"):
         n = p.get("NAME_LONG") or p.get("ADMIN") or p.get("NAME"); n = al.get(n, n); n = "Russia" if n.startswith("Russian") else n; v = V.get(n); miss.discard(n)
         k = next((i for i in range(6) if v is not None and v < B[i + 1]), None)
@@ -23,22 +23,22 @@ def who_map():  # v: Vanat 2022 country sheets, nominal participation (own estim
             if not q.intersects(clip): continue
             c0 = q.centroid; crimea = n == "Russia" and 32 < c0.x < 36.7 and 44 < c0.y < 46.4; k = 0 if crimea else next((i for i in range(6) if v is not None and v < B[i + 1]), None)  # Crimea belongs to Ukraine
             for q2 in polys(q.intersection(clip)):
-                c = np.asarray(q2.exterior.coords)[:, :2]; x, y = P(c[:, 0], c[:, 1]); a.add_patch(PathPatch(MP(np.c_[x, y]), fc=C[k] if k is not None else "#f5f7fa", ec="#7f8aa0" if k is not None else "#cfd6e2", lw=.6, zorder=1 + (k is not None)))
+                c = np.asarray(q2.exterior.coords)[:, :2]; x, y = P(c[:, 0], c[:, 1]); a.add_patch(PathPatch(MP(np.c_[x, y]), fc=C[k] if k is not None else "#ffffff", ec="#7f8aa0" if k is not None else "#cfd6e2", hatch=None if k is not None else "////", hatch_linewidth=.5, lw=.6, zorder=1 + (k is not None)))
     print("not on the map:", miss)
     for n, lo, la, dx, dy in (("Switzerland", 8.2, 46.8, 0, 0), ("Austria", 14.2, 47.5, 0, 0), ("Liechtenstein", 9.55, 47.15, 0, 0), ("Norway", 9.2, 61.3, 0, 0), ("Sweden", 15.5, 62.5, 0, 0), ("Finland", 26, 63, 0, 0), ("Czechia", 15.3, 49.8, 0, 0), ("Slovakia", 19.4, 48.7, 0, 0), ("Germany", 10.3, 51.2, 0, 0), ("France", 2.4, 46.8, 0, 0), ("Italy", 12.6, 42.7, 0, 0), ("Slovenia", 14.8, 46.1, 0, 0), ("Poland", 19.3, 52.2, 0, 0), ("Spain", -3.7, 40.3, 0, 0), ("Portugal", -8.1, 39.6, 0, 0), ("United Kingdom", -1.4, 52.6, 0, 0), ("Denmark", 9.3, 56, 0, 0), ("Belgium", 4.6, 50.6, 0, 0), ("Netherlands", 5.6, 52.2, 0, 0), ("Hungary", 19.3, 47.1, 0, 0), ("Romania", 25, 45.9, 0, 0), ("Bulgaria", 25.2, 42.7, 0, 0), ("Greece", 22, 39.4, 0, 0), ("Serbia", 20.8, 44.2, 0, 0), ("Ukraine", 31, 49.2, 0, 0), ("Turkey", 34, 39, 0, 0), ("Iceland", -18.5, 64.9, 0, 0), ("Latvia", 25.5, 56.9, 0, 0), ("Lithuania", 23.9, 55.3, 0, 0), ("Estonia", 25.8, 58.7, 0, 0), ("Belarus", 28, 53.5, 0, 0), ("Russia", 40, 56, 0, 0), ("Croatia", 16.4, 45.35, 0, 0), ("North Macedonia", 21.7, 41.6, 0, 0), ("Montenegro", 19.25, 42.8, 0, 0)):
         if n in ("Liechtenstein",) or n not in V: continue
         x, y = P(lo, la); an.num(a, x, y, f"{V[n]:.0f}", ha="center", size=11 if V[n] > 16 else 9.4, color="white" if V[n] >= 16 else an.INK, weight="bold")
     a.set_xlim(-2150, 2850); a.set_ylim(-1900, 2150); a.set_aspect("equal"); a.set_xticks([]); a.set_yticks([]); [s.set_color("#cfd6e2") for s in a.spines.values()]
-    for i, t in enumerate(("under 3 %", "3 to 5 %", "6 to 10 %", "11 to 15 %", "16 to 24 %", "25 % or more")): an.Block(a, -2070, 1060 - i * 105, -1960, 1130 - i * 105, "white", depth=4, zorder=6); a.add_patch(plt.Rectangle((-2070, 1060 - i * 105), 110, 70, fc=C[i], ec="#7f8aa0", lw=.7, zorder=7)); an.name(a, -1910, 1095 - i * 105, t, size=9.6, color=an.TEXT, weight=500, halo=True)
+    for i, t in enumerate(("under 3 %", "3 to 5 %", "6 to 10 %", "11 to 15 %", "16 to 24 %", "25 % or more", "no number")): y = 1330 - i * 105; an.Block(a, -2070, y, -1960, y + 70, "white", depth=4, zorder=6); a.add_patch(plt.Rectangle((-2070, y), 110, 70, fc=C[i] if i < 6 else "#ffffff", ec="#7f8aa0" if i < 6 else "#cfd6e2", hatch=None if i < 6 else "////", hatch_linewidth=.5, lw=.7, zorder=7)); an.name(a, -1910, y + 35, t, size=9.6, color=an.TEXT, weight=500, halo=True)
     an.save(f, OUT / "who_map.webp", dpi=170)
 VANAT = {"Austria": 34, "Switzerland": 35, "Liechtenstein": 36, "Finland": 23, "Norway": 22, "Czechia": 21, "Andorra": 20, "Germany": 18, "Slovakia": 18, "Sweden": 18, "Iceland": 18, "Slovenia": 14, "France": 13, "Poland": 13, "Italy": 12, "Denmark": 12, "Netherlands": 12, "Belgium": 11, "United Kingdom": 10, "Latvia": 10, "Montenegro": 10, "North Macedonia": 7, "Hungary": 6, "Spain": 5, "Bulgaria": 5, "Croatia": 5, "Bosnia and Herzegovina": 5, "Estonia": 5, "Lithuania": 5, "Romania": 4, "Serbia": 3, "Kosovo": 3, "Georgia": 3, "Russia": 3, "Greece": 2, "Portugal": 2, "Ukraine": 2, "Belarus": 2, "Armenia": 2, "Turkey": 1, "Albania": 1, "Azerbaijan": 1, "Kazakhstan": 1}
 
 @plot
 def who_twocounts():  # v: Vanat 2022 against the latest national survey of each country (a, f, n)
-    D = [("Austria", 34, 38, "2017, now and then in winter"), ("Switzerland", 35, 34.9, "2019, went skiing"), ("Switzerland again", 35, 23.3, "2025, went skiing"), ("Norway", 22, 21.1, "2024, past 12 months"), ("Sweden", 18, 19, "2021, past 12 months"), ("France", 13, 11, "2020, past 12 months"), ("Finland", 23, 11.2, "2019 to 2021, past 12 months"), ("Denmark", 12, 4, "2024, past year"), ("Spain", 5, 2.8, "2024/25, past year")]
+    D = [("Austria", 34, 38, "2017, now and then in winter"), ("Switzerland, 2019", 35, 34.9, "went skiing"), ("Switzerland, 2025", 35, 23.3, "went skiing, new method"), ("Norway", 22, 21.1, "2024, with ski touring"), ("Sweden", 18, 19, "2021, past 12 months"), ("France", 13, 11, "2020, past 12 months"), ("Finland", 23, 11.2, "2019 to 2021, past 12 months"), ("Denmark", 12, 4, "2024, regularly, with roller skis"), ("Spain", 5, 2.8, "2024/25, all winter sports")]
     f, a = an.figure(8.8, 4.5); an.rows(a, [d[0] for d in D]); n = len(D); a.set_xlim(0, 56)
-    for i, (t, v, s, w) in enumerate(D): y = n - 1 - i; a.plot([v, s], [y, y], color=an.EDGE, lw=1.3, zorder=3); an.dot(a, v, y, "white", 9); an.dot(a, s, y, "navy", 9); an.name(a, max(v, s), y, w, dx=12, size=9, color=an.TEXT, weight=500)
-    an.ruler(a, range(0, 41, 10), [f"{v} %" for v in range(0, 41, 10)]); an.unit(a, "Share of the population that skis. White: industry estimate. Dark: the people were asked."); save(f, "who_twocounts")
+    for i, (t, v, s, w) in enumerate(D): y = n - 1 - i; a.plot([v, s], [y, y], color=an.EDGE, lw=1.3, zorder=3); an.dot(a, v, y, "white", 13 if abs(v - s) < .5 else 9); an.dot(a, s, y, "navy", 8 if abs(v - s) < .5 else 9); an.name(a, max(v, s), y, w, dx=12, size=9, color=an.TEXT, weight=500)
+    an.ruler(a, range(0, 41, 10), [f"{v} %" for v in range(0, 41, 10)]); an.unit(a, "Share of the population that skis"); save(f, "who_twocounts")
 
 @plot
 def who_can():  # n: LVVI (Finland), CBOS and GUS (Poland), STEM/MARK (Czechia); a: Austrian survey October 2025; f: Ipsos 2020
@@ -46,8 +46,8 @@ def who_can():  # n: LVVI (Finland), CBOS and GUS (Poland), STEM/MARK (Czechia);
     f, a = an.figure(8.8, 4.6); a.set_xlim(0, 100); n = len(D); an.rows(a, [d[0] for d in D], 0)
     for i, (t, u, ut, v, vt) in enumerate(D):
         y = n - 1 - i; an.Block(a, 0, y + .02, u, y + .32, "plain", depth=5); an.Block(a, 0, y - .34, v, y - .04, "navy", depth=5, zorder=3.1)
-        q = an.num(a, u, y + .18, f"{u:.0f} %", dx=11); an.name(a, u, y + .18, ut, dx=42, size=9.2, color=an.TEXT, weight=500); an.num(a, v, y - .18, f"{v:.0f} %", dx=11); an.name(a, v, y - .18, vt, dx=42, size=9.2, color=an.INK, weight=500)
-    an.unit(a, "Light: can ski or has done it. Dark: does it"); save(f, "who_can")
+        q = an.num(a, u, y + .18, f"{u:.0f} %", dx=11); an.name(a, u, y + .18, ut, dx=42, size=9.2, color=an.TEXT, weight=500); an.num(a, v, y - .18, f"{v:.0f} %", dx=11); an.name(a, v, y - .18, vt, dx=42 if v >= 9.5 else 35, size=9.2, color=an.INK, weight=500)
+    an.unit(a, "Share of the people asked"); save(f, "who_can")
 
 @plot
 def who_trend():  # a: Sport Schweiz 2008 to 2026, light 2022, Spectra 1987 to 2017; n: SSB 05777 09100 13372, LVVI, Friluftsliv; f: EHD
@@ -62,7 +62,7 @@ def who_trend():  # a: Sport Schweiz 2008 to 2026, light 2022, Spectra 1987 to 2
 @plot
 def who_age():  # a: Sport Schweiz 2008 A4, 2020 A1; n: SSB 09100 and 13372, LVVI 1998-2000 and 2019-21
     D = [("Norway", "2011", "2024", ["16–24", "25–44", "45–66", "67+"], [50, 35, 15, 1], [43.9, 28, 16.7, 2.3]), ("Finland", "1999", "2020", ["15–24", "25–44", "45–64", "65–74"], [29.1, 19.5, 8, .6], [23.3, 13.6, 10.1, 3.2]), ("Switzerland", "2007", "2019", ["15–29", "30–44", "45–59", "60+"], [22, 35, 32, 14], [39.2, 41.2, 42.2, 19.6])]
-    f, X = plt.subplots(1, 3, figsize=(11, 3.7), sharey=True, gridspec_kw=dict(wspace=.12))
+    f, X = plt.subplots(1, 3, figsize=(9.8, 3.7), sharey=True, gridspec_kw=dict(wspace=.12))
     for a, (t, y0, y1, g, u, v) in zip(X, D):
         a.set_xlim(-.55, 3.65); a.set_ylim(0, 66); a.set_yticks([]); x = np.arange(4); an.columns(a, x - .2, u, "plain", width=.34, depth=4); an.columns(a, x + .2, v, "navy", width=.34, depth=4); [s.set_visible(False) for k, s in a.spines.items() if k != "bottom"]; a.set_xticks(x, g, fontsize=9)
         for i in range(4): an.num(a, i - .2, u[i], f"{u[i]:.0f}", 1, 9, ha="center", size=8.8, color=an.TEXT); an.num(a, i + .2, v[i], f"{v[i]:.0f}", 2, 9, ha="center", size=8.8)
@@ -87,8 +87,8 @@ def who_makes():  # own calculation from Sport Schweiz 2020 T3: class middles 3,
 
 @plot
 def who_trips():  # n: Ski Club of Great Britain, May reviews 2023/2024; STEM/MARK 2025 Q18 Q21
-    f, X = plt.subplots(1, 2, figsize=(11, 3.5), gridspec_kw=dict(wspace=.12))
-    for a, t, u, L, v in ((X[0], "British skiers", "ski holidays in the winter 2023/24", ["none", "1", "2", "3", "4", "more"], [6, 42, 31, 14, 4, 3]), (X[1], "Czech skiers", "outings to the snow in their own country, per year", ["1", "2", "3", "4 or 5", "6 or more"], [30, 26, 16, 16, 12])):
+    f, X = plt.subplots(1, 2, figsize=(9.8, 3.5), gridspec_kw=dict(wspace=.12))
+    for a, t, u, L, v in ((X[0], "British skiers", "ski holidays in the winter 2023/24", ["none", "1", "2", "3", "4", "more"], [6, 42, 31, 14, 4, 3]), (X[1], "Czech skiers", "outings to the snow in their own country, per year", ["1", "2", "3", "4 or 5", "6+"], [30, 26, 16, 16, 12])):
         x = range(len(v)); a.set_xlim(-.6, len(v) - .35); a.set_ylim(0, 53); a.set_yticks([]); an.columns(a, x, v, ["navy" if l == "1" else "plain" for l in L], width=.56, depth=5); a.set_xticks(x, L); [s.set_visible(False) for k, s in a.spines.items() if k != "bottom"]; [an.num(a, i, q, f"{q} %", 2, 10, ha="center") for i, q in enumerate(v)]
         an.name(a, 0, 1.03, t, xycoords="axes fraction", size=11.5, va="bottom"); an.name(a, 0, 1.015, u, xycoords="axes fraction", size=9.2, color=an.TEXT, weight=500, va="top")
     save(f, "who_trips")
@@ -96,17 +96,18 @@ def who_trips():  # n: Ski Club of Great Britain, May reviews 2023/2024; STEM/MA
 @plot
 def who_money():  # a: Sport Schweiz 2020 A1, Spectra 2017; n: CzechTourism 2026, SSB 14410 2024, CBOS 2013; f: CREDOC 2023
     D = [("Switzerland, 2019", "went skiing", ["5,000 fr", "9,000", "over"], [18.2, 36, 52.7]), ("Austria, 2017", "ski now and then", ["1,500 €", "3,000", "over"], [16, 42, 52]), ("Czechia, 2026", "in the last 3 years, all kinds", ["below", "average", "above"], [27, 44, 61]), ("Norway, 2024, children", "quarter of parents' income", ["lowest", "2nd", "3rd", "highest"], [41.5, 52.7, 62.3, 77.4]), ("Poland, 2013", "can ski, złoty per head", ["500", "750", "1,000", "1,500", "over"], [14, 25, 29, 31, 43]), ("France, 2023", "winter holiday in the mountains", ["1,350 €", "1,900", "2,900", "over"], [6, 7, 11, 17])]
-    f, X = plt.subplots(2, 3, figsize=(11, 6.2), gridspec_kw=dict(wspace=.1, hspace=.55))
+    f, X = plt.subplots(2, 3, figsize=(9.8, 6.2), gridspec_kw=dict(wspace=.1, hspace=.55))
     for a, (t, u, L, v) in zip(X.flat, D):
-        n = len(v); x = range(n); a.set_xlim(-.6, n - .3); a.set_ylim(0, 92); a.set_yticks([]); an.columns(a, x, v, ["plain"] * (n - 1) + ["navy"], width=.58, depth=5); a.set_xticks(x, L, fontsize=8.8); [s.set_visible(False) for k, s in a.spines.items() if k != "bottom"]; [an.num(a, i, q, f"{q:.0f} %", 2, 10, ha="center", size=9.6) for i, q in enumerate(v)]
+        n = len(v); x = range(n); a.set_xlim(-.6, n - .3); a.set_ylim(0, 98); a.set_yticks([]); an.columns(a, x, v, ["plain"] * (n - 1) + ["navy"], width=.58, depth=5); a.set_xticks(x, L, fontsize=8.8); [s.set_visible(False) for k, s in a.spines.items() if k != "bottom"]; [an.num(a, i, q, f"{q:.0f} %", 2, 10, ha="center", size=9.6) for i, q in enumerate(v)]
         an.name(a, 0, 1.02, t, xycoords="axes fraction", size=11, va="bottom"); an.name(a, 0, 1.0, u, xycoords="axes fraction", size=9, color=an.TEXT, weight=500, va="top")
     save(f, "who_money")
 
 @plot
 def who_school():  # v: Austrian school survey; J+S camps
-    f, X = plt.subplots(1, 2, figsize=(11, 3.4), gridspec_kw=dict(wspace=.16))
-    for a, t, d, top in ((X[0], "Austria: pupils in a winter sports week", {1999: 171.056, 2002: 152.766, 2005: 149.407, 2010: 133.343, 2018: 109.426}, 200), (X[1], "Switzerland: in school snow camps with state support", {2014: 92.281, 2015: 94.739, 2016: 94.809, 2017: 96.572, 2018: 98.127, 2019: 101.062, 2020: 92.836}, 200)):
-        Y = list(d); a.set_ylim(0, top); a.set_xlim(Y[0] - 1, Y[-1] + 1); a.set_yticks([0, 50, 100, 150]); a.set_yticklabels(["0", "50,000", "100,000", "150,000"] if a is X[0] else [""] * 4); a.set_xticks(Y if len(Y) < 6 else Y[::2], [f"{y}/{(y + 1) % 100:02d}" for y in Y] if len(Y) < 6 else None); an.slab(a); an.line(a, Y, list(d.values()), "navy", dots="full", last=None)
+    f, X = plt.subplots(1, 2, figsize=(9.8, 3.4), gridspec_kw=dict(wspace=.16))
+    for a, t, d, top in ((X[0], "Austria: pupils on a multi-day winter sports event", {1999: 171.056, 2002: 152.766, 2005: 149.407, 2010: 133.343, 2018: 109.426}, 200), (X[1], "Switzerland: in school snow camps with state support", {2014: 92.281, 2015: 94.739, 2016: 94.809, 2017: 96.572, 2018: 98.127, 2019: 101.062, 2020: 92.836}, 200)):
+        Y = list(d); a.set_ylim(0, top); a.set_xlim(Y[0] - 1, Y[-1] + 1); a.set_yticks([0, 50, 100, 150]); a.set_yticklabels(["0", "50,000", "100,000", "150,000"] if a is X[0] else [""] * 4); a.set_xticks(Y if len(Y) < 6 else Y[::2], [f"{y % 100:02d}/{(y + 1) % 100:02d}" for y in Y] if len(Y) < 6 else None); an.slab(a); k = len(Y) - 1 if a is X[0] else len(Y); an.line(a, Y[:k], [d[y] for y in Y[:k]], "navy", dots="full", last=None)
+        if a is X[0]: an.line(a, Y[-2:], [d[y] for y in Y[-2:]], "navy", dots="full", last=None, ls=(0, (1.2, 1.8))); an.name(a, Y[-1], d[Y[-1]], "other categories", dx=0, dy=-28, size=9, ha="right", color=an.TEXT, weight=500)  # the survey of 2018/19 counts in other categories
         for y in (Y[0], Y[-1]): an.num(a, y, d[y], f"{d[y]:,.0f},000".replace(",000,000", ",000"), 0, 13 if y == Y[0] else -14, ha="left" if y == Y[0] else "right", halo=True)
         an.unit(a, t)
     save(f, "who_school")
@@ -116,7 +117,7 @@ def who_stop():  # v: Swiss panel 2016, p. 53
     D = [("Too expensive overall", 51.3, 32), ("Equipment too expensive", 39.5, 17.1), ("Lost interest", 29.9, 17.1), ("Lift ticket too expensive", 28, 25.3), ("Do not ski well enough", 25, 5.3), ("Too crowded", 22.7, 21.3), ("Cold or wet", 21.1, 9.3), ("Health", 19.7, 46.7), ("Nobody to go with", 11.8, 18.7)]
     f, a = an.figure(8.8, 5.2); an.rows(a, [d[0] for d in D]); n = len(D); a.set_xlim(0, 62)
     for i, (t, u, v) in enumerate(D): y = n - 1 - i; a.plot([u, v], [y, y], color=an.EDGE, lw=1.3, zorder=3); an.dot(a, u, y, "navy", 9); an.dot(a, v, y, "white", 9); an.num(a, u, y, f"{u:.0f}", 10 if u > v else -10, 0, ha="left" if u > v else "right"); an.num(a, v, y, f"{v:.0f}", -10 if u > v else 10, 0, ha="right" if u > v else "left", color=an.TEXT)
-    an.ruler(a, range(0, 61, 20), [f"{v} %" for v in range(0, 61, 20)]); an.unit(a, "Why they gave up. Dark: stopped before 21. White: stopped after 40"); save(f, "who_stop")
+    an.ruler(a, range(0, 61, 20), [f"{v} %" for v in range(0, 61, 20)]); an.key(a, [("navy", "stopped before 21"), ("white", "stopped after 40")], y=-.13); save(f, "who_stop")
 
 @plot
 def who_holiday():  # a: NIT / Österreich Werbung, winter potential 2026/27 (aw27), residents aged 18 to 75

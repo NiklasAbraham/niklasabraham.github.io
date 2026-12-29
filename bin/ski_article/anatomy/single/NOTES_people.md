@@ -13,4 +13,6 @@ Village, slope, lift, heights and depths of the steps, trees about 4 m, everybod
 
 ## Checks
 shots/people_test.py (moments | act chromium), shots/people_final.py (webkit | poster). Still made from the standalone page because the local preview on 4015 was not running; posters.py people remakes it from the article.
-Parts are painted in a fixed order (as in resort), without shapes for the audit.
+Parts are painted in a fixed order (as in resort), without shapes for the audit, so `--audit` prints 'audit failed' with about 77 problems: every part counts as loose and most items have no shape.
+Look at it once with the ground: add `b.box('square', 0, 0, 0, XM, YB, HT)` and a box under each lift mast. What is then left are counter, chimney with cap and sign (they hang on the hand-drawn hut) and the fountain column, which stands in the open basin on purpose. This found a bench back that hung in the air (29 Dec 2026, now on two uprights).
+On the snow the skiers stand as far apart as the fullest row of all countries allows (`place` in people.live.js).

@@ -24,7 +24,7 @@ ${P_}:has([data-income=no]) .si-ctrl button[data-c=income]:disabled{color:#6f7a9
 .stl-one .pp-ta{fill:#d3dae4;stroke:#46536e;stroke-width:.55px;stroke-linejoin:round}.stl-one .pp-tb{fill:#9ca8bd}.stl-one .pp-tw{fill:#fff}.stl-one .pp-glass{fill:#8d9ab2;stroke:#1c2b48;stroke-width:.5px}
 .stl-one .pp-skA{fill:none;stroke:#04204b;stroke-width:1.7px;stroke-linecap:round}.stl-one .pp-skB{fill:none;stroke:#8d9ab2;stroke-width:1.7px;stroke-linecap:round}
 .stl-one .pp-track{fill:none;stroke:#9ea8ba;stroke-width:.6px}
-@media (max-width:620px){${P_} .si-ctrl{display:grid;grid-template-columns:repeat(6,1fr)}${P_} .si-ctrl button{grid-column:span 2;padding:.45rem .3rem}${P_} .si-ctrl button[data-c=age]{grid-column:1/4;margin:0}${P_} .si-ctrl button[data-c=income]{grid-column:4/7}${P_} .s1-say{min-height:7.8em}}`;
+@media (max-width:620px){${P_} .si-ctrl{display:grid;grid-template-columns:repeat(6,1fr)}${P_} .si-ctrl button{grid-column:span 2;padding:.45rem .3rem}${P_} .si-ctrl button[data-c=age]{grid-column:1/4;margin:0}${P_} .si-ctrl button[data-c=income]{grid-column:4/7}${P_} .s1-cells{gap:.4rem .5rem;justify-content:space-between}${P_} .s1-cell b{font-size:.84rem}${P_} .s1-say{min-height:7.8em}}`;
 const range = (n, f) => Array.from({ length: n }, (_, i) => f(i)), r1 = (v) => String(Math.round(v * 10) / 10);
 
 export function build(b) {
@@ -58,7 +58,7 @@ export function build(b) {
 
   // --- ski rack, bench, fountain, lamp, turnstiles
   put(9, 'rack', () => { for (const x of [0.5, 1.9]) b.box('post', x - 0.05, 5.2, z, x + 0.05, 5.3, z + 1.15, { r: 0.01 }); b.box('bar', 0.4, 5.2, z + 1.1, 2, 5.3, z + 1.2, { r: 0.01 }); }, { n: 'office', over: range(5, (i) => { const x = 0.62 + i * 0.29; return `<path class="${i % 2 ? 'pp-skB' : 'pp-skA'}" d="${b.poly([[x, 5.62, z + 0.03], [x, 5.3, z + 1.55], [x, 5.36, z + 1.72]])}${b.poly([[x + 0.11, 5.62, z + 0.03], [x + 0.11, 5.3, z + 1.55], [x + 0.11, 5.36, z + 1.72]])}"/>`; }).join('') });
-  put(10, 'bench', () => { for (const x of [3.6, 5.2]) b.box('leg', x - 0.05, 6.15, z, x + 0.05, 6.6, z + 0.42, { r: 0.01 }); for (const y of [6.1, 6.28, 6.46]) b.box('slat', 3.35, y, z + 0.42, 5.45, y + 0.14, z + 0.48, { r: 0.01 }); for (const v of [0.62, 0.82]) b.box('back', 3.35, 6.02, z + v, 5.45, 6.08, z + v + 0.14, { r: 0.01 }); }, { n: 'bench' });
+  put(10, 'bench', () => { for (const x of [3.6, 5.2]) b.box('upright', x - 0.05, 5.96, z, x + 0.05, 6.02, z + 0.98, { r: 0.01 }); for (const v of [0.62, 0.82]) b.box('back', 3.35, 6.02, z + v, 5.45, 6.08, z + v + 0.14, { r: 0.01 }); for (const x of [3.6, 5.2]) b.box('leg', x - 0.05, 6.02, z, x + 0.05, 6.6, z + 0.42, { r: 0.01 }); for (const y of [6.1, 6.28, 6.46]) b.box('slat', 3.35, y, z + 0.42, 5.45, y + 0.14, z + 0.48, { r: 0.01 }); }, { n: 'bench' });
   const fx = 9.3, fy = 4.5, Rr = 1.25, arc = (r, h) => range(37, (i) => [fx + Math.cos((i / 18) * Math.PI) * r, fy + Math.sin((i / 18) * Math.PI) * r, h]);
   put(11, 'basin', () => { b.cyl('step', fx, fy, z, z + 0.14, Rr + 0.3, { tone: 'lo' }); b.cyl('basin', fx, fy, z + 0.14, z + 0.72, Rr, { tone: 'hi', bevel: 0.03 }); }, { n: 'fountain', over: `<path class="iso-shade" data-shade="0" d="${b.poly(arc(Rr - 0.16, z + 0.72), true)}"/><path class="pp-water" d="${b.poly(arc(Rr - 0.18, z + 0.64), true)}"/>` });
   const jet = (dx, dy) => b.poly(range(9, (i) => { const u = i / 8; return [fx + dx * (0.16 + 0.6 * u), fy + dy * (0.16 + 0.6 * u), z + 1.45 + 0.12 * u - 0.93 * u * u]; }));
