@@ -2,7 +2,7 @@
 
 <h2 id="resort" data-rail="A factory for one product">A factory for one product</h2>
 
-From a distance a ski area is a landscape with lifts in it. From the inside it is closer to a factory spread over a mountain, whose product is a white strip that has to be there again every morning at half past eight. OpenStreetMap knows 5,817 downhill areas in the world, and 5,220 of them have at least one lift. Austria's prepared runs add up to about 5,500 kilometres, those of France to 6,300, of Switzerland to 4,000 and of Italy to 3,900 {% ref x:osm %}.
+From a distance a ski area is a landscape with lifts in it. From the inside it is closer to a factory spread over a mountain, whose product is a white strip that has to be there again every morning at half past eight. OpenStreetMap knows about 5,800 downhill areas in the world, and [5,211 of them have at least one lift](#atlas). Austria's prepared runs add up to about 5,500 kilometres, those of France to 6,300, of Switzerland to 4,000 and of Italy to 3,900 {% ref x:osm %}.
 
 A big one shows what is needed. The SkiWelt in Tyrol lists 81 lifts, 275 kilometres of runs, more than 230 of them with snowmaking, over 1,800 snow guns and lances, and more than 500 people on its winter staff {% ref o:54 %}.
 
@@ -184,4 +184,4 @@ Lifts are among the safest means of transport. In the United States 13 people ha
 - **Stresa, 2021.** The pulling rope tore next to its end fitting, weakened by fatigue and corrosion. An emergency brake should have caught the cabin, but clamps had been left on it that kept it open. Fourteen people died {% ref l:stresa0 l:stresa3 %}.
 
 {: .da-bridge}
-Grooming, blasting, lifting: all of it assumes that snow is there. For that nobody relies on the sky any more.
+That is one ski area, seen from the inside. How does it compare with the five thousand others?

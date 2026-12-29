@@ -1,8 +1,12 @@
 // The skiing long read (/blog/2026/skiing/). It wears the class .stl as well: cards, charts, photographs and machines come from _steel_article.scss.
 article.da figure[data-sk]:not(.concept) { counter-increment: figno; min-height: 480px; }
-.ski .media-stage img[src*="map_"], .ski .media-stage img[src*="who_map"] { max-height: none; }
+.ski .media-stage :is(img[src*="map_"], img[src*="who_map"], img[src*="made_"], img[src*="fall_alps"], img[src*="cold_alps"], img[src*="line_alps"], img[src*="ten_alps"], img[src*="ten_europe"], img[src*="guns_"]) { max-height: none; }
 // maps on a phone: as wide as the charts and moved sideways, since their names cannot be read at 360 px
-@media (max-width: 640px) { .ski .media-stage:has(> img[src*="map_"]), .ski .media-stage:has(> img[src*="who_map"]) { overflow-x: auto; justify-content: flex-start; -webkit-overflow-scrolling: touch; img { width: 640px; max-width: none; flex: none; } } }
+@media (max-width: 640px) { .ski .media-stage:has(> :is(img[src*="map_"], img[src*="who_map"], img[src*="made_"], img[src*="fall_alps"], img[src*="cold_alps"], img[src*="line_alps"], img[src*="ten_alps"], img[src*="ten_europe"], img[src*="guns_"])) { overflow-x: auto; justify-content: flex-start; -webkit-overflow-scrolling: touch; img { width: 640px; max-width: none; flex: none; } } }
+// the map of the next ten years: colour key and search field
+.ski .ten-key { display: flex; flex-wrap: wrap; gap: 0.35rem 0.9rem; align-items: center; margin-bottom: 0.45rem; font-size: 0.82rem; }
+.ski .ten-k { display: inline-flex; align-items: center; gap: 0.35rem; i { width: 13px; height: 13px; border-radius: 50%; border: 1px solid #04204b; } }
+.ski .ten-find { font: inherit; font-size: 0.86rem; padding: 0.22rem 0.55rem; border: 1px solid #cfd6e2; border-radius: 6px; background: #fff; color: #04204b; width: 11.5rem; max-width: 100%; }
 // subheadings: air above, and the weight of the section titles (the site's default is thin and sits on the paragraph before)
 .da.ski h3 { margin: 2.4rem 0 0.7rem; font-weight: 600; font-size: 1.22rem; letter-spacing: -0.01em; }
 .da.ski h2 + h3 { margin-top: 1rem; }

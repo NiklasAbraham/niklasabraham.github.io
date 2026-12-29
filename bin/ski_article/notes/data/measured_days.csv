@@ -1,0 +1,120 @@
+study,place,season,n,metric,value,unit,source_url,status
+Posted distances,Hochzillertal,before November 2013,,old claim,181,km,https://www.tz.de/leben/skigebiete-bessern-uebertriebene-angaben-ueber-pistenkilometer-nach-3215171.html,opened
+Posted distances,Hochzillertal,November 2013,,revised,88,km,https://www.tz.de/leben/skigebiete-bessern-uebertriebene-angaben-ueber-pistenkilometer-nach-3215171.html,opened
+Posted distances,Stubai,before November 2013,,old claim,110,km,https://www.tz.de/leben/skigebiete-bessern-uebertriebene-angaben-ueber-pistenkilometer-nach-3215171.html,opened
+Posted distances,Stubai,November 2013,,fall line,62,km,https://www.tz.de/leben/skigebiete-bessern-uebertriebene-angaben-ueber-pistenkilometer-nach-3215171.html,opened
+Posted distances,Stubai,November 2013,,effective skier distance claim,104,km,https://www.tz.de/leben/skigebiete-bessern-uebertriebene-angaben-ueber-pistenkilometer-nach-3215171.html,opened
+Schmieder Fig 10,Rofenache,2014-04-23,,N observed read off graph,40,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-04-23,,S observed read off graph,13,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-04-23,,N simulated read off graph,6,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-04-23,,S simulated read off graph,13,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-04-24,,N observed read off graph,41,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-04-24,,S observed read off graph,15,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-04-24,,N simulated read off graph,8,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-04-24,,S simulated read off graph,16,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-06-07,,N observed read off graph,26,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-06-07,,S observed read off graph,47,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-06-07,,N simulated read off graph,32,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-06-07,,S simulated read off graph,29,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-06-08,,N observed read off graph,30,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-06-08,,S observed read off graph,31,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-06-08,,N simulated read off graph,34,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Schmieder Fig 10,Rofenache,2014-06-08,,S simulated read off graph,30,mm WE/day,https://hess.copernicus.org/articles/20/5015/2016/hess-20-5015-2016.pdf,primary
+Operator,Snow Space Salzburg,2018/19,,lifts used,11,lifts/guest-day,https://www.snow-space.com/PDF/Pressetexte/Snow-Space-Salzburg-Winterbilanz-2018-19.pdf,primary
+Operator,Snow Space Salzburg,2018/19,,approx piste distance,24,km/guest-day,https://www.snow-space.com/PDF/Pressetexte/Snow-Space-Salzburg-Winterbilanz-2018-19.pdf,primary
+Operator,Snow Space Salzburg,2018/19,,approx vertical,4600,m/guest-day,https://www.snow-space.com/PDF/Pressetexte/Snow-Space-Salzburg-Winterbilanz-2018-19.pdf,primary
+RFID,Kopaonik,2009 Jan-Mar,21121,first-last P25,3,h,https://www.researchgate.net/publication/311498763_Mining_Skier_Transportation_Patterns_From_Ski_Resort_Lift_Usage_Data,primary
+RFID,Kopaonik,2009 Jan-Mar,21121,first-last median,4.3,h,https://www.researchgate.net/publication/311498763_Mining_Skier_Transportation_Patterns_From_Ski_Resort_Lift_Usage_Data,primary
+RFID,Kopaonik,2009 Jan-Mar,21121,first-last P75,5.4,h,https://www.researchgate.net/publication/311498763_Mining_Skier_Transportation_Patterns_From_Ski_Resort_Lift_Usage_Data,primary
+RFID,Kopaonik,2009 Jan-Mar,21121,mean trips,11.77,trips/day,https://www.researchgate.net/publication/311498763_Mining_Skier_Transportation_Patterns_From_Ski_Resort_Lift_Usage_Data,primary
+RFID,Kopaonik,2009 Jan-Mar,21121,SD trips,5.73,trips/day,https://www.researchgate.net/publication/311498763_Mining_Skier_Transportation_Patterns_From_Ski_Resort_Lift_Usage_Data,primary
+RFID,Kopaonik,2009 Jan-Mar,21121,P25 trips,8,trips/day,https://www.researchgate.net/publication/311498763_Mining_Skier_Transportation_Patterns_From_Ski_Resort_Lift_Usage_Data,primary
+RFID,Kopaonik,2009 Jan-Mar,21121,median trips,11,trips/day,https://www.researchgate.net/publication/311498763_Mining_Skier_Transportation_Patterns_From_Ski_Resort_Lift_Usage_Data,primary
+RFID,Kopaonik,2009 Jan-Mar,21121,P75 trips,15,trips/day,https://www.researchgate.net/publication/311498763_Mining_Skier_Transportation_Patterns_From_Ski_Resort_Lift_Usage_Data,primary
+Krautgasser GPS,Hinterreit,published 2012,49,duration,3.5,h,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,T-bar mean,43,%,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,downhill mean,19,%,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,break mean,38,%,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,min runs,9,runs,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,max runs,23,runs,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,mean vertical,4370,m,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,SD vertical,956,m,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,min vertical,1971,m,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Krautgasser GPS,Hinterreit,published 2012,49,max vertical,6211,m,https://www.researchgate.net/publication/242339889_Heart_rate_mood_states_and_rating_of_perceived_exertion_during_35_hours_of_recreational_skiing_in_elderly,primary
+Stöggl,Alpine trial,published 2016,21,descent,422,s/lap,https://jssm.org/jssm-15-184.xml-Fulltext,primary
+Stöggl,Alpine trial,published 2016,21,queue and chair,537,s/lap,https://jssm.org/jssm-15-184.xml-Fulltext,primary
+Stöggl,Alpine trial,published 2016,21,active,44,%,https://jssm.org/jssm-15-184.xml-Fulltext,primary
+Radar,USA,2004-2020,4164,overall,34.9,km/h,https://www.sciencedirect.com/science/article/pii/S2772696723000145,primary
+Radar,USA,2004-2020,4164,skiers,35.8,km/h,https://www.sciencedirect.com/science/article/pii/S2772696723000145,primary
+Radar,USA,2004-2020,4164,snowboarders,33,km/h,https://www.sciencedirect.com/science/article/pii/S2772696723000145,primary
+Radar,USA,2004-2020,4164,beginner,19.9,km/h,https://www.sciencedirect.com/science/article/pii/S2772696723000145,primary
+Radar,USA,2004-2020,4164,intermediate,32.4,km/h,https://www.sciencedirect.com/science/article/pii/S2772696723000145,primary
+Radar,USA,2004-2020,4164,advanced,44.5,km/h,https://www.sciencedirect.com/science/article/pii/S2772696723000145,primary
+Hospital,Davos,2022/23–2023/24,1619,accidents in hotspots,33,%,https://www.sciencedirect.com/science/article/pii/S0020138326005954,primary
+Hospital,Davos,2022/23–2023/24,1619,length in hotspots,3,%,https://www.sciencedirect.com/science/article/pii/S0020138326005954,primary
+Numero Ideale,Campiglio,2026/27,,lower peak target,14000,skiers,https://www.ski.it/it/info/faq,primary
+Numero Ideale,Campiglio,2026/27,,upper peak target,15000,skiers,https://www.ski.it/it/info/faq,primary
+Ecosign,Sun Peaks,2018/19,,SCC,8020,skiers/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign,Sun Peaks,2018/19,,Sunburst loading,95,%,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign,Sun Peaks,2018/19,,Village Platter loading,80,%,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign beginner,Sun Peaks,2020 plan,,average demand,705,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign beginner,Sun Peaks,2020 plan,,high demand,940,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign beginner,Sun Peaks,2020 plan,,at area,50,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign beginner,Sun Peaks,2020 plan,,on trail,20,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign novice,Sun Peaks,2020 plan,,average demand,1595,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign novice,Sun Peaks,2020 plan,,high demand,2120,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign novice,Sun Peaks,2020 plan,,at area,50,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign novice,Sun Peaks,2020 plan,,on trail,20,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign low intermediate,Sun Peaks,2020 plan,,average demand,2125,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign low intermediate,Sun Peaks,2020 plan,,high demand,2825,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign low intermediate,Sun Peaks,2020 plan,,at area,40,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign low intermediate,Sun Peaks,2020 plan,,on trail,15,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign intermediate,Sun Peaks,2020 plan,,average demand,2830,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign intermediate,Sun Peaks,2020 plan,,high demand,3770,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign intermediate,Sun Peaks,2020 plan,,at area,40,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign intermediate,Sun Peaks,2020 plan,,on trail,15,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign high intermediate,Sun Peaks,2020 plan,,average demand,3840,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign high intermediate,Sun Peaks,2020 plan,,high demand,5085,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign high intermediate,Sun Peaks,2020 plan,,at area,30,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign high intermediate,Sun Peaks,2020 plan,,on trail,12,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign advanced,Sun Peaks,2020 plan,,average demand,4460,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign advanced,Sun Peaks,2020 plan,,high demand,5935,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign advanced,Sun Peaks,2020 plan,,at area,15,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign advanced,Sun Peaks,2020 plan,,on trail,7,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign expert,Sun Peaks,2020 plan,,average demand,6370,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign expert,Sun Peaks,2020 plan,,high demand,8475,vertical m/day,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign expert,Sun Peaks,2020 plan,,at area,20,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Ecosign expert,Sun Peaks,2020 plan,,on trail,10,skiers/ha,https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,staff estimate,4100,guests,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,aggregate CCC,4582,guests,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,lift CCC narrative,5381,guests,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,lift CCC table,5395,guests,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,terrain CCC,3783,guests,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,hours,7.4,h/day,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,vertical demand,16000,ft/skier-day,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,beginner,25,skiers/acre,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,intermediate,16,skiers/acre,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,advanced,9,skiers/acre,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+Waterville plan,Mt Tecumseh,2019 plan,,expert,9,skiers/acre,https://files.skimap.org/cjxw4lj3rtj5eanjp8l5n9ec6k7x.pdf,primary
+EpicMix,Five US resorts,2016/17,,time over 5 min,6,%,https://news.vailresorts.com/2017-09-26-VAIL-RESORTS-IS-FIRST-IN-THE-MOUNTAIN-RESORT-INDUSTRY-TO-PROVIDE-FULL-VISIBILITY-INTO-LIFT-LINE-WAIT-TIMES-AT-VAIL%2C-BEAVER-CREEK%2C-BRECKENRIDGE%2C-KEYSTONE-AND-PARK-CITY-WITH-EPICMIX-TIME-INSIGHTS,primary
+EpicMix,Five US resorts,2016/17,,holiday time over 5 min,8,%,https://news.vailresorts.com/2017-09-26-VAIL-RESORTS-IS-FIRST-IN-THE-MOUNTAIN-RESORT-INDUSTRY-TO-PROVIDE-FULL-VISIBILITY-INTO-LIFT-LINE-WAIT-TIMES-AT-VAIL%2C-BEAVER-CREEK%2C-BRECKENRIDGE%2C-KEYSTONE-AND-PARK-CITY-WITH-EPICMIX-TIME-INSIGHTS,primary
+Dynaski model,La Plagne,2013 and 2014 holiday inputs,,Colosse reference wait,372,s,https://www.academia.edu/94655949/Dynaski_an_Agent_based_Model_to_Simulate_Skiers_in_a_Ski_area,primary
+Dynaski model,La Plagne,2013 and 2014 holiday inputs,,project wait,170,s,https://www.academia.edu/94655949/Dynaski_an_Agent_based_Model_to_Simulate_Skiers_in_a_Ski_area,primary
+Dynaski model,La Plagne,2013 and 2014 holiday inputs,,reference occupancy,86,%,https://www.academia.edu/94655949/Dynaski_an_Agent_based_Model_to_Simulate_Skiers_in_a_Ski_area,primary
+Dynaski model,La Plagne,2013 and 2014 holiday inputs,,project occupancy,90,%,https://www.academia.edu/94655949/Dynaski_an_Agent_based_Model_to_Simulate_Skiers_in_a_Ski_area,primary
+Dynaski model,La Plagne,2013 and 2014 holiday inputs,,reference skiing,127,min/day,https://www.academia.edu/94655949/Dynaski_an_Agent_based_Model_to_Simulate_Skiers_in_a_Ski_area,primary
+Dynaski model,La Plagne,2013 and 2014 holiday inputs,,project skiing,132,min/day,https://www.academia.edu/94655949/Dynaski_an_Agent_based_Model_to_Simulate_Skiers_in_a_Ski_area,primary
+Dynaski model,La Plagne,2013 and 2014 holiday inputs,,other lifts reference wait,108,s,https://www.academia.edu/94655949/Dynaski_an_Agent_based_Model_to_Simulate_Skiers_in_a_Ski_area,primary
+Dynaski model,La Plagne,2013 and 2014 holiday inputs,,other lifts project wait,107,s,https://www.academia.edu/94655949/Dynaski_an_Agent_based_Model_to_Simulate_Skiers_in_a_Ski_area,primary
+Dynaski model,La Plagne,2020 preprint,,added demand,1620,skiers,https://arxiv.org/abs/2011.11976,primary
+Dynaski model,La Plagne,2020 preprint,,mean waiting increase,12,%,https://arxiv.org/abs/2011.11976,primary
+Intski posted,Zermatt,2026/27,,adult day,96,CHF,https://intski.com/explore/ski-destinations/most-expensive-ski-resorts-2026-27/,opened
+Intski posted,Zermatt,2026/27,,converted,103.30,EUR,https://intski.com/explore/ski-destinations/most-expensive-ski-resorts-2026-27/,opened
+Intski posted,Zermatt,2026/27,,covered pistes,322,km,https://intski.com/explore/ski-destinations/most-expensive-ski-resorts-2026-27/,opened
+Intski posted,Beaver Creek,2026/27,,adult day,392,USD,https://intski.com/explore/ski-destinations/most-expensive-ski-resorts-2026-27/,opened
+Intski posted,Beaver Creek,2026/27,,converted,366.22,EUR,https://intski.com/explore/ski-destinations/most-expensive-ski-resorts-2026-27/,opened
+Intski posted,Beaver Creek,2026/27,,covered pistes,150,km,https://intski.com/explore/ski-destinations/most-expensive-ski-resorts-2026-27/,opened
+Intski posted,Isola 2000,2025/26,,adult day,44,EUR,https://intski.com/explore/ski-destinations/cheapest-ski-resorts-in-europe/,opened
+Intski posted,Isola 2000,2025/26,,covered pistes,120,km,https://intski.com/explore/ski-destinations/cheapest-ski-resorts-in-europe/,opened
+Intski posted,Les Orres,2026/27,,adult day,45.50,EUR,https://intski.com/explore/ski-destinations/cheapest-ski-resorts-in-europe/,opened
+Intski posted,Les Orres,2026/27,,covered pistes,100,km,https://intski.com/explore/ski-destinations/cheapest-ski-resorts-in-europe/,opened

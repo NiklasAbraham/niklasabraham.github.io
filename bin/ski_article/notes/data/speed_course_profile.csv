@@ -1,0 +1,21 @@
+station,height_m,distance_from_start_m,gradient_pct,profile_speed_kmh,jump_max_m,note,measured_kmh,source_url
+Start,1665,0,,,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Startschuss,,,51,0–85,,160 m in 8.5 s,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Mausefalle,,160,85,110–120,80,up to,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Karussellkurve,,,,80–100,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Steilhang,,,62,90–100,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Brückenschuss,,,,>110,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Gschöss,,,14,<90,,section length 650 m,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Alte Schneise,,,45,>120,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Seidlalmsprung,,1600,53,80–90,,approximate midpoint of 3200 m schematic,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Seidlalmkurve,,,,80–90,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Lärchenschuss,,,39,100–110,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Oberhausberg,,,6,70–80,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Hausbergkante,,,69,100,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Hausberg-Kompression,,,,100,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Querfahrt,,,,90 to 105,,entry to exit,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Zielschuss,,,68,up to 140,,text conflicts with speed column,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Zielkompression,,,,,,unit printed as m/h,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Zielsprung,,,,120–140,,,,https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+Finish,805,3312,,,,current profile,,https://hahnenkamm.com/en/racetracks/the-streif-downhill/
+Sp5,,,,,,"Odermatt 2026-01-24, no chainage on sheet",144.81,https://medias4.fis-ski.com/pdf/2026/AL/0009/2026AL0009.pdf

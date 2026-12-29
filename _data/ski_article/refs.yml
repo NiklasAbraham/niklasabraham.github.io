@@ -804,6 +804,216 @@
   date: 2023-11
   url: https://digifema.mit.gov.it/pubblicata-la-relazione-finale-dindagine-relativa-allincidente-sulla-funivia-bifune-alpino-mottarone-nel-comune-di-stresa-vb-avvenuto-il-23-05-2021/
   status: primary
+- key: d-osm
+  short: OpenSkiMap
+  pub: OpenSkiMap / OpenStreetMap contributors
+  title: 'OpenSkiMap data export: ski areas, runs and lifts'
+  date: 2026-12
+  url: https://openskimap.org/?about
+  status: primary
+- key: d-tz
+  short: Corrected kilometres
+  pub: tz
+  title: Skigebiete bessern übertriebene Angaben über Pistenkilometer nach
+  date: 2013-11
+  url: https://www.tz.de/leben/skigebiete-bessern-uebertriebene-angaben-ueber-pistenkilometer-nach-3215171.html
+  status: opened
+- key: d-wb24
+  short: China White Book 2023-24
+  pub: Benny Wu
+  title: 2023-2024 China Ski Industry White Book
+  date: 2024-10
+  url: https://de.cdn-website.com/64e34689550d402aa147af5bbc27524d/files/uploaded/2023-2024China_Ski_Industry_White_Book%E4%B8%AD%E5%9B%BD%E6%BB%91%E9%9B%AA%E4%BA%A7%E4%B8%9A%E7%99%BD%E7%9A%AE%E4%B9%A6%28%E4%B8%AD%E8%8B%B1%E6%96%87%E5%8F%8C%E8%AF%AD%29.pdf
+  status: primary
+- key: d-hara
+  short: Harakiri
+  pub: Mayrhofen-Hippach
+  title: 'Harakiri Mayrhofen: Austria''s Steepest Slope (78 %)'
+  date: 2026-12
+  url: https://www.mayrhofen.at/en/mountopolis/winter/harakiri
+  status: primary
+- key: d-streif
+  short: Streif, race sheet
+  pub: Kitzbüheler Ski Club
+  title: Die Streif (Abfahrt)
+  date: '2022'
+  url: https://cdn.hahnenkamm.com/site/assets/files/24698/2022_rennstrecke_streif_de.pdf
+  status: primary
+- key: d-italy
+  short: Italian law of 2025
+  pub: Gazzetta Ufficiale
+  title: Art. 10, Misure urgenti per la sicurezza negli sport invernali
+  date: 2025-09
+  url: https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=25A04964&art.dataPubblicazioneGazzetta=2025-09-12&art.flagTipoArticolo=0&art.idArticolo=10&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1
+  status: primary
+- key: d-skus
+  short: Swiss guideline
+  pub: SKUS
+  title: Richtlinien für Anlage, Betrieb und Unterhalt von Schneesportanlagen
+  date: '2025'
+  url: https://www.skus.ch/admin/data/files/file/file/58/2025_schneesportanlagen_richtlinien_rabu_skus_de_fr.pdf
+  status: primary
+- key: d-nsaa
+  short: American signs
+  pub: National Ski Areas Association
+  title: Trail Signage
+  date: 2026-12
+  url: https://nsaa.org/NSAA/NSAA/Safety/Trail_Signage/Trail_Signage.aspx
+  status: primary
+- key: d-oss
+  short: OpenSkiStats
+  pub: Himmelstein, Le and Himmelstein
+  title: 'OpenSkiStats: a global webapp of geospatial ski area metrics reveals the orientation of alpine skiing'
+  date: 2026-12
+  url: https://openskistats.org/manuscript/
+  status: primary
+- key: d-dagu
+  short: Highest station
+  pub: Guinness World Records
+  title: Highest passenger ropeway station
+  date: 2026-12
+  url: https://www.guinnessworldrecords.com/world-records/451857-highest-passenger-ropeway-station
+  status: opened
+- key: d-sss
+  short: Average ski day
+  pub: Snow Space Salzburg
+  title: Snow Space Salzburg zieht positive Bilanz über die heurige Wintersaison
+  date: 2019-04
+  url: https://www.snow-space.com/PDF/Pressetexte/Snow-Space-Salzburg-Winterbilanz-2018-19.pdf
+  status: primary
+- key: d-kop
+  short: Kopaonik gate data
+  pub: IEEE Transactions on Human-Machine Systems
+  title: Mining Skier Transportation Patterns From Ski Resort Lift Usage Data
+  date: 2016-12
+  url: https://doi.org/10.1109/thms.2016.2633438
+  status: opened
+- key: d-sunp
+  short: Density on runs, planning
+  pub: Ecosign for Sun Peaks
+  title: Sun Peaks Resort Master Plan Update
+  date: 2020-05
+  url: https://www.sunpeaksresort.com/sites/default/files/sun_peaks_master_plan_update_2020-_text.pdf
+  status: primary
+- key: d-camp
+  short: Limit in Campiglio
+  pub: SkiArea Campiglio
+  title: Domande frequenti
+  date: 2026-12
+  url: https://www.ski.it/it/info/faq
+  status: primary
+- key: d-jma
+  short: Normals 1991-2020
+  pub: Japan Meteorological Agency
+  title: '過去の気象データ検索: 酸ケ湯, 平年値 (and 64 further stations)'
+  date: 2026-12
+  url: https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=31&block_no=1079&year=&month=&day=&view=
+  status: primary
+- key: d-geo
+  short: Austrian normals
+  pub: GeoSphere Austria
+  title: Klimanormalperiode 1991-2020
+  date: '2021'
+  url: https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx
+  status: primary
+- key: d-dorman
+  short: Heat of the sea, measured
+  pub: Oceanography 19(3)
+  title: Winter Atmospheric Conditions over the Japan/East Sea
+  date: 2006-09
+  url: https://tos.org/oceanography/assets/docs/19-3_dorman.pdf
+  status: primary
+- key: d-manabe
+  short: Heat budget of the Japan Sea
+  pub: Journal of the Meteorological Society of Japan
+  title: On the Estimation of Energy Exchange between the Japan Sea and the Atmosphere during Winter
+  date: '1958'
+  url: https://www.jstage.jst.go.jp/article/jmsj1923/36/4/36_4_123/_article
+  status: primary
+- key: d-koyo
+  short: Radiosondes from a ship
+  pub: Scientific Reports
+  title: High moisture confluence in Japan Sea polar air mass convergence zone captured by hourly radiosonde launches from a ship
+  date: 2022-12
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9789143/
+  status: primary
+- key: d-steen
+  short: Gosetsu chitai
+  pub: Steenburgh and Nakai, Bulletin of the American Meteorological Society
+  title: Perspectives on Sea- and Lake-Effect Precipitation from Japan's “Gosetsu Chitai”
+  date: 2020-01
+  url: https://par.nsf.gov/servlets/purl/10196266
+  status: primary
+- key: d-takada
+  short: Takada, yearly values
+  pub: Japan Meteorological Agency
+  title: '過去の気象データ検索: 高田, 年ごとの値 (雪)'
+  date: 2026-12
+  url: https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=54&block_no=47612&year=&month=&day=&view=
+  status: primary
+- key: d-sapporo
+  short: Sapporo, yearly values
+  pub: Japan Meteorological Agency
+  title: '過去の気象データ検索: 札幌, 年ごとの値 (雪)'
+  date: 2026-12
+  url: https://www.data.jma.go.jp/stats/etrn/view/annually_s.php?prec_no=14&block_no=47412&year=&month=&day=&view=
+  status: primary
+- key: d-para
+  short: Paradise, snowfall
+  pub: US National Park Service
+  title: Annual Snowfall Totals, Mount Rainier
+  date: 2026-12
+  url: https://www.nps.gov/mora/planyourvisit/annual-snowfall-totals.htm
+  status: primary
+- key: d-baker
+  short: Record of Mount Baker
+  pub: The Seattle Times
+  title: 'Snowfall Breaks Record: Mt. Baker Topped Out At 95 Feet'
+  date: 1999-08
+  url: https://archive.seattletimes.com/archive/19990803/2975327/snowfall-breaks-record----mt-baker-topped-out-at-95-feet
+  status: snippet
+- key: d-alta
+  short: Alta Guard, snowfall
+  pub: Utah Avalanche Center
+  title: Atwater snow and water workbook, Alta Guard station
+  date: 2026-05
+  url: https://utahavalanchecenter.org/sites/default/files/attached_files/2026.05.27_Atwater_Snow_and_Water__0.xlsx
+  status: primary
+- key: d-sport
+  short: White Book 2024-25, quoted
+  pub: China Sports Daily / All-China Sports Federation
+  title: “雪花”漫舞 中国滑雪产业数据亮眼
+  date: 2025-09
+  url: https://www.sport.org.cn/shouye/tycy/2025/0909/664861.html
+  status: opened
+- key: d-bj
+  short: State count 2025-26
+  pub: Beijing News
+  title: 3.08亿人，我国冰雪运动参与人数创单个冰雪季新高
+  date: 2026-08
+  url: https://www.bjnews.com.cn/detail/1786166471129311.html
+  status: opened
+- key: d-yicai
+  short: Indoor halls
+  pub: Yicai
+  title: 全球十大滑雪场中国占据七席，持续高速发展出海在即？
+  date: 2025-09
+  url: https://www.yicai.com/news/102804142.html
+  status: opened
+- key: d-qh
+  short: Shenzhen hall
+  pub: Qianhai Authority, Shenzhen
+  title: World's largest indoor ski center opens in Qianhai
+  date: 2025-09
+  url: https://qh.sz.gov.cn/en/news/content/post_12445452.html
+  status: primary
+- key: d-vanat
+  short: World report 2022
+  pub: Laurent Vanat
+  title: 2022 International Report on Snow & Mountain Tourism
+  date: 2022-04
+  url: https://de.cdn-website.com/64e34689550d402aa147af5bbc27524d/files/uploaded/RM-world-report-2022.pdf
+  status: primary
 - key: s-dust
   short: Vergara-Palacio et al.
   pub: Atmospheric Chemistry and Physics
@@ -1161,12 +1371,110 @@
   date: '2022'
   url: https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf
   status: primary
-- key: u-ole20
-  short: Olefs et al.
-  pub: Atmosphere · Olefs et al.
-  title: Changes in Snow Depth, Snow Cover Duration, and Potential Snowmaking Conditions in Austria, 1961–2020—A Model Based Approach
-  date: 2020-12
-  url: https://mdpi-res.com/d_attachment/atmosphere/atmosphere-11-01330/article_deploy/atmosphere-11-01330-with-cover.pdf?version=1689212255
+- key: r-ty
+  short: WKO Tirol
+  pub: Wirtschaftskammer Tirol
+  title: 1926 – 2026 · 100 Jahre Seilbahnen Tirol – Zwischen Technik und Emotion
+  date: '2026'
+  url: https://www.wko.at/tirol/transport-verkehr/seilbahnen/wko-100jahreseilbahnen-2025-og.pdf
+  status: primary
+- key: r-sal16
+  short: Salzburger Landtag
+  pub: Salzburger Landtag
+  title: Beantwortung der Anfrage der Abg. Scheinast und Fuchs an Landesrat DI Dr. Schwaiger (Nr. 175-ANF der Beilagen) betreffend die Entwicklungen des Energie- und Wasserverbrauchs durch Beschneiungsmaßnahmen
+  date: 2016-05
+  url: https://www.salzburg.gv.at/00201lpi/15Gesetzgebungsperiode/4Session/175-BEA.pdf
+  status: primary
+- key: r-ka
+  short: ORF Kärnten
+  pub: ORF Kärnten
+  title: Seilbahnwirtschaft investiert Millionen
+  date: 2016-10
+  url: https://kaernten.orf.at/v2/news/stories/2804125/
+  status: opened
+- key: r-at13
+  short: Austrian parliament 2013
+  pub: BMLFUW · Österreichisches Parlament
+  title: 12971/AB XXIV. GP – Anfragebeantwortung
+  date: 2013-02
+  url: https://www.parlament.gv.at/dokument/XXIV/AB/12971/fnameorig_287391.html
+  status: primary
+- key: r-trm
+  short: Trentino Marketing
+  pub: Trentino Marketing
+  title: Bilancio di Sostenibilità 2023
+  date: '2023'
+  url: https://www.trentinomarketing.org/media/hhmdsm5a/bilancio-sostenibilita-tn-marketing-2023.pdf
+  status: primary
+- key: r-sab
+  short: SAB 2015
+  pub: Schweizerische Arbeitsgemeinschaft für die Berggebiete
+  title: Neue Wege in der Seilbahnfinanzierung
+  date: 2015-04
+  url: https://www.sab.ch/wp-content/uploads/2022/11/1_Tagungsband_Finanzierung_der_Seilbahnen__deutsch__02.pdf
+  status: opened
+- key: r-sv1
+  short: DDT Savoie
+  pub: Direction départementale des territoires de la Savoie
+  title: Observatoire Neige de Culture en Savoie - Saison 2023-2024
+  date: 2025-03
+  url: https://web.archive.org/web/20260214232900/https://www.observatoire.savoie.equipement-agriculture.gouv.fr/PDF/Etudes/Observatoire_NC_2023_2024.pdf
+  status: primary
+- key: r-isr
+  short: Cour des comptes 2018
+  pub: Cour des comptes · Département de l’Isère
+  title: 'Les stations de ski des Alpes du nord face au réchauffement climatique : une vulnérabilité croissante, le besoin d’un nouveau modèle de développement'
+  date: 2018-02
+  url: https://www.ccomptes.fr/sites/default/files/2018-01/14-stations-ski-Alpes-nord-face-rechauffement-climatique-Tome-2.pdf
+  status: primary
+- key: r-piem
+  short: Beltramo et al.
+  pub: Università degli Studi di Torino · Beltramo et al.
+  title: 'Cambiamenti climatici, innevamento programmato e impatto ambientale: La Gestione sostenibile delle piste da sci piemontesi'
+  date: '2023'
+  url: https://www.collane.unito.it/oa/files/original/19f1e24daee67c1345971597821420be.pdf
+  status: primary
+- key: r-bby
+  short: Bergbahnen Graubünden
+  pub: Bergbahnen Graubünden
+  title: Jahresbericht 2024/25
+  date: '2025'
+  url: https://www.bbgr.ch/wp-content/uploads/2025/11/WEB_BBGR_JB_24-25.pdf
+  status: primary
+- key: w-es0
+  short: Lugares de Nieve
+  pub: Lugares de Nieve
+  title: GUÍA DE ESTACIONES
+  date: '2025'
+  url: https://www.decubica.com/clientes/lv-monograficos/lugares-de-nieve-2025/assets/pdf/Guia-Estaciones-LdN.pdf
+  status: opened
+- key: w-bg
+  short: Bansko Ski
+  pub: Bansko Ski
+  title: Bansko – winter 2016-2017
+  date: '2016'
+  url: https://www.banskoski.com/storage/files/1/pdf/bansko_catalogue_2016.pdf
+  status: primary
+- key: w-tmr
+  short: Tatry mountain resorts
+  pub: Tatry mountain resorts, a.s.
+  title: Annual Report 2024/25 – Tatry mountain resorts, a. s. and its Subsidiaries as of October 31, 2025
+  date: 2026-03
+  url: https://tmr.sk/wp-content/uploads/2026/03/VSESG-TMR-2024-25-EN_20260325.pdf
+  status: primary
+- key: w-swe1
+  short: Swedish skiers study
+  pub: International Journal of Biometeorology
+  title: Spatial influence on the distribution of downhill skiers in Sweden
+  date: 2022-03
+  url: https://link.springer.com/article/10.1007/s00484-022-02259-5
+  status: primary
+- key: w-ge1
+  short: Georgian tourism office
+  pub: Georgian National Tourism Administration
+  title: Georgian National Tourism Administration
+  date: '2016'
+  url: https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42770/0_2_george_chogovadze_georgia_presentation_andorra.pdf
   status: primary
 - key: u-au2
   short: Aigner et al.
@@ -1175,6 +1483,41 @@
   date: '2026'
   url: https://www.fact.tirol/en/article/snowmaking-in-austria-resource-consumption-and-greenhouse-gas-emissions/
   status: opened
+- key: w-snm2
+  short: Haute Maurienne
+  pub: Haute Maurienne Vanoise Tourisme
+  title: Tout savoir sur la neige de culture en Haute Maurienne Vanoise
+  date: '2026'
+  url: https://www.haute-maurienne-vanoise.com/en/neige-culture-haute-maurienne-vanoise/
+  status: opened
+- key: w-b20
+  short: Assemblée nationale
+  pub: Assemblée nationale
+  title: Rapport d’information sur la gestion de l’eau pour les activités économiques
+  date: 2023-06
+  url: https://www.assemblee-nationale.fr/dyn/opendata/RINFANR5L16B1455.html
+  status: opened
+- key: w-b42
+  short: The Conversation
+  pub: The Conversation
+  title: We couldn’t have the Beijing Olympics without snow machines. How do they work, and what’s the environmental cost?
+  date: 2022-02
+  url: https://theconversation.com/we-couldnt-have-the-beijing-olympics-without-snow-machines-how-do-they-work-and-whats-the-environmental-cost-176795
+  status: opened
+- key: w-b41
+  short: IOC 2022
+  pub: International Olympic Committee
+  title: Snow, climate change and the Olympic Winter Games
+  date: 2022-02
+  url: https://www.olympics.com/ioc/news/snow-climate-change-and-the-olympic-winter-games
+  status: primary
+- key: u-ole20
+  short: Olefs et al.
+  pub: Atmosphere · Olefs et al.
+  title: Changes in Snow Depth, Snow Cover Duration, and Potential Snowmaking Conditions in Austria, 1961–2020—A Model Based Approach
+  date: 2020-12
+  url: https://mdpi-res.com/d_attachment/atmosphere/atmosphere-11-01330/article_deploy/atmosphere-11-01330-with-cover.pdf?version=1689212255
+  status: primary
 - key: u-leg
   short: Legambiente
   pub: Legambiente
@@ -1524,6 +1867,48 @@
   title: 'Future Global Climate: Scenario-based Projections and Near-term Information'
   date: 2021-08
   url: https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter04.pdf
+  status: primary
+- key: x-eobs
+  short: E-OBS
+  pub: Copernicus Climate Change Service / ECA&D
+  title: E-OBS daily gridded meteorological data for Europe from 1950 to present derived from in-situ observations
+  date: '2026'
+  url: https://surfobs.climate.copernicus.eu/dataaccess/access_eobs.php
+  status: opened
+- key: t-igcc
+  short: IGCC 2025
+  pub: Earth System Science Data
+  title: 'Indicators of Global Climate Change 2025: annual update of key indicators of the state of the climate system and human influence'
+  date: 2026-06
+  url: https://essd.copernicus.org/articles/18/3889/2026/
+  status: primary
+- key: t-atlas
+  short: IPCC AR6 Atlas
+  pub: IPCC WGI
+  title: CMIP5, CMIP6, CORDEX and observational spatial averages over the reference regions
+  date: '2021'
+  url: https://github.com/IPCC-WG1/Atlas/blob/main/datasets-aggregated-regionally/README.md
+  status: primary
+- key: t-daw
+  short: Dawson
+  pub: University of Waterloo
+  title: 'Climate Change Vulnerability of the US Northeast Ski Sector: A multi-methods systems-based approach'
+  date: '2009'
+  url: https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/6231f628-d3be-4b7c-9825-a549ddf616a6/content#page=144
+  status: primary
+- key: t-cn
+  short: China risk model
+  pub: Advances in Climate Change Research
+  title: Climate change risk assessment for ski areas in China
+  date: 2023-04
+  url: https://www.sciencedirect.com/science/article/pii/S1674927823000412
+  status: primary
+- key: t-jp
+  short: Japan natural snow
+  pub: Japanese Society of Snow and Ice
+  title: Future Viability of Ski Areas across Japan:An Assessment of Climate Change Impacts under Natural Snow Conditions
+  date: '2026'
+  url: https://www.jstage.jst.go.jp/article/seppyo/88/4/88_295/_article/-char/en
   status: primary
 - key: c-sp
   short: Spandre et al.
@@ -1945,6 +2330,230 @@
   date: 2026-11
   url: https://www.bfu.ch/de/die-bfu/medien/skibindung-stoesst-an-ihre-grenzen
   status: primary
+- key: g-elf
+  short: Elfmark et al.
+  pub: Journal of Biomechanics
+  title: Aerodynamic investigation of tucked positions in alpine skiing
+  date: '2021'
+  url: https://nva.sikt.no/registration/0198cc6baa1b-f1775a9e-1689-4fea-a9f9-d40722e792ac
+  status: primary
+- key: g-billy
+  short: Billy
+  pub: Vars Tourisme
+  title: 'Simon Billy : recordman du monde de ski de vitesse, 255.5 km/h'
+  date: 2023-03
+  url: https://www.vars.com/fr/decouvrir/ski-de-vitesse/simon-billy-recordman-du-monde-de-ski-de-vitesse-255-5-km-h/
+  status: primary
+- key: g-course
+  short: Vars track
+  pub: Envie de Queyras
+  title: Piste de KL de Vars Chabrières
+  date: '2026'
+  url: https://www.envie-de-queyras.com/guide/poi/piste-kl-vars/
+  status: opened
+- key: g-w-course
+  short: Wengen profile
+  pub: Internationale Lauberhornrennen
+  title: Downhill · Lauberhorn
+  date: 2026-12
+  url: https://www.lauberhorn.ch/en/races/downhill/
+  status: primary
+- key: g-w-wiki
+  short: Lauberhornabfahrt
+  pub: Wikipedia
+  title: Lauberhornabfahrt, heights and times of every section
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Lauberhornabfahrt
+  status: opened
+- key: g-srf
+  short: Müller and Feuz
+  pub: SRF
+  title: So hat sich die Lauberhorn Abfahrt seit 1980 verändert
+  date: 2024-01
+  url: https://www.srf.ch/sport/ski-alpin/weltcup-maenner/lauberhorn-frueher-und-heute-feuz-vs-mueller-so-viel-schneller-sind-heutige-profiabfahrer
+  status: opened
+- key: g-bj
+  short: Gilgien et al. 2014
+  pub: British Journal of Sports Medicine
+  title: Mechanics of turning and jumping and skier speed are associated with injury risk in men’s World Cup alpine skiing
+  date: 2014-01
+  url: https://bjsm.bmj.com/content/bjsports/48/9/742.full.pdf
+  status: primary
+- key: g-hkr
+  short: Hahnenkamm archive
+  pub: Hahnenkamm-Rennen
+  title: Result lists archive, downhill 1946 to 2026
+  date: 2026-12
+  url: https://hahnenkamm.com/en/results/result-lists-archive/
+  status: primary
+- key: g-k-record
+  short: Streif records
+  pub: Hahnenkamm-Rennen
+  title: HKR - Course Records
+  date: 2026-12
+  url: https://web.hahnenkamm.com/en/things-to-know/hkr-course-records/
+  status: primary
+- key: g-k0
+  short: Streif 2026-01-24
+  pub: FIS / Kitzbüheler Ski Club
+  title: AUDI FIS SKI WORLD CUP 2025/26 — Kitzbühel (AUT) — OFFICIAL RESULTS
+  date: 2026-01
+  url: https://cdn.hahnenkamm.com/site/assets/files/72660/2026_86._hkr_herren_01_abfahrt_-1.pdf
+  status: primary
+- key: g-club
+  short: Lacoste record tables
+  pub: Stéphane Lacoste / FSSV
+  title: 200 km/h SPEED SKI CLUB Life Time Members
+  date: 2025-12
+  url: https://www.swiss-kl.com/pages/records/club200-122025.pdf
+  status: opened
+- key: g-fisgreg
+  short: Greggio
+  pub: FIS
+  title: 'NEW WORLD RECORD: VALENTINA GREGGIO (ITA) - World Cup Finals Vars 2026 (FRA)'
+  date: 2026-05
+  url: https://www.fis-ski.com/speed-skiing/videos/events/2026-05/new-world-record-valentina-greggio-ita-world-cup-finals-vars-2026-fra-sUyzjq8JemwGtLenzQf9H
+  status: primary
+- key: g-hist
+  short: Hill archive
+  pub: Ski Jumping Hill Archive
+  title: Ski flying world records
+  date: '2026'
+  url: https://www.skisprungschanzen.com/EN/Articles/0014-Ski%2Bflying%2Bworld%2Brecords
+  status: opened
+- key: g-domen
+  short: Domen Prevc
+  pub: FIS
+  title: Prevc produces "amazing" world record as Lanisek wins in Planica
+  date: 2025-03
+  url: https://www.fis-ski.com/ski-jumping/news/2024-25/prevc-produces-astounding-world-record-as-lanisek-wins-in-planica
+  status: primary
+- key: g-nika
+  short: Nika Prevc
+  pub: FIS
+  title: Prevc claims historic Planica Ski Flying World Cup crown
+  date: 2026-03
+  url: https://www.fis-ski.com/ski-jumping/news/2025-26/prevc-claims-historic-planica-ski-flying-world-cup-crown
+  status: primary
+- key: g-icep
+  short: Iceland
+  pub: FIS
+  title: Ryoyu Kobayashi flies 291 meter
+  date: 2024-04
+  url: https://www.fis-ski.com/ski-jumping/news/2023-24/ryoyu-kobayashi-flies-291-meters
+  status: primary
+- key: g-plan
+  short: Letalnica Bratov Gorišek (Planica)
+  pub: FIS
+  title: Certificate of Jumping Hill – FLY III / SLO
+  date: 2026-03
+  url: https://assets.fis-ski.com/DB/v2/download/homologation/38527/certificate
+  status: primary
+- key: g-land2
+  short: Hubbard
+  pub: Journal of ASTM International
+  title: Safer Ski Jump Landing Surface Design Limits Normal Impact Velocity
+  date: 2008-12
+  url: https://trailism.com/wp-content/uploads/2013/02/JumpLandingDesignLimitsNormalImpactVelocity.pdf
+  status: primary
+- key: g-jan
+  short: Olympic report
+  pub: Associated Press / Deseret News
+  title: SKI-JUMPERS GETTING MORE LIFT FROM `V' TECHNIQUE
+  date: 1992-02
+  url: https://www.deseret.com/1992/2/8/18966406/ski-jumpers-getting-more-lift-from-v-technique-br/
+  status: opened
+- key: g-jumpa
+  short: Maryniak et al.
+  pub: Human Movement
+  title: Configurations of the Graf–Boklev (V-style) ski jumper model and aerodynamic parameters in a wind tunnel
+  date: '2009'
+  url: https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+  status: primary
+- key: g-par
+  short: Planica register
+  pub: FIS
+  title: Homologations
+  date: '2026'
+  url: https://www.fis-ski.com/DB/ski-jumping/homologations.html?sectorcode=JP&place=Planica&homologationtype=DET
+  status: primary
+- key: g-bp11
+  short: June 2011 equipment
+  pub: FIS
+  title: Changes to the Specifications for Competition Equipment Ski Jumping
+  date: 2011-06
+  url: https://members.muerznet.at/ulmg/You%20Tube/PDF/FIS_BMI_Tabelle_NEU_20072011.pdf
+  status: primary
+- key: g-suit1
+  short: Virmavirta et al.
+  pub: Frontiers in Sports and Active Living
+  title: 'Influence of suit size and air permeability on performance in ski jumping. Part I: wind tunnel measurements'
+  date: 2025-10
+  url: https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1693699/full
+  status: primary
+- key: g-suit2
+  short: Elfmark et al.
+  pub: Frontiers in Sports and Active Living
+  title: 'The influence of suit size on performance in ski jumping. Part II: field measurements'
+  date: 2026-02
+  url: https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2026.1693723/full
+  status: primary
+- key: g-ethics
+  short: Staff ruling SR/286/2025
+  pub: FIS Ethics Committee
+  title: Decision of the FIS Ethics Committee
+  date: 2026-01
+  url: https://assets.fis-ski.com/f/252177/x/b10cede52c/260108-fis-v-brevig-livelten-lobben-decision.pdf
+  status: primary
+- key: g-settlepdf
+  short: Athlete settlement
+  pub: FIS Ethics Committee
+  title: Settlement Agreement Pursuant to Rule 61 of the FEC Procedural Rules
+  date: 2025-08
+  url: https://assets.fis-ski.com/f/252177/x/b7122cdc19/fis-ethics-committee-settlement-agreeement.pdf
+  status: primary
+- key: g-wcw
+  short: Season calendars
+  pub: Wikipedia
+  title: FIS Alpine Ski World Cup, pages of all seasons 1967 to 2026/27, own count
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/FIS_Alpine_Ski_World_Cup
+  status: opened
+- key: g-fis-wins
+  short: FIS victories
+  pub: FIS
+  title: FIS · Statistics - Ranks & Positions
+  date: 2026-12
+  url: https://www.fis-ski.com/DB/general/statistics.html?categorycode=WC&competitornationcode=&disciplinecode=&gendercode=&place=&position=2&positionsnumber=1&positionstype=multi-position&seasoncode=&sectorcode=AL&statistictype=positions
+  status: primary
+- key: g-season-review
+  short: FIS season review
+  pub: FIS
+  title: FIS · The Moments that Defined the 2025/26 Alpine Skiing Season
+  date: 2026-04
+  url: https://www.fis-ski.com/alpine-skiing/news/2025-26/the-moments-that-defined-the-2025-26-alpine-skiing-season
+  status: primary
+- key: g-w-wind
+  short: Wengen wind
+  pub: FIS
+  title: '‘Fantastic to watch’: Odermatt wins record fourth Wengen Downhill'
+  date: 2026-01
+  url: https://www.fis-ski.com/alpine-skiing/news/2025-26/odermatt-wins-record-fourth-wengen-downhill
+  status: primary
+- key: g-w26
+  short: Wengen 2026
+  pub: FIS
+  title: 96. Internationale Lauberhorn-rennen Wengen
+  date: 2026-01
+  url: https://medias4.fis-ski.com/pdf/2026/AL/0028/2026AL0028RLR0.pdf
+  status: primary
+- key: c-waterloo
+  short: Study by Climate Institute researcher reveals Ol
+  pub: University of Waterloo
+  title: Study by Climate Institute researcher reveals Olympic Winter Games’ climate crisis
+  date: 2024-11
+  url: https://uwaterloo.ca/climate-institute/news/study-climate-institute-researcher-reveals-olympic-winter
+  status: primary
 - key: v-etc
   short: ETC wave 26
   pub: European Travel Commission
@@ -1965,13 +2574,6 @@
   title: Air travel made up 17.2% of trips in 2025
   date: 2026-11
   url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261119-2
-  status: primary
-- key: v-v22
-  short: Vanat 2022
-  pub: Laurent Vanat
-  title: 2022 International Report on Snow & Mountain Tourism
-  date: 2022-04
-  url: https://de.cdn-website.com/64e34689550d402aa147af5bbc27524d/files/uploaded/RM-world-report-2022.pdf
   status: primary
 - key: v-pop
   short: OWID population
@@ -2288,3 +2890,521 @@
   date: 2013-05
   url: https://www.climatechangepost.com/news/scenarios-for-skiing-tourism-in-austria-demographics-versus-climate-change/
   status: opened
+- key: n-no-13376
+  short: SSB 13376
+  pub: Statistics Norway
+  title: '13376: Education level and outdoor activities 2021-2024'
+  date: 2024-11
+  url: https://www.ssb.no/en/statbank/table/13376
+  status: primary
+- key: q-skimo
+  short: SKIMO 2024
+  pub: SKIMO Austria
+  title: SKIMO Austria Pressekonferenz in Salzburg vom 19.12.2024
+  date: 2024-12
+  url: https://www.skimo.at/skibergsteigen/192197/skimo-austria-pressekonferenz-in-salzburg-vom-19-12-2024/
+  status: primary
+- key: q-m08
+  short: Sport Schweiz 2008
+  pub: BASPO
+  title: Sport Schweiz 2008 – Das Sportverhalten der Schweizer Bevölkerung
+  date: '2008'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/knqXoj3X0tWE/sport-schweiz-2008-das-sportverhalten-der-schweizer-bevoelkerung_DE.pdf
+  status: primary
+- key: q-m14
+  short: Sport Schweiz 2014
+  pub: BASPO
+  title: Sport Schweiz 2014 – Sportaktivität und Sportinteresse der Schweizer Bevölkerung
+  date: '2014'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/e5PX8UW2-XNj/sport-schweiz-2014_DE.pdf
+  status: primary
+- key: q-m20
+  short: Sport Schweiz 2020
+  pub: BASPO
+  title: Sport Schweiz 2020 – Sportaktivität und Sportinteresse der Schweizer Bevölkerung
+  date: '2020'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/VDbS01NUxkpe/bro-sport-schweiz-2020_DE.pdf
+  status: primary
+- key: q-jp2
+  short: Sasaki, ARES 76
+  pub: Association for Real Estate Securitization
+  title: スキー場運営の現況と官民連携手法を活用した再生戦略について
+  date: 2023-11
+  url: https://www.ares.or.jp/journal/pdf/ARES76p28-35.pdf
+  status: opened
+- key: q-ns26
+  short: NSAA guests 2026
+  pub: National Ski Areas Association
+  title: Downhill Snowsports Participant Profile 2025/26 U.S. Ski Season
+  date: '2026'
+  url: https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Downhill_Snowsports_Participant_Profile_2025-26.pdf
+  status: primary
+- key: q-jpcpdf
+  short: Leisure White Paper 2026
+  pub: Japan Productivity Center
+  title: 「レジャー白書2026」（速報版）詳細資料
+  date: 2026-07
+  url: https://www.jpc-net.jp/research/assets/pdf/app_2026_leisure_pre.pdf
+  status: primary
+- key: q-mats
+  short: Matsuhata 2012
+  pub: University of Tsukuba
+  title: スポーツ人口に関連する統計調査の現状と課題
+  date: '2012'
+  url: https://tsukuba.repo.nii.ac.jp/record/27362/files/14.pdf
+  status: primary
+- key: q-nsconv
+  short: NSAA conversion
+  pub: National Ski Areas Association
+  title: Growing the Sport
+  date: '2026'
+  url: https://nsaa.org/growing-the-sport/
+  status: primary
+- key: a-a98
+  short: Mikrozensus 1998
+  pub: Statistik Austria
+  title: Freizeitaktivitäten 1998 – Ergebnisse des Mikrozensus September 1998
+  date: '2001'
+  url: https://www.statistik.at/fileadmin/pages/340/freizeitaktivitaeten_1998_standardpublikation.pdf
+  status: primary
+- key: n-no-13373
+  short: SSB 13373
+  pub: Statistics Norway
+  title: '13373: Centrality and outdoor activities 2021-2024'
+  date: 2024-11
+  url: https://www.ssb.no/en/statbank/table/13373
+  status: primary
+- key: n-no-13378
+  short: SSB 13378
+  pub: Statistics Norway
+  title: '13378: Country background and outdoor activities 2021-2024'
+  date: 2024-11
+  url: https://www.ssb.no/en/statbank/table/13378
+  status: primary
+- key: n-no-14411
+  short: SSB 14411
+  pub: Statistics Norway
+  title: '14411: Country background and how often children and young people participated in outdoor activities 2024'
+  date: 2025-01
+  url: https://www.ssb.no/en/statbank/table/14411
+  status: primary
+- key: a-bz25
+  short: BZT winter 2025
+  pub: Bayerisches Zentrum für Tourismus
+  title: Winterurlaub 2025/2026
+  date: 2025-12
+  url: https://bzt.bayern/wp-content/uploads/2025/12/BZT_Umfrage_Winterurlaub_2025_2026.pdf
+  status: primary
+- key: q-tir26
+  short: Tyrol winter 2025/26
+  pub: Land Tirol, Landesstatistik
+  title: Der Tourismus im Winter 2025/2026
+  date: '2026'
+  url: https://www.tirol.gv.at/fileadmin/themen/statistik-budget/statistik/downloads/Tourismus/Tourismus_Winter_2025_2026.pdf
+  status: primary
+- key: q-itn
+  short: South Tyrol nights
+  pub: ASTAT – Provincia autonoma di Bolzano
+  title: Andamento turistico - Stagione invernale 2025/26
+  date: 2026-06
+  url: https://astat.provinz.bz.it/it/pubblicazioni/andamento-turistico-stagione-invernale-2025-26
+  status: primary
+- key: q-anmsm
+  short: French mountain observatory
+  pub: ANMSM / Atout France / G2A
+  title: Observatoire national des stations de montagne – Saison hivernale 2024 / 2025 – Bilan des vacances d’hiver 2025
+  date: 2025-02
+  url: https://anmsm.fr/media/1258/download
+  status: primary
+- key: q-sbg26
+  short: Salzburg winter 2025/26
+  pub: Land Salzburg, Landesstatistik
+  title: Tourismus Wintersaison 2025/26
+  date: '2026'
+  url: https://www.salzburg.gv.at/fileadmin/Dateien/Statistik/Tourismus/statistik-Tourismus-SaisonWinter2026.pdf
+  status: primary
+- key: q-stol26
+  short: South Tyrol winter 2025/26
+  pub: stol.it, after ASTAT
+  title: Südtirol erneut mit Rekordwinter
+  date: '2026'
+  url: https://www.stol.it/artikel/wirtschaft/suedtirol-erneut-mit-rekordwinter
+  status: opened
+- key: q-bfs
+  short: Swiss hotel statistics
+  pub: Bundesamt für Statistik
+  title: 'Hotellerie: Ankünfte und Logiernächte nach Kanton und Herkunftsland'
+  date: '2026'
+  url: https://www.pxweb.bfs.admin.ch/api/v1/de/px-x-1003020000_102/px-x-1003020000_102.px
+  status: primary
+- key: b-tyrol
+  short: Tyrol dispatch data
+  pub: Injury
+  title: Incidence of alpine skiing and snowboarding injuries
+  date: '2023'
+  url: https://doi.org/10.1016/j.injury.2023.05.061
+  status: primary
+- key: b-scot
+  short: Snow sports injuries in Scotland
+  pub: British Journal of Sports Medicine
+  title: 'Snow sports injuries in Scotland: a case-control study'
+  date: '2002'
+  url: https://doi.org/10.1136/bjsm.36.2.135
+  status: primary
+- key: b-norway
+  short: Injuries in Norwegian ski resorts
+  pub: ISSS
+  title: Injuries in Norwegian Ski Resorts 2000 - 2002
+  date: '2003'
+  url: https://www.klokeavskade.no/globalassets/publications/ekeland_2003_isss_injuries-in-norwegian-ski-resorts-2000---2002.pdf
+  status: primary
+- key: b-atr
+  short: 70 Austrian ski areas
+  pub: Clinical Journal of Sport Medicine
+  title: Effects of modern ski equipment on the overall injury rate and the pattern of injury location in Alpine skiing
+  date: '2008'
+  url: https://pubmed.ncbi.nlm.nih.gov/18614888/
+  status: primary
+- key: b-canada
+  short: Western Canada 2008 to 2018
+  pub: Journal of Science and Medicine in Sport
+  title: Injury trends in alpine skiing and a snowboarding over the decade 2008-09 to 2017-18
+  date: '2021'
+  url: https://doi.org/10.1016/j.jsams.2020.12.001
+  status: primary
+- key: b-vermont
+  short: Vermont clinic, 18 seasons
+  pub: American Journal of Sports Medicine
+  title: 'Snowboarding injuries: trends over time and comparisons with alpine skiing injuries'
+  date: '2012'
+  url: https://doi.org/10.1177/0363546511433279
+  status: primary
+- key: b-france
+  short: French resort doctors
+  pub: Médecins de Montagne
+  title: Observatoire accidentologie des sports d'hiver 2024 · 2025
+  date: '2025'
+  url: https://www.mdem.org/_files/ugd/d0ff1d_4a92e476c11d4d02947a93378c50e0e7.pdf
+  status: primary
+- key: b-meta
+  short: Review of 82 studies
+  pub: Health Science Reports
+  title: 'Epidemiology of Alpine Skiing and Snowboarding Injuries: A Systematic Review and Meta-Analysis'
+  date: '2026'
+  url: https://doi.org/10.1002/hsr2.73252
+  status: primary
+- key: b-bfu
+  short: Swiss ski accidents, numbers and facts
+  pub: BFU
+  title: 'Unfallgeschehen beim Ski- und Snowboardfahren: Zahlen und Fakten'
+  date: '2025'
+  url: https://www.bfu.ch/api/publications/bfu_2.541.01_Unfallgeschehen%20beim%20Ski-%20und%20Snowboardfahren%20%E2%80%93%20Zahlen%20und%20Fakten.pdf
+  status: primary
+- key: b-posch
+  short: Deaths on Austrian slopes
+  pub: IJERPH
+  title: 'Incidences of Fatalities on Austrian Ski Slopes: A 10-Year Analysis'
+  date: '2020'
+  url: https://doi.org/10.3390/ijerph17082916
+  status: primary
+- key: b-nsaa
+  short: US fatalities 2024/25
+  pub: NSAA
+  title: Skier and Snowboarder Fatal Incident Fact Sheet, 2024/25 U.S. Ski Season
+  date: '2025'
+  url: https://nsaa.org/Common/Uploaded%20files/webdocs/Media_Public/IndustryStats/fatality_fact_sheet_2025.pdf
+  status: primary
+- key: b-mindell
+  short: Road deaths per hour, England
+  pub: PLOS ONE
+  title: Exposure-Based, Like-for-Like Assessment of Road Safety by Travel Mode Using Routine Health Data
+  date: '2012'
+  url: https://doi.org/10.1371/journal.pone.0050606
+  status: primary
+- key: b-burt
+  short: Deaths in winter mountain sports
+  pub: IJERPH
+  title: 'Mortality in Different Mountain Sports Activities Primarily Practiced in the Winter Season: A Narrative Review'
+  date: '2019'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6981978/
+  status: opened
+- key: b-asu25
+  short: ASU ski accident analysis 2024/25
+  pub: Stiftung Sicherheit im Skisport
+  title: 'Unfälle und Verletzungen im alpinen Skisport: Zahlen und Trends 2024/2025'
+  date: '2025'
+  url: https://www.stiftung.ski/fileadmin/Sicherheit/ASU_Unfallanalyse/ASU_Analyse_2024_2025.pdf
+  status: primary
+- key: b-asu26
+  short: ASU ski accident statistics 2025/26
+  pub: DSV aktiv
+  title: ASU Unfallstatistik 2025/2026
+  date: '2026'
+  url: https://www.ski-online.de/tipps-infos/sicherheit-im-skisport/sicherheit-im-skisport-detail/asu-unfallstatistik-2025-2026.html
+  status: primary
+- key: b-sugar
+  short: Sugarbush 1972 to 1994
+  pub: Journal of Bone and Joint Surgery
+  title: Skiing injuries in children, adolescents, and adults
+  date: '1998'
+  url: https://pubmed.ncbi.nlm.nih.gov/9469305/
+  status: primary
+- key: b-verm09
+  short: Vermont 1972 to 2006
+  pub: ASTM International
+  title: Skiing injury trends in northern Vermont, STP47461S
+  date: '2009'
+  url: https://store.astm.org/stp47461s.html
+  status: primary
+- key: b-ettl
+  short: Phantom foot and training
+  pub: American Journal of Sports Medicine
+  title: A method to help reduce the risk of serious knee sprains incurred in alpine skiing
+  date: '1995'
+  url: https://doi.org/10.1177/036354659502300503
+  status: primary
+- key: b-bere
+  short: 20 World Cup ACL injuries on video
+  pub: American Journal of Sports Medicine
+  title: 'Mechanisms of anterior cruciate ligament injury in World Cup alpine skiing: a systematic video analysis of 20 cases'
+  date: '2011'
+  url: https://doi.org/10.1177/0363546511405147
+  status: primary
+- key: b-norrisk
+  short: Risk factors in eight Norwegian resorts
+  pub: British Journal of Sports Medicine
+  title: 'Risk factors for injuries in alpine skiing, telemark skiing and snowboarding: case-control study'
+  date: '2011'
+  url: https://doi.org/10.1136/bjsports-2011-090407
+  status: primary
+- key: b-iso
+  short: ISO 11088, edition of 1993
+  pub: ISO
+  title: 'ISO 11088:1993, Alpine ski/boot/binding systems: assembly, adjustment and inspection'
+  date: '1993'
+  url: https://cdn.standards.iteh.ai/samples/19075/bcef129c9ace495a91747608d6582ef6/ISO-11088-1993.pdf
+  status: primary
+- key: b-brunner
+  short: Speed of 416 skiers
+  pub: PLOS ONE
+  title: Perception of individual skiing speed among recreational skiers
+  date: '2015'
+  url: https://doi.org/10.1371/journal.pone.0132002
+  status: primary
+- key: b-carus
+  short: Guessed and measured speed
+  pub: PLOS ONE
+  title: 'Managing risk in ski resorts: Environmental factors affecting actual and estimated speed on signposted groomed slopes'
+  date: '2021'
+  url: https://zaguan.unizar.es/record/118619
+  status: primary
+- key: b-srf
+  short: Stopping test with skiers
+  pub: SRF
+  title: Richtig bremsen bringt mehr als gut aufwärmen
+  date: ''
+  url: https://www.srf.ch/wissen/gesundheit/wintersport-richtig-bremsen-bringt-mehr-als-gut-aufwaermen
+  status: opened
+- key: b-suva
+  short: Swiss snow sports accidents
+  pub: Suva
+  title: 'Schneesport: Über neun von zehn Unfällen ohne Fremdeinwirkung'
+  date: 2026-12
+  url: https://www.suva.ch/de-ch/ueber-uns/magazin-und-medien/medien/schneesport
+  status: primary
+- key: b-simon2
+  short: Accidents at 51 Italian resorts
+  pub: Istituto Superiore di Sanità
+  title: Settimane bianche
+  date: 2005-12
+  url: https://www.epicentro.iss.it/focus/neve/settimane-bianche
+  status: primary
+- key: b-dummy
+  short: Dummy collisions
+  pub: Deutsche Zeitschrift für Sportmedizin
+  title: Experimentelle Bestimmung biomechanischer Belastungen bei Skifahrer-Kollisionen
+  date: '2009'
+  url: https://www.germanjournalsportsmedicine.com/archive/archive-2009/heft-10/experimentelle-bestimmung-biomechanischer-belastungen-bei-skifahrer-kollisionen/
+  status: primary
+- key: b-russell
+  short: Helmet meta-analysis
+  pub: CMAJ
+  title: 'The effect of helmets on the risk of head and neck injuries among skiers and snowboarders: a meta-analysis'
+  date: '2010'
+  url: https://doi.org/10.1503/cmaj.091080
+  status: primary
+- key: b-sulh
+  short: Norwegian helmet study, second round
+  pub: British Journal of Sports Medicine
+  title: 'Helmet use and risk of head injuries in alpine skiers and snowboarders: changes after an interval of one decade'
+  date: '2017'
+  url: https://doi.org/10.1136/bjsports-2015-095798
+  status: primary
+- key: b-headca
+  short: Head injuries in western Canada
+  pub: Journal of Science and Medicine in Sport
+  title: Head injury and helmet usage trends for alpine skiers and snowboarders in western Canada during the decade 2008-9 to 2017-18
+  date: '2021'
+  url: https://doi.org/10.1016/j.jsams.2020.01.009
+  status: primary
+- key: b-status
+  short: Swiss accident statistics 2016
+  pub: BFU
+  title: 'STATUS 2016: Statistik der Nichtberufsunfälle und des Sicherheitsniveaus in der Schweiz'
+  date: '2016'
+  url: https://www.gr.ch/DE/institutionen/verwaltung/diem/tba/flv/Documents/bfu-status-2016_nbu-statistik.pdf
+  status: primary
+- key: b-helmus
+  short: US helmet use
+  pub: NSAA
+  title: Helmet Usage Fact Sheet
+  date: '2025'
+  url: https://nsaa.org/Common/Uploaded%20files/webdocs/Media_Public/IndustryStats/Helmet_Fact_Sheet_2025.pdf
+  status: primary
+- key: b-tired
+  short: Tiredness and the cruciate ligament
+  pub: Sportverletzung Sportschaden
+  title: 'Impact of Self-Reported Fatigue on ACL Injuries in Alpine Skiing: A Sex Comparison'
+  date: '2015'
+  url: https://doi.org/10.1055/s-0041-106948
+  status: primary
+- key: b-french
+  short: 138 torn ligaments in France
+  pub: Sports Health
+  title: 'Risk Period for Anterior Cruciate Ligament Rupture During Skiing: A Multicenter Epidemiological Study'
+  date: '2026'
+  url: https://doi.org/10.1177/19417381261500338
+  status: primary
+- key: b-simon
+  short: Italian piste accidents 2003/04
+  pub: Istituto Superiore di Sanità
+  title: 'Incidenti sulle piste da sci: il sistema di sorveglianza SIMON'
+  date: '2005'
+  url: https://www.epicentro.iss.it/focus/neve/marcogiustini
+  status: primary
+- key: b-env
+  short: Snow, cold and the cruciate ligament
+  pub: International Journal of Sports Medicine
+  title: Impact of Environmental Factors on the ACL Injury Risk in Recreational Alpine Skiing
+  date: '2023'
+  url: https://doi.org/10.1055/a-2134-3908
+  status: primary
+- key: b-slf
+  short: Register of fatal avalanches
+  pub: SLF, EnviDat
+  title: Fatal avalanche accidents in Switzerland since 1936-1937
+  date: 2025-12
+  url: https://www.envidat.ch/dataset/91c9414e-13ce-49c2-9b1e-3ccc9e4a5314/resource/907dc25c-1e66-4e9c-8c22-050e5b08a917/download/avalanche_accidents_fatal_switzerland_since_1936.csv
+  status: primary
+- key: b-scale
+  short: European danger scale
+  pub: EAWS
+  title: Avalanche Danger Scale
+  date: '2026'
+  url: https://www.avalanches.org/standards/avalanche-danger-scale/
+  status: primary
+- key: b-levels
+  short: Danger levels
+  pub: SLF
+  title: Danger levels
+  date: '2026'
+  url: https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/about-the-avalanche-bulletin/danger-levels/
+  status: primary
+- key: b-winkler
+  short: Risk by danger level
+  pub: Cold Regions Science and Technology
+  title: On the correlation between the forecast avalanche danger and avalanche risk taken by backcountry skiers in Switzerland
+  date: '2021'
+  url: https://www.slf.ch/fileadmin/user_upload/SLF/Lawinen/Unfaelle_Schadenlawinen/Unfallberichte_Publikationen/Englisch/2021_Winkler.pdf
+  status: primary
+- key: b-rauch
+  short: Avalanche survival 1981 to 2020
+  pub: JAMA Network Open
+  title: Avalanche Survival Rates in Switzerland, 1981-2020
+  date: 2024-09
+  url: https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2824053
+  status: primary
+- key: b-beacon
+  short: Transceivers in Austria
+  pub: High Altitude Medicine & Biology
+  title: The impact of avalanche transceivers on mortality from avalanche accidents
+  date: '2005'
+  url: https://doi.org/10.1089/ham.2005.6.72
+  status: primary
+- key: b-airbag
+  short: Airbags in seven countries
+  pub: Resuscitation
+  title: The effectiveness of avalanche airbags
+  date: '2014'
+  url: https://doi.org/10.1016/j.resuscitation.2014.05.025
+  status: primary
+- key: b-met
+  short: Compendium, winter activities
+  pub: Compendium of Physical Activities
+  title: Winter Activities, 2024 Adult Compendium
+  date: '2024'
+  url: https://pacompendium.com/winter-activities/
+  status: primary
+- key: b-walk
+  short: Compendium, walking
+  pub: Compendium of Physical Activities
+  title: Walking, 2024 Adult Compendium
+  date: '2024'
+  url: https://pacompendium.com/walking/
+  status: primary
+- key: b-berg
+  short: Thigh work in giant slalom
+  pub: Medicine and Science in Sports and Exercise
+  title: Involvement of eccentric muscle actions in giant slalom racing
+  date: '1995'
+  url: https://doi.org/10.1249/00005768-199512000-00013
+  status: primary
+- key: b-ecc
+  short: Strength after four hours of skiing
+  pub: BMJ Open Sport & Exercise Medicine
+  title: Decrease in eccentric quadriceps and hamstring strength in recreational alpine skiers after prolonged skiing
+  date: '2015'
+  url: https://doi.org/10.1136/bmjsem-2015-000028
+  status: primary
+- key: b-hr
+  short: Three hours, 24 runs
+  pub: Journal of Strength and Conditioning Research
+  title: The relationship of heart rate and lactate to cumulative muscle fatigue during recreational alpine skiing
+  date: '2009'
+  url: https://doi.org/10.1519/jsc.0b013e3181a2b55e
+  status: primary
+- key: b-uv
+  short: Austrian UVA network
+  pub: Photochemistry and Photobiology
+  title: The Austrian UVA-Network
+  date: '2019'
+  url: https://doi.org/10.1111/php.13111
+  status: primary
+- key: b-sases1
+  short: Salzburg study, design
+  pub: Scandinavian Journal of Medicine & Science in Sports
+  title: 'Salzburg Skiing for the Elderly Study: study design and intervention'
+  date: '2011'
+  url: https://doi.org/10.1111/j.1600-0838.2011.01336.x
+  status: primary
+- key: b-sases
+  short: Salzburg study, fitness
+  pub: Scandinavian Journal of Medicine & Science in Sports
+  title: 'Salzburg Skiing for the Elderly Study: influence of alpine skiing on aerobic capacity, strength, power, and balance'
+  date: '2011'
+  url: https://doi.org/10.1111/j.1600-0838.2011.01337.x
+  status: primary
+- key: b-vasa
+  short: Vasaloppet skiers and other Swedes
+  pub: European Heart Journal, Quality of Care
+  title: Survival and incidence of cardiovascular diseases in participants in a long-distance ski race (Vasaloppet, Sweden) compared with the background population
+  date: '2018'
+  url: https://doi.org/10.1093/ehjqcco/qcy005
+  status: primary
+- key: b-fara
+  short: Vasaloppet, first cohort
+  pub: Journal of Internal Medicine
+  title: 'Mortality amongst participants in Vasaloppet: a classical long-distance ski race in Sweden'
+  date: '2003'
+  url: https://doi.org/10.1046/j.1365-2796.2003.01122.x
+  status: primary

@@ -1,0 +1,15 @@
+paper,posture,opening_deg,attack_deg,air_speed_m_s,lift_area_m2,drag_area_m2,scale,method,source_url
+Maryniak 2009 Fig 7,K1,0,10,30,0.010,0.011,model,read off graph; coefficients multiplied by model reference area,https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+Maryniak 2009 Fig 7,K1,0,20,30,0.022,0.021,model,read off graph; coefficients multiplied by model reference area,https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+Maryniak 2009 Fig 7,K1,0,30,30,0.035,0.035,model,read off graph; coefficients multiplied by model reference area,https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+Maryniak 2009 Fig 7,K1,0,40,30,0.041,0.051,model,read off graph; coefficients multiplied by model reference area,https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+Maryniak 2009 Fig 7,K1,45,10,30,0.023,0.015,model,read off graph; coefficients multiplied by model reference area,https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+Maryniak 2009 Fig 7,K1,45,20,30,0.038,0.026,model,read off graph; coefficients multiplied by model reference area,https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+Maryniak 2009 Fig 7,K1,45,30,30,0.048,0.043,model,read off graph; coefficients multiplied by model reference area,https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+Maryniak 2009 Fig 7,K1,45,40,30,0.054,0.061,model,read off graph; coefficients multiplied by model reference area,https://pdfs.semanticscholar.org/223f/b0d7bd5302e1c6897c77f633cabb9fb36aff.pdf
+Virmavirta 2025 Fig 4,transition,,22,27.8,0.59,0.46,full,read off graph,https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1693699/full
+Virmavirta 2025 Fig 4,transition,,27,27.8,0.7,0.58,full,read off graph,https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1693699/full
+Virmavirta 2025 Fig 4,transition,,32,27.8,0.78,0.69,full,read off graph,https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1693699/full
+Virmavirta 2025 Fig 4,glide,,29,27.8,0.65,0.47,full,read off graph,https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1693699/full
+Virmavirta 2025 Fig 4,glide,,34,27.8,0.75,0.57,full,read off graph,https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1693699/full
+Virmavirta 2025 Fig 4,glide,,39,27.8,0.83,0.7,full,read off graph,https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2025.1693699/full

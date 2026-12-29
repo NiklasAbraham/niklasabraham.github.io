@@ -1,0 +1,3 @@
+// styles of the part ski-speed of /blog/2026/skiing/ (figures in assets/js/ski-speed.js); every rule starts with .ski
+.ski .sp-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(255px, 1fr)); gap: 0.15rem 1.6rem; width: 100%; }
+.ski .sp-grid .tb-param { width: 100%; }

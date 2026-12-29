@@ -1,0 +1,10 @@
+// styles of ski-what of /blog/2026/skiing/; every rule starts with .ski
+.ski .what-flow { path { fill: #a3b0c8; opacity: 0.3; cursor: pointer; } path:hover { opacity: 0.5; } path.on { fill: #04204b; opacity: 0.82; } .bar { fill: #dfe5ee; }
+  .what-node { cursor: pointer; outline: none; } .what-node.on .bar { fill: #04204b; } .what-node.on text:first-of-type { text-decoration: underline; text-underline-offset: 3px; } .what-node:focus-visible .bar { stroke-width: 2.5; } }
+.ski .what-crowd path { fill: #fff; stroke: #7f8aa0; stroke-width: 0.6; transition: fill 0.25s; &.on { fill: #04204b; stroke: #04204b; } }
+.ski .what-age { font-family: "JetBrains Mono", monospace; min-width: 2ch; }
+.ski .what-sub { margin: 1.1rem 0 0.4rem; font-size: 0.86rem; color: #5a667d; }
+.ski .what-src { display: block; margin-top: 0.3rem; font-size: 0.8rem; color: #5a667d; }
+.ski .what-r { display: grid; grid-template-columns: 6.6rem 1fr 5.2rem; gap: 0.7rem; align-items: center; width: 100%; padding: 0.22rem 0; border: 0; background: none; font: inherit; font-size: 0.88rem; color: #1c2b48; text-align: left; cursor: pointer;
+  i { height: 13px; border: 1px solid #adb5c4; background: #fff; } u { display: block; height: 100%; background: #b4bccb; transition: width 0.25s; } em { font-style: normal; font-size: 0.84rem; } &.on { font-weight: 600; u { background: #04204b; } } }
+@media (max-width: 600px) { .ski .what-wrap { flex-wrap: wrap; overflow: visible; button { flex: 1 1 auto; border-bottom: 1px solid #cfd6e2; } } }

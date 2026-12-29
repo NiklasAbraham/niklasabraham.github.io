@@ -3,7 +3,9 @@
 // charts    <figure data-sk="kind">   ski-charts.js; card and controls are shared with the tunnel post (tbm-ui.js), the physics is in ski-phys-core.js
 import { h } from './tbm-ui.js?v=2';
 import { CHART } from './ski-charts.js?v=4';
-const V = 4; // count up when a file in ski-article/iso/ changes
+import { ten } from './ski-ten.js?v=1';
+CHART.ten = ten; // the map of the next ten years
+const V = 5; // count up when a file in ski-article/iso/ changes
 const near = (list, margin, fn) => { const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); fn(e.target); } }), { rootMargin: margin + 'px 0px' }); list.forEach((f) => io.observe(f)); };
 near(document.querySelectorAll('figure[data-iso]'), 1400, async (f) => {
   const slot = f.querySelector('.si-slot');
@@ -12,6 +14,8 @@ near(document.querySelectorAll('figure[data-iso]'), 1400, async (f) => {
     const t = await r.text(); slot.style.minHeight = slot.offsetHeight + 'px'; slot.replaceChildren(document.createRange().createContextualFragment(t)); f.classList.add('on'); requestAnimationFrame(() => { slot.style.minHeight = ''; });
   } catch (err) { console.error(f.dataset.iso, err); } // the still picture stays
 });
+// kind="measured-x", "speed-x", "body-x", "what-x": function x of ski-measured.js, ski-speed.js, ski-body.js, ski-what.js, fetched when needed
+const PART = 1, draw = async (k) => { const m = /^(measured|speed|body|what)-(\w+)$/.exec(k); return m ? (await import(`./ski-${m[1]}.js?v=${PART}`))[m[2]] : CHART[k]; }; // count PART up when one of them changes
 const figs = [...document.querySelectorAll('figure[data-sk]')];
 for (const f of figs) f.append(h('div', { class: 'tb-load' }, h('b', {}, (f.dataset.title || '').replace(/<[^>]*>/g, '')), h('span', {}, 'Loading the figure')));
-near(figs, 1200, async (f) => { f.style.minHeight = f.offsetHeight + 'px'; try { await CHART[f.dataset.sk](f); f.style.minHeight = ''; } catch (err) { console.error(err); f.append(h('div', { class: 'bx-err' }, 'This figure could not be drawn: ' + err.message)); } });
+near(figs, 1200, async (f) => { f.style.minHeight = f.offsetHeight + 'px'; try { await (await draw(f.dataset.sk))(f); f.style.minHeight = ''; } catch (err) { console.error(err); f.append(h('div', { class: 'bx-err' }, 'This figure could not be drawn: ' + err.message)); } });

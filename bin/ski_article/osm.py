@@ -20,7 +20,7 @@ for q in rows("ski_areas.geojson"):
     if "downhill" not in (p["activities"] or []) or p["status"] not in ("operating", None): continue
     st = p.get("statistics") or {}; L = st.get("lifts") or {}; R = ((st.get("runs") or {}).get("byActivity") or {}).get("downhill", {}).get("byDifficulty", {})
     lon, lat = mid(q["geometry"]); pl = p["places"][0] if p["places"] else {}
-    out.append(dict(name=p["name"], cc=pl.get("iso3166_1Alpha2"), reg=pl.get("iso3166_2"), lon=round(lon, 4), lat=round(lat, 4), lo=st.get("minElevation"), hi=st.get("maxElevation"), nlift=sum(v["count"] for v in (L.get("byType") or {}).values()), km=round(sum(v["lengthInKm"] for v in R.values()), 2), snow=round(sum(v["snowmakingLengthInKm"] for v in R.values()), 2)))
+    out.append(dict(id=p["id"], name=p["name"], cc=pl.get("iso3166_1Alpha2"), reg=pl.get("iso3166_2"), lon=round(lon, 4), lat=round(lat, 4), lo=st.get("minElevation"), hi=st.get("maxElevation"), nlift=sum(v["count"] for v in (L.get("byType") or {}).values()), km=round(sum(v["lengthInKm"] for v in R.values()), 2), snow=round(sum(v["snowmakingLengthInKm"] for v in R.values()), 2)))
 (H / "cache/areas.json").write_text(json.dumps(out, ensure_ascii=False))
 A = [a for a in out if a["nlift"]]; print(len(out), "areas,", len(A), "with a lift"); c = Counter(a["cc"] for a in A); km = defaultdict(float); lk = Counter()
 for a in A: km[a["cc"]] += a["km"]; lk[a["cc"]] += a["nlift"]

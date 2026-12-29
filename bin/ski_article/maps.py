@@ -39,7 +39,7 @@ def relief(ax, dem, P, box, px, exag=1.0, borders=True, deep=.62):
             for q2 in polys(q.intersection(clip)): c = np.asarray(q2.exterior.coords)[:, :2]; dr.polygon(px_(c), fill=1); B.append(P(c[:, 0], c[:, 1]))
     land = np.asarray(im); rgb[~land] = to_rgb("#eceff4"); ax.imshow(rgb, extent=(x0, x1, y0, y1), interpolation="bilinear", zorder=0)
     if borders: [ax.plot(u, v, color="#7f8aa0", lw=.55, zorder=1) for u, v in B]
-    ax.set_xlim(x0, x1); ax.set_ylim(y0, y1); ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([]); [q.set_color("#cfd6e2") or q.set_visible(True) for q in ax.spines.values()]
+    ax.set_xlim(x0, x1); ax.set_ylim(y0, y1); ax.set_aspect("equal"); ax.set_xticks([]); ax.set_yticks([]); [q.set_color("#cfd6e2") or q.set_visible(True) for q in ax.spines.values()]; return X, Y, lon, lat, Z, land
 def scale(ax, km, x=.03, y=.035):
     (x0, x1), (y0, y1) = ax.get_xlim(), ax.get_ylim(); a, b = x0 + x * (x1 - x0), y0 + y * (y1 - y0); ax.plot([a, a + km], [b, b], color=an.INK, lw=1.6, solid_capstyle="butt"); an.num(ax, a + km / 2, b, f"{km} km", dy=8, ha="center", size=8.5, halo=True)
 def areas(cc=None):

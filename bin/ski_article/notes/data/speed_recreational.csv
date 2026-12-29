@@ -1,0 +1,23 @@
+period,location,instrument,scope,group,n,statistic,mean_kmh,sd_kmh,observed_max_kmh,source_url
+2002/03,USA 3 resorts,radar,ski and snowboard,all,650,peak over several turns,43,11.2,,https://store.astm.org/stp12212s.html
+2002/03,USA 3 resorts,radar,ski and snowboard,skiers,,peak over several turns,44.5,,,https://store.astm.org/stp12212s.html
+2002/03,USA 3 resorts,radar,ski and snowboard,snowboarders,,peak over several turns,38.9,,,https://store.astm.org/stp12212s.html
+2008/09,4 intermediate pistes,radar,adult skiers,all,416,measured speed,48.2,14.3,,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0132002
+2008/09,4 intermediate pistes,radar,adult skiers,male,,measured speed,52,14.1,,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0132002
+2008/09,4 intermediate pistes,radar,adult skiers,female,,measured speed,42.1,12.5,,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0132002
+2008/09,4 intermediate pistes,radar,adult skiers,advanced or expert,,measured speed,50.6,14.4,,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0132002
+2008/09,4 intermediate pistes,radar,adult skiers,beginner or intermediate,,measured speed,42.7,12.6,,https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0132002
+2010/11,Western Canada,GPS,ski snowboard telemark,all sessions,102,session maximum,62.06,,108.5,https://store.astm.org/stp104490.html
+2004–2020,USA 8 resorts,radar,ski and snowboard,all,4164,60 m zone peak,34.9,13.6,,https://www.sciencedirect.com/science/article/pii/S2772696723000145
+2004–2020,USA 8 resorts,radar,ski and snowboard,skiers,,60 m zone peak,35.8,13.8,,https://www.sciencedirect.com/science/article/pii/S2772696723000145
+2004–2020,USA 8 resorts,radar,ski and snowboard,snowboarders,,60 m zone peak,33,13.2,,https://www.sciencedirect.com/science/article/pii/S2772696723000145
+2004–2020,USA 8 resorts,radar,ski and snowboard,beginner,,60 m zone peak,19.9,7.2,,https://www.sciencedirect.com/science/article/pii/S2772696723000145
+2004–2020,USA 8 resorts,radar,ski and snowboard,intermediate,,60 m zone peak,32.4,9.9,,https://www.sciencedirect.com/science/article/pii/S2772696723000145
+2004–2020,USA 8 resorts,radar,ski and snowboard,advanced,,60 m zone peak,44.5,11.7,,https://www.sciencedirect.com/science/article/pii/S2772696723000145
+2021/22,Spanish Pyrenees 4 resorts,radar,ski and snowboard slow zones,all,1023,zone peak,51.61,16.14,81.7,https://zaguan.unizar.es/record/125855/files/texto_completo.pdf?version=1
+2021/22,Spanish Pyrenees 4 resorts,radar,ski and snowboard slow zones,skiers,898,zone peak,52.72,16.24,81.7,https://zaguan.unizar.es/record/125855/files/texto_completo.pdf?version=1
+2021/22,Spanish Pyrenees 4 resorts,radar,ski and snowboard slow zones,snowboarders,125,zone peak,43.68,12.91,,https://zaguan.unizar.es/record/125855/files/texto_completo.pdf?version=1
+2021/22,Spanish Pyrenees 4 resorts,radar,ski and snowboard slow zones,male,618,zone peak,56.62,15.98,81.7,https://zaguan.unizar.es/record/125855/files/texto_completo.pdf?version=1
+2021/22,Spanish Pyrenees 4 resorts,radar,ski and snowboard slow zones,female,405,zone peak,43.98,13.11,,https://zaguan.unizar.es/record/125855/files/texto_completo.pdf?version=1
+2021/22,Spanish Pyrenees 4 resorts,radar,ski and snowboard slow zones,less skilled,346,zone peak,32.73,5.12,,https://zaguan.unizar.es/record/125855/files/texto_completo.pdf?version=1
+2021/22,Spanish Pyrenees 4 resorts,radar,ski and snowboard slow zones,more skilled,677,zone peak,61.26,10.24,81.7,https://zaguan.unizar.es/record/125855/files/texto_completo.pdf?version=1

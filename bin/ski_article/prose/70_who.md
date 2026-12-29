@@ -125,4 +125,4 @@ The Austrian research firm MANOVA has done it for Germany, Austria and Switzerla
 An older study of Austrian ski tourism came to the view that in the first half of the century the change in population will weigh more than the climate, and that towards its end the climate could weigh more {% ref v:steiger %}. For the areas both arrive at once. They need new skiers, those are mostly children, and the small, low hills near the cities where children could learn cheaply are the first to run out of snow.
 
 {: .da-bridge}
-From the sea floor to the people on the lift, that is the whole machine. Back to the question from the start.
+So much for how many. The word skiing covers several sports, and they do not have the same people.

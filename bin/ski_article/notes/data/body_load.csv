@@ -1,0 +1,57 @@
+topic,condition,value,unit,population,source_url,status
+skiing,19150,4.3,MET,adult active time only,https://pacompendium.com/winter-activities/,primary
+gross energy code 19150,60 kg,258.0,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+gross energy code 19150,75 kg,322.5,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+gross energy code 19150,90 kg,387.0,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+skiing,19160,6.3,MET,adult active time only,https://pacompendium.com/winter-activities/,primary
+gross energy code 19160,60 kg,378.0,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+gross energy code 19160,75 kg,472.5,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+gross energy code 19160,90 kg,567.0,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+skiing,19170,8,MET,adult active time only,https://pacompendium.com/winter-activities/,primary
+gross energy code 19170,60 kg,480,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+gross energy code 19170,75 kg,600,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+gross energy code 19170,90 kg,720,kcal/active h,adult calculated MET × mass,https://pacompendium.com/winter-activities/,primary
+blood lactate,30 min,2.2,mmol/L,six older recreational skiers,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24149569%20AND%20SRC:MED&resultType=core&format=json,primary
+blood lactate,75 min,2.0,mmol/L,six older recreational skiers,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24149569%20AND%20SRC:MED&resultType=core&format=json,primary
+vertical descent,12 weeks,4885,m/day,SASES guided group,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21679318%20AND%20SRC:MED&resultType=core&format=json,primary
+VO2max change,ski,2,mL/kg/min,SASES 12 weeks,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21679323%20AND%20SRC:MED&resultType=core&format=json,primary
+VO2max change,control,-0.1,mL/kg/min,SASES 12 weeks,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:21679323%20AND%20SRC:MED&resultType=core&format=json,primary
+descent cycle,ski,422,s,2016 alpine circuit,https://www.jssm.org/jssm-15-184.xml-Fulltext,primary
+descent cycle,queue and chair,537,s,2016 alpine circuit,https://www.jssm.org/jssm-15-184.xml-Fulltext,primary
+acute mountain sickness,2850 m,9,%,Swiss Alps climbers 1990,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:2282425%20AND%20SRC:MED&resultType=core&format=json,primary
+acute mountain sickness,3050 m,13,%,Swiss Alps climbers 1990,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:2282425%20AND%20SRC:MED&resultType=core&format=json,primary
+acute mountain sickness,3650 m,34,%,Swiss Alps climbers 1990,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:2282425%20AND%20SRC:MED&resultType=core&format=json,primary
+acute mountain sickness,4559 m,53,%,Swiss Alps climbers 1990,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:2282425%20AND%20SRC:MED&resultType=core&format=json,primary
+VO2max,300 m,66,mL/kg/min,eight trained runners,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16311764%20AND%20SRC:MED&resultType=core&format=json,primary
+VO2max,2800 m,55,mL/kg/min,eight trained runners,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16311764%20AND%20SRC:MED&resultType=core&format=json,primary
+end exercise SpO2,300 m,89,%,eight trained runners,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16311764%20AND%20SRC:MED&resultType=core&format=json,primary
+end exercise SpO2,2800 m,76.5,%,eight trained runners,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:16311764%20AND%20SRC:MED&resultType=core&format=json,primary
+wind chill,-10 C 18 km/h,-17.4,index,calculated travel speed proxy,https://www.canada.ca/en/environment-climate-change/services/climate-change/canadian-centre-climate-services/display-download/technical-documentation-hourly-data.html,primary
+wind chill,-10 C 45 km/h,-21.3,index,calculated travel speed proxy,https://www.canada.ca/en/environment-climate-change/services/climate-change/canadian-centre-climate-services/display-download/technical-documentation-hourly-data.html,primary
+wind chill,-20 C 18 km/h,-30.0,index,calculated travel speed proxy,https://www.canada.ca/en/environment-climate-change/services/climate-change/canadian-centre-climate-services/display-download/technical-documentation-hourly-data.html,primary
+wind chill,-20 C 45 km/h,-34.8,index,calculated travel speed proxy,https://www.canada.ca/en/environment-climate-change/services/climate-change/canadian-centre-climate-services/display-download/technical-documentation-hourly-data.html,primary
+speed,combined,43,km/h,USA 2002/03,https://store.astm.org/stp12212s.html,primary
+speed,ski,44.5,km/h,USA 2002/03,https://store.astm.org/stp12212s.html,primary
+speed,snowboard,38.9,km/h,USA 2002/03,https://store.astm.org/stp12212s.html,primary
+speed,helmet,45.8,km/h,USA 2002/03,https://store.astm.org/stp12212s.html,primary
+speed,no helmet,41,km/h,USA 2002/03,https://store.astm.org/stp12212s.html,primary
+speed,clear,46.7,km/h,USA 2002/03,https://store.astm.org/stp12212s.html,primary
+speed,poor visibility,38.3,km/h,USA 2002/03,https://store.astm.org/stp12212s.html,primary
+speed,slow,39.4,km/h,416 adults,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26121670%20AND%20SRC:MED&resultType=core&format=json,primary
+speed,moderate,47.6,km/h,416 adults,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26121670%20AND%20SRC:MED&resultType=core&format=json,primary
+speed,fast,53.5,km/h,416 adults,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:26121670%20AND%20SRC:MED&resultType=core&format=json,primary
+stopping,cue to first reaction,420,ms,70 mixed runs,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24444201%20AND%20SRC:MED&resultType=core&format=json,primary
+stopping,reaction to braking,470,ms,70 mixed runs,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24444201%20AND%20SRC:MED&resultType=core&format=json,primary
+adjusted all-cause hazard ratio,1–200 MET-h/year,0.84,HR,Finnish men vs no cross-country skiing,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28921697%20AND%20SRC:MED&resultType=core&format=json,primary
+adjusted all-cause hazard ratio,>200 MET-h/year,0.8,HR,Finnish men vs no cross-country skiing,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:28921697%20AND%20SRC:MED&resultType=core&format=json,primary
+adjusted hazard ratio,all-cause mortality,0.52,HR,Vasaloppet vs matched nonparticipants,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29390055%20AND%20SRC:MED&resultType=core&format=json,primary
+adjusted hazard ratio,myocardial infarction,0.56,HR,Vasaloppet vs matched nonparticipants,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29390055%20AND%20SRC:MED&resultType=core&format=json,primary
+adjusted hazard ratio,stroke,0.63,HR,Vasaloppet vs matched nonparticipants,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:29390055%20AND%20SRC:MED&resultType=core&format=json,primary
+oxygen uptake,mean,12,mL/kg/min,six older recreational skiers,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24149569%20AND%20SRC:MED&resultType=core&format=json,primary
+oxygen uptake,peak,19,mL/kg/min,six older recreational skiers,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24149569%20AND%20SRC:MED&resultType=core&format=json,primary
+heart rate,mean,126,bpm,six older recreational skiers,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24149569%20AND%20SRC:MED&resultType=core&format=json,primary
+heart rate,peak,162,bpm,six older recreational skiers,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:24149569%20AND%20SRC:MED&resultType=core&format=json,primary
+outside knee extensors,eccentric,1,s,male giant slalom racers,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:8614323%20AND%20SRC:MED&resultType=core&format=json,primary
+outside knee extensors,concentric,0.5,s,male giant slalom racers,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:8614323%20AND%20SRC:MED&resultType=core&format=json,primary
+measured speed,mean,48.2,km/h,416 adults,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23491149%20AND%20SRC:MED&resultType=core&format=json,primary
+measured speed,mean underestimate,5.8,km/h,416 adults,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:23491149%20AND%20SRC:MED&resultType=core&format=json,primary

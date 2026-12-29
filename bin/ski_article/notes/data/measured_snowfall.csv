@@ -1,0 +1,102 @@
+place,country,lat,lon,elevation_m,kind,period,mean_seasonal_snowfall_cm,record_cm,record_season,source_url,status
+Wakkanai,Japan,45.415,141.67833,2.5,station normal,1991–2020,477,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=11&block_no=47401&year=&month=&day=&view=,primary
+Bifuka,Japan,44.48,142.34167,75,station normal,1991–2020,888,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=12&block_no=0006&year=&month=&day=&view=,primary
+Asahikawa,Japan,43.75667,142.37167,119.6,station normal,1991–2020,557,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=12&block_no=47407&year=&month=&day=&view=,primary
+Furano,Japan,43.33333,142.4,173,station normal,1991–2020,628,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=12&block_no=0021&year=&month=&day=&view=,primary
+Sounkyo,Japan,43.75333,142.93,548,station normal,1991–2020,907,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=12&block_no=1049&year=&month=&day=&view=,primary
+Biei,Japan,43.58833,142.49333,256,station normal,1991–2020,708,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=12&block_no=1052&year=&month=&day=&view=,primary
+Otoineppu,Japan,44.72667,142.265,44,station normal,1991–2020,1216,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=12&block_no=1197&year=&month=&day=&view=,primary
+Horokanai,Japan,44.01,142.16,160,station normal,1991–2020,1232,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=12&block_no=1053&year=&month=&day=&view=,primary
+Shumarinai,Japan,44.28167,142.16167,256,station normal,1991–2020,1247,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=12&block_no=1279&year=&month=&day=&view=,primary
+Rumoi,Japan,43.945,141.63167,23.6,station normal,1991–2020,546,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=13&block_no=47406&year=&month=&day=&view=,primary
+Sapporo,Japan,43.06,141.32833,17.2,station normal,1991–2020,479,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=14&block_no=47412&year=&month=&day=&view=,primary
+Chitose,Japan,42.775,141.69167,22,station normal,2006–2020,227,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=14&block_no=1459&year=&month=&day=&view=,primary
+Fukagawa,Japan,43.71833,142.07333,54,station normal,1991–2020,929,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=15&block_no=0039&year=&month=&day=&view=,primary
+Takikawa,Japan,43.57,141.93833,51,station normal,1991–2020,844,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=15&block_no=0041&year=&month=&day=&view=,primary
+Iwamizawa,Japan,43.21167,141.785,42.3,station normal,1991–2020,664,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=15&block_no=47413&year=&month=&day=&view=,primary
+Yubari,Japan,43.03833,141.95667,292,station normal,1991–2020,872,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=15&block_no=0049&year=&month=&day=&view=,primary
+Yoichi,Japan,43.18167,140.75833,25,station normal,1991–2020,865,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=16&block_no=0052&year=&month=&day=&view=,primary
+Otaru,Japan,43.18167,141.015,24.9,station normal,1991–2020,556,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=16&block_no=47411&year=&month=&day=&view=,primary
+Kyowa,Japan,42.98,140.60333,11,station normal,1991–2020,643,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=16&block_no=0054&year=&month=&day=&view=,primary
+Kutchan,Japan,42.9,140.75667,176.1,station normal,1991–2020,921,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=16&block_no=47433&year=&month=&day=&view=,primary
+Kimobetsu,Japan,42.79333,140.94833,263,station normal,1991–2020,954,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=16&block_no=0060&year=&month=&day=&view=,primary
+Kuromatsunai,Japan,42.66333,140.31,28,station normal,1991–2020,838,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=16&block_no=0061&year=&month=&day=&view=,primary
+Akaigawa,Japan,43.08333,140.82,145,station normal,1991–2020,966,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=16&block_no=1091&year=&month=&day=&view=,primary
+Aomori,Japan,40.82167,140.76833,2.8,station normal,1991–2020,567,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=31&block_no=47575&year=&month=&day=&view=,primary
+Hirosaki,Japan,40.61,140.455,31,station normal,1991–2020,679,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=31&block_no=0166&year=&month=&day=&view=,primary
+Sukayu,Japan,40.64833,140.84833,889,station normal,1991–2020,1706,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=31&block_no=1079&year=&month=&day=&view=,primary
+Shinjo,Japan,38.75667,140.31167,105.1,station normal,1991–2020,637,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=35&block_no=47520&year=&month=&day=&view=,primary
+Yamagata,Japan,38.255,140.345,152.5,station normal,1991–2020,285,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=35&block_no=47588&year=&month=&day=&view=,primary
+Oguni (Yamagata),Japan,38.08,139.735,141,station normal,1991–2020,958,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=35&block_no=0277&year=&month=&day=&view=,primary
+Obanazawa,Japan,38.60833,140.41167,106,station normal,1991–2020,948,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=35&block_no=1039&year=&month=&day=&view=,primary
+Hijiori,Japan,38.60833,140.16333,326,station normal,1991–2020,1469,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=35&block_no=1125&year=&month=&day=&view=,primary
+Oisawa,Japan,38.39,139.99333,442,station normal,1991–2020,1265,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=35&block_no=1292&year=&month=&day=&view=,primary
+Niigata,Japan,37.89333,139.01833,4.1,station normal,1991–2020,139,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=54&block_no=47604&year=&month=&day=&view=,primary
+Nagaoka,Japan,37.45,138.82333,22,station normal,1991–2020,477,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=54&block_no=0529&year=&month=&day=&view=,primary
+Takada,Japan,37.10667,138.24667,12.9,station normal,1991–2020,413,,,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=54&block_no=47612&year=&month=&day=&view=,primary
+Yasuzuka,Japan,37.10667,138.45667,127,station normal,1991–2020,799,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=54&block_no=0536&year=&month=&day=&view=,primary
+Tokamachi,Japan,37.14333,138.72667,185,station normal,1991–2020,967,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=54&block_no=0537&year=&month=&day=&view=,primary
+Tsunan,Japan,36.99667,138.68333,453,station normal,1991–2020,1301,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=54&block_no=0543&year=&month=&day=&view=,primary
+Yuzawa,Japan,36.94167,138.81,332,station normal,1991–2020,1054,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=54&block_no=0544&year=&month=&day=&view=,primary
+Sumon,Japan,37.34667,139.04333,222,station normal,1991–2020,1243,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=54&block_no=0997&year=&month=&day=&view=,primary
+Sekiyama,Japan,36.93333,138.22167,349,station normal,1991–2020,1061,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=54&block_no=0998&year=&month=&day=&view=,primary
+Nozawa-Onsen,Japan,36.91167,138.44167,576,station normal,1991–2020,1087,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=48&block_no=0393&year=&month=&day=&view=,primary
+Iiyama,Japan,36.875,138.375,311,station normal,1991–2020,821,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=48&block_no=0395&year=&month=&day=&view=,primary
+Hakuba,Japan,36.69833,137.86167,701,station normal,1991–2020,655,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=48&block_no=0396&year=&month=&day=&view=,primary
+Otari,Japan,36.82167,137.93,553,station normal,1991–2020,852,,,https://www.data.jma.go.jp/stats/etrn/view/nml_amd_ym.php?prec_no=48&block_no=1411&year=&month=&day=&view=,primary
+Paradise (Mount Rainier),United States,,,1646,patrol/park record,1920/21–2025/26 with gaps,1617.98,2849.88,1971/72,https://www.nps.gov/mora/planyourvisit/annual-snowfall-totals.htm,primary
+Alta Guard,United States,,,,patrol/park record,1945/46–2025/26 workbook T,1210.4,1893.57,1994/95,https://utahavalanchecenter.org/sites/default/files/attached_files/2026.05.27_Atwater_Snow_and_Water__0.xlsx,primary
+"SODA SPRINGS 1.5 SSW, CA US",United States,39.3021,-120.3837,2099.2,station normal,"1991–2020 (10 years, P)",1130.3,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/US1CAPC0001.csv,primary
+"DONNER MEM SP, CA US",United States,39.3239,-120.2331,1809.6,station normal,"1991–2020 (15 years, P)",464.566,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00042467.csv,primary
+"TAHOE CITY, CA US",United States,39.1678,-120.1428,1898.9,station normal,"1991–2020 (23 years, P)",454.66,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00048758.csv,primary
+"TRUCKEE RS, CA US",United States,39.3331,-120.1730,1774.9,station normal,"1991–2020 (16 years, P)",524.764,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00049043.csv,primary
+"STEAMBOAT SPRINGS, CO US",United States,40.4883,-106.8233,2092.8,station normal,"1991–2020 (14 years, P)",468.63,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00057936.csv,primary
+"HIGHMARKET 2W, NY US",United States,43.6053,-75.5545,549.9,station normal,"1991–2020 (26 years, S)",515.874,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00303851.csv,primary
+"HOOKER 12 NNW, NY US",United States,43.8525,-75.7158,450.5,station normal,"1991–2020 (26 years, S)",578.358,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00303961.csv,primary
+"CRATER LAKE NPS HQ, OR US",United States,42.8978,-122.1339,1976.6,station normal,"1991–2020 (22 years, P)",1176.274,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00351946.csv,primary
+"GOVERNMENT CAMP, OR US",United States,45.3008,-121.7425,1213.1,station normal,"1991–2020 (20 years, P)",590.55,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00353402.csv,primary
+"ALTA, UT US",United States,40.5906,-111.6369,2654.8,station normal,"1991–2020 (11 years, P)",1164.082,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00420072.csv,primary
+"ALYESKA, AK US",United States,60.9583,-149.1108,82.9,station normal,"1991–2020 (28 years, S)",544.83,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USC00500243.csv,primary
+"MT WASHINGTON, NH US",United States,44.2667,-71.2994,1910.2,station normal,"1991–2020 (27 years, S)",715.772,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00014755.csv,primary
+"VALDEZ WSO, AK US",United States,61.1303,-146.3517,29.0,station normal,"1991–2020 (21 years, P)",826.262,,,https://www.ncei.noaa.gov/data/normals-annualseasonal/1991-2020/access/USW00026442.csv,primary
+St.Anton Arlberg,Austria,47.1314,10.2667,1304,station normal,1991–2020,332.6,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Bad Aussee,Austria,47.6106,13.7583,743,station normal,1991–2020,355.8,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Bad Bleiberg,Austria,46.6253,13.6844,909,station normal,1991–2020,192.1,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Feuerkogel,Austria,47.8167,13.7178,1618,station normal,1991–2020,654,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Bad Gastein,Austria,47.1106,13.1333,1092,station normal,1991–2020,318,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Galtür,Austria,46.9681,10.1856,1587,station normal,1991–2020,531.3,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Holzgau,Austria,47.2575,10.3386,1092,station normal,1991–2020,360.8,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+St.Jakob Def.,Austria,46.9169,12.3539,1383,station normal,1991–2020,290.5,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Kanzelhoehe,Austria,46.6772,13.9019,1520,station normal,1991–2020,315.8,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Kollerschlag,Austria,48.6028,13.8392,714,station normal,1991–2020,171.8,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Kufstein,Austria,47.5753,12.1628,490,station normal,1991–2020,176.3,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Langen am Arlberg,Austria,47.1317,10.1233,1221,station normal,1991–2020,738.7,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Loibl Tunnel,Austria,46.4439,14.2492,1097,station normal,1991–2020,368,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Mayrhofen,Austria,47.1625,11.8517,640,station normal,1991–2020,139.6,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Nauders,Austria,46.8911,10.4969,1330,station normal,1991–2020,228,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Preitenegg,Austria,46.9381,14.915,1034,station normal,1991–2020,137.5,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Rauris,Austria,47.2236,12.9925,934,station normal,1991–2020,191.3,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Reutte,Austria,47.4944,10.7153,842,station normal,1991–2020,275,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Seefeld,Austria,47.3247,11.1756,1182,station normal,1991–2020,437.5,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Tamsweg,Austria,47.1331,13.8083,1025,station normal,1991–2020,141.9,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Umhausen,Austria,47.1392,10.9289,1035,station normal,1991–2020,140.9,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Villacher Alpe,Austria,46.6036,13.6728,2117,station normal,1991–2020,417.9,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Weissensee,Austria,46.7186,13.2858,949,station normal,1991–2020,162.6,,,https://klimaportal.geosphere.at/klimamittel/klimanormalperiode_19912020.xlsx,primary
+Rogers Pass summit,Canada,,,1315,patrol/park record,1965–2024,905,1553,1966/67,https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/fact,primary
+Mount Fidelity,Canada,,,1905,patrol/park record,1965–2024,1424,2151,1966/67,https://parks.canada.ca/pn-np/bc/glacier/nature/controle-avalanche-control/fact,primary
+Spencers Creek,Australia,,,1830,patrol/park record,"1954–2013 depth only, see series",,,,https://www.snowyhydro.com.au/wp-content/uploads/2011/12/SHLNews_Nov14_LR.pdf,primary
+Thompson Pass,United States,,,,patrol/park record,record only,,2475.23,1952/53,https://www.weather.gov/media/wrh/online_publications/TMs/TM-28.pdf,primary
+Mount Baker Ski Area,United States,,,,patrol/park record,1990/91–2025/26,1624.89,2895.6,1998/99,https://www.mtbaker.us/the-mountain/snowfall-statistics/,primary
+Mount Baker Ski Area,United States,,,,resort claim,"15 years, endpoints unspecified",1747.52,,,https://www.mtbaker.us/the-mountain/mountain-stats/,primary
+Whistler Blackcomb,Canada,,,,resort claim,unspecified,1072,,,https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/mountain-info.aspx?tc_1=1,primary
+Revelstoke Mountain Resort,Canada,,,,resort claim,unspecified,1050,,,https://www.revelstokemountainresort.com/discover/about/mountain/,primary
+Damüls,Austria,,,,resort claim,unspecified,930,,,https://www.damuels.at/en/walsertal/the-snowiest-village-in-the-world.html,primary
+Lech,Austria,,,,resort claim,1996/97–2025/26,730,,,https://www.lechzuers.com/en/presse/der-arlberg-ist-oesterreichs-schneereichste-skiregion,primary
+Zürs,Austria,,,,resort claim,1996/97–2025/26,924,2020,1974/75,https://www.lechzuers.com/en/presse/der-arlberg-ist-oesterreichs-schneereichste-skiregion,primary
+Gulmarg,India,,,,resort claim,unspecified,1400,,,https://skigulmarg.com/the-mountain/mountain-stats,opened
+Portillo,Chile,,,,resort claim,unspecified,510,,,https://skiportillo.com/en/explore/trip-planning/travel-tips-portillo-chilean-ski-resort/,primary
+Coronet Peak,New Zealand,,,,resort claim,unspecified,199,,,https://www.coronetpeak.co.nz/media/5551/002042-nzski-2023-winter-media-kit-coronet-peak.pdf,primary
+The Remarkables,New Zealand,,,,resort claim,unspecified,367,,,https://www.coronetpeak.co.nz/_cf/h/cdn.prod.website-files.com/69d83bba1fb7149e2578fd8b/69d83bba1fb7149e257909d5_NZSki%20-%202026%20Winter%20Media%20Kit%20-%20The%20Remarkables.pdf,primary
+Mt Hutt,New Zealand,,,,resort claim,unspecified,380,,,https://www.coronetpeak.co.nz/media/5862/mt-hutt-media-kit-2024.pdf,primary
+Las Leñas,Argentina,,,,resort claim,unspecified,635,,,https://powderquest.com/ski-resorts/argentina/las-lenas/,opened
+Myrkdalen,Norway,,,,resort claim,unspecified,500,,,https://www.visitnorway.com/places-to-go/fjord-norway/ski-touring/vatnahalsen-and-myrkdalen/,opened

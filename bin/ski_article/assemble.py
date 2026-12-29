@@ -2,20 +2,21 @@
 """Joins prose/*.md into the post and writes _data/ski_article/refs.yml with the sources that are used.
 Edit the prose, never the post.  python3 bin/ski_article/assemble.py            -> dev/post.md (draft)
                                  python3 bin/ski_article/assemble.py --publish  -> _posts/2026-12-29-skiing.md
-In the prose a source is `{% ref p:key %}`: m, o, l, s, u, e, c, k, a, f, n, v = the Refs list of notes/10, 20, 30, 40, 45, 50, 60, 70, 81, 82, 83, 84; x = extra_refs.yml.
+In the prose a source is `{% ref p:key %}`: m, o, l, s, u, e, c, k, a, f, n, v, r, w, t, d, g, b, q = the Refs list of notes/10, 20, 30, 40, 45, 50, 60, 70, 81, 82, 83, 84, 91, 92, 93, 95, 96, 97, 98; x = extra_refs.yml.
 Two keys with the same address become one entry; labels.yml overrides the short label of an entry."""
-import glob, re, sys, yaml
+import glob, os, re, sys, yaml
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; H = R / "bin/ski_article"
 POST = R / ("_posts/2026-12-29-skiing.md" if "--publish" in sys.argv else "bin/ski_article/dev/post.md")
-files = sorted((H / "prose").glob("[1-9]*.md")); head = (H / "prose/00_head.md").read_text(); body = "\n\n".join(f.read_text().strip() for f in files)
+ONLY = os.environ.get("SKI_PARTS", "").split()  # SKI_PARTS="65 90": a draft of these files alone, while others are being written
+files = [f for f in sorted((H / "prose").glob("[1-9]*.md")) if not ONLY or f.name[:2] in ONLY]; head = (H / "prose/00_head.md").read_text(); body = "\n\n".join(f.read_text().strip() for f in files)
 import html
 def cap(m):  # the caption of a machine is written where the machine is built
     t = (H / f"anatomy/single/out/{m[1]}/index.html").read_text(); c = re.findall(r"<figcaption[^>]*>(.*?)</figcaption>", t, re.S)[-1]; return html.unescape(re.sub(r"\s+", " ", re.sub("<[^>]+>", "", c))).strip().replace('"', "”")
 body = re.sub(r"@@CAP (\w+)@@", cap, body)
 body = re.sub(r"(?<=\d) %(?!})", "\u00a0%", body)  # number and sign stay on one line
 SRC = {}; err = []
-for pre, f in dict(m="notes/10_mountains.md", o="o_refs.yml", l="notes/30_lifts.md", s="notes/40_snow.md", u="notes/45_snow_use.md", e="notes/50_economics.md", c="notes/60_climate.md", k="notes/70_ski.md", a="notes/81_who_alps.md", f="notes/82_who_south.md", n="notes/83_who_north_east.md", v="notes/84_who_europe.md", h="notes/55_long_series.md", x="extra_refs.yml").items():
+for pre, f in dict(m="notes/10_mountains.md", o="o_refs.yml", l="notes/30_lifts.md", s="notes/40_snow.md", u="notes/45_snow_use.md", e="notes/50_economics.md", c="notes/60_climate.md", k="notes/70_ski.md", a="notes/81_who_alps.md", f="notes/82_who_south.md", n="notes/83_who_north_east.md", v="notes/84_who_europe.md", h="notes/55_long_series.md", r="notes/91_snow_regions_alps.md", w="notes/92_snow_regions_world.md", t="notes/93_ten_years.md", d="notes/95_measured.md", g="notes/96_speed.md", b="notes/97_body.md", q="notes/98_who_what.md", x="extra_refs.yml").items():
     if not (H / f).exists(): continue
     t = (H / f).read_text(); t = re.split(r"\n#+ Refs\s*\n", t)[-1] if f.endswith("md") else t
     for ln in t.splitlines():
@@ -60,7 +61,7 @@ out = (head.replace("@@TOC@@", nav) + body + "\n\n</article>\n" + (H / "prose/zz
 out = re.sub(r"\{% ref ([^%]+?) %\}", ref, out); out = re.sub(r" (\{% include sk-ref)", r"\1", out)
 NS = len(used)
 for a, b in {"@@READ@@": read, "@@FIGS@@": figs, "@@INTER@@": inter, "@@SRC@@": len(used)}.items(): out = out.replace(a, str(b))
-ids = {i for i, _ in toc if i} | {"sk-" + x for x in re.findall(r'sk\.html kind="(\w+)"', out)} | set(re.findall(r'sk-iso\.html id="([\w-]+)"', out))
+ids = {i for i, _ in toc if i} | {"sk-" + x for x in re.findall(r'sk\.html kind="([\w-]+)"', out)} | set(re.findall(r'sk-iso\.html id="([\w-]+)"', out))
 err += [f"dead anchor #{a}" for a in re.findall(r"\]\(#([\w-]+)\)", out) if a not in ids]
 if "—" in out: err.append("em dash: " + re.search(r".{30}—.{20}", out)[0])
 for s in re.findall(r'src="([^"]+)"', out):

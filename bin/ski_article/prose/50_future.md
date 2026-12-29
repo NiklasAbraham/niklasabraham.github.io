@@ -30,7 +30,67 @@ At 3 degrees of warming the zone between 1,000 and 1,500 metres keeps 22 % of it
 {% include sk-fig.html src="ski-article/media/worldsnow.webp" title="It is not only the Alps" caption="Loss of days with natural snow in the ski terrain of seven mountain ranges, 2071 to 2100 compared with 1981 to 2010, if emissions keep rising (SSP3-7.0). Source: Mitterwallner and others." %}
 
 {: .da-bridge}
-Natural snow is only half of the story. Which areas can still ski when the guns are counted?
+That is the end of the century. Most people who ask want to know something closer: will my ski area still be running in ten years?
+
+<h2 id="ten" data-rail="Skiing in ten years">Where can we ski in ten years?</h2>
+
+No study I found answers this area by area, so I calculated it. The model takes every European ski area with a lift from OpenSkiMap, the height of its runs, and the measured temperature and precipitation of each day of the last thirty winters {% ref x:eobs %}. Snow falls, is packed and melts. With the guns switched on, they run whenever it is cold enough, first to lay a base and then to keep it. A day counts when at least 100 kilograms of snow lie on a square metre, some 20 to 30 centimetres of packed snow. All of this is done for the middle height of the runs, between 1 December and 15 April.
+
+Then the same thirty winters are played again in a warmer world. People have warmed the globe by 1.37 degrees, and at present 0.27 are added per decade {% ref t:igcc %}. That makes about 1.7 degrees in the winter of 2036/37. Winters on land warm faster than the globe. In six climate models it is 1.7 times as fast in central Europe and 1.2 times around the Mediterranean {% ref t:atlas %}. The Alps lie between the two, and I use 1.3 for them, 0.8 for Scotland by the sea and 2 for Lapland. An alpine winter then becomes roughly 0.35 degrees milder.
+
+{% include sk.html kind="ten" title="Days of skiing: <em>choose the climate, the winter and the guns</em>" caption="Every ski area with at least one kilometre of run, 2,021 in all. The map of the Alps also shows neighbouring ranges, 990 areas together. The larger the dot, the more kilometres. Poor winter: one in five is worse. Good winter: one in five is better. With guns means that guns reach the middle of the area and never run out of water, which is kinder than reality. Own calculation, see the text." %}
+
+**In ten years most areas that can ski today can still ski.** I call an area reliable if it has a hundred days in at least seven winters of ten. With guns this holds for 1,161 of the 2,021 areas today and for 1,020 in 2036/37. That is 57 % and 50. The loss is one area in eight of those that are reliable now, and what they lose first is certainty. They will still open, but more often late, or with gaps, or for eighty days instead of a hundred and ten.
+
+**Natural snow has nearly gone as a business.** On natural snow alone 176 areas are reliable today, 9 %. In ten years it is 115. Under the climate of 1961 to 1990 it would have been 525.
+
+{% include sk-fig.html src="ski-article/media/ten_alps.webp" kind="map" wide=true title="The Alps in the winter of 2036/37" caption="Reliable means 100 days in seven winters of ten, shorter season at least 60 days in a middling winter. A red ring marks areas that stand one step lower than today. Own calculation." %}
+
+The map shows a clear order. The high areas along the main ridge, from the Dauphiné through Valais to the Ötztal, hardly change. The rings sit on the northern edge from Lake Geneva to Upper Austria, and in the east, where the mountains are lower. Height decides almost everything:
+
+| Middle height of the runs | Areas in the Alps | Reliable today | Reliable in 2036/37 |
+|---|---|---|---|
+| under 1,000 m | 111 | 0 % | 0 % |
+| 1,000 to 1,500 m | 305 | 39 % | 23 % |
+| 1,500 to 2,000 m | 321 | 93 % | 90 % |
+| over 2,000 m | 145 | 100 % | 100 % |
+
+{: .st-table}
+
+All with guns. The decision of the next ten years falls between 1,000 and 1,500 metres. An area that has its middle there and is thinking about a new chairlift, to be paid off over twenty or thirty years, is making a bet.
+
+{% include sk-fig.html src="ski-article/media/ten_europe.webp" kind="map" wide=true title="Europe in the winter of 2036/37" caption="The same four steps for all of Europe. Scotland, Iceland and the areas near the sea are less certain than the rest, because wind and mild sea air are described badly by the model. Own calculation." %}
+
+{% include sk-fig.html src="ski-article/media/ten_regions.webp" wide=true title="Region by region, today and in ten years" caption="Per cent of the ski areas with at least one kilometre of run. Upper bar: today's climate. Lower bar: winter 2036/37. Numbers under 5 are left out. Own calculation." %}
+
+Scandinavia stays the safest place in Europe as long as the guns run. The largest steps down are in the Slovenian Alps, though these are only fifteen areas, in the Balkans, in the uplands of Saxony and Czechia, and in the Bavarian Alps, where reliable areas fall from 30 to 18 %. In the uplands of western Germany, the Vosges, the Jura and the Apennines hardly any area is reliable even now. Skiing there is already something for good weeks.
+
+<h3>How the natural snow line climbs</h3>
+
+{% include sk-fig.html src="ski-article/media/line_alps.webp" kind="map" wide=true title="Ground with natural snow for 100 days, from Davos to the Zillertal" caption="Dark: natural snow is enough in at least seven winters of ten, still so in 2036/37. Red: enough today and no longer in ten years. Light blue: enough in the climate of 1961 to 1990 and no longer today. Own calculation for level ground, without wind, shade or avalanches." %}
+
+In the middle of the Alps this line stood at about 1,720 metres in the climate of 1961 to 1990. Today it is at 1,980, and in ten years it will be at about 2,020. Seen on a slope that is a narrow red strip. Added up over the whole range it is 3,400 square kilometres in ten years, after 16,400 since the time of our parents. 25,700 are left. The big step is the one already taken.
+
+<h3>One winter says nothing</h3>
+
+{% include sk-fig.html src="ski-article/media/ten_winters.webp" wide=true title="Thirty winters, played twice" caption="Each dot is one winter. Blue: with today's climate. Red: the same winter in the climate of 2036/37. The dark line is the middle one. Own calculation, for the middle height of each area." %}
+
+The mean winter temperature in the Alps jumps by about 0.8 degrees up or down from one year to the next, more than twice what ten years of warming add. So there will be excellent winters in the 2030s, and they will be used as arguments. The change shows in the poor ones. At Winterberg the worst winters slide from few days to almost none, and at Zermatt nothing happens at all.
+
+<h3>Outside Europe</h3>
+
+For the other continents I had no weather data of this kind, but there are studies whose period covers the 2030s. For the north-east of the United States one from 2009 calculated the years 2010 to 2039, with guns. In Vermont all 18 areas keep a season of 100 days, in New Hampshire 17 of 18, in Maine 8 of 14, in New York 13 of 36, in Massachusetts one of 12 or none, and in Connecticut none of 5 {% ref t:daw %}. So Connecticut, where the snow gun was invented, is the first to lose its long season even with guns. In China the season shrinks by only about three days between the 2010s and the 2030s, even with high emissions {% ref t:cn %}. The mountains there are cold and dry. In Japan 53 of 349 areas could still run fully on natural snow at 2 degrees, with the best chances in Hokkaido and high up in Nagano {% ref t:jp %}.
+
+<h3>How far to trust this</h3>
+
+I tested the model where measurements exist. At four stations in the Alps and the Black Forest it follows the ups and downs of the measured snow depth from winter to winter (correlation 0.71 to 0.91). It also reproduces the loss since 1961 to 1990: 17 % in Arosa, where 16 were measured, and 42 % in Oberstdorf, where it was 38. On the Feldberg it finds only 23 of 41 %. For Austria in the climate of 1981 to 2010 it gives 119 days with guns, the same number as the study by Steiger and Scott, and 62 on natural snow, where they have 80 {% ref c:at %}. So it is rather strict with natural snow.
+
+It disagrees with the European study in the next section, which puts fewer areas at risk from natural snow at 2 degrees than I would. The two ask different questions. The study compares each area with its own past, and I ask for a hundred days.
+
+The pace is uncertain as well. If the world warms by 0.2 degrees in the decade, 1,050 areas stay reliable, and if it is 0.4 it is 959 {% ref t:igcc %}. The alpine winters in the weather data warmed by almost 0.6 degrees per decade, faster than I assume here. Part of that is chance, but it is a reason to read the map as the friendly version. It also leaves out money: a dry reservoir, a bank that says no, or an old lift closes an area long before the snow does.
+
+{: .da-bridge}
+Ten years are the friendly part. What comes after them?
 
 <h2 id="gone" data-rail="How many areas are lost">How many areas are lost?</h2>
 

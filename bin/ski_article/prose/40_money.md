@@ -20,7 +20,7 @@ How far this can go was seen in Japan. In the years of the bubble economy skiing
 
 {% include sk-fig.html src="ski-article/media/japan.webp" title="The boom that did not come back" caption="People in Japan who went skiing at least once in the year, read from a graph. Snowboarders, up to 5.4 million in 2002, are counted separately and overlap. Source: the leisure white paper, as presented to the ski industry." %}
 
-China goes the other way, from 0.3 million visits in 2000 to 26 million in 2024/25 {% ref h:cn e:ad2 %}.
+China goes the other way, from 0.3 million visits in 2000 to 26 million in 2024/25 by the count of the industry {% ref h:cn e:ad2 %}. The state counts [more than twice as many](#young).
 
 The makers of skis feel it most clearly. Around 1990 more than 8 million pairs were sold in the world each year. Today it is a little over 3 million {% ref e:bb0 e:aa1 %}. People now hire. Two companies from the Salzburg region and Upper Austria, Atomic and Fischer, together with Head and Blizzard, stand for about half of all alpine skis {% ref e:aa1 %}.
 

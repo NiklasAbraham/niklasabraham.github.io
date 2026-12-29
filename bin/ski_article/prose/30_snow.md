@@ -114,7 +114,7 @@ In the Alps the great build-up came after the end of the 1980s, when the snow co
 
 {% include sk-fig.html src="ski-article/media/swissguns.webp" wide=true title="Four decades of snow guns in the Alps" caption="Share of the run area that can be covered with machine-made snow. Dark: Switzerland, which has the longest series. The Swiss method changed in 2017. The points for the other countries come from different sources and years. Read partly from graphs." %}
 
-Every one of these percentages means *can be covered*, and not *lies under artificial snow*. In a snowy winter the guns run only in November. No country counts how much of the snow on its runs came out of a pipe. In the Austrian survey the equipped area received a layer of 57 centimetres over a season {% ref s:aust %}, a good estimate for the machine-made part.
+Every one of these percentages means *can be covered*, and not *lies under artificial snow*. In a snowy winter the guns run only in November. I know of no country that measures how much of the snow on its runs came out of a pipe. In the Austrian survey the equipped area received a layer of 57 centimetres over a season {% ref s:aust %}, a good estimate for the machine-made part.
 
 {% include sk-fig.html src="ski-article/media/gunshare.webp" title="Where the pipes are" caption="Share of ski terrain equipped with snowmaking. The bases differ: run area in the Alps, all skiable terrain in North America, where runs are only part of it. The value for the German Alps is a lower bound. Sources: CIPRA, NSAA, Knowles." %}
 
@@ -127,11 +127,54 @@ Bavaria shows the shape of such a curve well. There were 10 hectares in 1987, 28
 {% include sk-fig.html src="ski-article/media/franceguns.webp" title="What France spent on guns" caption="Investment in snowmaking in France per year in million euros, current prices, up to 2016 read from a graph. The values for 2017 and 2021 come from other reports of the same survey, 2018 to 2020 are missing. Sources: SDES and others, after Montagne Leaders." %}
 
 {: .da-bridge}
+These are averages of whole countries. The differences inside a country are larger.
+
+<h2 id="regions" data-rail="Made or fallen, by region">Made or fallen: region by region</h2>
+
+First the pipes, region by region. I looked for the most recent number each region gives for itself.
+
+{% include sk-fig.html src="ski-article/media/guns_alps.webp" kind="map" wide=true title="The Alps: how much of the runs guns can reach" caption="Per cent of the runs that can be covered, with the year of the number. White: no number found for the region. Most count area. Graubünden and Trentino count kilometres, and Piedmont is the mean of its resorts. Bavaria: area of the runs alone. Slovenia: whole country." %}
+
+There is a step in the middle of the Alps. East of it, in Tyrol, Salzburg, Carinthia, Styria, South Tyrol and Trentino, guns reach 80 to 90 % of the runs {% ref r:ty r:sal16 r:ka r:at13 r:sbs r:trm %}. West of it, in Valais, Savoie, Isère and Piedmont, it is about a third {% ref r:sab r:sv1 r:isr r:piem %}. Graubünden, with 49 % of its kilometres, lies between them in both senses {% ref r:bby %}. Part of the reason is height: the runs in the west lie higher. Part of it is weather, which comes further down. The numbers are from different years, and some are old. Vorarlberg, Styria and Upper Austria are from 2013, and Valais from 2015, so today's values there are probably higher.
+
+{% include sk-fig.html src="ski-article/media/guns_europe.webp" kind="map" wide=true title="Europe: countries and single areas" caption="Per cent of the runs that can be covered. Filled: a number for the whole country. Circles: one operator or one group of areas, which says little about its country. White land: no number found. Some count area, some kilometres, and Gausta counts runs. Years between 2016 and 2026." %}
+
+Outside the Alps hardly any country keeps count, and what can be found are the numbers of single operators. In Spain the guide to the resorts gives lengths, and added up they come to 37 % for the country and 33 for the Sierra Nevada {% ref w:es0 %}. Bansko in Bulgaria advertises 90 {% ref w:bg %}, Szczyrk in Poland has 77 and Tatranská Lomnica in Slovakia 70 {% ref w:tmr %}. Three large Swedish resorts together reported 72 {% ref w:swe1 %}. In the Caucasus, where it snows a lot, Gudauri had 14 {% ref w:ge1 %}.
+
+{% include sk-fig.html src="ski-article/media/guns_america.webp" kind="map" wide=true title="North America: guns in the east, storms in the west" caption="Per cent of the ski terrain that can be covered, 2022. In North America the terrain between the runs counts as well, so the numbers cannot be compared with those of the Alps. Hatched: no number. Sources: NSAA, University of Waterloo." %}
+
+<h3>And how much of the snow is really made?</h3>
+
+All these maps show pipes. The question of a skier is another one: of the snow under my skis, how much fell and how much came out of a gun? I found no measurement for a whole region, so I calculated it for each ski area, with thirty winters of measured weather and the snow model that is explained [further down](#ten). On one side stands the water that falls as snow on the middle of the runs between November and April. On the other stands what the guns have to add so that a base lies before Christmas and lasts until the end of February.
+
+{% include sk-fig.html src="ski-article/media/made_alps.webp" kind="map" wide=true title="How much of the snow on a covered run is made" caption="Share of machine-made snow in all the snow of a season, by weight, for a run with guns at the middle height of each area. The larger the dot, the more kilometres of run. Own calculation for today's climate." %}
+
+The high areas of Valais, Savoy and the Swiss main ridge get by with less than 30 %. Around Salzburg, in the Dolomites and in the southern French Alps it is 40 to 50 or more, and on the small hills at the edge of the Alps more than half. For a covered run in Austria the model needs 238 litres on a square metre. The operators use 275 to 300 {% ref u:au2 %}, and part of that blows away or evaporates before it lies on the run. So the order of magnitude is right.
+
+{% include sk-fig.html src="ski-article/media/snow_split.webp" title="Of all the snow on the runs" caption="Dark: machine-made, in per cent of the weight of all snow that a season brings to the runs. Covered and uncovered runs together, weighted by kilometres. Own calculation from the model and the shares of covered runs." %}
+
+Over all runs, with guns and without, about a third of the snow in the Italian Alps is made, a good quarter in Austria and one part in seven or eight in France and Switzerland. By weight natural snow is therefore still ahead everywhere in the Alps. By time it is different. The made part comes first, in November and December, and lies at the bottom, where it is still there in April. Without it most areas would open weeks later.
+
+There is one number to compare this with. French operators say that 10 % of the snow on their runs is made {% ref w:snm2 w:b20 %}, without saying how they arrive at it. They seem to count volume. I get 14 % by weight, and made snow is the heavier one, so the two are close. The other end of the scale is the Olympic Games. In Sochi 80 % of the snow is said to have been made, in Pyeongchang 98 {% ref w:b42 %}, and in Yanqing near Beijing nearly all of it {% ref w:b41 %}.
+
+{% include sk-fig.html src="ski-article/media/made_europe.webp" kind="map" wide=true title="The same for all of Europe" caption="Share of machine-made snow on a run with guns. Whether an area has guns at all is not shown. Own calculation for today's climate." %}
+
+Outside the Alps the uplands stand out. In the Carpathians, in Germany's western uplands and in southern Finland a covered run lives on made snow for half or more. In western Norway and in the Caucasus so much falls that guns are only a help at the start.
+
+{% include sk-fig.html src="ski-article/media/fall_alps.webp" kind="map" wide=true title="Why it differs so much: what falls from the sky" caption="Fresh snow between November and April at a height of 1,500 metres, if one metre of it weighs 100 kilograms per square metre. Calculated from thirty winters of measured weather (E-OBS). Ground below about 550 metres is left out." %}
+
+The reason is the weather. Snow comes with wind from the north-west, or in heavy storms from the Adriatic, and it falls where the air first has to rise. The northern edge and the Julian Alps get five to seven metres at the same height at which the Vinschgau, the Engadin and the Dolomites get about two. These dry valleys are cold and sunny, which guests like and guns like as well. So the regions with the least natural snow became the ones with the most guns.
+
+{: .da-bridge}
 If it works so well, why not simply equip everything? Because four things are scarce.
 
 <h2 id="scarce" data-rail="What runs short">What runs short</h2>
 
 **1. Cold.** This is the real bottleneck, and no money buys it. The base layer has to be down before Christmas. Austria had 26 % fewer hours below −4 °C wet bulb between 1 November and 24 December in the period 1991 to 2020 than in 1961 to 1990, 85 hours less on average, with the largest losses between 1,000 and 1,500 metres {% ref u:ole20 %}. The operators have answered with force. If the cold only lasts for three nights, everything has to run at once. So plants get more guns, thicker pipes and stronger pumps, and stand still for the rest of the year. In November 2025 six days made 40 % of the season's snow in 112 Austrian areas {% ref o:51 %}.
+
+{% include sk-fig.html src="ski-article/media/cold_alps.webp" kind="map" wide=true title="The hours in which snow can be made before Christmas" caption="Hours between 1 November and 24 December with a wet-bulb temperature below −4 °C at the middle height of the runs, mean of thirty winters in today's climate. Own calculation, with a humidity of about 75 to 80 per cent assumed." %}
+
+The map shows how unevenly this cold is shared. The Engadin, the Ötztal and Valais have more than 500 such hours, while many areas on the northern edge have 200 to 300. In the middle of all alpine areas it is 370. By 2036/37 that falls to about 340.
 
 **2. Water at the right moment.** A hectare needs roughly 3,000 cubic metres a season {% ref u:cip u:au2 %}. For the whole Alps CIPRA arrives at 187 million cubic metres a year {% ref u:cip %}. Taken over the year that is not much: in Austria it is 0.07 % of the water available, or 1.6 to 1.7 % of what the country uses {% ref u:wko u:au2 %}. Both numbers are right, and both sides like to quote theirs. But it is needed in early winter, when the streams are already low. Most of it is not lost. It flows into the valley in spring, though later and somewhere else, and a part evaporates.
 

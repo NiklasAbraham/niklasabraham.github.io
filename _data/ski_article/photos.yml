@@ -1,4 +1,94 @@
 # written by bin/ski_article/photos.py
+measured_00:
+  w: 1280
+  h: 969
+  ar: 1.321
+  by: MODIS Land Rapid Response Team, NASA GSFC
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Snow_on_Japan%27s_Honshu_Island_(MODIS_2024-01-14).jpg
+  cut: false
+  alt: 'Satellite picture of northern Japan: the western half white with snow under clouds from the sea, the eastern plains bare and brown.'
+measured_01:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: Nogiuchi
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Sukayu_Onsen_Winter.jpg
+  cut: false
+  alt: A wooden inn and parked cars deep in snow.
+measured_02:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: Zefram
+  lic: CC BY 2.0 de
+  lurl: https://creativecommons.org/licenses/by/2.0/de/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Mayrhofen_Harakiri-Piste_2.jpg
+  cut: false
+  alt: A broad, very steep ski run between fences, seen from below.
+measured_03:
+  w: 1280
+  h: 853
+  ar: 1.501
+  by: Slyronit
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Gondola_down_to_Gulmarg.jpg
+  cut: false
+  alt: A yellow cabin above a snowy forest.
+speed_00:
+  w: 1280
+  h: 812
+  ar: 1.576
+  by: Verein Internationale Lauberhornrennen Wengen
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:06_Hundschopf_135_AS.jpg
+  cut: false
+  alt: A racer in the air beside a dark rock, against a deep blue sky.
+speed_01:
+  w: 1280
+  h: 853
+  ar: 1.501
+  by: Verein Internationale Lauberhornrennen Wengen
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:01_Rennstart_19.jpg
+  cut: false
+  alt: A racer pushing out of the start hut in front of a snowy rock face.
+speed_02:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: Michael Fleischhacker
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Hahnekammrennen2011.jpg
+  cut: false
+  alt: Spectators below the last steep slope of a race course with red nets.
+speed_03:
+  w: 1280
+  h: 959
+  ar: 1.335
+  by: Miran Hojnik
+  lic: CC BY 2.0
+  lurl: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Planica_(38964538311).jpg
+  cut: false
+  alt: Several ski jumping hills on a wooded mountainside in winter.
+body_00:
+  w: 1000
+  h: 491
+  ar: 2.037
+  by: Rossi Smash @ EpicSki
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Look_bindings_from_N17_to_89.jpg
+  cut: false
+  alt: Five pairs of ski bindings from different decades, mounted on boards.
 matterhorn_00:
   w: 1120
   h: 1400

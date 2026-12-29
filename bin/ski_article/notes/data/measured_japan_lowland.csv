@@ -1,0 +1,21 @@
+place,lat,lon,elevation_m,kind,period,mean_seasonal_snowfall_cm,source_url
+Sendai,38.262,140.897,38.9,station normal,1991–2020,59,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=34&block_no=47590&year=&month=&day=&view=
+Morioka,39.698,141.165,155.2,station normal,1991–2020,209,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=33&block_no=47584&year=&month=&day=&view=
+Tokyo,35.692,139.75,25.2,station normal,1991–2020,8,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47662&year=&month=&day=&view=
+Maebashi,36.405,139.06,112.1,station normal,1991–2020,19,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=42&block_no=47624&year=&month=&day=&view=
+Utsunomiya,36.548,139.868,119.4,station normal,1991–2020,18,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=41&block_no=47615&year=&month=&day=&view=
+Nagano,36.662,138.192,418.2,station normal,1991–2020,163,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=48&block_no=47610&year=&month=&day=&view=
+Matsumoto,36.247,137.97,610,station normal,1991–2020,76,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=48&block_no=47618&year=&month=&day=&view=
+Obihiro,42.922,143.212,38.4,station normal,1991–2020,198,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=20&block_no=47417&year=&month=&day=&view=
+Kushiro,42.985,144.377,4.5,station normal,1991–2020,127,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=19&block_no=47418&year=&month=&day=&view=
+Abashiri,44.017,144.278,37.6,station normal,1991–2020,312,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=17&block_no=47409&year=&month=&day=&view=
+Kanazawa,36.588,136.633,5.7,station normal,1991–2020,157,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=56&block_no=47605&year=&month=&day=&view=
+Toyama,36.708,137.202,8.6,station normal,1991–2020,253,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=55&block_no=47607&year=&month=&day=&view=
+Fukui,36.055,136.222,8.8,station normal,1991–2020,186,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=57&block_no=47616&year=&month=&day=&view=
+Fukushima,37.758,140.47,67.4,station normal,1991–2020,122,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=36&block_no=47595&year=&month=&day=&view=
+Wakamatsu,37.488,139.91,212.3,station normal,1991–2020,328,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=36&block_no=47570&year=&month=&day=&view=
+Akita,39.717,140.098,6.3,station normal,1991–2020,273,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=32&block_no=47582&year=&month=&day=&view=
+Nagoya,35.167,136.965,51.1,station normal,1991–2020,12,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=51&block_no=47636&year=&month=&day=&view=
+Hachinohe,40.527,141.522,27.1,station normal,1991–2020,134,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=31&block_no=47581&year=&month=&day=&view=
+Tottori,35.487,134.238,7.1,station normal,1991–2020,140,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=69&block_no=47746&year=&month=&day=&view=
+Mito,36.38,140.467,29,station normal,1991–2020,12,https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=40&block_no=47629&year=&month=&day=&view=

@@ -1,0 +1,59 @@
+country,colour,limit_pct,limit_deg,kind,wording,source_url,status
+Austria,blue,≤25,,max,"Both axes except short open stretches, reproduced ÖNORM",https://www.tirol.gv.at/fileadmin/themen/sport/berg-und-ski/downloads_berg_und_ski/guetesiegel/Pistenguetesiegel_Bericht.pdf,primary
+Austria,red,≤40,,max,"Both axes except short open stretches, reproduced ÖNORM",https://www.tirol.gv.at/fileadmin/themen/sport/berg-und-ski/downloads_berg_und_ski/guetesiegel/Pistenguetesiegel_Bericht.pdf,primary
+Austria,black,>40,,max,"Both axes except short open stretches, reproduced ÖNORM",https://www.tirol.gv.at/fileadmin/themen/sport/berg-und-ski/downloads_berg_und_ski/guetesiegel/Pistenguetesiegel_Bericht.pdf,primary
+Germany,blue,≤25,,max,"School summary of DIN 32912, full clause unverified",https://www.braunlage-skischule.de/themenuebersicht/wissenswertes/,opened
+Germany,red,≤40,,max,"School summary of DIN 32912, full clause unverified",https://www.braunlage-skischule.de/themenuebersicht/wissenswertes/,opened
+Germany,black,>40,,max,"School summary of DIN 32912, full clause unverified",https://www.braunlage-skischule.de/themenuebersicht/wissenswertes/,opened
+Switzerland,blue,,≤15,max,SKUS 2025 §18 both axes except shorter stretches in open terrain,https://www.skus.ch/admin/data/files/file/file/58/2025_schneesportanlagen_richtlinien_rabu_skus_de_fr.pdf,primary
+Switzerland,red,,≤25,max,SKUS 2025 §18 both axes except shorter stretches in open terrain,https://www.skus.ch/admin/data/files/file/file/58/2025_schneesportanlagen_richtlinien_rabu_skus_de_fr.pdf,primary
+Switzerland,black,,>25,max,SKUS 2025 §18 both axes except shorter stretches in open terrain,https://www.skus.ch/admin/data/files/file/file/58/2025_schneesportanlagen_richtlinien_rabu_skus_de_fr.pdf,primary
+Italy,blue,≤15,,max,"Historical wording before 2025 amendment, short stretches excepted",https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=25A04964&art.dataPubblicazioneGazzetta=2025-09-12&art.flagTipoArticolo=0&art.idArticolo=10&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1,primary
+Italy,blue,≤25,,max,"2025 longitudinal except brief stretches, no appreciable crossfall",https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=25A04964&art.dataPubblicazioneGazzetta=2025-09-12&art.flagTipoArticolo=0&art.idArticolo=10&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1,primary
+Italy,red,≤40,,max,"2025 longitudinal except brief stretches, appreciable crossfall only briefly",https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=25A04964&art.dataPubblicazioneGazzetta=2025-09-12&art.flagTipoArticolo=0&art.idArticolo=10&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1,primary
+Italy,black,>40,,max,2025 either axis or any ungroomed piste,https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=25A04964&art.dataPubblicazioneGazzetta=2025-09-12&art.flagTipoArticolo=0&art.idArticolo=10&art.idGruppo=3&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1,primary
+Spain,green,≤15,,max,ATUDEM 2017 both axes except short stretches,https://escuelaskisierranevada.com/medios/Reglamento-interno-ATUDEM.pdf,primary
+Spain,blue,≤25,,max,ATUDEM 2017 both axes except short stretches,https://escuelaskisierranevada.com/medios/Reglamento-interno-ATUDEM.pdf,primary
+Spain,red,≤40,,max,ATUDEM 2017 both axes except short stretches,https://escuelaskisierranevada.com/medios/Reglamento-interno-ATUDEM.pdf,primary
+Spain,black,>40,,max,ATUDEM 2017 both axes except short stretches,https://escuelaskisierranevada.com/medios/Reglamento-interno-ATUDEM.pdf,primary
+Norway,green,≤15,,mean,2022 §9.2 steeper stretches short and visible,https://alpinogfjell.no/uploads/Bransjestandard-ansvar-og-sikkerhet-i-alpine-nedfarter-2022.pdf,primary
+Norway,blue,15–25,,mean,2022 §9.2 steeper stretches short and visible,https://alpinogfjell.no/uploads/Bransjestandard-ansvar-og-sikkerhet-i-alpine-nedfarter-2022.pdf,primary
+Norway,red,25–45,,mean,2022 §9.2 steeper stretches short and visible,https://alpinogfjell.no/uploads/Bransjestandard-ansvar-og-sikkerhet-i-alpine-nedfarter-2022.pdf,primary
+Norway,black,≥45,,mean,2022 §9.2 steeper stretches short and visible,https://alpinogfjell.no/uploads/Bransjestandard-ansvar-og-sikkerhet-i-alpine-nedfarter-2022.pdf,primary
+Czechia,blue,≤25,,max,ČSN 01 8027 (2009) both axes,https://mmr.gov.cz/getmedia/921edd33-ae23-40e3-b874-8c17475efb6b/CSN-01-8027-pdf.pdf,primary
+Czechia,red,≤40,,max,ČSN 01 8027 (2009) both axes,https://mmr.gov.cz/getmedia/921edd33-ae23-40e3-b874-8c17475efb6b/CSN-01-8027-pdf.pdf,primary
+Czechia,black,>40,,max,ČSN 01 8027 (2009) both axes,https://mmr.gov.cz/getmedia/921edd33-ae23-40e3-b874-8c17475efb6b/CSN-01-8027-pdf.pdf,primary
+Slovakia,green,,,none,"Bachledka only, qualitative",https://bachledka.sk/zjazdovky-a-trate,primary
+Slovakia,blue,,,none,"Bachledka only, qualitative",https://bachledka.sk/zjazdovky-a-trate,primary
+Slovakia,blue-red,,,none,"Bachledka only, qualitative",https://bachledka.sk/zjazdovky-a-trate,primary
+Slovakia,red,,,none,"Bachledka only, qualitative",https://bachledka.sk/zjazdovky-a-trate,primary
+Slovakia,red-black,,,none,"Bachledka only, qualitative",https://bachledka.sk/zjazdovky-a-trate,primary
+Slovakia,black,,,none,"Bachledka only, qualitative",https://bachledka.sk/zjazdovky-a-trate,primary
+Poland,blue,≤21,≤12,mean,"2011 §2 paired with maximum, angles as printed",https://eli.gov.pl/api/acts/DU/2011/1752/text/I/D20111752.pdf,primary
+Poland,red,≤29,≤16,mean,"2011 §2 paired with maximum, angles as printed",https://eli.gov.pl/api/acts/DU/2011/1752/text/I/D20111752.pdf,primary
+Poland,black,>29,>16,mean,"2011 §2 paired with maximum, angles as printed",https://eli.gov.pl/api/acts/DU/2011/1752/text/I/D20111752.pdf,primary
+Poland,blue,≤30,≤17,max,"2011 §2 paired with mean, angles as printed",https://eli.gov.pl/api/acts/DU/2011/1752/text/I/D20111752.pdf,primary
+Poland,red,≤40,≤22,max,"2011 §2 paired with mean, angles as printed",https://eli.gov.pl/api/acts/DU/2011/1752/text/I/D20111752.pdf,primary
+Poland,black,>40,>22,max,"2011 §2 paired with mean, angles as printed",https://eli.gov.pl/api/acts/DU/2011/1752/text/I/D20111752.pdf,primary
+Sweden,green,,≤15,max,"2015 radio report only, green disputed pending primary confirmation",https://www.sverigesradio.se/artikel/6106041,opened
+Sweden,black,,>25,max,"2015 radio report only, green disputed pending primary confirmation",https://www.sverigesradio.se/artikel/6106041,opened
+Japan,green circle,,,none,"National signs plate F, no threshold printed",https://www.nikokyo.or.jp/files/libs/384/202206151254066042.pdf,primary
+Japan,red square,,,none,"National signs plate F, no threshold printed",https://www.nikokyo.or.jp/files/libs/384/202206151254066042.pdf,primary
+Japan,black diamond,,,none,"National signs plate F, no threshold printed",https://www.nikokyo.or.jp/files/libs/384/202206151254066042.pdf,primary
+USA,green circle,,,none,NSAA intra-resort comparison,https://nsaa.org/NSAA/NSAA/Safety/Trail_Signage/Trail_Signage.aspx,primary
+USA,blue square,,,none,NSAA intra-resort comparison,https://nsaa.org/NSAA/NSAA/Safety/Trail_Signage/Trail_Signage.aspx,primary
+USA,black diamond,,,none,NSAA intra-resort comparison,https://nsaa.org/NSAA/NSAA/Safety/Trail_Signage/Trail_Signage.aspx,primary
+USA,double black diamond,,,none,NSAA intra-resort comparison,https://nsaa.org/NSAA/NSAA/Safety/Trail_Signage/Trail_Signage.aspx,primary
+Canada,green circle,,,none,SkiSafety.ca local comparison,https://skisafety.ca/wp-content/uploads/2022/07/SkiSafety-Signage-July2022.pdf,primary
+Canada,blue square,,,none,SkiSafety.ca local comparison,https://skisafety.ca/wp-content/uploads/2022/07/SkiSafety-Signage-July2022.pdf,primary
+Canada,black diamond,,,none,SkiSafety.ca local comparison,https://skisafety.ca/wp-content/uploads/2022/07/SkiSafety-Signage-July2022.pdf,primary
+Australia,green,,,none,Perisher local comparison,https://www.perisher.com.au/plan-your-trip/new-to-perisher/snow-safety,primary
+Australia,blue,,,none,Perisher local comparison,https://www.perisher.com.au/plan-your-trip/new-to-perisher/snow-safety,primary
+Australia,double blue,,,none,Perisher local comparison,https://www.perisher.com.au/plan-your-trip/new-to-perisher/snow-safety,primary
+Australia,black,,,none,Perisher local comparison,https://www.perisher.com.au/plan-your-trip/new-to-perisher/snow-safety,primary
+Australia,double black,,,none,Perisher local comparison,https://www.perisher.com.au/plan-your-trip/new-to-perisher/snow-safety,primary
+New Zealand,local grades,,,none,The Remarkables relative to ski area,https://www.theremarkables.co.nz/mountain-safety,primary
+France,green,,,none,"Saint Sorlin only, facile",https://mairie-saintsorlindarves.fr/wp-content/uploads/2024/04/AR-2023-154-securite-sur-les-pistes.pdf,primary
+France,blue,,,none,difficulté moyenne (local),https://mairie-saintsorlindarves.fr/wp-content/uploads/2024/04/AR-2023-154-securite-sur-les-pistes.pdf,primary
+France,red,,,none,difficile (local),https://mairie-saintsorlindarves.fr/wp-content/uploads/2024/04/AR-2023-154-securite-sur-les-pistes.pdf,primary
+France,black,,,none,très difficile (local),https://mairie-saintsorlindarves.fr/wp-content/uploads/2024/04/AR-2023-154-securite-sur-les-pistes.pdf,primary

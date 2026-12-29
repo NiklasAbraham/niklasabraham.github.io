@@ -1,0 +1,8 @@
+Write notes/91_snow_regions_alps.md and notes/data/snow_regions_alps.csv. Read notes/45_snow_use.md first (national figures are there already; do not repeat them). Goal: a MAP of the Alps, region by region, of how much of the ski run area can be covered with machine-made snow. Time limit 25 minutes; save after every country.
+Wanted, latest value with year, and an older one (around 2005-2010) if it exists:
+- Austria: every Bundesland (Vorarlberg, Tyrol, Salzburg, Carinthia, Styria, Upper Austria, Lower Austria): share of run area equipped, equipped ha (Landesregierung reports, Tiroler Seilbahnen- und Skigebietsprogramm, Salzburg Landesstatistik, Landesrechnungshof, WKO Fachgruppen, parliamentary answers).
+- Switzerland: by region or canton (Seilbahnen Schweiz "Fakten und Zahlen" regional table: Graubünden, Valais, Bernese Oberland, Central Switzerland, Eastern Switzerland, Vaud and Fribourg Alps, Ticino).
+- Italy: Aosta Valley, Piedmont, Lombardy, Trentino, South Tyrol, Veneto, Friuli Venezia Giulia, and the Apennines (ANEF, Legambiente Nevediversa, regional plans, provincial statistics).
+- France: Northern Alps, Southern Alps, or departments Savoie, Haute-Savoie, Isère, Hautes-Alpes, Alpes-de-Haute-Provence, Alpes-Maritimes; also Jura, Vosges, Massif Central, Pyrenees (DSF, Cour des comptes 2024, INRAE, DREAL, regional observatories).
+- Germany: Upper Bavaria, Swabia/Allgäu, Black Forest, Bavarian Forest, Sauerland, Harz, Ore Mountains. Slovenia.
+CSV columns: country,region,year,share_pct,share_pct_low,share_pct_high,basis (run area | run length | ski terrain | ski areas),equipped_ha,total_ha,note,source_url,status. Leave empty what is unknown; never estimate yourself. If a region has only km of run, use basis run length.
