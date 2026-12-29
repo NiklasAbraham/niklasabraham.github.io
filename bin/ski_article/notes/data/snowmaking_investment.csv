@@ -1,0 +1,79 @@
+country,region,year,currency,snowmaking_million,lifts_million,total_million,source_url,status,note
+Austria,,1994/95,EUR,34,,321,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,1995/96,EUR,44,,336,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,1996/97,EUR,91,,323,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,1997/98,EUR,111,,307,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,1998/99,EUR,80,170,318,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,1999/00,EUR,31,149,395,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,2000/01,EUR,47,98,387,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,2001/02,EUR,72,167,527,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,2002/03,EUR,128,176,552,https://www.breiling.org/snow/stefan_peck.pdf,primary,read off graph fig 28; as labelled
+Austria,,2003,EUR,72,,526.5,https://www.ots.at/presseaussendung/OTS_20031103_OTS0052/seilbahnen-wollen-an-vorjahreserfolg-anknuepfen-investitionen-von-526-millionen-euro,primary,announcement for 2003/04
+Austria,,2007/08,EUR,127,266,523,https://www.ots.at/presseaussendung/OTS_20070926_OTS0242/seilbahnen-hohe-investitionen-in-sicherheit-komfort-und-qualitaet,primary,season announcement; lift category safety and comfort
+Austria,,2009,EUR,163,264,550,https://isr.at/die-seilbahnen-oesterreichs-investieren-die-haelfte-ihres-umsatzes-in-neue-anlagen/,opened,installations incl comfort and safety
+Austria,,2014,EUR,132,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q7; financial year
+Austria,,2015,EUR,154,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q7; financial year
+Austria,,2016,EUR,94,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q7; financial year
+Austria,,2016/17,EUR,171,,710,https://www.wko.at/wien/transport-verkehr/seilbahnen/oesterreichs-seilbahnen-tourismusmagnete.pdf,primary,forecast; 367m safety quality comfort not necessarily lifts only
+Austria,,2017,EUR,119,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q7; financial year
+Austria,,2018,EUR,114,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q7; estimate 2018/19
+Austria,Salzburg,2015,EUR,45,40,,https://www.ots.at/presseaussendung/OTS_20151013_OTS0158/optimistischer-start-in-den-winter-201516,primary,announcement for 2015/16; installations include safety and comfort
+Austria,ÖHT supported subset,2008,EUR,43.849006,,,https://www.parlament.gv.at/dokument/XXIV/AB/12960/fnameorig_287220.html,primary,20 projects; eligible cost; subsidised loan EUR 21.13m
+Austria,ÖHT supported subset,2009,EUR,28.483265,,,https://www.parlament.gv.at/dokument/XXIV/AB/12960/fnameorig_287220.html,primary,23 projects; eligible cost; subsidised loan EUR 9.09m
+Austria,ÖHT supported subset,2010,EUR,21.753965,,,https://www.parlament.gv.at/dokument/XXIV/AB/12960/fnameorig_287220.html,primary,11 projects; eligible cost; subsidised loan EUR 10.44m
+Austria,ÖHT supported subset,2011,EUR,32.255956,,,https://www.parlament.gv.at/dokument/XXIV/AB/12960/fnameorig_287220.html,primary,26 projects; eligible cost; subsidised loan EUR 15.96m
+Austria,ÖHT supported subset,2012,EUR,22.573996,,,https://www.parlament.gv.at/dokument/XXIV/AB/12960/fnameorig_287220.html,primary,14 projects; eligible cost; subsidised loan EUR 8.6m
+Austria,ÖHT supported subset,2014,EUR,33.452,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q8; 8 projects; subsidised loan principal EUR 20.240m
+Austria,ÖHT supported subset,2015,EUR,9.037,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q8; 3 projects; subsidised loan principal EUR 5.580m
+Austria,ÖHT supported subset,2016,EUR,23.602,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q8; 5 projects; subsidised loan principal EUR 14.990m
+Austria,ÖHT supported subset,2017,EUR,27.725,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q8; 7 projects; subsidised loan principal EUR 13.638m
+Austria,ÖHT supported subset,2018,EUR,8.291,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,Q8; 3 projects; subsidised loan principal EUR 4.500m
+France,,1990,EUR,23,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1991,EUR,8,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1992,EUR,15,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1993,EUR,28,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1994,EUR,22,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1995,EUR,15,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1996,EUR,30,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1997,EUR,17,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1998,EUR,26,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,1999,EUR,34,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2000,EUR,39,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2001,EUR,39,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2002,EUR,53,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2003,EUR,58,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2004,EUR,61,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2005,EUR,66,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2006,EUR,70,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2007,EUR,79,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2008,EUR,64,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2009,EUR,52,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2010,EUR,51,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2011,EUR,60,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2012,EUR,36,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2012–2017,EUR,284,,,https://www.fne-aura.org/uploads/2023/02/annexe-1-livret-neige-artificielle.docx.pdf,opened,multi-year sum; overlaps annual series
+France,,2013,EUR,40,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2014,EUR,33,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2015,EUR,42,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2016,EUR,57,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 5; approximate nearest million; current EUR excluding VAT
+France,,2017,EUR,77,,,https://www.fne-aura.org/uploads/2023/02/annexe-1-livret-neige-artificielle.docx.pdf,opened,Montagne Leaders via FNE
+France,,2019,EUR,,,379,https://pro.auvergnerhonealpes-tourisme.com/les-investissements-des-domaines-skiables-en-2021/,opened,investment survey; lift field new only
+France,,2020,EUR,,,237,https://pro.auvergnerhonealpes-tourisme.com/les-investissements-des-domaines-skiables-en-2021/,opened,investment survey; lift field new only
+France,,2021,EUR,36.2,136,268,https://pro.auvergnerhonealpes-tourisme.com/les-investissements-des-domaines-skiables-en-2021/,opened,investment survey; lift field new only
+France,,2025,EUR,,281,555,https://www.domaines-skiables.fr/news/les-domaines-skiables-fran%C3%A7ais-ont-investi-555-m-en-2025-et-confirment-le-r%C3%B4le-structurant-de-linvestissement-pour-les-territoires-de-montagne/,primary,new lifts; no snowmaking amount in text
+France,Auvergne-Rhône-Alpes,2016–2021,EUR,50,,,https://www.fne-aura.org/uploads/2023/02/annexe-1-livret-neige-artificielle.docx.pdf,opened,regional snow plan aid; multi-year
+Germany,Bavaria,2009–13,EUR,3.5,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,multi-year public aid
+Germany,Freyung-Grafenau,2021,EUR,,,5.766,https://www.bayern.landtag.de/www/ElanTextAblage_WP18/Drucksachen/Schriftliche%20Anfragen/18_0026237.pdf,primary,approved grant; bundled project
+Norway,Gausta,reported 2026,NOK,>100,,,https://www.gausta.com/en-US/snoproduksjon-pa-gausta-skisenter/,primary,undated cumulative over several years; access year
+Switzerland,,2001–2020,CHF,51,135,300,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/fakten_zahlen/261117_fakten_zahlen_2026_d.pdf,primary,approx annual mean calculated from rounded shares; read off graph
+Switzerland,,2013/14,CHF,,,203,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2014/15,CHF,,,223,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2015/16,CHF,,,180,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2016/17,CHF,,,162,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2017/18,CHF,,,169,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2018/19,CHF,,,272,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2019/20,CHF,,,245,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2020/21,CHF,,,188,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2021/22,CHF,,,260,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2022/23,CHF,,,313,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure
+Switzerland,,2023/24,CHF,,,447,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p9; 20 firms; all capital expenditure

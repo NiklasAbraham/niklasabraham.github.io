@@ -1,0 +1,289 @@
+region,warming_c,snowmaking_fraction_pct,resorts,very_high_risk_resorts,area_weighted_scarcity_frequency,method,source_url
+Nordic mountains,4,0,240,204,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,4,25,240,139,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,4,50,240,95,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,4,75,240,79,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,3,0,240,169,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,3,25,240,95,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,3,50,240,63,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,3,75,240,32,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,2,0,240,132,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,2,25,240,59,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,2,50,240,18,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,2,75,240,9,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,1.5,0,240,114,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,1.5,25,240,36,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,1.5,50,240,8,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Nordic mountains,1.5,75,240,6,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,4,0,143,143,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,4,25,143,124,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,4,50,143,76,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,4,75,143,99,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,3,0,143,133,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,3,25,143,22,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,3,50,143,29,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,3,75,143,60,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,2,0,143,45,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,2,25,143,6,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,2,50,143,10,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,2,75,143,30,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,1.5,0,143,6,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,1.5,25,143,0,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,1.5,50,143,3,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-France,1.5,75,143,16,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,4,0,203,201,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,4,25,203,178,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,4,50,203,77,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,4,75,203,95,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,3,0,203,176,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,3,25,203,54,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,3,50,203,25,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,3,75,203,52,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,2,0,203,66,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,2,25,203,7,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,2,50,203,11,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,2,75,203,19,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,1.5,0,203,11,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,1.5,25,203,3,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,1.5,50,203,5,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Switzerland,1.5,75,203,9,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,4,0,294,292,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,4,25,294,266,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,4,50,294,111,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,4,75,294,136,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,3,0,294,276,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,3,25,294,82,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,3,50,294,38,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,3,75,294,68,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,2,0,294,96,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,2,25,294,9,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,2,50,294,10,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,2,75,294,28,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,1.5,0,294,21,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,1.5,25,294,3,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,1.5,50,294,4,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Austria,1.5,75,294,14,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,4,0,16,16,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,4,25,16,11,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,4,50,16,7,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,4,75,16,10,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,3,0,16,16,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,3,25,16,6,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,3,50,16,6,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,3,75,16,6,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,2,0,16,4,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,2,25,16,2,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,2,50,16,2,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,2,75,16,4,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,1.5,0,16,3,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,1.5,25,16,1,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,1.5,50,16,1,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Turkey,1.5,75,16,1,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,4,0,91,91,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,4,25,91,91,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,4,50,91,78,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,4,75,91,80,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,3,0,91,91,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,3,25,91,64,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,3,50,91,39,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,3,75,91,58,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,2,0,91,49,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,2,25,91,11,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,2,50,91,21,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,2,75,91,34,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,1.5,0,91,18,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,1.5,25,91,2,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,1.5,50,91,5,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Germany,1.5,75,91,17,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,4,0,167,167,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,4,25,167,166,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,4,50,167,138,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,4,75,167,123,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,3,0,167,167,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,3,25,167,147,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,3,50,167,58,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,3,75,167,82,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,2,0,167,163,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,2,25,167,52,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,2,50,167,26,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,2,75,167,40,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,1.5,0,167,116,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,1.5,25,167,13,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,1.5,50,167,13,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Italy,1.5,75,167,29,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,4,0,17,17,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,4,25,17,17,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,4,50,17,17,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,4,75,17,17,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,3,0,17,17,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,3,25,17,8,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,3,50,17,12,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,3,75,17,15,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,2,0,17,12,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,2,25,17,4,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,2,50,17,5,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,2,75,17,10,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,1.5,0,17,4,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,1.5,25,17,3,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,1.5,50,17,4,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Alps-Slovenia,1.5,75,17,5,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,4,0,325,325,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,4,25,325,317,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,4,50,325,309,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,4,75,325,325,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,3,0,325,281,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,3,25,325,178,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,3,50,325,236,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,3,75,325,296,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,2,0,325,77,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,2,25,325,85,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,2,50,325,116,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,2,75,325,184,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,1.5,0,325,51,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,1.5,25,325,39,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,1.5,50,325,57,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 2,1.5,75,325,111,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,4,0,208,206,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,4,25,208,166,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,4,50,208,165,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,4,75,208,175,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,3,0,208,189,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,3,25,208,83,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,3,50,208,107,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,3,75,208,129,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,2,0,208,88,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,2,25,208,18,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,2,50,208,41,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,2,75,208,66,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,1.5,0,208,69,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,1.5,25,208,6,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,1.5,50,208,11,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Carpathians,1.5,75,208,25,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,4,0,54,54,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,4,25,54,52,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,4,50,54,49,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,4,75,54,52,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,3,0,54,53,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,3,25,54,32,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,3,50,54,17,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,3,75,54,31,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,2,0,54,48,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,2,25,54,6,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,2,50,54,5,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,2,75,54,16,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,1.5,0,54,19,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,1.5,25,54,3,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,1.5,50,54,2,0.1,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Pyrenees,1.5,75,54,10,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,4,0,123,123,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,4,25,123,123,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,4,50,123,116,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,4,75,123,121,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,3,0,123,123,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,3,25,123,97,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,3,50,123,92,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,3,75,123,115,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,2,0,123,99,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,2,25,123,54,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,2,50,123,69,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,2,75,123,86,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,1.5,0,123,59,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,1.5,25,123,29,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,1.5,50,123,46,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+French/Swiss middle mountains,1.5,75,123,63,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,4,0,83,83,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,4,25,83,83,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,4,50,83,76,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,4,75,83,81,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,3,0,83,83,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,3,25,83,57,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,3,50,83,52,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,3,75,83,69,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,2,0,83,57,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,2,25,83,19,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,2,50,83,27,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,2,75,83,34,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,1.5,0,83,18,0.4,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,1.5,25,83,8,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,1.5,50,83,15,0.2,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Balkans/Southeast Europe,1.5,75,83,26,0.3,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,4,0,4,4,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,4,25,4,4,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,4,50,4,4,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,4,75,4,4,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,3,0,4,4,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,3,25,4,4,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,3,50,4,4,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,3,75,4,4,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,2,0,4,4,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,2,25,4,4,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,2,50,4,4,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,2,75,4,4,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,1.5,0,4,2,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,1.5,25,4,3,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,1.5,50,4,4,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Western Mediterranean islands,1.5,75,4,4,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,4,0,11,11,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,4,25,11,11,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,4,50,11,11,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,4,75,11,11,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,3,0,11,11,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,3,25,11,11,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,3,50,11,11,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,3,75,11,11,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,2,0,11,11,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,2,25,11,8,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,2,50,11,11,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,2,75,11,11,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,1.5,0,11,8,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,1.5,25,11,6,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,1.5,50,11,10,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+British Isles,1.5,75,11,11,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,4,0,190,190,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,4,25,190,190,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,4,50,190,190,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,4,75,190,190,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,3,0,190,190,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,3,25,190,190,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,3,50,190,190,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,3,75,190,190,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,2,0,190,161,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,2,25,190,168,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,2,50,190,173,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,2,75,190,189,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,1.5,0,190,134,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,1.5,25,190,113,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,1.5,50,190,125,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Central European middle mountains 1,1.5,75,190,167,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,4,0,14,14,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,4,25,14,14,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,4,50,14,14,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,4,75,14,14,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,3,0,14,14,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,3,25,14,14,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,3,50,14,14,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,3,75,14,14,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,2,0,14,14,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,2,25,14,11,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,2,50,14,13,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,2,75,14,14,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,1.5,0,14,11,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,1.5,25,14,8,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,1.5,50,14,10,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Iberian mountains,1.5,75,14,13,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,4,0,51,51,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,4,25,51,51,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,4,50,51,51,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,4,75,51,51,1.0,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,3,0,51,51,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,3,25,51,47,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,3,50,51,50,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,3,75,51,49,0.9,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,2,0,51,49,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,2,25,51,32,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,2,50,51,38,0.7,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,2,75,51,45,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,1.5,0,51,34,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,1.5,25,51,27,0.5,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,1.5,50,51,30,0.6,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+Apennines,1.5,75,51,40,0.8,read off graph,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf

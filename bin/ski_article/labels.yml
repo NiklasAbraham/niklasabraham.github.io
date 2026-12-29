@@ -1,0 +1,153 @@
+# Short names shown in the text for sources whose own title is too long.
+m:s1: Cairn Gorm
+m:scot2: NatureScot
+m:geo0: Caledonides
+m:cal: Pedersen et al.
+m:r28: Variscan orogeny
+m:r6: Ore Mountains
+m:giant: Krkonoše park
+m:canta: Iberian Massif
+m:r10: Pyrenees
+m:pyre: Iberia, earthquakes
+m:bet: Betics
+m:apen: Apennine faults
+m:r14: Carpathians
+m:carp: Ukrainian Carpathians
+m:dina: Dinarides model
+m:cauc: Caucasus geotraverse
+m:etgeo: INGV Etna
+m:etnew: Etna, height
+m:isgeo: Iceland
+m:snow: MeteoSwiss, snow limit
+m:mete: MeteoSwiss, climate
+x:osm: OpenSkiMap
+x:bfuknee: BFU
+o:9: Tyrol quality seal
+o:48: Kleinkirchheim 2022
+o:19: DSF
+l:fix0: Leitner, fixed
+l:ts3: Leitner, detachable
+l:tow0: Leitner, drag lifts
+l:splice2: ISR, splicing
+l:grip0: Hong Kong code
+l:direct2: Leitner DirectDrive
+l:ts4: Leitner, drive
+l:zug1: Zugspitze
+l:sch0: Schollach
+l:dav0: Davos
+l:sun0: Sun Valley
+l:parc: STRMTG 2022
+l:frp: STRMTG 2025
+l:dopp0: Doppelmayr
+l:ht2: HTI
+l:city1: Câble C1
+l:city2: Câble C1, cabins
+l:ratio0: ANSI
+l:cava0: ANSA
+l:cav0: Italian parliament
+l:kaprun3: ORF, Kaprun
+l:stresa0: DiGIFeMA
+l:stresa3: DiGIFeMA, report
+s:slf: SLF handbook
+s:nor: Norwegian snow centre
+s:aust: Aigner et al.
+s:gw: Grünewald, Wolfsperger
+s:dom: Domine et al.
+s:soil: Rixen et al.
+s:hist: Ski museum timeline
+s:cip: CIPRA
+s:fr: Afsset
+s:deh: Bavarian LfU
+s:lib: Libbrecht 2005
+c:marty: Marty
+u:ch19: SBS 2019
+u:ch: SBS 2025
+u:f09: CGEDD 2009
+u:fr: Plan Eau 2025
+u:atph: TU Wien 2005
+u:wko: WKO
+u:cip: CIPRA
+u:ns1: NSAA 2023
+u:can: Knowles
+u:chna: Resources Science
+u:br: BR24
+u:ba15: BUND 2015
+u:bav24: Bavarian parliament
+u:st22: Eurac 2022
+u:ole20: Olefs et al.
+u:au2: Aigner et al.
+u:leg: Legambiente
+u:cl: Grenoble court
+u:comm: La Clusaz
+u:clpro1: RTL
+u:res25: Cognard et al.
+u:drought: South Tyrol
+u:elec: French senate
+u:fc: Météo-France
+u:vork: Vorkauf et al.
+u:govat: Austrian ministry
+e:fr-dsf: DSF
+e:sbs: SBS
+e:ch: SBS, visits
+e:af0: RRC
+h:jp: Leisure white paper
+e:ad2: China Galaxy
+e:aa1: Austrian ski industry
+h:uspr2: Stowe prices
+h:cpus: US CPI
+e:ag0: Vail 10-K
+e:tirol: MANOVA
+e:n2: Zermatt
+e:cda: Cie des Alpes
+e:de: VDS
+c:ch25: CH2025
+c:dwd03730: DWD Oberstdorf
+c:dwd01346: DWD Feldberg
+c:ice: GLAMOS
+c:un26: UNEP 2026
+k:unequal: Sámi skis
+k:dyn: Dynamic VR7
+k:wag: Wagner
+k:spat: Blister
+k:base: Isosport, bases
+k:bs: ISOspeed 7500
+k:cb: ISOspeed CB 7518
+k:edge: Waelzholz
+k:steel: Ski edges
+k:titan3: AMAG
+k:tchem: Renoun
+k:core: Isosport, cores
+k:zero: Blizzard
+k:faction: Chalmers
+k:cap: Åsnes
+k:tr: Directional stability
+k:trend: Ski trends
+k:damper: Ski damping
+k:rcat: Völkl race
+k:volkl: Völkl Revolt
+k:jf: Jentschura, Fahrbach
+k:forces: dGNSS in racing
+k:forces2: Racing review
+k:carve: Komissarov
+k:real: Freestyle friction
+k:glide: Friction review
+k:bow: Bowden, Hughes
+k:lev2: Lever 2017
+k:lev: Lever 2018
+k:web: Univ. of Amsterdam
+k:can: Canale et al.
+k:assess: Ice friction review
+k:swix: Swix
+k:ban: FIS, fluorine
+k:risk: Sidecut and knee
+k:injpdf: FIS injuries
+k:racer: Völkl SL
+k:ver2: Vermont study
+k:tib: Skiing injury myths
+s:ch: Swiss guidance
+k:fis26: FIS 2026
+k:fis07: FIS 2007
+k:fis12: FIS 2012
+k:fis17: FIS 2017
+k:atomic: Atomic 2017
+c:aro: MeteoSwiss Arosa

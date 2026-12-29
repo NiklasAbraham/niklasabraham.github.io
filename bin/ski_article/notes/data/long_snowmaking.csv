@@ -1,0 +1,10 @@
+country,year,value,unit,definition,source_url,status
+Austria,2009,40,%,"piste area, comparison §5.2.4, publication year, measurement year unspecified",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary
+France,1979/80,19,ha,"pistes with artificial snow, §5.2.1, historical wording enneigés",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary
+France,1979/80,10,resorts,"sites equipped, §5.2.1, separate from area",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary
+France,1985/86,150,ha,"pistes with artificial snow, §5.2.1, historical wording enneigés",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary
+France,1985/86,35,resorts,"sites equipped, §5.2.1, separate from area",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary
+France,1994/95,1600,ha,"more than this area, pistes with artificial snow, §5.2.1, historical wording enneigés",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary
+France,1994/95,136,resorts,"sites equipped, §5.2.1, separate from area",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary
+France,2007/08,5300,ha,"approximately, pistes with artificial snow, §5.2.1, historical wording enneigés",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary
+Italy – Dolomites,2009,80,%,"piste area, comparison §5.2.4, publication year, regional only",https://www.cipra.org/sl/pdfs/733/%40%40download/file/Neigedeculture.pdf,primary

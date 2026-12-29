@@ -1,0 +1,29 @@
+machine,wet_bulb_c,snow_m3_h,water,kw,source,notes
+Technoalpin V3ee,-4.3,3.15,0.5 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,February 10 2015 measured 17.3 m3 / 5.5 h deposited at 410 kg/m3
+Technoalpin V3ee,-6.6,6.53,1.1 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,February 15 2015 measured 45.7 m3 / 7 h deposited at 418 kg/m3
+Technoalpin V3ee,-7.2,7.99,1.1 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,February 17 2015 measured 55.9 m3 / 7 h deposited at 440 kg/m3
+Technoalpin V3ee,-7.7,7.64,1.1 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,February 19 2015 measured 53.5 m3 / 7 h deposited at 453 kg/m3
+Technoalpin V3ee,-11.3,10.20,2 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,February 25 2015 measured 66.3 m3 / 6.5 h deposited at 500 kg/m3
+Technoalpin V3ee,-8.2,7.08,1.1 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,March 12 2015 measured 53.1 m3 / 7.5 h deposited at 444 kg/m3
+Bächler NESSy,-10.2,18.30,2.5 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,January 21 2016 measured 237.9 m3 / 13 h deposited at 455 kg/m3
+Bächler NESSy,-9.6,11.88,1.67 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,February 11 2016 measured 130.7 m3 / 11 h deposited at 443 kg/m3
+Bächler NESSy,-6.2,5.95,0.83 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,March 10 2016 measured 50.6 m3 / 8.5 h deposited at 467 kg/m3
+Bächler NESSy,-3.1,4.67,0.83 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,December 07 2016 measured 70.0 m3 / 15 h deposited at 411 kg/m3
+Bächler NESSy,-3.8,5.05,0.83 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,December 14 2016 measured 68.2 m3 / 13.5 h deposited at 421 kg/m3
+Bächler NESSy,-6.7,5.87,0.83 L/s,,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full,February 09 2017 measured 79.2 m3 / 13.5 h deposited at 437 kg/m3
+Bächler SnoTek TRINITY TRIDUSA,-1.5,12,,,https://www.bachler.ch/pdf/BTT_FactSheet_SnoTekTRINITYTRIDUSA_EN.pdf,2025 start 20 bar
+Bächler SnoTek TRINITY TRIDUSA,-1.5,21,,,https://www.bachler.ch/pdf/BTT_FactSheet_SnoTekTRINITYTRIDUSA_EN.pdf,2025 start 60 bar
+Bächler SnoTek TRINITY TRIDUSA,-7.7,115,,,https://www.bachler.ch/pdf/BTT_FactSheet_SnoTekTRINITYTRIDUSA_EN.pdf,2025 full output begins 2.5 kW central or 4 kW onboard
+Bächler SnoTek TRACK,-4.5,22,,,https://www.bachler.ch/pdf/BTT_FactSheet_SnoTekTRACK_EN.pdf,2025 full output begins 0.8 kW central or 2.2 kW onboard
+Bächler NESSy ZeroE,-7,29,,0,https://www.bachler.ch/pdf/BTT_FactSheet_NESSyZeroE_EN.pdf,2025 full output begins excludes hydraulic supply
+Bächler SnoTek,-3,3.6,,,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf,2019 Table 1.5 generic lower limit NESSy field tests
+Bächler SnoTek,-16,51,,,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf,2019 Table 1.5 rating less 15 percent
+Demaclenko Titan 2.0,-3,3.6,,,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf,2019 Table 1.5 generic lower limit NESSy field tests
+Demaclenko Titan 2.0,-16,89,,,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf,2019 Table 1.5 rating less 15 percent
+Demaclenko Titan 4.0,,120,12 L/s,23,https://www.demaclenko.com/media/download/productfolder_titan4.0_low_en.pdf?ts=1667221807,2020 separate maxima and declared input
+Demaclenko Ventus 4.0 Blizzard,,90,9 L/s,20,https://www.demaclenko.com/media/download/ventus4.0blizzard-productcatalog_low_en.pdf?ts=1667211673,2022 separate maxima and declared input
+TechnoAlpin SF100 standard,,4.167,,87,https://www.technoalpin.com/fileadmin/user_upload/Pdf/Snowfactory_Case_Study_2020_EN.pdf,100 m3/day divided by 24 at 5 C water 15 C air
+TechnoAlpin SF100 mobile,,4.167,,130,https://www.technoalpin.com/fileadmin/user_upload/Pdf/Snowfactory_Case_Study_2020_EN.pdf,100 m3/day divided by 24 at 5 C water 15 C air
+TechnoAlpin SF210,,8.625,,184,https://www.technoalpin.com/fileadmin/user_upload/Pdf/Snowfactory_Case_Study_2020_EN.pdf,207 m3/day divided by 24 at 5 C water 15 C air
+IDE VIM 400,,35.833,,235,https://ide-tech.com/wp-content/uploads/2022/12/VIM-Brochure-English-Final.pdf,860 m3/day divided by 24 at 4.5 C water unit only
+IDE VIM 850,,71.667,,397,https://ide-tech.com/wp-content/uploads/2022/12/VIM-Brochure-English-Final.pdf,1720 m3/day divided by 24 at 4.5 C water unit only

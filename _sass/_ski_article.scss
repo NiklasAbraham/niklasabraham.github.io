@@ -1,0 +1,3 @@
+// The skiing long read (/blog/2026/skiing/). It wears the class .stl as well: cards, charts, photographs and machines come from _steel_article.scss.
+article.da figure[data-sk]:not(.concept) { counter-increment: figno; min-height: 480px; }
+.ski .media-stage img[src*="map_"] { max-height: none; }

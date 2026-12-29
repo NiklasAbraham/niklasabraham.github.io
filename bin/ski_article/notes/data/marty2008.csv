@@ -1,0 +1,13 @@
+side,elevation_m,depth_above_cm,period,mean_days_djfm,source_url
+north,201–800,5,1948-1987,28,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+north,201–800,5,1988-2007,13,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+south,201–800,5,1948-1987,15,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+south,201–800,5,1988-2007,6,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+north,801–1300,30,1948-1987,55,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+north,801–1300,30,1988-2007,32,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+south,801–1300,30,1948-1987,60,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+south,801–1300,30,1988-2007,40,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+north,1301–1800,50,1948-1987,93,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+north,1301–1800,50,1988-2007,74,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+south,1301–1800,50,1948-1987,79,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+south,1301–1800,50,1988-2007,54,https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf

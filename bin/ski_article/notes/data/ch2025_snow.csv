@@ -1,0 +1,13 @@
+elevation_m,warming_c,swe_change_pct,low_pct,high_pct,source_url
+500–1000,1.5,-57,-81,-36,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+500–1000,2,-63,-86,-42,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+500–1000,3,-80,-92,-71,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+1000–1500,1.5,-51,-76,-29,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+1000–1500,2,-61,-86,-40,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+1000–1500,3,-78,-92,-65,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+1500–2000,1.5,-34,-63,-19,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+1500–2000,2,-44,-76,-31,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+1500–2000,3,-63,-82,-47,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+2000–2500,1.5,-19,-39,0,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+2000–2500,2,-28,-50,-10,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+2000–2500,3,-44,-57,-28,https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf

@@ -1,0 +1,58 @@
+resort,season,price,currency,product,source_url,status
+Dolomiti Superski,2026/27,89,EUR,Adult high day,https://mydolomiti.dolomitisuperski.com/dam/jcr%3A92f51c2d-ec03-4c05-9a48-8cf67db8e301/Dolomiti_Superski_Comunicato_Stampa_Inverno_2026_27_Novita_Prezzi.pdf,primary
+Dolomiti Superski,2026/27,453,EUR,Adult high 6 days,https://mydolomiti.dolomitisuperski.com/dam/jcr%3A92f51c2d-ec03-4c05-9a48-8cf67db8e301/Dolomiti_Superski_Comunicato_Stampa_Inverno_2026_27_Novita_Prezzi.pdf,primary
+Dolomiti Superski,2026/27,990,EUR,Adult season presale,https://mydolomiti.dolomitisuperski.com/dam/jcr%3A92f51c2d-ec03-4c05-9a48-8cf67db8e301/Dolomiti_Superski_Comunicato_Stampa_Inverno_2026_27_Novita_Prezzi.pdf,primary
+Epic,2008/09,579,USD,Season launch,https://www.vailvacay.com/vail-stats,opened
+Epic,2026/27,1089,USD,Adult season May,https://investors.vailresorts.com/news-releases/news-release-details/summer-now-winter-later-four-reasons-get-epic-pass-may-25,primary
+Epic,2026/27,809,USD,Adult Local season May,https://investors.vailresorts.com/news-releases/news-release-details/summer-now-winter-later-four-reasons-get-epic-pass-may-25,primary
+Ikon,2026/27,1349,USD,Adult season from April,https://www.alterramtn.co/en/news/two-weeks-left-to-grab-an-ikon-pass-at-its-current-lowest-spring-prices,primary
+Ikon,2026/27,924,USD,Adult Base season from April,https://www.alterramtn.co/en/news/two-weeks-left-to-grab-an-ikon-pass-at-its-current-lowest-spring-prices,primary
+Kitzbühel,2016/17,53,EUR,Adult day,https://oesterreich.orf.at/v2/stories/2811715/,opened
+Kitzbühel,2026/27,69,EUR,Adult super saver day,https://www.kitzski.at/media/preise-26-27-hp-en.pdf,primary
+Kitzbühel,2026/27,76,EUR,Adult saver day,https://www.kitzski.at/media/preise-26-27-hp-en.pdf,primary
+Kitzbühel,2026/27,83,EUR,Adult premium day,https://www.kitzski.at/media/preise-26-27-hp-en.pdf,primary
+Kitzbühel,2026/27,423,EUR,Adult premium 6 days,https://www.kitzski.at/media/preise-26-27-hp-en.pdf,primary
+Magic Pass,2026/27,450,CHF,Adult from 7 April noon,https://magicpass.ch/media/document/0/cp-7-avril-2026.pdf,primary
+St Anton / Ski Arlberg,2016/17,52,EUR,Adult day,https://oesterreich.orf.at/v2/stories/2811715/,opened
+St Anton / Ski Arlberg,2026/27,85,EUR,Adult peak day,https://www.skiarlberg.at/en/tickets-season-times/prices-tickets-winter,primary
+St Anton / Ski Arlberg,2026/27,468,EUR,Adult peak 6 days,https://www.skiarlberg.at/en/tickets-season-times/prices-tickets-winter,primary
+Swiss sample (39 areas),2016/17,60.0,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2017/18,61.4,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2018/19,62.3,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2019/20,64.9,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2020/21,65.9,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2021/22,67.7,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2022/23,70.2,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2023/24,72.8,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2024/25,77.5,CHF,"Mean full adult day incl VAT, generally maximum (read off graph)",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Swiss sample (39 areas),2025/26,75.85,CHF,"Mean full adult day incl VAT, generally maximum",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Vail,1962/63,5,USD,"Adult window day, Opening rate",https://www.vailvacay.com/vail-stats,opened
+Vail,1987/88,32,USD,"Adult window day, Single rate",https://www.vailvacay.com/vail-stats,opened
+Vail,1998/99,59,USD,"Adult window day, Single rate",https://www.vailvacay.com/vail-stats,opened
+Vail,2001/02,67,USD,"Adult window day, Single rate",https://www.vailvacay.com/vail-stats,opened
+Vail,2002/03,71,USD,"Adult window day, Single rate",https://www.vailvacay.com/vail-stats,opened
+Vail,2005/06,81,USD,"Adult window day, Single rate",https://www.vailvacay.com/vail-stats,opened
+Vail,2006/07,85,USD,"Adult window day, Peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2007/08,92,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2008/09,97,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2010/11,108,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2011/12,116,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2012/13,129,USD,"Adult window day, Peak (Presidents’ Day)",https://www.vailvacay.com/vail-stats,opened
+Vail,2013/14,139,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2014/15,159,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2015/16,175,USD,"Adult window day, Peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2017/18,199,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2018/19,209,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2019/20,219,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2020/21,229,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2021/22,239,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2022/23,275,USD,"Adult window day, Peak day",https://www.vailvacay.com/vail-stats,opened
+Vail,2023/24,299,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2024/25,329,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2025/26,356,USD,"Adult window day, Holiday peak",https://www.vailvacay.com/vail-stats,opened
+Vail,2026/27,374,USD,"Adult window day, Peak, announced",https://www.vailvacay.com/vail-stats,opened
+Val Thorens–Orelle,2026/27,66.1,EUR,Adult day to 18 Dec,https://ski.valthorens.com/tarifs-hiver/,primary
+Val Thorens–Orelle,2026/27,73.5,EUR,Adult day from 19 Dec,https://ski.valthorens.com/tarifs-hiver/,primary
+Zermatt,2026/27,89,CHF,"Adult day from, local",https://www.matterhornparadise.ch/en/information/tickets-prices/ski-passes,primary
+Zermatt,2026/27,104,CHF,"Adult day from, international",https://www.matterhornparadise.ch/en/information/tickets-prices/ski-passes,primary
+Zermatt,2026/27,384,CHF,"Adult 6 days from, local",https://www.matterhornparadise.ch/en/information/tickets-prices/ski-passes,primary

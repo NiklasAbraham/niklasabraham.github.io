@@ -1,0 +1,8 @@
+scenario,period,natural_days,current_days,improved_days,current_100_pct,improved_100_pct,current_holiday_pct,improved_holiday_pct,tyrol_current_terrain_change_pct,tyrol_improved_terrain_change_pct,source_url
+baseline,1981–2010,80,119,125,90,99,84,98,,,https://www.stnet.ch/app/uploads/2025/09/2020_Steiger_Skitourism_in_a_warmer_World-1.pdf
+RCP4.5,2021–2050,64,112,121,80,93,65,90,-6,-5,https://www.stnet.ch/app/uploads/2025/09/2020_Steiger_Skitourism_in_a_warmer_World-1.pdf
+RCP4.5,2041–2070,56,107,118,72,92,52,80,-9,-8,https://www.stnet.ch/app/uploads/2025/09/2020_Steiger_Skitourism_in_a_warmer_World-1.pdf
+RCP4.5,2071–2100,45,98,112,54,83,37,67,-16,-14,https://www.stnet.ch/app/uploads/2025/09/2020_Steiger_Skitourism_in_a_warmer_World-1.pdf
+RCP8.5,2021–2050,63,111,120,78,93,63,92,-6,-5,https://www.stnet.ch/app/uploads/2025/09/2020_Steiger_Skitourism_in_a_warmer_World-1.pdf
+RCP8.5,2041–2070,44,97,111,52,80,33,66,-17,-15,https://www.stnet.ch/app/uploads/2025/09/2020_Steiger_Skitourism_in_a_warmer_World-1.pdf
+RCP8.5,2071–2100,19,61,84,11,31,5,15,-44,-40,https://www.stnet.ch/app/uploads/2025/09/2020_Steiger_Skitourism_in_a_warmer_World-1.pdf

@@ -1,0 +1,20 @@
+temperature_c,qualifier,supersaturation,habit,source
+-2,near,near water saturation,plates,https://www.meteo.physik.uni-muenchen.de/~emde/lib/exe/fetch.php?media=teaching%3Acloud_microphysics%3Alibbrecht2005.pdf
+-5,near,lower,stout columns,https://www.meteo.physik.uni-muenchen.de/~emde/lib/exe/fetch.php?media=teaching%3Acloud_microphysics%3Alibbrecht2005.pdf
+-5,near,higher,needles,https://www.meteo.physik.uni-muenchen.de/~emde/lib/exe/fetch.php?media=teaching%3Acloud_microphysics%3Alibbrecht2005.pdf
+-15,near,lower,plates,https://www.meteo.physik.uni-muenchen.de/~emde/lib/exe/fetch.php?media=teaching%3Acloud_microphysics%3Alibbrecht2005.pdf
+-15,near,higher,stellar dendrites,https://www.meteo.physik.uni-muenchen.de/~emde/lib/exe/fetch.php?media=teaching%3Acloud_microphysics%3Alibbrecht2005.pdf
+-30,below,classic diagram,predominantly columns,https://www.meteo.physik.uni-muenchen.de/~emde/lib/exe/fetch.php?media=teaching%3Acloud_microphysics%3Alibbrecht2005.pdf
+0 to -2.5,range,between ice and water saturation,hexagonal plates,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-1 to -2,range,near or above water saturation,dendrites,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-3,transition,both,equiaxed,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-3.5 to -7.5,range,between ice and water saturation,columns,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-4 to -6,range,near or above water saturation,needles,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-6 to -8,range,near or above water saturation,hollow columns,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-8.5,transition,both,equiaxed,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-9 to -40,range,between ice and water saturation,plates and multiple habits,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-9 to -12,range,near or above water saturation,scrolls and sector plates,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-12 to -16,range,near or above water saturation,dendrites,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-16 to -20,range,near or above water saturation,sector plates,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-41,below in -40 to -60 band,between ice and water saturation,solid column rosettes,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf
+-41,below in -40 to -60 band,near or above water saturation,hollow column rosettes,https://atmos.uw.edu/~robwood/teaching/slides/19~chapter%206%20table%206_1.pdf

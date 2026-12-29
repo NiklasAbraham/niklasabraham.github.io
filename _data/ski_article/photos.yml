@@ -1,0 +1,321 @@
+# written by bin/ski_article/photos.py
+matterhorn_00:
+  w: 1120
+  h: 1400
+  ar: 0.8
+  by: CaramelizedOnions
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:View_of_the_Matterhorn_from_Zermatt.jpg
+  cut: false
+  alt: The Matterhorn above the roofs and meadows of Zermatt.
+glarus_00:
+  w: 1024
+  h: 768
+  ar: 1.333
+  by: Sunna
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Martinsloch.jpg
+  cut: false
+  alt: Jagged peaks with a sharp line between pale rock below and dark rock above, and a hole through the pale rock.
+dolomites_03:
+  w: 1280
+  h: 637
+  ar: 2.009
+  by: Ximonic (Simo Räsänen)
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Croda_dei_Toni_and_Tre_Cime_di_Lavaredo_from_Monte_Specie,_Val_Pusteria,_Trentino-Alto_Adige,_Italy,_2025_October.jpg
+  cut: false
+  alt: Pale rock towers with level layers above green meadows.
+aletsch_00:
+  w: 1280
+  h: 853
+  ar: 1.501
+  by: Martin Steiger
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Aerial_View_of_Ewigschneefeld_(Aletsch_Glacier),_Switzerland.jpg
+  cut: false
+  alt: A wide glacier between snowy peaks from the air.
+op_03:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: Kyom007
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Damage_de_la_station_de_ski.jpg
+  cut: false
+  alt: A snow groomer with its lights on, working on a slope after dark.
+op_08:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: Asurnipal
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Silbertal-Snow_grooming_track-snow_textures_from_snow_groomer-01ASD.jpg
+  cut: false
+  alt: Fine parallel ribs in groomed snow.
+op_07:
+  w: 1280
+  h: 742
+  ar: 1.725
+  by: Asurnipal
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Innsbruck-model_snow_tiller-01ASD.jpg
+  cut: false
+  alt: A blue shaft covered with rows of steel teeth.
+op_05:
+  w: 500
+  h: 333
+  ar: 1.502
+  by: Roland Zumbühl / Picswiss
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0/
+  page: https://commons.wikimedia.org/wiki/File:Ratrac.jpg
+  cut: false
+  alt: An old red snow vehicle with wide tracks.
+op_10:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: Wald1siedel
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Schneedepot_in_den_%C3%B6sterreichischen_Alpen._01.jpg
+  cut: false
+  alt: A white fleece over a heap of snow on a stony slope.
+gazex_00:
+  w: 1280
+  h: 853
+  ar: 1.501
+  by: Sergei Kazantsev
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:GAZEX_system_at_Rosa_Khutor.JPG
+  cut: false
+  alt: A bent steel pipe standing on a snowy mountain slope.
+wyssen_00:
+  w: 947
+  h: 1400
+  ar: 0.676
+  by: Asurnipal
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Innsbruck-Wyssen-Lawinensprengmast_LS6-5-Avalanche_safety-05ASD.jpg
+  cut: false
+  alt: An open steel box with orange explosive charges hanging in it.
+grip_01:
+  w: 1050
+  h: 1400
+  ar: 0.75
+  by: Wiggum
+  lic: CC BY 2.5
+  lurl: https://creativecommons.org/licenses/by/2.5
+  page: https://commons.wikimedia.org/wiki/File:Ropeway_mounting_march_2006.jpg
+  cut: false
+  alt: The grip of a lift on the rope seen from below, with two strong coil springs.
+lift_02:
+  w: 1280
+  h: 852
+  ar: 1.502
+  by: Asurnipal
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Furx-Skilift-lower_station-sheave_assembly-02ASD.jpg
+  cut: false
+  alt: A set of small wheels carrying a steel rope.
+lift_09:
+  w: 1280
+  h: 899
+  ar: 1.424
+  by: Sammlung Risch-Lau, Vorarlberger Landesbibliothek
+  lic: CC BY 4.0
+  lurl: https://creativecommons.org/licenses/by/4.0
+  page: https://commons.wikimedia.org/wiki/File:S%C3%B6lden_im_%C3%96tztal_mit_Sessellift_nach_Hochs%C3%B6lden.jpg
+  cut: false
+  alt: A person on a single chair high above a mountain valley, black and white.
+crystal_08:
+  w: 933
+  h: 1400
+  ar: 0.666
+  by: Electron Microscopy Unit, USDA Beltsville
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Snow_crystals_2.png
+  cut: false
+  alt: A six-armed snow crystal under the electron microscope.
+crystal_05:
+  w: 1280
+  h: 915
+  ar: 1.399
+  by: Electron Microscopy Unit, USDA Beltsville
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:Snowflake_300um_LTSEM,_13368.jpg
+  cut: false
+  alt: A six-sided ice column with a plate at each end.
+bentley_00:
+  w: 1095
+  h: 1400
+  ar: 0.782
+  by: Wilson Bentley
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:SnowflakesWilsonBentley.jpg
+  cut: false
+  alt: Twelve snow crystals of different shapes on a black ground.
+gun_01:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: D-Kuru
+  lic: CC BY-SA 3.0 at
+  lurl: https://creativecommons.org/licenses/by-sa/3.0/at/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Snow_cannon_tube_PNr%C2%B00009.jpg
+  cut: false
+  alt: 'View into the tube of a snow gun: a fan, and rings of small nozzles around the rim.'
+lance_01:
+  w: 1280
+  h: 935
+  ar: 1.369
+  by: Estormiz
+  lic: CC0
+  lurl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Snowmaking_at_Market_Square_Oulu_20120128_02.jpg
+  cut: false
+  alt: A tall thin pole spraying a cloud of snow over a heap.
+gun_07:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: Andres Passwirth
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Bau_Beschneiungsanlage_Kinderland_Parpan.jpeg
+  cut: false
+  alt: Bundles of pipes beside an open trench on a green meadow.
+pump_00:
+  w: 1262
+  h: 1400
+  ar: 0.901
+  by: Capricorn4049
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Entrance_to_the_pumping_station_Savognin_for_the_snowmaking_system_of_Savognin_Bergbahnen.jpg
+  cut: false
+  alt: A steel door under a sign that reads Europas erste Gross-Schneeanlage 1978.
+reservoir_01:
+  w: 1280
+  h: 589
+  ar: 2.173
+  by: Mateus2019
+  lic: CC BY 3.0 de
+  lurl: https://creativecommons.org/licenses/by/3.0/de/deed.en
+  page: https://commons.wikimedia.org/wiki/File:GER_%E2%80%94_Bayern_%E2%80%94_Oberbayern_%E2%80%94_Landkreis_Bad_T%C3%B6lz-Wolfratshausen_%E2%80%94_Gemeinde_Lenggries_%E2%80%94_Brauneck_(Speichersee_Garland)_2023-10-21_Mattes.jpg
+  cut: false
+  alt: A small lake with a path around it on a wooded mountain slope below a chairlift.
+abandoned_01:
+  w: 1280
+  h: 1019
+  ar: 1.256
+  by: Kaitu
+  lic: CC0
+  lurl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Abandoned_sky_lift,_along_track_towards_Bocchetta_di_Val_Verde.jpg
+  cut: false
+  alt: A rusting lift station overgrown by trees.
+ski_07:
+  w: 1280
+  h: 853
+  ar: 1.501
+  by: Михаил Семёнов
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Belomorsk_petroglyphs00.jpg
+  cut: false
+  alt: Three figures on skis carved into rock.
+old_00:
+  w: 488
+  h: 1400
+  ar: 0.349
+  by: Tangerineduel
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Wooden_skis.jpg
+  cut: false
+  alt: A pair of narrow wooden skis, crossed.
+old_04:
+  w: 311
+  h: 1400
+  ar: 0.222
+  by: Patafisik
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Le_r%C3%AAve_blanc_Mus%C3%A9e_dauphinois_2020_abc13.jpg
+  cut: false
+  alt: A laminated wooden ski with a metal toe binding.
+ski_00:
+  w: 575
+  h: 46
+  ar: 12.5
+  by: Richard Allen, Vintage Ski World
+  lic: CC BY-SA 3.0
+  lurl: https://creativecommons.org/licenses/by-sa/3.0
+  page: https://commons.wikimedia.org/wiki/File:Head_Standard_skis.jpg
+  cut: false
+  alt: A pair of black skis with bindings.
+fab_00:
+  w: 1007
+  h: 1400
+  ar: 0.719
+  by: Ruth Hartnup
+  lic: CC BY 2.0
+  lurl: https://creativecommons.org/licenses/by/2.0
+  page: https://commons.wikimedia.org/wiki/File:Ski_and_snowboard_cores_(2419402125).jpg
+  cut: false
+  alt: Shelves full of thin wooden ski cores.
+fab_01:
+  w: 1280
+  h: 1208
+  ar: 1.06
+  by: Tiia Monto
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Melting_ski_wax.jpg
+  cut: true
+  alt: Wax melting on a hot iron above a ski.
+race_00:
+  w: 1280
+  h: 983
+  ar: 1.302
+  by: Fyyfabian
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Diagonal_slalom_turn_by_Rimfors_in_Riksgr%C3%A4nsen_1950s.jpg
+  cut: false
+  alt: A skier in the 1950s leaning into a turn with long skis in black and white.
+race_02:
+  w: 1024
+  h: 681
+  ar: 1.504
+  by: Arthur Mouratidis, edited by Waugsberg
+  lic: CC BY-SA 2.0
+  lurl: https://creativecommons.org/licenses/by-sa/2.0
+  page: https://commons.wikimedia.org/wiki/File:Marlies_Schild_Aspen_2006_edit.jpg
+  cut: false
+  alt: A racer tipped far over beside a slalom gate.
+gs_00:
+  w: 845
+  h: 376
+  ar: 2.247
+  by: Dispe
+  lic: CC0
+  lurl: https://creativecommons.org/publicdomain/zero/1.0/deed.en
+  page: https://commons.wikimedia.org/wiki/File:Stefan_Brennsteiner_(AUT)_-_Bormio_-_Alpine_skiing_at_the_2026_Winter_Olympics_%E2%80%93_Men%27s_giant_slalom_-_second_run_13.jpg
+  cut: true
+  alt: A racer low over the snow in a giant slalom turn.

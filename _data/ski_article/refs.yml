@@ -1,0 +1,1926 @@
+# written by bin/ski_article/assemble.py; status: primary (original opened) / opened / snippet (search excerpt only)
+- key: m-glar
+  short: Glarus
+  pub: IUGS
+  title: Glarus Thrust
+  date: 2024-07
+  url: https://iugs-geoheritage.org/geoheritage_sites/glarus-thrust/
+  status: opened
+- key: m-iso1
+  short: Penney and Copley
+  pub: Geochemistry, Geophysics, Geosystems / AGU
+  title: 'Lateral variations in lower crustal strength control the temporal evolution of mountain ranges: examples from south-east Tibet'
+  date: '2021'
+  url: https://eartharxiv.org/repository/object/306/download/4394/
+  status: primary
+- key: m-meyxml
+  short: Mey et al.
+  pub: Nature Communications
+  title: Glacial isostatic uplift of the European Alps
+  date: 2016-11
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5109590/
+  status: primary
+- key: m-moho
+  short: Michailos et al.
+  pub: Earth System Science Data / Copernicus
+  title: 'Moho depths beneath the European Alps: a homogeneously processed map and receiver functions database'
+  date: 2023-05
+  url: https://essd.copernicus.org/articles/15/2117/2023/
+  status: primary
+- key: m-den
+  short: Wittmann et al.
+  pub: 'Journal of Geophysical Research: Earth Surface / AGU'
+  title: Relation between rock uplift and denudation from cosmogenic nuclides in river sediment in the Central Alps of Switzerland
+  date: 2007-11
+  url: https://www.research-collection.ethz.ch/server/api/core/bitstreams/179c6b94-c2f5-4ad2-bba1-8c782b56e425/content
+  status: primary
+- key: m-nocxml
+  short: Nocquet et al.
+  pub: Scientific Reports
+  title: Present-day uplift of the western Alps
+  date: 2016-06
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4921835/
+  status: primary
+- key: m-ste
+  short: Sternai et al.
+  pub: Earth-Science Reviews / Elsevier
+  title: 'Present-day uplift of the European Alps: Evaluating mechanisms and models of their relative contributions'
+  date: '2019'
+  url: https://boa.unimib.it/handle/10281/229017
+  status: primary
+- key: m-pl
+  short: Le Breton et al.
+  pub: Solid Earth / Copernicus
+  title: Kinematics and extent of the Piemont–Liguria Basin – implications for subduction processes in the Alps
+  date: 2021-04
+  url: https://se.copernicus.org/articles/12/885/2021/
+  status: primary
+- key: m-mol
+  short: Molasse zircons
+  pub: Solid Earth / Copernicus
+  title: Tectonic exhumation of the Central Alps recorded by detrital zircon in the Molasse Basin, Switzerland
+  date: 2020-11
+  url: https://se.copernicus.org/articles/11/2197/2020/
+  status: primary
+- key: m-aar
+  short: Mock et al.
+  pub: Solid Earth / Copernicus
+  title: 'Long-wavelength late-Miocene thrusting in the north Alpine foreland: implications for late orogenic processes'
+  date: 2020-10
+  url: https://se.copernicus.org/articles/11/1823/2020/
+  status: primary
+- key: m-horn
+  short: Matterhorn
+  pub: IUGS
+  title: The Matterhorn / Monte Cervino tectonic klippe and glacial horn
+  date: 2026-11
+  url: https://iugs-geoheritage.org/geoheritage_sites/the-matterhorn-monte-cervino-tectonic-klippe-and-glacial-horn/
+  status: opened
+- key: m-sard
+  short: Sardona
+  pub: UNEP-WCMC
+  title: SWISS TECTONIC ARENA SARDONA
+  date: 2017-05
+  url: https://world-heritage-datasheets.unep-wcmc.org/datasheet/output/site/swiss-tectonic-arena-sardona/
+  status: opened
+- key: m-dol2
+  short: Anisian
+  pub: Fondazione Dolomiti UNESCO
+  title: A tropical archipelago is born
+  date: 2023-06
+  url: https://www.dolomitiunesco.info/en/the-dolomites-unesco-world-heritage-site/outstanding-universal-value/geology/a-voyage-in-time/a-tropical-archipelago-is-born
+  status: opened
+- key: m-dol
+  short: Dolomites
+  pub: Fondazione Dolomiti UNESCO
+  title: Geology and geomorphology in the Dolomites
+  date: 2026-04
+  url: https://www.dolomitiunesco.info/en/the-dolomites-unesco-world-heritage-site/outstanding-universal-value/geology
+  status: opened
+- key: m-glac
+  short: Seguinot et al.
+  pub: The Cryosphere / Copernicus
+  title: Modelling last glacial cycle ice dynamics in the Alps
+  date: '2018'
+  url: https://tc.copernicus.org/articles/12/3265/2018/
+  status: primary
+- key: m-s1
+  short: Cairn Gorm
+  pub: Wikipedia
+  title: Cairn Gorm
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Cairn_Gorm
+  status: opened
+- key: m-over
+  short: Bern basins
+  pub: Earth Surface Dynamics / Copernicus
+  title: 'The Aare main overdeepening on the northern margin of the European Alps: basins, riegels, and slot canyons'
+  date: 2024-12
+  url: https://esurf.copernicus.org/articles/12/1371/2024/
+  status: primary
+- key: m-scot2
+  short: NatureScot
+  pub: NatureScot
+  title: Grampian Event
+  date: '2026'
+  url: https://www.nature.scot/landforms-and-geology/scotlands-rocks-landforms-and-soils/rocks-and-minerals/how-scotlands-geological-foundations-came-together/grampian-event
+  status: opened
+- key: m-geo0
+  short: Caledonides
+  pub: Wikipedia
+  title: Scandinavian Caledonides
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Scandinavian_Caledonides
+  status: opened
+- key: m-cal
+  short: Pedersen et al.
+  pub: Geological Society of Finland
+  title: Isostatic and dynamic support of high passive margin topography in southwestern Scandinavia
+  date: '2016'
+  url: https://www.geologinenseura.fi/winter_meeting/abstracts_newnum_pdf/S13_1_72.pdf
+  status: primary
+- key: m-nor
+  short: Chalmers et al.
+  pub: Journal of Geodynamics / Elsevier
+  title: The Scandinavian mountains have not persisted since the Caledonian orogeny. A comment on Nielsen et al. (2009a)
+  date: 2010-08
+  url: https://pub.geus.dk/en/publications/the-scandinavian-mountains-have-not-persisted-since-the-caledonia/
+  status: primary
+- key: m-r28
+  short: Variscan orogeny
+  pub: Wikipedia
+  title: Variscan orogeny
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Variscan_orogeny
+  status: opened
+- key: m-r30
+  short: Uralian orogeny
+  pub: Wikipedia
+  title: Uralian orogeny
+  date: 2026-05
+  url: https://en.wikipedia.org/wiki/Uralian_orogeny
+  status: opened
+- key: m-rhinegeo
+  short: Upper Rhine Plain
+  pub: Wikipedia
+  title: Upper Rhine Plain
+  date: 2026-09
+  url: https://en.wikipedia.org/wiki/Upper_Rhine_Plain
+  status: opened
+- key: m-harz
+  short: Harz inversion
+  pub: Solid Earth / Copernicus
+  title: Late Cretaceous to Paleogene exhumation in central Europe – localized inversion vs. large-scale domal uplift
+  date: '2021'
+  url: https://se.copernicus.org/articles/12/935/2021/
+  status: primary
+- key: m-r6
+  short: Ore Mountains
+  pub: Wikipedia
+  title: Ore Mountains
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Ore_Mountains
+  status: opened
+- key: m-giant
+  short: Krkonoše park
+  pub: Krkonoše National Park Administration
+  title: Geology
+  date: '2026'
+  url: https://www.krnap.cz/en/nature/natural-conditions/geology/
+  status: opened
+- key: m-geo9
+  short: Bohemian Massif
+  pub: Wikipedia
+  title: Bohemian Massif
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Bohemian_Massif
+  status: opened
+- key: m-bohe
+  short: Šumava
+  pub: Silva Gabreta
+  title: 'A 400-year record of disturbance history in the Bohemian Forest Ecosystem: Lessons from unique transboundary tree-rings chronicles'
+  date: '2024'
+  url: https://www.npsumava.cz/wp-content/uploads/2024/12/vasickova_web.pdf
+  status: primary
+- key: m-r8
+  short: Massif Central
+  pub: Wikipedia
+  title: Massif Central
+  date: 2026-11
+  url: https://en.wikipedia.org/wiki/Massif_Central
+  status: opened
+- key: m-snowtop
+  short: Mont Blanc survey
+  pub: Ordre des géomètres-experts
+  title: 'Quand les géomètres-experts mesurent le toit de l’Europe : l’excellence collective au service des territoires'
+  date: 2026-10
+  url: https://www.geometre-expert.fr/actualite/quand-les-geometres-experts-mesurent-le-toit-de-leurope-lexcellence-collective-au-service-des-territoires/
+  status: primary
+- key: x-osm
+  short: OpenSkiMap
+  pub: OpenSkiMap / OpenStreetMap contributors
+  title: OpenSkiMap
+  date: 2026-12
+  url: https://openskimap.org/
+  status: opened
+- key: m-canta
+  short: Iberian Massif
+  pub: Solid Earth / Copernicus
+  title: Evolution of the Iberian Massif as deduced from its crustal thickness and geometry of a mid-crustal (Conrad) discontinuity
+  date: '2021'
+  url: https://se.copernicus.org/articles/12/1515/2021/
+  status: primary
+- key: m-r10
+  short: Pyrenees
+  pub: Wikipedia
+  title: Pyrenees
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Pyrenees
+  status: opened
+- key: m-pyre
+  short: Iberia, earthquakes
+  pub: Solid Earth / Copernicus
+  title: 'Onshore and offshore seismotectonics of Iberia: an updated review'
+  date: '2025'
+  url: https://se.copernicus.org/articles/16/947/2025/
+  status: primary
+- key: m-bet
+  short: Betics
+  pub: Solid Earth / Copernicus
+  title: 'Oblique rifting triggered by slab tearing: the case of the Alboran rifted margin in the eastern Betics'
+  date: '2023'
+  url: https://se.copernicus.org/articles/14/1221/2023/se-14-1221-2023.html
+  status: primary
+- key: m-apen
+  short: Apennine faults
+  pub: Solid Earth / Copernicus
+  title: Paleoseismological evidence of multiple, large-magnitude earthquake surface ruptures on the active Mt. Morrone normal fault, central Apennines, Italy
+  date: '2025'
+  url: https://se.copernicus.org/articles/16/275/2025/
+  status: primary
+- key: m-r14
+  short: Carpathians
+  pub: Wikipedia
+  title: Carpathian Mountains
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Carpathian_Mountains
+  status: opened
+- key: m-carp
+  short: Ukrainian Carpathians
+  pub: Solid Earth / Copernicus
+  title: Construction of the Ukrainian Carpathian wedge from low-temperature thermochronology and tectono-stratigraphic analysis
+  date: '2023'
+  url: https://se.copernicus.org/articles/14/153/2023/
+  status: primary
+- key: m-dina
+  short: Dinarides model
+  pub: Solid Earth / Copernicus
+  title: Reference seismic crustal model of the Dinarides
+  date: '2023'
+  url: https://se.copernicus.org/articles/14/1197/2023/
+  status: primary
+- key: m-balk
+  short: Vangelov et al.
+  pub: Geologica Balcanica
+  title: 'The Balkan Fold-Thrust Belt: an overview of the main features'
+  date: 2013-12
+  url: https://www.geologica-balcanica.eu/sites/default/files/sites/defauld/files/articles/0324-0894_v42_i1-3_p029.pdf
+  status: primary
+- key: m-rhod2
+  short: Kounov et al.
+  pub: International Journal of Earth Sciences / Springer
+  title: Late Alpine multistage exhumation of the northwestern Rhodope Metamorphic Complex (northern Rila Mountains, Bulgaria)
+  date: '2023'
+  url: https://edoc.unibas.ch/entities/publication/fdc44e6a-4ed9-4b93-afc9-8a859a3b4efc
+  status: primary
+- key: m-pir
+  short: Zagorchev
+  pub: Review of the Bulgarian Geological Society
+  title: 'Carbonatic clastic formation in Northern Pirin: A photogeological discovery'
+  date: '2025'
+  url: https://bgd.bg/REVIEW_BGS/REVIEW_BGD_2025_2/PDF/26_Zagorchev_Rev_BGS_2025-2.pdf
+  status: primary
+- key: m-r32
+  short: Hellenides
+  pub: Wikipedia
+  title: Hellenides
+  date: 2026-05
+  url: https://en.wikipedia.org/wiki/Hellenides
+  status: opened
+- key: m-p20
+  short: Smolikas
+  pub: Wikipedia
+  title: Smolikas
+  date: 2026-08
+  url: https://en.wikipedia.org/wiki/Smolikas
+  status: opened
+- key: m-cauc
+  short: Caucasus geotraverse
+  pub: European Geosciences Union
+  title: 'The Caucasian-Anatolian Geotraverse: sequential terrane accretion and incremental intraplate deformation in the hinterland of the Arabia-Eurasia suture zone.'
+  date: '2026'
+  url: https://meetingorganizer.copernicus.org/EGU26/EGU26-309.html
+  status: primary
+- key: m-etgeo
+  short: INGV Etna
+  pub: INGV – Osservatorio Etneo
+  title: Evoluzione geologica del Monte Etna
+  date: '2026'
+  url: https://www.ct.ingv.it/ricerca/i-vulcani-siciliani/etna/evoluzione-geologica-del-monte-etna
+  status: opened
+- key: m-etnew
+  short: Etna, height
+  pub: MonteEtna.com
+  title: 'Altezza dell’Etna: 3.403 m, perché cambia e le misure'
+  date: '2026'
+  url: https://www.monteetna.com/vulcano/altezza/
+  status: opened
+- key: m-isgeo
+  short: Iceland
+  pub: Wikipedia
+  title: Geology of Iceland
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Geology_of_Iceland
+  status: opened
+- key: m-p23
+  short: Hvannadalshnjúkur
+  pub: Wikipedia
+  title: Hvannadalshnjúkur
+  date: 2026-08
+  url: https://en.wikipedia.org/wiki/Hvannadalshn%C3%BAkur
+  status: opened
+- key: m-lapse3
+  short: Rolland
+  pub: Journal of Climate / American Meteorological Society
+  title: Spatial and Seasonal Variations of Air Temperature Lapse Rates in Alpine Regions
+  date: 2003-04
+  url: https://www.researchgate.net/publication/237523260_Spatial_and_Seasonal_Variations_of_Air_Temperature_Lapse_Rates_in_Alpine_Regions
+  status: primary
+- key: m-snow
+  short: MeteoSwiss, snow limit
+  pub: MeteoSwiss
+  title: Snowfall limit
+  date: '2026'
+  url: https://www.meteoswiss.admin.ch/weather/weather-and-climate-from-a-to-z/snowfall-limit.html
+  status: opened
+- key: m-mete
+  short: MeteoSwiss, climate
+  pub: MeteoSwiss
+  title: The climate of Switzerland
+  date: '2026'
+  url: https://www.meteoswiss.admin.ch/climate/the-climate-of-switzerland.html
+  status: primary
+- key: m-mat
+  short: Matiu et al.
+  pub: The Cryosphere / Copernicus
+  title: 'Observed snow depth trends in the European Alps: 1971 to 2019'
+  date: 2021-03
+  url: https://tc.copernicus.org/articles/15/1343/2021/
+  status: primary
+- key: o-54
+  short: SkiWelt
+  pub: SkiWelt Wilder Kaiser – Brixental
+  title: SkiWelt Skigarantie Leitfaden
+  date: '2026'
+  url: https://media.skiwelt.at/media/skiwelt-skigarantie-winter-manual-2026.pdf
+  status: primary
+- key: o-24
+  short: SAGE
+  pub: SAGE Ingénierie
+  title: Piste de ski des Championnats du Monde 2023 (Piste de l’Eclipse)
+  date: '2020'
+  url: https://sage-ingenierie.com/references-chantiers/piste-de-ski-des-championnats-du-monde-2023-piste-de-leclipse/
+  status: primary
+- key: o-25
+  short: Wipf et al.
+  pub: Journal of Applied Ecology / Blackwell
+  title: Effects of ski piste preparation on alpine vegetation
+  date: '2005'
+  url: https://zenodo.org/records/1001646/files/source.pdf
+  status: primary
+- key: o-9
+  short: Tyrol quality seal
+  pub: Abteilung Sport
+  title: Tiroler Pisten-Gütesiegel, Land Tirol
+  date: '2026'
+  url: https://www.tirol.gv.at/fileadmin/themen/sport/berg-und-ski/downloads_berg_und_ski/guetesiegel/Pistenguetesiegel_Bericht.pdf
+  status: primary
+- key: o-13
+  short: Saint Sorlin d’Arves
+  pub: Commune de Saint Sorlin d’Arves
+  title: Arrêté n°2023-154 – Sécurité sur les pistes de ski alpin
+  date: 2023-12
+  url: https://mairie-saintsorlindarves.fr/wp-content/uploads/2024/04/AR-2023-154-securite-sur-les-pistes.pdf
+  status: primary
+- key: o-47
+  short: Bad Kleinkirchheim
+  pub: Bad Kleinkirchheimer Bergbahnen
+  title: Nach der Saison ist vor der Saison - Revision bei den Bad Kleinkirchheimer Bergbahnen.
+  date: 2026-04
+  url: https://www.badkleinkirchheim.com/blog/detail/revision/
+  status: primary
+- key: o-48
+  short: Kleinkirchheim 2022
+  pub: Bad Kleinkirchheimer Bergbahnen
+  title: Revision, Revision, Revision - Was passiert im Sommer bei der Seilbahn?
+  date: 2022-06
+  url: https://www.badkleinkirchheim.com/blog/detail/revision-revision-revision-was-passiert-im-sommer-bei-der-seilbahn/
+  status: primary
+- key: o-49
+  short: ORF Vorarlberg
+  pub: ORF Vorarlberg
+  title: Genug Wasser für die Kunstschnee-Produktion
+  date: 2026-10
+  url: https://vorarlberg.orf.at/stories/3374472/
+  status: primary
+- key: o-50
+  short: Gasser
+  pub: Gasser Felstechnik
+  title: Felsabtrag für Pistenverbreiterung
+  date: 2024-10
+  url: https://www.felstechnik.ch/felssplitter/sprengbetriebe/felsabtrag-fuer-pistenverbreiterung/
+  status: primary
+- key: o-7
+  short: Grünewald et al.
+  pub: The Cryosphere / Copernicus
+  title: 'Snow farming: conserving snow over the summer season'
+  date: 2018-01
+  url: https://tc.copernicus.org/articles/12/385/2018/tc-12-385-2018.pdf
+  status: primary
+- key: o-51
+  short: ORF Tirol
+  pub: ORF Tirol
+  title: 'Beschneiung: 40 Prozent in sechs Tagen'
+  date: 2026-09
+  url: https://tirol.orf.at/stories/3372329/
+  status: primary
+- key: o-53
+  short: Osttirol heute
+  pub: Osttirol heute
+  title: Die „Schneibmeister“ von Obertilliach
+  date: 2015-12
+  url: https://www.osttirol-heute.at/menschen/die-schneibmeister-von-obertilliach/
+  status: primary
+- key: o-55
+  short: Saalbach, day shift
+  pub: Tourismusverband Saalbach Hinterglemm
+  title: '24 Stunden am Berg: Die Tagschicht'
+  date: '2026'
+  url: https://www.saalbach.com/de/service/stories/24-stunden-am-berg-die-tagschicht_m_371888
+  status: primary
+- key: o-59
+  short: Saalbach, night shift
+  pub: Tourismusverband Saalbach Hinterglemm
+  title: 24 Stunden am Berg - Die Nachtschicht
+  date: '2026'
+  url: https://www.saalbach.com/de/service/stories/24-stunden-am-berg-die-nachtschicht_m_371889
+  status: primary
+- key: o-1
+  short: PistenBully 600
+  pub: Kässbohrer Geländefahrzeug AG
+  title: Intuition meets innovation – the new PistenBully 600
+  date: '2026'
+  url: https://www.pistenbully.com/_Resources/Persistent/a/d/e/a/adea8fe982df39c4405fc6c78136c6e9bd7124fa/Datenblatt_PistenBully_600_EN_AWB.pdf
+  status: primary
+- key: o-60
+  short: Groomer training
+  pub: Kässbohrer PRO ACADEMY
+  title: Entry-level snow grooming – Level 1.0 – session 1
+  date: '2026'
+  url: https://skicatcompany.com/wp-content/uploads/2023/10/Handout_EN_Level_1.0_Session_1_2019_09_02_fp_291467-1.pdf
+  status: primary
+- key: o-26
+  short: SLF piste handbook
+  pub: WSL Institute for Snow and Avalanche Research SLF
+  title: Pistenpräparation und Pistenpflege – Das Handbuch für den Praktiker
+  date: '2018'
+  url: https://www.stnet.ch/app/uploads/2025/09/A1_PistenpraparationPistenpflege.pdf
+  status: primary
+- key: o-14
+  short: Montafon
+  pub: Silberberg GmbH Montafon
+  title: 'Top-Pisten im Skigebiet: Frau Holle wird’s schon richten?'
+  date: 2019-01
+  url: https://www.silberbergmontafon.at/top-pisten-im-skigebiet/
+  status: primary
+- key: o-15
+  short: FLOTTE
+  pub: FLOTTE
+  title: Mein ganz spezielles Firmenauto, Teil 9
+  date: 2022-03
+  url: https://flotte.at/news/7840-mein-ganz-spezielles-firmenauto-teil-9
+  status: primary
+- key: o-19
+  short: DSF
+  pub: Domaines Skiables de France
+  title: Bilan d’étape de la feuille de route environnementale des domaines skiables français
+  date: 2025-10
+  url: https://www.domaines-skiables.fr/news/bilan-detape-de-la-feuille-de-route-environnementale-des-domaines-skiables-francais/
+  status: primary
+- key: o-30
+  short: PB 100 E
+  pub: Kässbohrer
+  title: PB 100 E - PistenBully
+  date: '2026'
+  url: https://www.pistenbully.com/en/snow-groomers/100-e
+  status: primary
+- key: o-31
+  short: Leitwolf electric
+  pub: Prinoth
+  title: 'Leitwolf E‑Motion: the high‑performance electric snow groomer'
+  date: 2026-04
+  url: https://www.prinoth-snowgroomers.com/en/news/launch-leitwolf-e-motion
+  status: primary
+- key: o-33
+  short: Ski museum chronology
+  pub: New England Ski Museum
+  title: Chronology of Snow Grooming – Notes for 2001 Exhibit, New England Ski Museum
+  date: '2001'
+  url: https://newenglandskimuseum.org/wp-content/uploads/2025/07/ski_grooming_timeline.pdf
+  status: primary
+- key: o-35
+  short: Prinoth
+  pub: Prinoth
+  title: History - Prinoth
+  date: '2026'
+  url: https://prinoth.com/en/company/history
+  status: primary
+- key: o-36
+  short: Sauerland
+  pub: Wintersport-Arena Sauerland
+  title: Entwicklung der Pistenpflege
+  date: '2026'
+  url: https://www.wintersport-arena.de/wissen/wichtig-zu-wissen/pistenpflege/entwicklung-der-pistenpflege
+  status: primary
+- key: o-37
+  short: PistenBully, 50 years
+  pub: Kässbohrer
+  title: 50 years PistenBully
+  date: 2019-01
+  url: https://www.pistenbully.com/en-US/news/2019/50-years-pistenbully
+  status: primary
+- key: o-38
+  short: Kässbohrer
+  pub: Kässbohrer
+  title: 25,000 PistenBully machines – a one-of-a-kind success story
+  date: 2024-02
+  url: https://www.pistenbully.com/en-US/news/2024/25-000-pistenbully-machines-a-one-of-a-kind-success-story
+  status: primary
+- key: o-22
+  short: SLF, blasting
+  pub: WSL / SLF
+  title: Artificial avalanche triggering
+  date: '2026'
+  url: https://www.slf.ch/en/avalanches/avalanche-protection/artificial-avalanche-triggering/
+  status: primary
+- key: o-23
+  short: Wyssen
+  pub: Wyssen Avalanche Control
+  title: Wyssen Avalanche Tower LS12-5 and LS24-5
+  date: '2026'
+  url: https://www.wyssenavalanche.com/wp-content/uploads/2023/08/Avalanche-Tower-LS12-and-LS24_EN_V.6.pdf
+  status: primary
+- key: o-20
+  short: SLF winter report
+  pub: WSL / SLF
+  title: Schnee und Lawinen in den Schweizer Alpen – Hydrologisches Jahr 2018/19
+  date: '2019'
+  url: https://www.slf.ch/fileadmin/user_upload/SLF/Lawinenbulletin_Schneesituation/AvaBlogs/2018-19/Winterbericht_2018-19/Winterbericht_2018_19_Kap3_Montana.pdf
+  status: primary
+- key: o-46
+  short: BFU
+  pub: BFU
+  title: Sicherheit beim Skifahren und Snowboarden
+  date: 2025-12
+  url: https://www.bfu.ch/de/die-bfu/medien/sicherheit-beim-skifahren-und-snowboarden
+  status: primary
+- key: l-fix0
+  short: Leitner, fixed
+  pub: LEITNER
+  title: Fixed-grip chairlifts
+  date: 2026-12
+  url: https://www.leitner.com/en/products/ropeway-systems/detail/fixed-grip-chairlifts/
+  status: primary
+- key: l-ts3
+  short: Leitner, detachable
+  pub: LEITNER
+  title: Detachable chairlifts
+  date: 2026-12
+  url: https://www.leitner.com/en/products/ropeway-systems/detail/detachable-chairlifts/
+  status: primary
+- key: l-chair2
+  short: 6SB Jöchle Bahn
+  pub: Salzmann Ingenieure
+  title: 6SB Jöchle Bahn
+  date: 2026-12
+  url: https://www.salzmann-ing.at/en/projekte/6sb-joechle-bahn
+  status: primary
+- key: l-splice2
+  short: ISR, splicing
+  pub: Internationale Seilbahn-Rundschau
+  title: Langspleiß bei Seilbahnseilen – Teil 1
+  date: 2016-03
+  url: https://isr.at/langspleiss-bei-seilbahnseilen-teil-1/
+  status: opened
+- key: l-grip0
+  short: Hong Kong code
+  pub: Electrical and Mechanical Services Department, Hong Kong
+  title: Code of Practice on the Design, Manufacture and Installation of Aerial Ropeways (2018 Edition)
+  date: '2018'
+  url: https://www.emsd.gov.hk/filemanager/en/content_623/Code%20of%20Practice%20on%20the%20Design%2C%20Manufacture%20and%20Installation%20of%20Aerial%20Ropeways%202018.pdf
+  status: primary
+- key: o-57
+  short: Rope testing
+  pub: Materials Evaluation / ASNT
+  title: 'Electromagnetic Inspection and Diagnostics of Steel Ropes: Technology, Effectiveness and Problems'
+  date: 2014-08
+  url: https://www.intron-plus.com/en/img/PRESS/ARTICLE/EN/3_ElectromagneticInspectionAndDiag.pdf
+  status: primary
+- key: l-direct2
+  short: Leitner DirectDrive
+  pub: LEITNER-POMA of America
+  title: LEITNER DirectDrive
+  date: 2026-12
+  url: https://www.leitner-poma.com/products/leitner-directdrive
+  status: primary
+- key: l-ts4
+  short: Leitner, drive
+  pub: LEITNER
+  title: Drive
+  date: 2026-12
+  url: https://www.leitner.com/en/support-spare-parts/components/drive
+  status: primary
+- key: l-tow0
+  short: Leitner, drag lifts
+  pub: LEITNER
+  title: Surface lifts
+  date: 2026-12
+  url: https://www.leitner.com/en/products/ropeway-systems/detail/surface-lifts/
+  status: primary
+- key: l-mono0
+  short: Marinzen
+  pub: LEITNER
+  title: Marinzen
+  date: 2026-12
+  url: https://www.leitner.com/en/products-references/references/gd10-marinzen-2242
+  status: primary
+- key: l-tg3
+  short: Eisgratbahn
+  pub: LEITNER
+  title: Eisgratbahn
+  date: 2026-12
+  url: https://www.leitner.com/unternehmen/referenzen/detail/td32-eisgratbahn/
+  status: primary
+- key: l-zug1
+  short: Zugspitze
+  pub: Bayerische Zugspitzbahn Bergbahn AG
+  title: The unceasing allure of the mountain railways
+  date: 2026-12
+  url: https://zugspitze.de/en/Our-mountain-worlds/The-areas/Fascination-Mountain-Railways
+  status: primary
+- key: l-sch0
+  short: Schollach
+  pub: Hochschwarzwald Tourismus
+  title: Der erste Skilift der Welt stand im Hochschwarzwald
+  date: 2026-12
+  url: https://www.hochschwarzwald.de/attraktionen/der-erste-skilift-der-welt-7f6ecf580d
+  status: opened
+- key: l-dav0
+  short: Davos
+  pub: Davos Klosters
+  title: Erster Bügellift der Welt
+  date: 2026-12
+  url: https://www.davos.ch/informieren/portrait-image/geschichten/erster-buegellift
+  status: opened
+- key: l-sun0
+  short: Sun Valley
+  pub: Sun Valley Resort
+  title: 'Discover the Legacy: About Sun Valley'
+  date: 2026-12
+  url: https://www.sunvalley.com/about/
+  status: primary
+- key: l-parc
+  short: STRMTG 2022
+  pub: STRMTG
+  title: Parc français des remontées mécaniques et des tapis roulants de stations de montagne
+  date: 2023-07
+  url: https://www.strmtg.developpement-durable.gouv.fr/parc-francais-des-remontees-mecaniques-et-des-a250.html?lang=fr
+  status: primary
+- key: l-frp
+  short: STRMTG 2025
+  pub: STRMTG
+  title: Rapport annuel 2024/2025 – Parc - Trafic – Investissements - Évènements – Remontées mécaniques et tapis roulants
+  date: '2026'
+  url: https://www.strmtg.developpement-durable.gouv.fr/IMG/pdf/rapport_annuel_2024-2025.pdf
+  status: primary
+- key: l-dopp0
+  short: Doppelmayr
+  pub: seilbahn.net
+  title: Doppelmayr Gruppe setzt Wachstumskurs fort
+  date: 2026-09
+  url: https://www.seilbahn.net/sn/berichte/bericht.php?nav=1&news=14991
+  status: opened
+- key: l-ht2
+  short: HTI
+  pub: seilbahn.net
+  title: Rekordjahr für die HTI Unternehmensgruppe
+  date: 2026-04
+  url: https://www.seilbahn.net/sn/berichte/bericht.php?news=14608
+  status: opened
+- key: l-city1
+  short: Câble C1
+  pub: Île-de-France Mobilités
+  title: 'Câble C1 : premier téléphérique d’Île-de-France'
+  date: 2025-12
+  url: https://www.iledefrance-mobilites.fr/le-reseau/services-de-mobilite/cable
+  status: primary
+- key: l-city2
+  short: Câble C1, cabins
+  pub: Île-de-France Mobilités
+  title: Les cabines
+  date: 2026-12
+  url: https://www.iledefrance-mobilites.fr/le-reseau/projets/cablec1/les-cabines
+  status: primary
+- key: l-ratio0
+  short: ANSI
+  pub: American National Standards Institute
+  title: America's Ski Lifts
+  date: 2025-05
+  url: https://blog.ansi.org/ansi/americas-ski-lifts/
+  status: opened
+- key: l-cava0
+  short: ANSA
+  pub: ANSA
+  title: Funivia Cermis, 40 anni fa la prima tragedia
+  date: 2016-03
+  url: https://www.ansa.it/sito/notizie/cronaca/2016/03/04/funivia-cermis-40-anni-fa-la-prima-tragedia_34b0ef3f-d25c-40cb-a277-66bbc2afb413.html?fb_comment_id=1027806833939815_1030074640379701
+  status: opened
+- key: l-cav0
+  short: Italian parliament
+  pub: Camera dei deputati
+  title: Inchiesta Cermis – Seduta del 1º marzo 2000
+  date: 2000-03
+  url: https://documenti.camera.it/_dati/leg13/lavori/stenbic/52/2000/0301/pdf001.pdf
+  status: primary
+- key: l-kaprun3
+  short: ORF, Kaprun
+  pub: ORF
+  title: '25 Jahre Kaprun-Unglück: Schuldfrage bis heute ungeklärt'
+  date: 2025-11
+  url: https://orf.at/stories/3410487/
+  status: opened
+- key: l-stresa0
+  short: DiGIFeMA
+  pub: DiGIFeMA
+  title: 23.05.2021 - Incidente sulla funivia Alpino-Mottarone
+  date: '2023'
+  url: https://digifema.mit.gov.it/wp-content/uploads/2023/11/Relazione-finale_Mottarone_23-05-2021_pubblica_ok-1.pdf
+  status: primary
+- key: l-stresa3
+  short: DiGIFeMA, report
+  pub: DiGIFeMA
+  title: Pubblicata la Relazione finale d’indagine relativa all’incidente sulla Funivia bifune Alpino – Mottarone, nel comune di Stresa (VB), avvenuto il 23.05.2021
+  date: 2023-11
+  url: https://digifema.mit.gov.it/pubblicata-la-relazione-finale-dindagine-relativa-allincidente-sulla-funivia-bifune-alpino-mottarone-nel-comune-di-stresa-vb-avvenuto-il-23-05-2021/
+  status: primary
+- key: s-dust
+  short: Vergara-Palacio et al.
+  pub: Atmospheric Chemistry and Physics
+  title: Ice nucleation activity of mineral dust from Morocco and Iceland in immersion freezing mode and its relationship with mineralogy and particle size
+  date: 2026-06
+  url: https://acp.copernicus.org/articles/26/9113/2026/acp-26-9113-2026.html
+  status: primary
+- key: s-wbf
+  short: Mixed-phase interactions
+  pub: Atmospheric Chemistry and Physics
+  title: Towards a bulk approach to local interactions of hydrometeors
+  date: '2018'
+  url: https://acp.copernicus.org/articles/18/2525/2018/acp-18-2525-2018.html
+  status: primary
+- key: s-lib
+  short: Libbrecht 2005
+  pub: Institute of Physics
+  title: The physics of snow crystals
+  date: '2005'
+  url: https://doi.org/10.1088/0034-4885/68/4/R03
+  status: opened
+- key: s-morph
+  short: Libbrecht, Caltech
+  pub: Engineering & Science
+  title: 'Morphogenesis on Ice: The Physics of Snow Crystals'
+  date: '2001'
+  url: https://www.its.caltech.edu/~atomic/publist/engsci2.pdf
+  status: primary
+- key: s-slf
+  short: SLF handbook
+  pub: WSL Institute for Snow and Avalanche Research SLF
+  title: 'Slope Preparation and Grooming: A Handbook for Practitioners'
+  date: '2019'
+  url: https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+  status: primary
+- key: s-bt
+  short: TRACK data sheet
+  pub: Bächler Top Track
+  title: SnoTek TRACK
+  date: '2025'
+  url: https://www.bachler.ch/pdf/BTT_FactSheet_SnoTekTRACK_EN.pdf
+  status: primary
+- key: s-bt2
+  short: TRIDUSA data sheet
+  pub: Bächler Top Track
+  title: SnoTek TRINITY TRIDUSA
+  date: '2025'
+  url: https://www.bachler.ch/pdf/BTT_FactSheet_SnoTekTRINITYTRIDUSA_EN.pdf
+  status: primary
+- key: s-bt3
+  short: ZeroE data sheet
+  pub: Bächler Top Track
+  title: NESSy ZeroE
+  date: '2025'
+  url: https://www.bachler.ch/pdf/BTT_FactSheet_NESSyZeroE_EN.pdf
+  status: primary
+- key: s-tit
+  short: Titan 4.0
+  pub: DEMACLENKO
+  title: TITAN 4.0
+  date: 2020-11
+  url: https://www.demaclenko.com/media/download/productfolder_titan4.0_low_en.pdf?ts=1667221807
+  status: primary
+- key: s-nor
+  short: Norwegian snow centre
+  pub: Snøkompetansesenteret
+  title: Snow production
+  date: '2026'
+  url: https://xn--snkompetanse-wjb.no/snoproduksjon/?lang=en
+  status: opened
+- key: s-aust
+  short: Aigner et al.
+  pub: Journal of Sustainable Tourism
+  title: 'Snowmaking in Austria: resource consumption and greenhouse gas emissions'
+  date: '2026'
+  url: https://www.tandfonline.com/doi/pdf/10.1080/09669582.2026.2656746?needAccess=true
+  status: primary
+- key: s-gw
+  short: Grünewald, Wolfsperger
+  pub: Frontiers in Earth Science
+  title: 'Water Losses During Technical Snow Production: Results From Field Experiments'
+  date: 2019-04
+  url: https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+  status: primary
+- key: s-dom
+  short: Domine et al.
+  pub: Atmospheric Chemistry and Physics
+  title: Snow physics as relevant to snow photochemistry
+  date: 2008-01
+  url: https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+  status: opened
+- key: s-rix
+  short: Rixen, slide 48
+  pub: WSL / SLF
+  title: 'Global change: plant ecology and phenology'
+  date: 2008-07
+  url: https://www.fao.org/fileadmin/templates/mountain_partnership/doc/Rixen_Alagna_Jul08.pdf
+  status: primary
+- key: s-wi
+  short: Wipf et al.
+  pub: Journal of Applied Ecology
+  title: Effects of ski piste preparation on alpine vegetation
+  date: '2005'
+  url: https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2664.2005.01011.x
+  status: primary
+- key: s-soil
+  short: Rixen et al.
+  pub: Arctic, Antarctic, and Alpine Research
+  title: Ground Temperatures under Ski Pistes with Artificial and Natural Snow
+  date: 2004-11
+  url: https://www.dora.lib4ri.ch/wsl/islandora/object/wsl%3A2732/datastream/PDF/Rixen-2004-Ground_temperatures_under_ski_pistes-%28published_version%29.pdf
+  status: primary
+- key: s-inaz
+  short: InaZ spectroscopy
+  pub: Nature Communications
+  title: Ice-nucleating proteins are activated by low temperatures to control the structure of interfacial water
+  date: 2021-02
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC7895962/
+  status: primary
+- key: s-fr
+  short: Afsset
+  pub: Afsset
+  title: La neige de culture. Évaluation des risques sanitaires liés à l’utilisation d’adjuvants pour la fabrication de la neige de culture
+  date: 2008-05
+  url: https://www.anses.fr/fr/system/files/EAUX2005et0007Ra.pdf
+  status: primary
+- key: s-bay
+  short: BayWG Art. 35
+  pub: Bayerische Staatskanzlei
+  title: Art. 35 Beschneiungsanlagen
+  date: 2026-01
+  url: https://www.gesetze-bayern.de/Content/Document/BayWG-35?view=Print
+  status: primary
+- key: s-law
+  short: Tyrol LGBl. 127/2018
+  pub: Land Tirol
+  title: 127. Gesetz vom 4. Oktober 2018, mit dem das Tiroler Naturschutzgesetz 2005 geändert wird
+  date: 2018-11
+  url: https://ris.bka.gv.at/Dokumente/LgblAuth/LGBLA_TI_20181120_127/LGBLA_TI_20181120_127.html
+  status: primary
+- key: s-ch
+  short: Swiss guidance
+  pub: Bundesamt für Umwelt and Bundesamt für Verkehr
+  title: Umwelt und Raumplanung bei Seilbahnvorhaben
+  date: '2013'
+  url: https://www.bafu.admin.ch/dam/de/sd-web/EZAyQ1PSaTOL/umwelt_und_raumplanungbeiseilbahnvorhaben.pdf
+  status: primary
+- key: s-cip
+  short: CIPRA
+  pub: CIPRA International
+  title: Artificial Snowmaking in the Alps
+  date: 2026-12
+  url: https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf
+  status: opened
+- key: s-us
+  short: Timberline permit
+  pub: U.S. Fish and Wildlife Service
+  title: Amended Biological Opinion for the Special Use Permit Issued by the Monongahela National Forest for the Use of a Recreational Ski Slope on the Cheat Potomac Ranger District
+  date: 2020-11
+  url: https://ecos.fws.gov/tails/pub/document/18027481
+  status: primary
+- key: s-pf2
+  short: Quarry Road field study
+  pub: Chemosphere
+  title: Ski wax use contributes to environmental contamination by per- and polyfluoroalkyl substances
+  date: 2020-12
+  url: https://www.sciencedirect.com/science/article/pii/S0045653520322736
+  status: primary
+- key: s-fism
+  short: FIS Council §10.9
+  pub: International Ski and Snowboard Federation
+  title: Minutes of the FIS Council Meeting on 17th March 2023
+  date: 2023-03
+  url: https://assets.fis-ski.com/f/252177/7dc8f8cb86/2023_03_17_fiscouncil_minutes_summary.pdf
+  status: primary
+- key: s-f27
+  short: November 2026 ICR
+  pub: International Ski and Snowboard Federation
+  title: The International Snowboard / Freestyle / Freeski Competition Rules (ICR)
+  date: 2026-11
+  url: https://assets.fis-ski.com/f/252177/x/56323eb621/sbfsfk-new-icr-fall-2026_clean.pdf
+  status: primary
+- key: s-sf
+  short: Snowfactory case studies
+  pub: TechnoAlpin
+  title: 365 DAYS OF SNOWMAKING
+  date: '2020'
+  url: https://www.technoalpin.com/fileadmin/user_upload/Pdf/Snowfactory_Case_Study_2020_EN.pdf
+  status: primary
+- key: s-ide
+  short: VIM capacities
+  pub: IDE Technologies
+  title: All Weather Snowmaker
+  date: 2022-12
+  url: https://ide-tech.com/wp-content/uploads/2022/12/VIM-Brochure-English-Final.pdf
+  status: primary
+- key: o-8
+  short: Steinbacher
+  pub: Seilbahn & Tourismus / Steinbacher archive
+  title: Snowfarming – Brechstangenmethode oder Ressourcenschonung?
+  date: '2022'
+  url: https://assets.steinbacher.at/2022/09/SBT_Burger_02-2022_Kitzbuehel-Schneedepots.pdf
+  status: primary
+- key: s-snowhis
+  short: Tey partners
+  pub: ThoughtCo
+  title: The History of the Snowmaking Machine
+  date: 2019-05
+  url: https://www.thoughtco.com/who-invented-the-snowmaking-machine-4071870
+  status: opened
+- key: s-hist
+  short: Ski museum timeline
+  pub: New England Ski Museum
+  title: Chronology of Snowmaking
+  date: '2001'
+  url: https://newenglandskimuseum.org/wp-content/uploads/2025/07/snowmaking_timeline.pdf
+  status: opened
+- key: s-pat
+  short: US2676471A
+  pub: United States Patent Office
+  title: Method for making and distributing snow
+  date: 1954-04
+  url: https://patents.google.com/patent/US2676471A/en
+  status: primary
+- key: s-archive
+  short: Swiss press archives
+  pub: Swiss National Library
+  title: In search of the first snow cannons and their impact
+  date: 2022-04
+  url: https://www.nb.admin.ch/en/first-snow-cannons
+  status: opened
+- key: s-als
+  short: Alsace archive check
+  pub: Dernières Nouvelles d’Alsace
+  title: Les premiers canons à neige d’Europe ont-ils été testés en Alsace ?
+  date: 2026-02
+  url: https://www.dna.fr/societe/2026/02/15/les-premiers-canons-a-neige-d-europe-ont-ils-ete-testes-en-alsace
+  status: opened
+- key: s-swh
+  short: Thomas Lang
+  pub: Bundesamt für Energie
+  title: Energetische Bedeutung der technischen Pistenbeschneiung und Potentiale für Energieoptimierungen
+  date: 2009-05
+  url: https://pubdb.bfe.admin.ch/de/publication/download/4764
+  status: opened
+- key: s-oly
+  short: Olympic chronology
+  pub: International Olympic Committee
+  title: The Olympic Winter Games
+  date: 2026-07
+  url: https://stillmed.olympics.com/media/Documents/Olympic-Games/Factsheets/The-Olympic-Winter-Games.pdf
+  status: primary
+- key: c-marty
+  short: Marty
+  pub: Geophysical Research Letters
+  title: Regime shift of snow days in Switzerland
+  date: 2008-06
+  url: https://www.wsl.ch/fileadmin/user_upload/WSL/Mitarbeitende/marty/Marty2008_RegimeShift.pdf
+  status: primary
+- key: u-ch19
+  short: SBS 2019
+  pub: Seilbahnen Schweiz
+  title: Fakten & Zahlen zur Schweizer Seilbahnbranche
+  date: '2019'
+  url: https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf
+  status: primary
+- key: u-ch
+  short: SBS 2025
+  pub: Seilbahnen Schweiz
+  title: Fakten & Zahlen zur Schweizer Seilbahnbranche
+  date: '2025'
+  url: https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+  status: primary
+- key: u-f09
+  short: CGEDD 2009
+  pub: Conseil général de l’environnement et du développement durable
+  title: Neige de culture – Etat des lieux et impacts environnementaux – Note socio-économique
+  date: 2009-06
+  url: https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf
+  status: primary
+- key: u-fr
+  short: Plan Eau 2025
+  pub: Ministère de l’Économie · DGE
+  title: PLAN EAU – Contributions du secteur du tourisme à l’effort de sobriété hydrique – Activités sportives et de plein air
+  date: 2025-04
+  url: https://www.entreprises.gouv.fr/files/files/Actualites/2025/20250423-dge-plan-eau-sport.pdf
+  status: primary
+- key: u-atph
+  short: TU Wien 2005
+  pub: TU Wien · Stefan Peck
+  title: Die Entwicklung der Wintersportinfrastruktur in Österreich von 1995 bis 2005 – Eine Untersuchung der Aufstiegshilfen und Beschneiungsanlagen in Österreich vor dem Hintergrund der Klimavariabilität
+  date: 2005-12
+  url: https://www.breiling.org/snow/stefan_peck.pdf
+  status: primary
+- key: u-wko
+  short: WKO
+  pub: WKO · Fachverband Seilbahnen
+  title: Beschneiung
+  date: 2026-02
+  url: https://www.wko.at/transport-verkehr/seilbahnen/beschneiung
+  status: primary
+- key: u-cip
+  short: CIPRA
+  pub: CIPRA International
+  title: Artificial Snowmaking in the Alps
+  date: 2026-12
+  url: https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf
+  status: opened
+- key: u-ns1
+  short: NSAA 2023
+  pub: National Ski Areas Association
+  title: Climate Smart Snowmaking
+  date: '2023'
+  url: https://www.nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf
+  status: primary
+- key: u-can
+  short: Knowles
+  pub: University of Waterloo · Natalie L. B. Knowles
+  title: The Future of Canada’s Ski and Mountain Destinations in an Era of Climate Change
+  date: '2023'
+  url: https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content
+  status: primary
+- key: u-chna
+  short: Resources Science
+  pub: Resources Science
+  title: Impact of snow-making technology improvement on ski season length in China under climate change
+  date: '2020'
+  url: https://www.resci.cn/EN/abstract/article/1007-7588/47815
+  status: primary
+- key: u-br
+  short: BR24
+  pub: Bayerischer Rundfunk · BR24
+  title: 'Beschneite Pisten: Wird in Bayern mit alten Zahlen argumentiert?'
+  date: 2024-03
+  url: https://www.br.de/nachrichten/bayern/beschneite-pisten-wird-in-bayern-mit-alten-zahlen-argumentiert-ein-faktenfuchs%2CU8Jv6Y4
+  status: opened
+- key: u-ba15
+  short: BUND 2015
+  pub: Gesellschaft für ökologische Forschung / BUND Naturschutz in Bayern
+  title: Der gekaufte Winter – Eine Bilanz der künstlichen Beschneiung in den Alpen
+  date: 2015-04
+  url: https://www.bund-naturschutz.de/fileadmin/Bilder_und_Dokumente/Presse_und_Aktuelles/2015/PM_FA_10_15_Der_gekaufte_Winter_19-4-2015_final__1_.pdf
+  status: opened
+- key: u-bav24
+  short: Bavarian parliament
+  pub: Bayerischer Landtag
+  title: Seilbahnförderung und Förderung künstlicher Beschneiung in Bayern – Stand 2024
+  date: 2024-12
+  url: https://christian-zwanziger.de/userspace/BY/christian-zwanziger/Dokumente/Parlamentarische_Initiativen/240806_-Seilbahnfoerderung-und-Foerderung-kuenstlicher-Beschneiung-in-Bayern-Stand-2024.pdf
+  status: primary
+- key: u-st22
+  short: Eurac 2022
+  pub: Eurac Research
+  title: The Sustainable Tourism Observatory of South Tyrol (STOST) Annual Progress Report – 2022 edition
+  date: '2022'
+  url: https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf
+  status: primary
+- key: u-ole20
+  short: Olefs et al.
+  pub: Atmosphere · Olefs et al.
+  title: Changes in Snow Depth, Snow Cover Duration, and Potential Snowmaking Conditions in Austria, 1961–2020—A Model Based Approach
+  date: 2020-12
+  url: https://mdpi-res.com/d_attachment/atmosphere/atmosphere-11-01330/article_deploy/atmosphere-11-01330-with-cover.pdf?version=1689212255
+  status: primary
+- key: u-au2
+  short: Aigner et al.
+  pub: Tirol · Fact
+  title: 'Snowmaking in Austria: resource consumption and greenhouse gas emissions'
+  date: '2026'
+  url: https://www.fact.tirol/en/article/snowmaking-in-austria-resource-consumption-and-greenhouse-gas-emissions/
+  status: opened
+- key: u-leg
+  short: Legambiente
+  pub: Legambiente
+  title: NeveDiversa 2026
+  date: 2026-03
+  url: https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf
+  status: primary
+- key: u-clpro1
+  short: RTL
+  pub: RTL
+  title: 'La Clusaz : des militants s''organisent en ZAD contre un projet de retenue d''eau'
+  date: 2022-09
+  url: https://www.rtl.fr/actu/debats-societe/la-clusaz-des-militants-s-organisent-en-zad-contre-un-projet-de-privatisation-d-eau-7900190138
+  status: opened
+- key: u-cl
+  short: Grenoble court
+  pub: Tribunal administratif de Grenoble
+  title: N° 2206293 – FNE AURA et autres – Ordonnance du 25 octobre 2022
+  date: 2022-10
+  url: https://grenoble.tribunal-administratif.fr/content/download/187792/file/7c87cf37503d0bb1c8e359dc2bc60c02.pdf
+  status: primary
+- key: u-comm
+  short: La Clusaz
+  pub: Commune de La Clusaz
+  title: Projet de retenue de la Colombière
+  date: '2025'
+  url: https://www.laclusaz.org/projet-retenue-colombiere/
+  status: primary
+- key: u-res25
+  short: Cognard et al.
+  pub: Ecological Economics · Cognard et al. via RePEc
+  title: 'Snowmaking''s slippery slope: The effect of mountain reservoirs on water demand'
+  date: '2025'
+  url: https://ideas.repec.org/a/eee/ecolec/v233y2025ics0921800925000692.html
+  status: opened
+- key: u-drought
+  short: South Tyrol
+  pub: Autonome Provinz Bozen
+  title: 'Trockenheit und Wasserknappheit: Verordnung zur Einsparung von Wasser'
+  date: 2023-03
+  url: https://news.provinz.bz.it/de/news/trockenheit-und-wasserknappheit-verordnung-zur-einsparung-von-wasser
+  status: primary
+- key: u-elec
+  short: French senate
+  pub: Sénat français
+  title: Effets de la hausse des prix de l'énergie sur les stations de ski
+  date: 2023-03
+  url: https://www.senat.fr/questions/base/2023/qSEQ23030274G.html
+  status: primary
+- key: u-fc
+  short: Météo-France
+  pub: CNRM / Météo-France · Carlo Maria Carmagnola
+  title: Prévisions des conditions nivo-météorologiques pour optimiser la gestion de la neige sur les pistes de ski (projet PROSNOW)
+  date: 2018-10
+  url: https://www.eauenmontagne.com/wp-content/uploads/2019/02/4.-Eau-et-domaines-skiables_Carlo-Carmagnola.pdf
+  status: primary
+- key: e-c0
+  short: Laurent Vanat
+  pub: Laurent Vanat
+  title: 399 million skier visits worldwide in 2024/25
+  date: '2026'
+  url: https://www.linkedin.com/posts/vanat_skiindustry-mountaintourism-skiing-activity-7495029510992707584-bXjs
+  status: primary
+- key: e-fr-dsf
+  short: DSF
+  pub: Domaines Skiables de France
+  title: 'Bilan de la saison d''hiver 2025/26 : la France redevient première destination mondiale de ski'
+  date: 2026-09
+  url: https://www.domaines-skiables.fr/presse/bilan-de-la-saison-dhiver-202526-la-france-redevient-premieres-destination-mondia/
+  status: primary
+- key: e-us-vis
+  short: NSAA
+  pub: NSAA
+  title: 'Historical U.S. Skier Visits by Region: 1978/79–2025/26'
+  date: 2026-11
+  url: https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf
+  status: primary
+- key: e-f0
+  short: WKO / MANOVA
+  pub: WKO / MANOVA
+  title: Branchendaten zur österreichischen Seilbahnbranche
+  date: 2026-11
+  url: https://www.wko.at/transport-verkehr/seilbahnen/zahlendatenfakten
+  status: primary
+- key: e-sbs
+  short: SBS
+  pub: Seilbahnen Schweiz
+  title: 'Saisonbilanz 2025/26: Wintersaison bleibt auf hohem Niveau'
+  date: 2026-09
+  url: https://www.seilbahnen.org/news/saisonbilanz-2025-26-wintersaison-bleibt-auf-hohem-niveau
+  status: primary
+- key: e-ch
+  short: SBS, visits
+  pub: Laurent Vanat / Seilbahnen Schweiz
+  title: Saisonbilanz 2025/26 – Frequentierung der Skigebiete
+  date: 2026-09
+  url: https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+  status: primary
+- key: e-af0
+  short: RRC
+  pub: Canadian Ski Council / RRC Associates
+  title: 2017/18 Model for Growth – Season Overview
+  date: '2018'
+  url: https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf
+  status: opened
+- key: e-us-areas
+  short: NSAA
+  pub: NSAA
+  title: Number of Ski Areas in Operation 2025/26 U.S. Ski Season
+  date: 2026-11
+  url: https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf
+  status: primary
+- key: e-i1
+  short: Meteored
+  pub: Meteored
+  title: Combien de domaines de ski ont fermé en France puis 1951 ? La réponse va vous étonner !
+  date: 2025-11
+  url: https://www.tameteo.com/actualites/actualite/combien-de-domaines-de-ski-on-ferme-en-france-puis-1951-la-reponse-va-vous-etonner.html
+  status: opened
+- key: e-kfv
+  short: KFV
+  pub: KFV
+  title: Entwicklung des Bergsports im Winter und im Sommer
+  date: 2018-01
+  url: https://www.kfv.at/wp-content/uploads/2019/03/Studie-Bergsport_J%C3%A4nner2018.pdf
+  status: opened
+- key: e-a1
+  short: Cour des comptes
+  pub: Cour des comptes
+  title: Les stations de montagne face au changement climatique – Rapport public thématique
+  date: 2024-02
+  url: https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+  status: primary
+- key: h-jp
+  short: Leisure white paper
+  pub: 日本スノースポーツ＆リゾーツ協議会 / Japan Sports Agency
+  title: スノースポーツツーリズムの活性化について
+  date: 2020-02
+  url: https://www.mext.go.jp/sports/content/20200217-spt_stiiki-000004998_7.pdf
+  status: opened
+- key: h-cn
+  short: Wu 2015
+  pub: Bin Wu / 2nd UNWTO Euro-Asian Mountain Resorts Conference
+  title: CHINA——The Biggest Beginner Ski Market!
+  date: 2015-10
+  url: https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf
+  status: primary
+- key: e-ad2
+  short: China Galaxy
+  pub: China Galaxy Securities
+  title: 户外领航增长，聚焦全球制造——纺织服饰行业 2026 年度策略报告
+  date: 2025-11
+  url: https://pdf.dfcfw.com/pdf/H3_AP202511251788090029_1.pdf?1764088754000.pdf=
+  status: opened
+- key: e-bb0
+  short: Handelsblatt
+  pub: Handelsblatt
+  title: 'Wintersport: Wie sich Skihersteller Fischer aus den roten Zahlen arbeitet'
+  date: 2026-12
+  url: https://www.handelsblatt.com/unternehmen/industrie/wintersport-wie-sich-skihersteller-fischer-aus-den-roten-zahlen-arbeitet/100273441.html
+  status: opened
+- key: e-aa1
+  short: Austrian ski industry
+  pub: Fachverband der Holzindustrie Österreichs
+  title: Branchenbericht / Industry Report 2025/2026
+  date: '2026'
+  url: https://www.holzindustrie.at/media/mginahxw/branchenbericht_2025_2026_digitale_version_final.pdf
+  status: primary
+- key: h-uspr2
+  short: Stowe prices
+  pub: NewEnglandSkiHistory.com
+  title: Stowe Mountain Resort History - Vermont - NewEnglandSkiHistory.com
+  date: 2026-12
+  url: https://www.newenglandskihistory.com/Vermont/stowe.php
+  status: opened
+- key: h-cpus
+  short: US CPI
+  pub: Federal Reserve Bank of Minneapolis
+  title: Consumer Price Index, 1913-
+  date: '2026'
+  url: https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+  status: opened
+- key: e-ai0
+  short: Vail Resorts
+  pub: Vail Resorts
+  title: Summer Now, Winter Later; Four Reasons to Get an Epic Pass by May 25
+  date: 2026-05
+  url: https://investors.vailresorts.com/news-releases/news-release-details/summer-now-winter-later-four-reasons-get-epic-pass-may-25
+  status: primary
+- key: e-ag0
+  short: Vail 10-K
+  pub: Vail Resorts / SEC
+  title: Vail Resorts, Inc. – Form 10-K for the fiscal year ended July 31, 2026
+  date: 2026-09
+  url: https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+  status: primary
+- key: e-v1
+  short: Vail Vacay
+  pub: Vail Vacay
+  title: 'Vail Stats: Elevation, Skiable Acres, Lifts, Snowfall'
+  date: '2026'
+  url: https://www.vailvacay.com/vail-stats
+  status: opened
+- key: e-aw0
+  short: ORF
+  pub: ORF
+  title: Preise für Liftkarten steigen weiter
+  date: 2016-11
+  url: https://oesterreich.orf.at/v2/stories/2811715/
+  status: opened
+- key: e-tirol
+  short: MANOVA
+  pub: MANOVA / WKO Tirol
+  title: Wertschöpfung durch Tiroler Seilbahnen
+  date: 2026-10
+  url: https://www.wko.at/tirol/transport-verkehr/seilbahnen/wertschoepfung_tirol_202526.pdf
+  status: primary
+- key: e-f3
+  short: WKO
+  pub: WKO
+  title: Seilbahnen starten mit Rückenwind und Zukunftsstrategie in Jubiläumswinter
+  date: 2026-11
+  url: https://www.wko.at/oe/oesterreich/oesterreichs-seilbahnen-jubilaeumswinter
+  status: primary
+- key: e-court
+  short: Cour des comptes
+  pub: Cour des comptes
+  title: Les stations de montagne face au changement climatique
+  date: 2024-03
+  url: https://www.ccomptes.fr/sites/default/files/2024-03/20240312-RPA-2024-ENPA-stations-montagne.pdf
+  status: primary
+- key: e-am0
+  short: OECD
+  pub: OECD
+  title: 'Climate Change in the European Alps: Adapting Winter Tourism and Natural Hazards Management'
+  date: 2007-01
+  url: https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+  status: primary
+- key: c-at
+  short: Steiger & Scott
+  pub: Tourism Management
+  title: 'Ski tourism in a warmer world: Increased adaptation and regional economic impacts in Austria'
+  date: '2020'
+  url: https://www.stnet.ch/app/uploads/2025/09/2020_Steiger_Skitourism_in_a_warmer_World-1.pdf
+  status: primary
+- key: e-n2
+  short: Zermatt
+  pub: Zermatt Bergbahnen AG
+  title: Zermatt Bergbahnen AG continues its record-breaking run
+  date: 2026-09
+  url: https://www.matterhornparadise.ch/en/about/news/zermatt-bergbahnen-ag-continues-its-record-breaking-run_news_5214733
+  status: primary
+- key: e-cda
+  short: Cie des Alpes
+  pub: Compagnie des Alpes
+  title: Financial Year 2025/26 – Further Growth in Annual Results
+  date: 2026-12
+  url: https://news.compagniedesalpes.com/download/?n=CDA%20-%20PR%20-%20FY%202025-2026%20-%20VA-pdf&picid=17697
+  status: primary
+- key: u-govat
+  short: Austrian ministry
+  pub: Bundesministerium für Nachhaltigkeit und Tourismus
+  title: 2416/AB vom 12.02.2019 zu 2426/J (XXVI.GP)
+  date: 2019-02
+  url: https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf
+  status: primary
+- key: e-de
+  short: VDS
+  pub: Verband Deutscher Seilbahnen
+  title: VDS-Pressemappe – VDS Pressekonferenz 19.11.2025
+  date: 2025-11
+  url: https://www.seilbahnen.de/wp-content/uploads/Pressemappe-VDS-Pressekonferenz-2025.pdf
+  status: primary
+- key: o-43
+  short: La Rosière
+  pub: Domaine Skiable La Rosière
+  title: Engagements RSE - Bilan carbone La Rosière · Domaine Skiable La Rosière - Espace San Bernardo
+  date: 2024-04
+  url: https://www.larosiere.ski/fr/page/empreinte-carbone
+  status: primary
+- key: c-fr
+  short: François et al.
+  pub: Nature Climate Change
+  title: Climate change exacerbates snow-water-energy challenges for European ski tourism
+  date: 2023-08
+  url: https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf
+  status: primary
+- key: o-16
+  short: Austria fact check
+  pub: Österreich Werbung
+  title: 'Faktencheck: Energie, Wasser und Ressourcen.'
+  date: 2026-11
+  url: https://www.wko.at/tirol/transport-verkehr/seilbahnen/energie-wasser-ressourcen.pdf
+  status: primary
+- key: c-ch25
+  short: CH2025
+  pub: MeteoSwiss and ETH Zurich
+  title: Climate CH2025 – Switzerland’s Future Climate
+  date: 2025-11
+  url: https://www.meteoswiss.admin.ch/dam/jcr%3A75c75c1b-ff3d-42a7-aa5c-4eabfc222d37/Broschuere_CH2025_EN_Spread.pdf
+  status: primary
+- key: c-mat
+  short: Matiu et al.
+  pub: The Cryosphere / Copernicus
+  title: 'Observed snow depth trends in the European Alps: 1971 to 2019'
+  date: 2021-03
+  url: https://tc.copernicus.org/articles/15/1343/2021/tc-15-1343-2021.html
+  status: primary
+- key: c-dwd03730
+  short: DWD Oberstdorf
+  pub: Deutscher Wetterdienst
+  title: tageswerte_KL_03730_19100101_20251231_hist.zip
+  date: 2026-06
+  url: https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/tageswerte_KL_03730_19100101_20251231_hist.zip
+  status: primary
+- key: c-dwd01346
+  short: DWD Feldberg
+  pub: Deutscher Wetterdienst
+  title: tageswerte_KL_01346_19450101_20251231_hist.zip
+  date: 2026-06
+  url: https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/tageswerte_KL_01346_19450101_20251231_hist.zip
+  status: primary
+- key: c-aro
+  short: MeteoSwiss Arosa
+  pub: MeteoSwiss
+  title: ogd-nime_aro_d_historical.csv
+  date: 2026-12
+  url: https://data.geo.admin.ch/ch.meteoschweiz.ogd-nime/aro/ogd-nime_aro_d_historical.csv
+  status: primary
+- key: c-ice
+  short: GLAMOS
+  pub: GLAMOS
+  title: Relative Ice Volume Change
+  date: '2026'
+  url: https://doi.glamos.ch/figures/relative_icevolumechange.pdf
+  status: primary
+- key: c-un26
+  short: UNEP 2026
+  pub: UNEP
+  title: New UNEP report lays out emission cuts needed for return to 1.5°C
+  date: 2026-10
+  url: https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc
+  status: primary
+- key: c-ipcc
+  short: AR6 WGI Table 4.5
+  pub: IPCC AR6 WGI
+  title: 'Future Global Climate: Scenario-based Projections and Near-term Information'
+  date: 2021-08
+  url: https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter04.pdf
+  status: primary
+- key: c-sp
+  short: Spandre et al.
+  pub: The Cryosphere / Copernicus
+  title: 'Winter tourism under climate change in the Pyrenees and the French Alps: relevance of snowmaking as a technical adaptation'
+  date: 2019-04
+  url: https://tc.copernicus.org/articles/13/1325/2019/
+  status: primary
+- key: c-davb
+  short: Steiger, DAV
+  pub: University of Innsbruck for Deutscher Alpenverein
+  title: 'KlimTourB: Auswirkungen des Klimawandels auf Skigebiete im bayerischen Alpenraum'
+  date: 2013-03
+  url: https://www.alpenverein.de/files/DAV-Beschneiungsstudie_21661.pdf#page=4
+  status: primary
+- key: e-bs1
+  short: watson
+  pub: watson
+  title: 'Corona: So viel Geld würden Skigebiete bei geschlossener Saison verlieren'
+  date: 2020-12
+  url: https://www.watson.ch/schweiz/wintersport/734029052-corona-so-viel-geld-wuerden-skigebiete-bei-geschlossener-saison-verlieren
+  status: opened
+- key: u-vork
+  short: Vorkauf et al.
+  pub: International Journal of Biometeorology · Vorkauf et al.
+  title: 'Snowmaking in a warmer climate: an in-depth analysis of future water demands for the ski resort Andermatt-Sedrun-Disentis (Switzerland) in the twenty-first century'
+  date: 2022-12
+  url: https://www.stnet.ch/app/uploads/2025/09/2021_Vorkauf_Andermatt-Sedrun_Climate-scenario-and-future-water-demand.pdf
+  status: primary
+- key: c-dam
+  short: Damm et al.
+  pub: Climate Services
+  title: Impacts of +2 °C global warming on winter tourism demand in Europe
+  date: 2017-06
+  url: https://www.researchgate.net/publication/305663745_Impacts_of_2C_global_warming_on_winter_tourism_demand_in_Europe
+  status: primary
+- key: c-us
+  short: Scott & Steiger, US
+  pub: University of Innsbruck
+  title: US ski industry suffered a $5 billion hit from climate change
+  date: 2024-03
+  url: https://www.uibk.ac.at/en/newsroom/2024/us-ski-industry-suffered-a-5-billion-hit-from-climate-change/
+  status: primary
+- key: h-pro
+  short: Scott et al. 2020
+  pub: Sustainability / MDPI
+  title: 'Climate Change and Ski Tourism Sustainability: An Integrated Model of the Adaptive Dynamics between Ski Area Operations and Skier Demand'
+  date: 2020-12
+  url: https://www.stnet.ch/app/uploads/2025/09/2020_Scott_ClimateChangeandSkitourismSustainability-1.pdf
+  status: primary
+- key: k-nord
+  short: Nordic chronology
+  pub: New England Ski Museum
+  title: A Selective Chronology of Nordic Skiing
+  date: '2009'
+  url: https://newenglandskimuseum.org/wp-content/uploads/2025/07/nordic_timeline.pdf
+  status: opened
+- key: k-unequal
+  short: Sámi skis
+  pub: Sport Event Gellivare Lapland
+  title: Evolution of Skiing – The First Skis
+  date: '2026'
+  url: https://sporteventgellivare.com/en/evolution-of-skiing/evolution-of-skiing-the-first-skis/
+  status: opened
+- key: k-hist
+  short: Ski chronology
+  pub: International Skiing History Association
+  title: A Short History of Skis
+  date: '2026'
+  url: https://www.skiinghistory.org/history/short-history-skis-0
+  status: opened
+- key: k-shape
+  short: Ski geometry
+  pub: International Skiing History Association
+  title: Evolution of Ski Shape
+  date: '2005'
+  url: https://www.skiinghistory.org/history/evolution-ski-shape
+  status: opened
+- key: k-lett
+  short: Lettner-Kanten
+  pub: Salzburgwiki
+  title: Lettner-Kanten
+  date: 2023-07
+  url: https://wiki.sn.at/wiki/Lettner-Kanten
+  status: opened
+- key: k-dyn
+  short: Dynamic VR7
+  pub: International Skiing History Association
+  title: Dynamic Reinvents the Slalom Ski
+  date: 2022-01
+  url: https://www.skiinghistory.org/online-magazine/dynamic-reinvents-slalom-ski
+  status: opened
+- key: k-wag
+  short: Wagner
+  pub: Wagner Custom Skis
+  title: The Most Influential Ski Designs in (Recent) History
+  date: 2024-08
+  url: https://www.wagnerskis.com/blogs/journal/the-most-influential-ski-designs-in-recent-history
+  status: opened
+- key: k-spat
+  short: Blister
+  pub: Blister
+  title: Volant Spatula (2002-2003)
+  date: 2018-12
+  url: https://blisterreview.com/gear-reviews/volant-spatula-2002-2003
+  status: primary
+- key: k-base
+  short: Isosport, bases
+  pub: ISOSPORT
+  title: ISOSPEED Laufflächen Base materials
+  date: 2017-01
+  url: https://www.isosport.com/ploxmedia/_1_/8fd9899476f30ad015eaa742314165e5/ISOSPEED%2BFolder.pdf
+  status: primary
+- key: k-bs
+  short: ISOspeed 7500
+  pub: ISOSPORT
+  title: Technisches Datenblatt technical data sheet ISOspeed IS 7500
+  date: 2016-01
+  url: https://www.isosport.com/ploxmedia/_1_/08360f81d75451e38716b3ccb69fbe2e/data%2Bsheet%2B-%2BIS%2B7500%2B000.pdf
+  status: primary
+- key: k-cb
+  short: ISOspeed CB 7518
+  pub: ISOSPORT
+  title: Technisches Datenblatt technical data sheet ISOspeed IS CB 7518 C11
+  date: 2016-01
+  url: https://www.isosport.com/ploxmedia/_1_/5fbfdcf1b640f1a212c5e2998386ea8f/data%2Bsheet%2B-%2BIS%2BCB%2B7518%2BC11.pdf
+  status: primary
+- key: k-edge
+  short: Waelzholz
+  pub: Waelzholz
+  title: Standard ski edges & snowboard edges
+  date: '2026'
+  url: https://www.waelzholz-skikanten.de/en/standard-ski-edges-snowboard-edges-waelzholz
+  status: primary
+- key: k-steel
+  short: Ski edges
+  pub: SnowboardMaterials.com
+  title: Ski and Snowboard Edges
+  date: '2026'
+  url: https://www.snowboardmaterials.com/index.php/materials/edges
+  status: primary
+- key: k-cap2
+  short: Ski Construction
+  pub: Mechanics of Sport
+  title: Ski Construction
+  date: '2026'
+  url: https://www.mechanicsofsport.com/skiing/equipment/skis/ski_construction.html
+  status: opened
+- key: k-titan3
+  short: AMAG
+  pub: AMAG rolling GmbH
+  title: AMAG_SP_T_557266 TITANAL Specification EN Rev.01
+  date: 2021-11
+  url: https://www.junksupply.com/wp-content/uploads/2020/06/AMAG_SP_T_557266-Titanal-Rev-01.pdf
+  status: primary
+- key: k-tchem
+  short: Renoun
+  pub: Renoun
+  title: 'Titanal Explained: When Stability Meets Power'
+  date: 2024-11
+  url: https://renoun.com/blogs/blog/titanal-explained
+  status: opened
+- key: k-core
+  short: Isosport, cores
+  pub: ISOSPORT
+  title: ISOWOODCORE ISOCORE Kernmaterialien Core materials
+  date: 2018-02
+  url: https://www.isosport.com/ploxmedia/_1_/4baa80de739f2e74061becfff41f9009/ISOWOODCORE_ISOCORE%2BFolder.pdf
+  status: primary
+- key: k-zero
+  short: Blizzard
+  pub: Blizzard-Tecnica
+  title: Zero G 96 - 2026/27
+  date: '2026'
+  url: https://www.blizzard-tecnica.com/us/en/collection/men/skis/zero-g/zero-g-96
+  status: primary
+- key: k-faction
+  short: Chalmers
+  pub: Chalmers University of Technology
+  title: 'Ski development with Faction Skis: Product development and FE modelling of properties of alpine skis'
+  date: '2018'
+  url: https://publications.lib.chalmers.se/records/fulltext/255476/255476.pdf
+  status: primary
+- key: k-cap
+  short: Åsnes
+  pub: Åsnes Academy
+  title: Understanding sidewalls
+  date: 2022-12
+  url: https://asnes-academy.com/en/choose-the-right-gear/understanding-sidewalls/
+  status: primary
+- key: k-press
+  short: The Skimakers
+  pub: Knuckle
+  title: The Skimakers
+  date: 2023-01
+  url: https://www.knucklemag.ch/news/skimakers
+  status: opened
+- key: k-fac2
+  short: How to press skis
+  pub: Regloplas
+  title: How to press skis
+  date: '2026'
+  url: https://www.regloplas.com/en/customer-solutions/other-applications/how-to-press-skis/
+  status: primary
+- key: k-tr
+  short: Directional stability
+  pub: MDPI Proceedings
+  title: Evaluating the Directional Stability of Alpine Skis through the Simulation of Ski Deformation during a Steady-State Turn
+  date: 2018-02
+  url: https://www.mdpi.com/2504-3900/2/6/315
+  status: primary
+- key: k-trend
+  short: Ski trends
+  pub: MDPI Proceedings
+  title: 'Historical Trends in Alpine Ski Design: How Skis Have Evolved Over the Past Century'
+  date: 2020-06
+  url: https://www.mdpi.com/2504-3900/49/1/135
+  status: primary
+- key: k-damper
+  short: Ski damping
+  pub: MDPI Proceedings
+  title: Comparative Study of Ski Damping Technologies by Accelerance Maps
+  date: 2020-06
+  url: https://www.mdpi.com/2504-3900/49/1/49
+  status: primary
+- key: k-rcat
+  short: Völkl race
+  pub: Völkl
+  title: 2026 / 2027 RACE COLLECTION
+  date: '2026'
+  url: https://k2sports.a.bigcontent.io/v1/static/volkl_2627_product-catalog-race
+  status: primary
+- key: k-ten
+  short: Evolution of Skis
+  pub: Snow Magazine
+  title: Evolution of Skis
+  date: 2018-01
+  url: https://www.snowmagazine.com/features/focus-on/evolution-of-skis
+  status: opened
+- key: k-volkl
+  short: Völkl Revolt
+  pub: Völkl
+  title: Völkl Revolt 86 Skis 2027 · Twin Tip Park Ski
+  date: '2026'
+  url: https://volkl.com/en-de/p/revolt-86-skis-2627
+  status: primary
+- key: k-jf
+  short: Jentschura, Fahrbach
+  pub: Jentschura and Fahrbach, arXiv v3
+  title: 'Physics of Skiing: The Ideal-Carving Equation and Its Applications'
+  date: 2004-04
+  url: https://arxiv.org/pdf/physics/0310086
+  status: primary
+- key: k-forces
+  short: dGNSS in racing
+  pub: Frontiers in Physiology
+  title: 'Application of dGNSS in Alpine Ski Racing: Basis for Evaluating Physical Demands and Safety'
+  date: 2018-03
+  url: https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2018.00145/full
+  status: primary
+- key: k-forces2
+  short: Racing review
+  pub: Frontiers in Physiology
+  title: 'Recent Kinematic and Kinetic Advances in Olympic Alpine Skiing: Pyeongchang and Beyond'
+  date: 2019-02
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6391578/
+  status: opened
+- key: k-carve
+  short: Komissarov
+  pub: Sports Biomechanics, White Rose accepted manuscript
+  title: Balanced carving turns in alpine skiing
+  date: 2023-09
+  url: https://eprints.whiterose.ac.uk/id/eprint/168379/1/carving.pdf
+  status: primary
+- key: k-real
+  short: Freestyle friction
+  pub: Frontiers in Mechanical Engineering
+  title: The Snow-Friction of Freestyle Skis and Snowboards Predicted From Snow Physical Quantities
+  date: 2021-09
+  url: https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2021.728722/full
+  status: primary
+- key: k-glide
+  short: Friction review
+  pub: Frontiers in Sports and Active Living
+  title: A Scientific Perspective on Reducing Ski-Snow Friction to Improve Performance in Olympic Cross-Country Skiing, the Biathlon and Nordic Combined
+  date: 2022-03
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC8980609/
+  status: opened
+- key: k-bow
+  short: Bowden, Hughes
+  pub: Proceedings of the Royal Society A
+  title: The Mechanism of Sliding on Ice and Snow
+  date: 1939-08
+  url: https://www.aldebaran.cz/bulletin/2016_05/1939_Bowden.pdf
+  status: primary
+- key: k-lev2
+  short: Lever 2017
+  pub: Journal of Glaciology
+  title: The mechanics of snow friction as revealed by micro-scale interface observations
+  date: 2017-12
+  url: https://www.cambridge.org/core/journals/journal-of-glaciology/article/mechanics-of-snow-friction-as-revealed-by-microscale-interface-observations/6B93BD1700A1E4E3E56773E2A5455583
+  status: primary
+- key: k-lev
+  short: Lever 2018
+  pub: Journal of Glaciology
+  title: Evidence that abrasion can govern snow kinetic friction
+  date: 2018-12
+  url: https://www.cambridge.org/core/journals/journal-of-glaciology/article/evidence-that-abrasion-can-govern-snow-kinetic-friction/422BB7D46CE00CFE99C584D32B596CC2
+  status: primary
+- key: k-web
+  short: Univ. of Amsterdam
+  pub: University of Amsterdam Institute of Physics
+  title: The slipperiness of ice explained
+  date: 2018-05
+  url: https://iop.uva.nl/news/2018/the-slipperiness-of-ice-explained
+  status: opened
+- key: k-can
+  short: Canale et al.
+  pub: Canale et al., arXiv preprint
+  title: Nanorheology of interfacial water during ice gliding
+  date: 2019-07
+  url: https://arxiv.org/abs/1907.01316
+  status: primary
+- key: k-assess
+  short: Ice friction review
+  pub: Frontiers in Mechanical Engineering
+  title: Assessing the Mechanisms Thought to Govern Ice and Snow Friction and Their Interplay With Substrate Brittle Behavior
+  date: 2021-06
+  url: https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2021.690425/full
+  status: opened
+- key: k-swix
+  short: Swix
+  pub: Swix
+  title: 'Chapter 4: A guide to base structuring and rilling tools'
+  date: '2026'
+  url: https://swixsport.com/us/article/wax-manual/guide-to-base-structuring
+  status: primary
+- key: k-ban
+  short: FIS, fluorine
+  pub: FIS
+  title: FIS widens scope of fluor testing after successful first season
+  date: 2024-10
+  url: https://www.fis-ski.com/inside-fis/news/2024-25/fis-widens-scope-of-fluor-testing-after-successful-first-season
+  status: primary
+- key: k-fis26
+  short: FIS 2026
+  pub: FIS
+  title: Specifications for Alpine Competition Equipment 2026/27
+  date: 2026-11
+  url: https://assets.fis-ski.com/f/252177/x/509846f40d/specifications_for_alpine_competition_equipment_19-11-2026.pdf
+  status: primary
+- key: k-risk
+  short: Sidecut and knee
+  pub: British Journal of Sports Medicine
+  title: Sidecut radius and the mechanics of turning—equipment designed to reduce risk of severe traumatic knee injuries in alpine giant slalom ski racing
+  date: 2016-01
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC4717421/
+  status: primary
+- key: k-fis07
+  short: FIS 2007
+  pub: FIS and Swiss-Ski, AFSS journal p. 20
+  title: Definitive Materialbestimmung von FIS & Swiss-Ski für die Saison 2007/2008
+  date: '2007'
+  url: https://www.afss.ch/images/journal/journal_19.pdf
+  status: primary
+- key: k-fis12
+  short: FIS 2012
+  pub: FIS
+  title: Specifications for Competition Equipment and Commercial Markings
+  date: 2012-07
+  url: https://www.skidor.com/download/18.2adbc728184dc5c39bce2094/1670837753942/competition-equipment_1213_aug12.pdf
+  status: primary
+- key: k-fis17
+  short: FIS 2017
+  pub: U.S. Ski & Snowboard
+  title: Alpine Equipment Regulations 2017-18
+  date: '2017'
+  url: https://www.usskiandsnowboard.org/sites/default/files/files-resources/files/2017-10/2017-18-Alpine-Equipment.pdf
+  status: primary
+- key: k-atomic
+  short: Atomic 2017
+  pub: Atomic
+  title: FIS ALPINE 2017/18
+  date: '2017'
+  url: https://www.sporthotarek.cz/img/race_program/atomic_pdf.pdf
+  status: primary
+- key: k-injpdf
+  short: FIS injuries
+  pub: British Journal of Sports Medicine, online first
+  title: 'Injury rate and injury patterns in FIS World Cup Alpine skiing (2006–2015): have the new ski regulations made an impact?'
+  date: 2015-11
+  url: https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+  status: primary
+- key: k-racer
+  short: Völkl SL
+  pub: Völkl
+  title: Völkl Racetiger SL R WC FIS Skis · FIS Slalom Race
+  date: '2026'
+  url: https://volkl.com/en-de/p/racetiger-sl-r-wc-fis-wc-plate-skis-v2610851
+  status: primary
+- key: k-ver2
+  short: Vermont study
+  pub: ASTM International
+  title: Skier Injury Trends—1972 to 1994
+  date: 1997-01
+  url: https://store.astm.org/stp18287s.html
+  status: primary
+- key: k-tib
+  short: Skiing injury myths
+  pub: Sports Health
+  title: Myths Concerning Alpine Skiing Injuries
+  date: 2009-11
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC3445144/
+  status: opened
+- key: x-bfuknee
+  short: BFU
+  pub: BFU
+  title: Skibindung stösst an ihre Grenzen
+  date: 2026-11
+  url: https://www.bfu.ch/de/die-bfu/medien/skibindung-stoesst-an-ihre-grenzen
+  status: primary

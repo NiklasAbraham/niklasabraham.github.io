@@ -57,3 +57,17 @@ bin/steel_article/anatomy/single/out/
 bin/steel_article/anatomy/*/shots/
 bin/steel_article/anatomy/page/posters/
 bin/steel_article/photos/sheet_*.png
+
+# ski post: caches, research logs, previews (regenerable)
+bin/ski_article/cache/
+bin/ski_article/notes/logs/
+bin/ski_article/dev/main.css
+bin/ski_article/dev/post.md
+bin/ski_article/photos/cache/
+bin/ski_article/photos/*.log
+bin/ski_article/photos/sheet_*
+bin/ski_article/photos/q*.sh
+bin/ski_article/photos/n6.txt
+bin/ski_article/anatomy/single/out/
+bin/ski_article/anatomy/single/shots/
+bin/ski_article/anatomy/*/shots/

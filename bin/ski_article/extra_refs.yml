@@ -1,0 +1,3 @@
+# extra sources, same form as the Refs lists of the notes
+- {key: osm, short: "OpenSkiMap, own evaluation", pub: "OpenSkiMap / OpenStreetMap contributors", title: "OpenSkiMap", date: "2026-12", url: "https://openskimap.org/", status: opened}
+- {key: bfuknee, short: "Skibindung stösst an ihre Grenzen", pub: "BFU", title: "Skibindung stösst an ihre Grenzen", date: "2026-11", url: "https://www.bfu.ch/de/die-bfu/medien/skibindung-stoesst-an-ihre-grenzen", status: primary}

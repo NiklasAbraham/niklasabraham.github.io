@@ -1,0 +1,107 @@
+country,region,year,share_pct,basis,source_url,status,note
+Australia,Falls Creek,2025,25,area,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,table 2.7; file vintage; mixed observation dates
+Australia,Mt Baw Baw,2025,40,area,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,table 2.7; file vintage; mixed observation dates
+Australia,Mt Buller,2025,26,area,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,table 2.7; file vintage; mixed observation dates
+Australia,Mt Hotham,2025,10.31,area,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,table 2.7; file vintage; mixed observation dates
+Australia,Perisher,2025,4.29,area,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,table 2.7; file vintage; mixed observation dates
+Australia,Thredbo,2025,25,area,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,table 2.7; file vintage; mixed observation dates
+Austria,,1995,20–25,area,https://www.breiling.org/snow/stefan_peck.pdf,primary,table 13; interview range
+Austria,,2003,38,area,https://www.ots.at/presseaussendung/OTS_20031103_OTS0052/seilbahnen-wollen-an-vorjahreserfolg-anknuepfen-investitionen-von-526-millionen-euro,primary,snow guarantee on piste area
+Austria,,2005,45–50,area,https://www.breiling.org/snow/stefan_peck.pdf,primary,table 13; interview range
+Austria,,2011,66,area,https://isr.at/die-seilbahnen-oesterreichs-investieren-die-haelfte-ihres-umsatzes-in-neue-anlagen/,opened,article date; exact measurement year unclear
+Austria,,2013,70,area,https://www.parlament.gv.at/dokument/XXIV/AB/12960/fnameorig_287220.html,primary,published approximate share
+Austria,,2016/17,70,area,https://www.wko.at/wien/transport-verkehr/seilbahnen/oesterreichs-seilbahnen-tourismusmagnete.pdf,primary,preseason
+Austria,,2019,70,area,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,February reply
+Austria,,2024,75,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph; SBS map p11; mixed source years
+Austria,,2026,75,area,https://www.wko.at/transport-verkehr/seilbahnen/beschneiung,primary,published share; hectares inconsistent
+Austria,Alpine comparison,2026,75,area,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,mixed years; estimate in table 5
+Austria,PROSNOW comparison,2018,65,area,https://www.eauenmontagne.com/wp-content/uploads/2019/02/4.-Eau-et-domaines-skiables_Carlo-Carmagnola.pdf,primary,October presentation; DSF cited; measurement year unspecified
+Austria,Vorarlberg,1995/96,,area,https://www.breiling.org/snow/stefan_peck.pdf,primary,219.7 ha; 180 guns; no denominator
+Austria,Vorarlberg,1999/00,,area,https://www.breiling.org/snow/stefan_peck.pdf,primary,343.3 ha; 281 guns; no denominator
+Austria,Western provinces,1995,30–50,area,https://www.breiling.org/snow/stefan_peck.pdf,primary,table 13; interview range
+Austria,Western provinces,2005,70–90,area,https://www.breiling.org/snow/stefan_peck.pdf,primary,table 13; interview range
+Canada,Alberta,2022,31,area,https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content,primary,table III-1; reporting areas; inventory vintage
+Canada,British Columbia,2022,14,area,https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content,primary,table III-1; reporting areas; inventory vintage
+Canada,Four-province sample,2022,24,area,https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content,primary,table III-1; reporting areas; inventory vintage
+Canada,Ontario,2022,95,area,https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content,primary,table III-1; reporting areas; inventory vintage
+Canada,Québec,2022,76,area,https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content,primary,table III-1; reporting areas; inventory vintage
+France,,1979/80,,area,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,19 ha; equipped stations 10; percentage only when denominator supplied
+France,,1985/86,,area,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,150 ha; equipped stations 35; percentage only when denominator supplied
+France,,1994/95,,area,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,>1600 ha; equipped stations 136; percentage only when denominator supplied
+France,,2006/07,19,area,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph fig 4; DSF
+France,,2007/08,21.2,area,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,5300 ha; equipped stations ; percentage only when denominator supplied
+France,,2009/10,21,area,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph fig 4; DSF
+France,,2013/14,29,area,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph fig 4; DSF
+France,,2015/16,30,area,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph fig 4; DSF
+France,,2016/17,35,area,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph fig 4; DSF
+France,,2017/18,35,area,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph fig 4; DSF
+France,,2023/24,40,area,https://www.entreprises.gouv.fr/files/files/Actualites/2025/20250423-dge-plan-eau-sport.pdf,primary,DSF 2024; plan footnotes 6–7
+France,,2024,40,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph; SBS map p11; mixed source years
+France,Alpine comparison,2026,40,area,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,mixed years; estimate in table 5
+France,Avoriaz,2025,38,area,https://www.alpine-space.eu/wp-content/uploads/2025/09/D1.1.1_Report_on_the_status_quo_at_the_pilots.pdf,primary,ski area per pilot report
+France,PROSNOW comparison,2018,32,area,https://www.eauenmontagne.com/wp-content/uploads/2019/02/4.-Eau-et-domaines-skiables_Carlo-Carmagnola.pdf,primary,October presentation; DSF cited; measurement year unspecified
+Germany,Alpine comparison,2026,25,area,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,mixed years; estimate in table 5
+Germany,Bavaria,2024,25,area,https://www.br.de/nachrichten/bayern/beschneite-pisten-wird-in-bayern-mit-alten-zahlen-argumentiert-ein-faktenfuchs%2CU8Jv6Y4,opened,report vintage; VDS disputed broad ski-domain denominator
+Germany,Bavaria,2024,42,area,https://www.br.de/nachrichten/bayern/beschneite-pisten-wird-in-bayern-mit-alten-zahlen-argumentiert-ein-faktenfuchs%2CU8Jv6Y4,opened,report vintage; approximate 970 ha / 2300 ha DAV denominator
+Germany,Bavaria,2024,70,area,https://www.br.de/nachrichten/bayern/beschneite-pisten-wird-in-bayern-mit-alten-zahlen-argumentiert-ein-faktenfuchs%2CU8Jv6Y4,opened,report vintage; DAV judgement excluding occasional surface lifts
+Germany,Bavaria,2024,25,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph; SBS map p11; mixed source years
+Italy,Alpine comparison,2026,90,area,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,mixed years; estimate in table 5
+Italy,PROSNOW comparison,2018,70–80,area,https://www.eauenmontagne.com/wp-content/uploads/2019/02/4.-Eau-et-domaines-skiables_Carlo-Carmagnola.pdf,primary,October presentation; DSF cited; measurement year unspecified
+Italy,South Tyrol,2017,61.6,area,https://assets-eu-01.kc-usercontent.com/b171e015-cbc7-01c2-37ab-6bce92a87191/c9afa7c1-3bf2-4885-a044-e481c2c118b4/Wassernutzungsplan%20Land%20Suedtirol_gesamt_22.06.2017-komprimiert%20%281%29.pdf,primary,calculated concession share; plan vintage
+Italy,South Tyrol,2022,90,area,https://www.br.de/nachrichten/bayern/beschneite-pisten-wird-in-bayern-mit-alten-zahlen-argumentiert-ein-faktenfuchs%2CU8Jv6Y4,opened,trade association quoted by BR
+Italy,South Tyrol,2024,90,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph; SBS map p11; mixed source years
+Japan,,2015,>30,resorts,https://weathernews.jp/news/202412/090135/,opened,slightly above 30; interview; spray equipment
+Liechtenstein,Alpine comparison,2026,60,area,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,mixed years; estimate in table 5
+Slovakia,Tatranská Lomnica,2024/25,70,area,https://tmr.sk/wp-content/uploads/2026/03/VSESG-TMR-2024-25-EN_20260325.pdf,primary,approximate from almost 32 of 45.9 ha
+Slovenia,Alpine comparison,2026,75,area,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,mixed years; estimate in table 5
+Spain,Aramón group,2026/27,53.5,area,https://www.aramon.com/blog/grupo-aramon-temporada26-27/,primary,itineraries excluded
+Switzerland,,1990,1,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1991,1,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1992,2,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1993,2,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1994,2,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1995,3,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1996,4,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1997,5,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1998,6,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,1999,6,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2000,7,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2001,8,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2002,9,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2003,10,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2004,14,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2005,19,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2006,26,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2007,30,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2008,33,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2009,35,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2010,36,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2011,39,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2012,40,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2013,41,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2014,48,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2015,49,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2016,49,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; original method
+Switzerland,,2017,43,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; new sample/method
+Switzerland,,2018,45,area,https://www.bbgr.ch/wp-content/uploads/2020/08/SBS_Fakten_Zahlen_2019_d.pdf,primary,read off graph p10; new sample/method
+Switzerland,,2018,43,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p10; conflicting 2018 bar; blank at 2017
+Switzerland,,2019,53,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p10; new method
+Switzerland,,2020,53,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p10; new method
+Switzerland,,2021,54,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p10; new method
+Switzerland,,2022,54,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p10; new method
+Switzerland,,2023,54,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p10; new method
+Switzerland,,2024,54,area,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,primary,read off graph p10; new method
+Switzerland,Alpine comparison,2026,54,area,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,mixed years; estimate in table 5
+Switzerland,Andermatt–Sedrun–Disentis,2022,65,area,https://www.stnet.ch/app/uploads/2025/09/2021_Vorkauf_Andermatt-Sedrun_Climate-scenario-and-future-water-demand.pdf,primary,study configuration
+Switzerland,PROSNOW comparison,2018,55,area,https://www.eauenmontagne.com/wp-content/uploads/2019/02/4.-Eau-et-domaines-skiables_Carlo-Carmagnola.pdf,primary,October presentation; DSF cited; measurement year unspecified
+USA,,2023,88,resorts,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf,primary,NSAA membership; report year
+USA,,2023,17,area,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf,primary,national skiable acres; rounded; report year
+USA,,2023,87,resorts,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmaking_FactSheet_2023.pdf,primary,NSAA membership; report year
+USA,,2023,17,area,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmaking_FactSheet_2023.pdf,primary,national skiable acres; rounded; report year
+USA,Midwest,2022,79,area,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf,primary,read off graph fig 2; RRC
+USA,Northeast,2022,56.3,area,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf,primary,read off graph fig 2; RRC
+USA,Pacific Northwest,2022,1.7,area,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf,primary,read off graph fig 2; RRC
+USA,Pacific Southwest,2022,10.2,area,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf,primary,read off graph fig 2; RRC
+USA,Rocky Mountain,2022,10.4,area,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf,primary,read off graph fig 2; RRC
+USA,Southeast,2022,84.5,area,https://nsaa.org/Common/Uploaded%20files/webdocs/Sustainability/Snowmaking/ClimateSmartSnowmakingStudy_Report_2023.pdf,primary,read off graph fig 2; RRC
+United Kingdom,Scottish Highlands,2019,60,resorts,https://www.inthesnow.com/all-five-scottish-highland-ski-centres-now-have-all-weather-snowmaking-systems/,opened,3 of 5 already operating all-weather systems only; two more announced

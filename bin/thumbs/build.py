@@ -165,7 +165,13 @@ def paperify():
     save(fig, "paperify")
 
 
-ALL = {f.__name__: f for f in (energy, food, budget, ai, oil, paperify)}
-for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify"]):
+def skiing():
+    """The drawn ski area of the post (poster of its figure), cropped to the mountain and the runs."""
+    im = Image.open(A / "ski-article/iso/resort.webp").convert("RGB"); w = im.width; y = 212
+    im.crop((0, y, w, y + w * H // W)).resize((W, H), Image.LANCZOS).save(OUT / "skiing.webp", quality=84, method=6)
+
+
+ALL = {f.__name__: f for f in (energy, food, budget, ai, oil, paperify, skiing)}
+for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify", "skiing"]):
     ALL[name]()
 print(sorted(p.name for p in OUT.iterdir()))

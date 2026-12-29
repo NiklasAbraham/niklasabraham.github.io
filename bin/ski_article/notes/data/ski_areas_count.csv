@@ -1,0 +1,71 @@
+country,season,count,definition,source_url,status
+Austria,2003/04 context,255,"Ski stations and centres, OECD table 1, undated inventory",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Austria,2007 study,228,"Alpine study sample, regular operations, 3+ non-child lifts and 5+ km, Germany Bavaria only",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+China,2023/24,719,All operating snow areas in Wu table 9,https://pdf.dfcfw.com/pdf/H3_AP202511251788090029_1.pdf?1764088754000.pdf=,opened
+China,2024/25,748,All operating snow areas in Wu table 9,https://pdf.dfcfw.com/pdf/H3_AP202511251788090029_1.pdf?1764088754000.pdf=,opened
+France,1951–2020,186,Cumulative closed ski sites,https://www.tameteo.com/actualites/actualite/combien-de-domaines-de-ski-on-ferme-en-france-puis-1951-la-reponse-va-vous-etonner.html,opened
+France,1951–2025,204,Cumulative closed ski sites,https://www.tameteo.com/actualites/actualite/combien-de-domaines-de-ski-on-ferme-en-france-puis-1951-la-reponse-va-vous-etonner.html,opened
+France,2003/04 context,308,"Ski stations and centres, OECD table 1, undated inventory",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+France,2007 study,148,"Alpine study sample, regular operations, 3+ non-child lifts and 5+ km, Germany Bavaria only",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+France,2022,3,Site closures that year,https://www.tameteo.com/actualites/actualite/combien-de-domaines-de-ski-on-ferme-en-france-puis-1951-la-reponse-va-vous-etonner.html,opened
+France,2023,7,Site closures that year,https://www.tameteo.com/actualites/actualite/combien-de-domaines-de-ski-on-ferme-en-france-puis-1951-la-reponse-va-vous-etonner.html,opened
+France,2024,5,Site closures that year,https://www.tameteo.com/actualites/actualite/combien-de-domaines-de-ski-on-ferme-en-france-puis-1951-la-reponse-va-vous-etonner.html,opened
+France,2025,3,Site closures that year,https://www.tameteo.com/actualites/actualite/combien-de-domaines-de-ski-on-ferme-en-france-puis-1951-la-reponse-va-vous-etonner.html,opened
+Germany,2007 study,39,"Alpine study sample, regular operations, 3+ non-child lifts and 5+ km, Germany Bavaria only",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Italy,2003/04 context,200,"Ski stations and centres, OECD table 1, undated inventory",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Italy,2007 study,87,"Alpine study sample, regular operations, 3+ non-child lifts and 5+ km, Germany Bavaria only",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Italy,2020,132,"Impianti dismessi, inventory of disused installations (read off graph)",https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary
+Italy,2021,180,"Impianti dismessi, inventory of disused installations (read off graph)",https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary
+Italy,2022,234,"Impianti dismessi, inventory of disused installations (read off graph)",https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary
+Italy,2023,249,"Impianti dismessi, inventory of disused installations (read off graph)",https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary
+Italy,2024,260,"Impianti dismessi, inventory of disused installations (read off graph)",https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary
+Italy,2025,265,"Impianti dismessi, inventory of disused installations (read off graph)",https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary
+Italy,2026,273,"Impianti dismessi, inventory of disused installations (read off graph)",https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary
+Switzerland,2003/04 context,230,"Ski stations and centres, OECD table 1, undated inventory",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Switzerland,2007 study,164,"Alpine study sample, regular operations, 3+ non-child lifts and 5+ km, Germany Bavaria only",https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Switzerland,2024/25,7,"Remained shut for season, not necessarily permanent",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Switzerland,2025/26,12,"Remained shut for season, not necessarily permanent",https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+USA,1982/83,735,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1983/84,735,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1984/85,727,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1985/86,709,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1986/87,674,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1987/88,622,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1988/89,611,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1989/90,591,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1990/91,569,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1991/92,546,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1992/93,529,"Operating ski areas, Kottke (read off graph)",https://www.skicanada.org/wp-content/uploads/2019/02/Model-for-Growth-2017-18-season.pdf,opened
+USA,1993/94,518,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,1994/95,520,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,1995/96,519,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,1996/97,507,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,1997/98,521,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,1998/99,509,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,1999/00,503,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2000/01,489,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2001/02,493,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2002/03,490,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2003/04,494,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2004/05,492,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2005/06,478,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2006/07,485,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2007/08,481,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2008/09,473,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2009/10,471,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2010/11,486,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2011/12,474,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2012/13,478,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2013/14,470,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2014/15,470,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2015/16,464,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2016/17,481,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2017/18,472,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2018/19,476,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2019/20,470,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2020/21,463,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2021/22,473,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2022/23,480,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2023/24,484,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2024/25,494,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary
+USA,2025/26,487,Operating mechanized downhill areas,https://www.nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Number_of_Ski_Areas_in_Operation_2025-26.pdf,primary

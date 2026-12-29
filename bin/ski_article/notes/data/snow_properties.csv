@@ -1,0 +1,95 @@
+material,period,property,unit,min,max,value,scope,source
+fresh,2008,density,kg/m3,10,200,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+fresh,2008,SSA,m2/kg,35,160,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+fresh,2008,thermal conductivity,W/(m K),0.03,0.12,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+decomposing,2008,density,kg/m3,60,250,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+decomposing,2008,SSA,m2/kg,15,90,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+decomposing,2008,thermal conductivity,W/(m K),0.06,0.2,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+rounded,2008,density,kg/m3,150,350,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+rounded,2008,SSA,m2/kg,11,30,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+rounded,2008,thermal conductivity,W/(m K),0.08,0.3,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+windpack,2008,density,kg/m3,300,600,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+windpack,2008,SSA,m2/kg,15,38,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+windpack,2008,thermal conductivity,W/(m K),0.2,0.6,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+facets,2008,density,kg/m3,130,300,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+facets,2008,SSA,m2/kg,8,45,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+facets,2008,thermal conductivity,W/(m K),,,0.08,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+depth hoar,2008,density,kg/m3,150,280,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+depth hoar,2008,SSA,m2/kg,7,22,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+depth hoar,2008,thermal conductivity,W/(m K),0.03,0.15,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+melt-freeze crust,2008,density,kg/m3,150,400,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+melt-freeze crust,2008,SSA,m2/kg,2,5,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+melt-freeze crust,2008,thermal conductivity,W/(m K),0.1,0.6,,top 50 cm Table 1,https://acp.copernicus.org/articles/8/171/2008/acp-8-171-2008.pdf
+natural,2019,density,kg/m3,50,250,100,typical and mean,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+machine,2019,density,kg/m3,350,550,,typical,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+machine dry,2019,density,kg/m3,,,400,approximate,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+groomed natural,2019,density,kg/m3,,,350,freshly prepared,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+downhill,2010/11,density,kg/m3,672,912,,Lake Louise profile Fig 1.2,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+downhill,2011/12,density,kg/m3,294,517,,Lake Louise profile Fig 1.2,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+ice,2019,density,kg/m3,,,917,pore-free 0 C,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+new snow,2019,thermal conductivity,W/(m K),,,0.05,100 kg/m3,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+piste,2019,thermal conductivity,W/(m K),,,0.6,500 kg/m3,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+ice,2019,thermal conductivity,W/(m K),,,2.21,0 C,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 200 um,2019,fall,s,,,14.7,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 200 um,2019,freeze Tw -4 C,s,,,3.5,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 200 um,2019,freeze Tw -9 C,s,,,1.7,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 200 um,2019,freeze Tw -16 C,s,,,1.1,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 300 um,2019,fall,s,,,8.7,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 300 um,2019,freeze Tw -4 C,s,,,6.3,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 300 um,2019,freeze Tw -9 C,s,,,3.2,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 300 um,2019,freeze Tw -16 C,s,,,2,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 400 um,2019,fall,s,,,6.7,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 400 um,2019,freeze Tw -4 C,s,,,11.9,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 400 um,2019,freeze Tw -9 C,s,,,4.6,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 400 um,2019,freeze Tw -16 C,s,,,2.9,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 500 um,2019,fall,s,,,5.3,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 500 um,2019,freeze Tw -9 C,s,,,6.1,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 500 um,2019,freeze Tw -16 C,s,,,3.7,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 600 um,2019,fall,s,,,4.6,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 600 um,2019,freeze Tw -9 C,s,,,7.8,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 600 um,2019,freeze Tw -16 C,s,,,5,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 700 um,2019,fall,s,,,4,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+drop 700 um,2019,freeze Tw -16 C,s,,,6.1,10 m model Fig 1.35 read off graph,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+new natural dry,2019,albedo,%,80,95,,Table 2.3,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+machine dry,2019,albedo,%,72,78,,Table 2.3,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+old,2019,albedo,%,70,80,,Table 2.3,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+wet,2019,albedo,%,50,70,,Table 2.3,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+dirty,2019,albedo,%,18,41,,Table 2.3,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+Technoalpin V3ee,February 10 2015,unrecovered input,%,,,28,Rinerhorn 5.5 h 0.5 L/s 9.8 m3 water 17.3 m3 deposited snow 587 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 15 2015,unrecovered input,%,,,32.9,Rinerhorn 7 h 1.1 L/s 28.5 m3 water 45.7 m3 deposited snow 777 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 17 2015,unrecovered input,%,,,15,Rinerhorn 7 h 1.1 L/s 28.9 m3 water 55.9 m3 deposited snow 803 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 19 2015,unrecovered input,%,,,16.1,Rinerhorn 7 h 1.1 L/s 28.8 m3 water 53.5 m3 deposited snow 1058 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 25 2015,unrecovered input,%,,,30.3,Rinerhorn 6.5 h 2 L/s 47.5 m3 water 66.3 m3 deposited snow 1900 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,March 12 2015,unrecovered input,%,,,20.8,Rinerhorn 7.5 h 1.1 L/s 29.8 m3 water 53.1 m3 deposited snow 589 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,January 21 2016,unrecovered input,%,,,8.1,Rinerhorn 13 h 2.5 L/s 117.7 m3 water 237.9 m3 deposited snow 2013 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,February 11 2016,unrecovered input,%,,,11.3,Rinerhorn 11 h 1.67 L/s 65.4 m3 water 130.7 m3 deposited snow 1472 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,March 10 2016,unrecovered input,%,,,7.2,Rinerhorn 8.5 h 0.83 L/s 25.5 m3 water 50.6 m3 deposited snow 748 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,December 07 2016,unrecovered input,%,,,35.2,Rinerhorn 15 h 0.83 L/s 44.4 m3 water 70.0 m3 deposited snow 1081 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,December 14 2016,unrecovered input,%,,,29.4,Rinerhorn 13.5 h 0.83 L/s 40.6 m3 water 68.2 m3 deposited snow 794 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,February 09 2017,unrecovered input,%,,,13.5,Rinerhorn 13.5 h 0.83 L/s 40.1 m3 water 79.2 m3 deposited snow 1086 m2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 10 2015,density,kg/m3,,,410,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 15 2015,density,kg/m3,,,418,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 17 2015,density,kg/m3,,,440,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 19 2015,density,kg/m3,,,453,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,February 25 2015,density,kg/m3,,,500,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Technoalpin V3ee,March 12 2015,density,kg/m3,,,444,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,January 21 2016,density,kg/m3,,,455,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,February 11 2016,density,kg/m3,,,443,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,March 10 2016,density,kg/m3,,,467,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,December 07 2016,density,kg/m3,,,411,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,December 14 2016,density,kg/m3,,,421,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+Bächler NESSy,February 09 2017,density,kg/m3,,,437,Rinerhorn heap mean Table 2,https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2019.00078/full
+supplemented piste,2000,snow-free onset delay,d,,,17,Swiss paired sites,https://www.dora.lib4ri.ch/wsl/islandora/object/wsl%3A2732/datastream/PDF/Rixen-2004-Ground_temperatures_under_ski_pistes-%28published_version%29.pdf
+supplemented piste,2001,snow-free onset delay,d,,,17,Swiss paired sites,https://www.dora.lib4ri.ch/wsl/islandora/object/wsl%3A2732/datastream/PDF/Rixen-2004-Ground_temperatures_under_ski_pistes-%28published_version%29.pdf
+sieved rounded snow,2013,penetration force,N,,,0.4,initial at -10 C sample K 357 kg/m3,https://www.cambridge.org/core/journals/journal-of-glaciology/article/experimental-and-numerical-investigation-of-the-sintering-rate-of-snow/0EE38666F876660D5D5176418E1A8356
+sieved rounded snow,2013,penetration force,N,,,1.4,about 7 h at -10 C sample K 357 kg/m3,https://www.cambridge.org/core/journals/journal-of-glaciology/article/experimental-and-numerical-investigation-of-the-sintering-rate-of-snow/0EE38666F876660D5D5176418E1A8356
+compacted 300 kg/m3,2026,cohesion,kPa,,,25.73,5 d at -10 C,https://tc.copernicus.org/articles/20/4401/2026/
+compacted 650 kg/m3,2026,cohesion,kPa,,,161.85,5 d at -10 C,https://tc.copernicus.org/articles/20/4401/2026/
+compacted 550 kg/m3,2026,cohesion,kPa,,,115.4,15 d at -25 C,https://tc.copernicus.org/articles/20/4401/2026/
+compacted 550 kg/m3,2026,cohesion,kPa,,,183.72,15 d at -5 C,https://tc.copernicus.org/articles/20/4401/2026/
+V3ee,2019,SSA per ice volume,1/mm,,,15.7,10 m from lance Fig 1.44,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+V3ee,2019,SSA per ice volume,1/mm,,,21.8,19 m from lance Fig 1.44,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+downhill,2010/11,density,kg/m3,,,805,Lake Louise CT sample mean Fig 1.2,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+downhill,2010/11,density,kg/m3,,,784,Beaver Creek CT sample mean Fig 1.2,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+downhill,2010/11,density,kg/m3,,,577,Åre CT sample mean Fig 1.2,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf
+downhill,2011/12,density,kg/m3,,,424,Lake Louise CT sample mean Fig 1.2,https://www.stnet.ch/app/uploads/2025/10/PDF.pdf

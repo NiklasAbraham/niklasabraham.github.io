@@ -1,0 +1,108 @@
+country,season,value,currency,unit,definition,source
+Austria,2003/04,901,EUR,million,Transport facilities turnover as published by OECD table 1,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+Austria,2003/04,18.06,EUR,per skier-day,Calculated from OECD table 1,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+Austria,2008/09,1160,EUR,million,Kassenumsatz (winter till receipts),https://www.kfv.at/wp-content/uploads/2019/03/Studie-Bergsport_J%C3%A4nner2018.pdf
+Austria,2010/11,1116,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2011/12,1148,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2012/13,1244,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2013/14,1170,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2014/15,1258,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2015/16,1303,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2016/17,1353,EUR,million,Kassenumsatz (winter till receipts),https://www.kfv.at/wp-content/uploads/2019/03/Studie-Bergsport_J%C3%A4nner2018.pdf
+Austria,2016/17,1413,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2017/18,1508,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2018/19,1549,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2019/20,1409,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2020/21,144,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2021/22,1386,EUR,million,"Kassenumsatz winter, slide 4 (read off graph)",https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf
+Austria,2023/24,163.8,EUR,million,"Fischer Sports Group global turnover FY February, equipment company",https://www.fischersports.com/ueber-fischer-sports/das-sind-wir/
+Austria,2024/25,1960,EUR,million,"May update, Nov–Mar reporting window, Kassenumsatz",https://www.ots.at/presseaussendung/OTS_20250506_OTS0036/hoerl-skierlebnis-oesterreich-weiterhin-auf-weltweitem-topniveau
+Austria,2024/25,136.2,EUR,million,"Fischer Sports Group global turnover FY February, equipment company",https://www.fischersports.com/ueber-fischer-sports/das-sind-wir/
+Austria,2025/26,2650,EUR,million,"Winter gross turnover, November 2026 data",https://www.wko.at/transport-verkehr/seilbahnen/zahlendatenfakten
+Austria,2025/26,50.19,EUR,per first entry,Calculated gross turnover per first entry,https://www.wko.at/transport-verkehr/seilbahnen/zahlendatenfakten
+Austria,2025/26,145.4,EUR,million,"Fischer Sports Group global turnover FY February, equipment company",https://www.fischersports.com/ueber-fischer-sports/das-sind-wir/
+France,2001/02,1060,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2002/03,1200,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2003/04,1240,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2003/04,970,EUR,million,Transport facilities turnover as published by OECD table 1,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+France,2003/04,17.70,EUR,per skier-day,Calculated from OECD table 1,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+France,2004/05,1240,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2005/06,1270,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2006/07,1150,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2007/08,1270,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2008/09,1390,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2009/10,1350,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2010/11,1290,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2011/12,1350,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2012/13,1450,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2013/14,1450,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2014/15,1440,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2015/16,1440,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2016/17,1450,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2017/18,1530,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2018/19,1540,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2019/20,1320,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2021/22,1580,EUR,million,"Approximate constant-euro ski area turnover, figure 10 p.59, base year unspecified (read off graph to ~10m)",https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf
+France,2022/23,1600,EUR,million,"Public lift service turnover, rounded",https://www.ccomptes.fr/sites/default/files/2024-03/20240312-RPA-2024-ENPA-stations-montagne.pdf
+France,2024/25,594.2,EUR,million,CDA Ski Areas & Outdoor Activities sales,https://news.compagniedesalpes.com/download/?n=CDA%20-%20PR%20-%20FY%202025-2026%20-%20VA-pdf&picid=17697
+France,2025/26,632.8,EUR,million,CDA Ski Areas & Outdoor Activities sales,https://news.compagniedesalpes.com/download/?n=CDA%20-%20PR%20-%20FY%202025-2026%20-%20VA-pdf&picid=17697
+Germany,2024/25,152.7,EUR,million,VDS winter net transport receipts,https://www.seilbahnen.de/wp-content/uploads/Pressemappe-VDS-Pressekonferenz-2025.pdf
+Germany,2024/25,25.45,EUR,per first entry,VDS rounded winter receipts divided by 6m entries,https://www.seilbahnen.de/wp-content/uploads/Pressemappe-VDS-Pressekonferenz-2025.pdf
+Germany,2025/26,137.7,EUR,million,VDS Trendmonitor winter net sales,https://www.seilbahnen.de/2026/10/29/deutsche-seilbahntagung-im-fichtelgebirge/
+Germany,summer 2024,113.1,EUR,million,VDS summer net transport receipts,https://www.seilbahnen.de/wp-content/uploads/Pressemappe-VDS-Pressekonferenz-2025.pdf
+Italy,2003/04,431,EUR,million,Transport facilities turnover as published by OECD table 1,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+Italy,2003/04,15.96,EUR,per skier-day,Calculated from OECD table 1,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+Multinational,2023/24,1442.784,USD,million,Vail Mountain lift revenue FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Multinational,2023/24,2544.370,USD,million,Vail Mountain total sales FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Multinational,2023/24,82.14,USD,per visit,Vail Mountain effective ticket price FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Multinational,2024/25,1503.187,USD,million,Vail Mountain lift revenue FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Multinational,2024/25,2629.873,USD,million,Vail Mountain total sales FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Multinational,2024/25,85.09,USD,per visit,Vail Mountain effective ticket price FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Multinational,2025/26,1451.068,USD,million,Vail Mountain lift revenue FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Multinational,2025/26,2503.184,USD,million,Vail Mountain total sales FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Multinational,2025/26,94.85,USD,per visit,Vail Mountain effective ticket price FY July,https://www.sec.gov/Archives/edgar/data/812011/000081201126000049/mtn-20260731.htm
+Sweden/Norway,2024/25,4574,SEK,million,SkiStar net sales FY August,https://investor.skistar.com/en/pressreleases/skistar-ab-year-end-report-september-2025-august-2026
+Sweden/Norway,2025/26,4954,SEK,million,SkiStar net sales FY August,https://investor.skistar.com/en/pressreleases/skistar-ab-year-end-report-september-2025-august-2026
+Switzerland,2003/04,588,EUR,million,Transport facilities turnover as published by OECD table 1,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+Switzerland,2003/04,21.00,EUR,per skier-day,Calculated from OECD table 1,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf
+Switzerland,2007/08,869,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2008,13,CHF,percent,Summer share of passenger revenue,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2008/09,885,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2009/10,848,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2010/11,827,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2011/12,741,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2012/13,756,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2013/14,740,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2014/15,709,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2015/16,646,CHF,million,Winter passenger transport (read off graph),https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2016/17,651,CHF,million,Winter transport receipts (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2016/17,33.1,CHF,per skier-day,Collected incl VAT (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2017/18,698,CHF,million,Winter transport receipts (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2017/18,32.1,CHF,per skier-day,Collected incl VAT (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2018/19,758,CHF,million,Winter transport receipts (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2018/19,32.8,CHF,per skier-day,Collected incl VAT (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2019/20,665,CHF,million,Winter transport receipts (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2019/20,35.5,CHF,per skier-day,Collected incl VAT (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2020/21,595,CHF,million,Winter transport receipts (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2020/21,31.9,CHF,per skier-day,Collected incl VAT (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2021/22,828,CHF,million,Winter transport receipts (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2021/22,35.1,CHF,per skier-day,Collected incl VAT (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2021/22,129.564,CHF,million,Weisse Arena group net sales,https://www.weissearena.com/konzernzahlen-im-detail/
+Switzerland,2022/23,741,CHF,million,Winter transport receipts (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2022/23,35.8,CHF,per skier-day,Collected incl VAT (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2022/23,120.587,CHF,million,Weisse Arena group net sales,https://www.weissearena.com/konzernzahlen-im-detail/
+Switzerland,2023/24,828,CHF,million,Winter transport receipts (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2023/24,38.7,CHF,per skier-day,Collected incl VAT (read off graph),https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2023/24,30,CHF,percent,Summer share of passenger revenue,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf
+Switzerland,2023/24,116.112,CHF,million,Weisse Arena group net sales,https://www.weissearena.com/konzernzahlen-im-detail/
+Switzerland,2023/24,50,CHF,million,Titlis year-round transport revenue,https://www.titlis.ch/de/ad-hoc-mitteilung-gemaess-art-53-kr-die-titlis-bergbahnen-veroeffentlichen-den-geschaeftsbericht-2024-25
+Switzerland,2024/25,901.782836,CHF,million,Winter transport receipts,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2024/25,37.04,CHF,per skier-day,Collected incl VAT,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf
+Switzerland,2024/25,123.880,CHF,million,Weisse Arena group net sales,https://www.weissearena.com/konzernzahlen-im-detail/
+Switzerland,2024/25,53.3,CHF,million,Titlis year-round transport revenue,https://www.titlis.ch/de/ad-hoc-mitteilung-gemaess-art-53-kr-die-titlis-bergbahnen-veroeffentlichen-den-geschaeftsbericht-2024-25
+Switzerland,2025,216,CHF,million,Jungfrau group transport revenue all segments,https://media.jungfrau.ch/image/upload/v1779784247/fileadmin/Corporate/Unterlagen%20GV/JBH-GV_2026.pdf?v=1779784247
+Switzerland,2025/26,895.8,CHF,million,Estimated winter transport receipts,https://www.seilbahnen.org/news/saisonbilanz-2025-26-wintersaison-bleibt-auf-hohem-niveau
+Switzerland,2025/26,37.65,CHF,per skier-day,Average collected per skier-day incl. VAT,https://www.seilbahnen.org/news/saisonbilanz-2025-26-wintersaison-bleibt-auf-hohem-niveau
+Switzerland,2025/26,123.827,CHF,million,Weisse Arena group net sales,https://www.weissearena.com/konzernzahlen-im-detail/
+Switzerland,2025/26,70.5,CHF,million,Zermatt winter transport revenue,https://www.matterhornparadise.ch/en/about/news/zermatt-bergbahnen-ag-continues-its-record-breaking-run_news_5214733
+Switzerland,summer 2025,26.1,CHF,million,Zermatt passenger revenue,https://www.matterhornparadise.ch/en/about/news/zermatt-bergbahnen-ag-continues-its-record-breaking-run_news_5214733

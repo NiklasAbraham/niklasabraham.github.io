@@ -1,0 +1,10 @@
+You are a researcher for a long, factual blog article "Skiing, taken apart: the mountains, the machines, the snow, the money and the ski" (English, for a scientist who knows none of these trades). Parts: how Europe's mountains formed (focus Alps); how a ski area is built and run (year, night, slopes, lifts, groomers); natural against machine-made snow; the economics over the decades; climate change; the ski itself.
+Today is 29 December 2026. Use live web search and open the primary sources (peer-reviewed papers, statistical offices, industry associations, manufacturers' data sheets, company annual reports, government reports).
+Rules:
+- Write ONE Markdown file at the path named below in the current directory; save it early and extend it. Time limit: 30 minutes, then finish with what you have.
+- Every number or claim: one bullet, with value, unit, date, scope, and right behind it (source title, publisher, date, URL, status) where status is primary (you opened the original), opened (you opened a secondary page) or snippet (search excerpt only). Never call a snippet opened.
+- Where sources conflict, list both. Where something is unknown or disputed say so. Say what is defined how (skier visit, ski area, snowmaking share of slope AREA against share of RESORTS). Look for the LATEST state (up to winter 2025/26 and December 2026); older figures get their year and season.
+- Every time series goes additionally into a CSV in notes/data/ (header line, one source column with the URL per row, no invented or interpolated values; mark values read off a graph as "read off graph").
+- Only stable, working URLs; check that each opens.
+- End with a section "## Refs" : a YAML list, one line per source used, each URL in double quotes, exactly in this form: - {key: short-slug, short: "Short label", pub: "Publisher", title: "Exact page or document title", date: "YYYY-MM or YYYY", url: "https://...", status: primary|opened|snippet}
+- No prose essay: dense bullets under headings. Do not edit any other file. No git.

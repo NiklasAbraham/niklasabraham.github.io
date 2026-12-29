@@ -1,0 +1,4 @@
+winter_year,country,comparison,head_injury_or,ci95_low,ci95_high,potentially_severe_or,severe_ci95_low,severe_ci95_high,source
+2002,Norway,helmet vs no helmet among reported injuries,0.45,0.34,0.60,0.44,0.28,0.68,https://bjsm.bmj.com/content/51/1/44
+2010,Norway,helmet vs no helmet among reported injuries,0.79,0.63,0.98,0.74,0.57,0.97,https://bjsm.bmj.com/content/51/1/44
+2011,Norway,helmet vs no helmet among reported injuries,0.80,0.60,1.06,0.67,0.47,0.96,https://bjsm.bmj.com/content/51/1/44

@@ -1,0 +1,23 @@
+.stl-one .si-stage{outline-offset:-3px}
+.stl-one .si-stage svg{overflow:hidden}
+.stl-one [data-n]{cursor:pointer}
+.stl-one .ln{fill:none;stroke:var(--anatomy-hi);stroke-width:var(--anatomy-weight);vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+.stl-one .t-mid{stroke:#7f8aa0}.stl-one .t-lo{stroke:#adb5c4}
+.stl-one .cut{fill:#f5f7fa}.stl-one .cut2{fill:#e3e7ee}.stl-one .metal{fill:#cdd4df}.stl-one .void{fill:#c3cad6}
+.stl-one .hl{stroke-width:.6px;stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.stl-one .cavity{--anatomy-shade-0:#aab3c2;--anatomy-shade-1:#afb8c6;--anatomy-shade-2:#b4bcca;--anatomy-shade-3:#b8c0cd;--anatomy-top:#bcc4d0}
+.stl-one [data-lit]{--anatomy-weight:1.15px;--anatomy-hi:#04204b;--anatomy-mid:#04204b}.stl-one [data-lit] .hl{stroke-width:1.15px}
+.stl-one .si-ctrl{gap:.55rem 1.6rem;padding:.65rem .9rem .5rem}
+.stl-one .si-ctrl label{display:grid;grid-template-columns:1fr auto;flex:1 1 190px;gap:0 .6rem}.stl-one .si-ctrl output{min-width:0;grid-column:2;grid-row:1;text-align:right}
+.stl-one .si-ctrl input[type=range]{grid-column:1/3;width:100%;height:24px;margin:0}
+.stl-one .si-ctrl button:disabled{color:#a3adbd;cursor:default;border-color:#e6eaf1}
+.stl-one .s1-cells{display:flex;flex-wrap:wrap;align-items:baseline;gap:.3rem 1.7rem;padding:.7rem .9rem .1rem;border-top:1px solid #e6eaf1;font:500 .72rem/1.4 var(--anatomy-mono);color:#7d889d}
+.stl-one .s1-of{flex-basis:100%}
+.stl-one .s1-cell{display:inline-grid;gap:.05rem}.stl-one .s1-cell i{font-style:normal;color:#4a5670}.stl-one .s1-cell b{font-weight:600;font-size:1.02rem;color:#04204b;font-variant-numeric:tabular-nums}
+.stl-one .s1-say{margin:0;padding:.4rem .9rem .75rem;font:400 .92rem/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#04204b;min-height:3.1em;box-sizing:content-box}
+.stl-one .s1-say b{font-weight:600}
+.stl-one .si-foot{min-height:2.2em}.stl-one .si-hint{flex:0 1 auto}.stl-one .si-read{flex:1 1 60%;text-align:right}
+.stl-one .s1-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media (max-width:620px){.stl-one .si-ctrl label{flex-basis:100%}.stl-one .si-ctrl input[type=range]{height:30px}.stl-one .s1-cells{gap:.45rem 1.1rem}.stl-one .s1-cell b{font-size:.95rem}.stl-one .s1-say{min-height:6.2em}.stl-one .si-foot{min-height:4.6em}.stl-one .si-read{text-align:left;flex-basis:100%}}
+
+.stl-one .si-stage svg{will-change:transform;pointer-events:none}.stl-one .si-stage svg>g{pointer-events:auto}.stl-one .si-stage svg.over{position:absolute;left:0;top:0;height:100%}

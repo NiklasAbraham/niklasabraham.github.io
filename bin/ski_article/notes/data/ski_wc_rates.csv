@@ -1,0 +1,11 @@
+period,event,injuries,runs,injuries_per_1000_runs,ci95_low,ci95_high,source
+2006-2012,DH,113,6241,18.1,14.8,21.4,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2012-2015,DH,37,2782,13.3,9.0,17.6,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2006-2012,SG,49,4399,11.1,8.0,14.3,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2012-2015,SG,21,2022,10.4,5.9,14.8,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2006-2012,GS,59,6903,8.5,6.4,10.7,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2012-2015,GS,25,3852,6.5,3.9,9.0,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2006-2012,SL,40,9946,4.0,2.8,5.3,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2012-2015,SL,10,4728,2.1,0.8,3.4,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2006-2012,all,261,27489,9.5,8.3,10.6,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf
+2012-2015,all,93,13384,6.9,5.5,8.4,https://www.ostrc.no/globalassets/publications/haaland_2015_bjsm_injury-rate-and-injury-patterns-in-fis-world-cup-alpine-skiing-2006-2015.pdf

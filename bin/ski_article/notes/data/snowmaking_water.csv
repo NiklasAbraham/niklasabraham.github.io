@@ -1,0 +1,153 @@
+country,region,year,water_million_m3,water_million_m3_upper,m3_per_ha,electricity_GWh,electricity_GWh_upper,reservoirs,capacity_million_m3,source_url,status,note
+Australia,Mt Buller,2025,0.21,0.25,,,,2,0.17,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,range; file vintage
+Australia,Mt Hotham,2025,0.124,,,,,,0.029,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,five-year mean; file vintage
+Australia,Thredbo,2025,0.243,,,,,,,https://protectourwinters.org.au/wp-content/uploads/2025/07/Our_Changing_Snowscapes_July25.pdf,primary,five-year mean; file vintage
+Austria,,2013,50,,,180,,420,,https://www.parlament.gv.at/dokument/XXIV/AB/12960/fnameorig_287220.html,primary,association estimate in ministerial reply
+Austria,,2019,,,3000,,,,,https://www.parlament.gv.at/dokument/XXVI/AB/2416/imfname_737058.pdf,primary,annual industry benchmark; 15000 kWh/ha
+Austria,,2026,48,,,,,459,,https://www.wko.at/transport-verkehr/seilbahnen/beschneiung,primary,industry annual estimate; same page also says 455 reservoirs
+Austria,,2026,48.9,53.4,2749–3002,260,309,,,https://www.fact.tirol/en/article/snowmaking-in-austria-resource-consumption-and-greenhouse-gas-emissions/,opened,survey extrapolation; publication year
+Austria,Alpine comparison,2026,52,,3000,278,629,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"2026 synthesis of mixed years; Alpine comparison; model at 3000 m3/ha, 57 cm snow"
+Canada,,2050s,,,,,,,,https://ideas.repec.org/a/taf/rcitxx/v27y2024i10p1613-1630.html,opened,published scenario change +55% to +97% vs 43.4 million m3; absolute volumes not supplied
+Canada,Four provinces,1981–2010,43.4,,,478,,,,https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content,primary,model baseline
+Canada,Four provinces,2050s,66.7,81.1,,,,,,https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content,primary,model low to high; results text; high conflicts with discussion
+Canada,Four provinces,2050s,78.6,,,,,,,https://dspacemainprd01.lib.uwaterloo.ca/server/api/core/bitstreams/eefbf360-7dbb-4fdd-ae49-04cea80b0ed3/content,primary,alternative high in discussion
+Europe,12 countries,1961–1990,103,,,309,,,,https://www.stnet.ch/app/uploads/2025/09/2023_Francois_SnowWaterEnergyChallengeEuropeanSkiTourism.pdf,primary,model only; 50% equipment; P10–P90 water 90–119; electricity ±103
+France,,2003/04,,,,,,,,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,18500 kWh/ha; NA kWh/m3 water; volume sprayed
+France,,2004/05,,,,,,,,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,25200 kWh/ha; 7.2 kWh/m3 water; volume sprayed
+France,,2005/06,,,,,,,,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,18400 kWh/ha; 5.2 kWh/m3 water; volume sprayed
+France,,2006/07,,,,,,,,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,19900 kWh/ha; 6 kWh/m3 water; volume sprayed
+France,,2007/08,19,,,140,,,,https://igedd.documentation.developpement-durable.gouv.fr/documents/Affaires-0005626/006332-01_rapport.pdf,primary,26200 kWh/ha; 7.4 kWh/m3 water; volume sprayed
+France,,2016/17,,,3500,,,,,https://www.entreprises.gouv.fr/files/files/Actualites/2025/20250423-dge-plan-eau-sport.pdf,primary,79 respondents; per equipped hectare
+France,,2021/22–2022/23,25,,,,,,,https://www.entreprises.gouv.fr/files/files/Actualites/2025/20250423-dge-plan-eau-sport.pdf,primary,DSF 2024; plan footnotes 6–7
+France,Alpine comparison,2026,32,,3000,170,384,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"2026 synthesis of mixed years; Alpine comparison; model at 3000 m3/ha, 57 cm snow"
+France,Avoriaz,2025,,,,,,3,0.128,https://www.alpine-space.eu/wp-content/uploads/2025/09/D1.1.1_Report_on_the_status_quo_at_the_pilots.pdf,primary,excludes construction
+France,Avoriaz,2080,0.26,,,,,,,https://www.alpine-space.eu/wp-content/uploads/2025/09/D1.1.1_Report_on_the_status_quo_at_the_pilots.pdf,primary,read off graph fig 9; approximate trend near 2080 RCP2.6
+France,Avoriaz,2080,0.29,,,,,,,https://www.alpine-space.eu/wp-content/uploads/2025/09/D1.1.1_Report_on_the_status_quo_at_the_pilots.pdf,primary,read off graph fig 9; approximate trend near 2080 RCP4.5
+France,Avoriaz,2080,0.33,,,,,,,https://www.alpine-space.eu/wp-content/uploads/2025/09/D1.1.1_Report_on_the_status_quo_at_the_pilots.pdf,primary,read off graph fig 9; approximate trend near 2080 RCP8.5
+France,French Alps,1986–2005,10,20,,,,,,https://www.inrae.fr/actualites/domaines-skiables-francais-futurs-contrastes-lenneigement-au-21e-siecle,primary,model; 15% equipped
+France,French Alps,2021,,,,,,136,7.3,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,almost 7.3 million m³ capacity
+France,French Alps,2030–2050,40,,,,,,,https://www.inrae.fr/actualites/domaines-skiables-francais-futurs-contrastes-lenneigement-au-21e-siecle,primary,model; 45% equipped; 25–50 range
+France,Savoie,2010/11,8.0,,,,,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 6; approximate total abstraction
+France,Savoie,2011/12,5.5,,,,,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 6; approximate total abstraction
+France,Savoie,2015/16,7.2,,,,,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 6; approximate total abstraction
+France,Savoie,2016/17,8.7,,,,,,,https://www.eaufrance.fr/sites/default/files/2019-03/datalab-essentiel-168-eau-stations-ski-2019-03.pdf,primary,read off graph 6; approximate total abstraction
+Germany,Alpine comparison,2026,3,,3000,,,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"2026 synthesis of mixed years; Alpine comparison; model at 3000 m3/ha, 57 cm snow"
+Germany,Garmisch-Classic,2025,,,,,,2,,https://www.alpine-space.eu/wp-content/uploads/2025/09/D1.1.1_Report_on_the_status_quo_at_the_pilots.pdf,primary,summer filled
+Italy,,2026,,,,,,169,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"satellite inventory covering 1.99 million m² of water surface, excluding smaller facilities"
+Italy,,2026,,,,,,169,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,1990852 m2; surface not storage
+Italy,Abruzzo,2026,,,,,,9,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,69626 m2 surface; capacity unknown
+Italy,Alpine comparison,2026,61,,3000,324,733,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"2026 synthesis of mixed years; Alpine comparison; model at 3000 m3/ha, 57 cm snow"
+Italy,Aosta Valley,2026,,,,,,13,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,864504 m2 surface; capacity unknown
+Italy,Emilia-Romagna,2026,,,,,,4,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,22350 m2 surface; capacity unknown
+Italy,Friuli Venezia Giulia,2026,,,,,,17,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,122761 m2 surface; capacity unknown
+Italy,La Thuile,2025,,,,,,1,0.12,https://www.alpine-space.eu/wp-content/uploads/2025/09/D1.1.1_Report_on_the_status_quo_at_the_pilots.pdf,primary,Gran Testa
+Italy,Lazio,2026,,,,,,1,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,2562 m2 surface; capacity unknown
+Italy,Lombardy,2026,,,,,,24,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,178211 m2 surface; capacity unknown
+Italy,Marche,2026,,,,,,1,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,3000 m2 surface; capacity unknown
+Italy,Molise,2026,,,,,,1,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,8628 m2 surface; capacity unknown
+Italy,Piedmont,2026,,,,,,23,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,84498 m2 surface; capacity unknown
+Italy,South Tyrol,2000/01,2.7,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2001/02,4.1,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2002/03,4.0,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2003/04,3.9,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2004/05,4.8,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2005/06,5.3,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2006/07,5.3,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2007/08,5.8,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2008,4.9,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2008/09,4.9,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2009,5.3,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2009/10,5.3,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2010,5.8,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2010/11,5.8,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2011,7.1,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2011/12,7.1,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2012,6.1,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2012/13,6.1,,,,,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,reported
+Italy,South Tyrol,2012/13,6.1,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2013,5.9,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2013/14,5.9,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2014,7.2,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2014/15,7.2,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2015,7.7,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2015/16,7.7,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2016,9.7,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2016/17,9.7,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2017,6.37,,2500,,,,,https://assets-eu-01.kc-usercontent.com/b171e015-cbc7-01c2-37ab-6bce92a87191/c9afa7c1-3bf2-4885-a044-e481c2c118b4/Wassernutzungsplan%20Land%20Suedtirol_gesamt_22.06.2017-komprimiert%20%281%29.pdf,primary,estimated from concessions
+Italy,South Tyrol,2017,8.3,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2017/18,8.3,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2018,10.0,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2024-06/South-Tyrol_2020_Annual-Progress-Report.pdf?VersionId=2j_QKNyGtyrN2JlEqZc8u9IgN9_wattx,primary,read off graph fig 33; APAC; single year as printed; approximate
+Italy,South Tyrol,2018/19,10.0,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2019/20,8.2,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2020/21,7.4,,,,,,,https://webassets.eurac.edu/31538/1678895987-stost-2022_full-report.pdf,primary,read off graph fig 23; APAC; approx; winter start on axis; overlaps 2020 report
+Italy,South Tyrol,2021/22,7.7,,,,,,,https://pre-webunwto.s3.eu-west-1.amazonaws.com/s3fs-public/2025-06/2024%20Annual%20Report%20of%20Sustainable%20Tourism%20Observatory%20of%20South%20Tyrol%20%28period%202023%29.pdf?VersionId=z2KFcPr7VgS8rbFw_XQLrWAsI6e3OYF7,primary,reported rounded
+Italy,South Tyrol,2026,8,10,,,,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,estimate at report date; authorised ceiling 12.6
+Italy,Trentino – Madonna di Campiglio,2021/22,0.611,,,,,,,https://www.ski.it/ski/documenti-file/pagine-di-dettaglio/pagine-istituzionali/madonna-di-campiglio/sostenibilit%C3%A0/Report_sostenibilita_2023-2024_Funivie_Madonna_di_Campiglio.pdf,primary,611 ML as printed; surface withdrawal
+Italy,Trentino – Madonna di Campiglio,2022/23,0.611,,,,,,,https://www.ski.it/ski/documenti-file/pagine-di-dettaglio/pagine-istituzionali/madonna-di-campiglio/sostenibilit%C3%A0/Report_sostenibilita_2023-2024_Funivie_Madonna_di_Campiglio.pdf,primary,611 ML as printed; surface withdrawal
+Italy,Trentino – Madonna di Campiglio,2023/24,0.611,,,,,,,https://www.ski.it/ski/documenti-file/pagine-di-dettaglio/pagine-istituzionali/madonna-di-campiglio/sostenibilit%C3%A0/Report_sostenibilita_2023-2024_Funivie_Madonna_di_Campiglio.pdf,primary,611 ML as printed; surface withdrawal
+Italy,Trentino-Alto Adige,2026,,,,,,61,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,574357 m2 surface; capacity unknown
+Italy,Tuscany,2026,,,,,,3,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,4991 m2 surface; capacity unknown
+Italy,Veneto,2026,,,,,,11,,https://www.legambiente.it/wp-content/uploads/2026/03/NeveDiversa2026.pdf,primary,55363 m2 surface; capacity unknown
+Liechtenstein,Alpine comparison,2026,<1,,3000,1,3,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"2026 synthesis of mixed years; Alpine comparison; model at 3000 m3/ha, 57 cm snow"
+Multiple,Alps,2026,187,,3000,997,2253,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,Alpine model; mixed vintages
+Norway,Hemsedal,2015/16,0.480573,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2016/17,0.565254,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2017/18,0.473191,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2018/19,0.484,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/handlingar-arsstamma-2023/skistar-sustainability-report-2022-23.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2019/20,0.404908,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2020/21,0.367465,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2021/22,0.556468,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2022/23,0.277668,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2023/24,0.33899,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Hemsedal,2024/25,0.441668,,,,,,,https://skistar-files.s3.eu-north-1.amazonaws.com/SkiStar_2425_eng_navi.pdf,primary,operator figure
+Norway,Trysil,2015/16,0.432802,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2016/17,0.57748,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2017/18,0.540915,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2018/19,0.72,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/handlingar-arsstamma-2023/skistar-sustainability-report-2022-23.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2019/20,0.806775,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2020/21,0.741164,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2021/22,0.55096,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2022/23,0.563277,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2023/24,0.525795,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Norway,Trysil,2024/25,0.885883,,,,,,,https://skistar-files.s3.eu-north-1.amazonaws.com/SkiStar_2425_eng_navi.pdf,primary,operator figure
+Slovenia,Alpine comparison,2026,3,,3000,14,33,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"2026 synthesis of mixed years; Alpine comparison; model at 3000 m3/ha, 57 cm snow"
+Sweden,Stockholm Hammarbybacken,2019/20,0.001,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,estimated by operator
+Sweden,Stockholm Hammarbybacken,2020/21,0.008,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,estimated by operator
+Sweden,Stockholm Hammarbybacken,2021/22,0.01,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,estimated by operator
+Sweden,Stockholm Hammarbybacken,2022/23,0.01,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,estimated by operator
+Sweden,Stockholm Hammarbybacken,2023/24,0.01,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,estimated by operator
+Sweden,Stockholm Hammarbybacken,2024/25,0.01,,,,,,,https://skistar-files.s3.eu-north-1.amazonaws.com/SkiStar_2425_eng_navi.pdf,primary,estimated
+Sweden,Sälen,2015/16,1.039839,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2016/17,0.897098,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2017/18,1.006692,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2018/19,1.273001,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/handlingar-arsstamma-2023/skistar-sustainability-report-2022-23.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2019/20,1.212308,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2020/21,1.048515,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2021/22,1.534578,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2022/23,1.073013,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2023/24,1.238225,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Sälen,2024/25,1.514724,,,,,,,https://skistar-files.s3.eu-north-1.amazonaws.com/SkiStar_2425_eng_navi.pdf,primary,operator figure
+Sweden,Vemdalen,2015/16,0.622,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2016/17,0.656,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2017/18,0.649523,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2018/19,0.817609,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/handlingar-arsstamma-2023/skistar-sustainability-report-2022-23.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2019/20,0.850782,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2020/21,0.825595,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2021/22,0.827729,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2022/23,0.795961,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2023/24,0.629472,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Vemdalen,2024/25,0.815738,,,,,,,https://skistar-files.s3.eu-north-1.amazonaws.com/SkiStar_2425_eng_navi.pdf,primary,operator figure
+Sweden,Åre,2015/16,1.507766,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2016/17,1.813107,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2017/18,1.546341,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/hallbarhet/sustainability-report-skistar-2017-18.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2018/19,2.008217,,,,,,,https://www.skistar.com/globalassets/dokument-nya-skistar.com/skistar-corporate/corporate/handlingar-arsstamma-2023/skistar-sustainability-report-2022-23.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2019/20,1.611204,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2020/21,1.59796,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2021/22,1.614392,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2022/23,1.57225,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2023/24,1.350436,,,,,,,https://www.skistar.com/contentassets/97a88e5dcaed49eba23ae9e737ef76a8/skistar_sustainability_report_202324.pdf,primary,operator table; excludes hotels
+Sweden,Åre,2024/25,1.336278,,,,,,,https://skistar-files.s3.eu-north-1.amazonaws.com/SkiStar_2425_eng_navi.pdf,primary,operator figure
+Switzerland,,2015,,,,,,80,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"minimum built, 18 more planned"
+Switzerland,Alpine comparison,2026,36,,3000,194,439,,,https://www.cipra.org/media/files/ciprareportartsnow2026_en.pdf/%40%40download/file/CIPRAReportArtSnow2026_en.pdf,opened,"2026 synthesis of mixed years; Alpine comparison; model at 3000 m3/ha, 57 cm snow"
+Switzerland,Andermatt–Sedrun–Disentis,1981–2010,0.3015,,,,,,,https://www.stnet.ch/app/uploads/2025/09/2021_Vorkauf_Andermatt-Sedrun_Climate-scenario-and-future-water-demand.pdf,primary,model baseline
+Switzerland,Andermatt–Sedrun–Disentis,2070–2099,0.54,,,,,,,https://www.stnet.ch/app/uploads/2025/09/2021_Vorkauf_Andermatt-Sedrun_Climate-scenario-and-future-water-demand.pdf,primary,RCP8.5 rounded; no losses

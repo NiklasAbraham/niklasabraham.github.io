@@ -1,0 +1,150 @@
+country,season,visits_million,source_url,status
+Austria,2003/04,49.9,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Austria,2010/11,50,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2011/12,51,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2012/13,54,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2013/14,49,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2014/15,52,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2015/16,52,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2016/17,52,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2017/18,55,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2018/19,54,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2019/20,47,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2020/21,9,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2021/22,44,https://www.wko.at/ktn/transport-verkehr/seilbahnen/wolf.pdf,"primary, read off graph"
+Austria,2024/25,51.9,https://snowbrains.com/the-top-9-countries-with-the-most-skier-visits-in-2024-25/,opened
+Austria,2024/25,50.1,https://www.domaines-skiables.fr/news/bilan-ski-de-la-saison-202425-les-domaines-skiables-fran%C3%A7ais-confirment-leur-attractivit%C3%A9/,primary
+Austria,2025/26,53.7,https://www.domaines-skiables.fr/presse/bilan-de-la-saison-dhiver-202526-la-france-redevient-premieres-destination-mondia/,primary
+Austria,2025/26,52.8,https://www.wko.at/transport-verkehr/seilbahnen/zahlendatenfakten,primary
+Canada,2024/25,19.8,https://snowbrains.com/the-top-9-countries-with-the-most-skier-visits-in-2024-25/,opened
+China,2000,0.3,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2001,0.8,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2002,2,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2003,2.8,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2004,3.5,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2005,4,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2006,4.4,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2007,4.7,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2008,5,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2009,5.5,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2010,6.3,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2011,7,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2012,8,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2013,9,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2014,10.3,https://webunwto.s3-eu-west-1.amazonaws.com/imported_images/42778/1_2_bin_wu_0.pdf,"primary, read off graph"
+China,2023/24,23.08,https://pdf.dfcfw.com/pdf/H3_AP202511251788090029_1.pdf?1764088754000.pdf=,opened
+China,2024/25,26.1,https://snowbrains.com/the-top-9-countries-with-the-most-skier-visits-in-2024-25/,opened
+China,2024/25,26.05,https://pdf.dfcfw.com/pdf/H3_AP202511251788090029_1.pdf?1764088754000.pdf=,opened
+France,1991/92,46.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,1992/93,43.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,1993/94,48.5,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,1994/95,48.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,1995/96,48.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,1996/97,47.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,1997/98,49.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,1998/99,50.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,1999/00,49.5,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2000/01,49.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2001/02,50.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2002/03,52.5,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2003/04,53.5,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2003/04,54.8,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+France,2004/05,52.5,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2005/06,55.6,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2006/07,47.7,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2007/08,54.9,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2008/09,58.6,https://www.domaines-skiables.fr/presse/bilan-de-la-saison-dhiver-202526-la-france-redevient-premieres-destination-mondia/,primary
+France,2009/10,56.6,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2010/11,53.2,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2011/12,55.3,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2012/13,57.6,https://www.domaines-skiables.fr/presse/bilan-de-la-saison-dhiver-202526-la-france-redevient-premieres-destination-mondia/,primary
+France,2012/13,58.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2013/14,55.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2014/15,53.9,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2015/16,52.0,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2016/17,51.1,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2017/18,53.8,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2018/19,53.4,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2019/20,44.9,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2021/22,53.9,https://www.ccomptes.fr/sites/default/files/2024-02/20240206-Stations-de-montagne-face-au-changement-climatique.pdf,"primary, read off graph"
+France,2023/24,51.9,https://www.domaines-skiables.fr/news/bilan-ski-de-la-saison-202425-les-domaines-skiables-fran%C3%A7ais-confirment-leur-attractivit%C3%A9/,primary
+France,2024/25,54.8,https://www.domaines-skiables.fr/news/bilan-ski-de-la-saison-202425-les-domaines-skiables-fran%C3%A7ais-confirment-leur-attractivit%C3%A9/,primary
+France,2025/26,56.1,https://www.domaines-skiables.fr/presse/bilan-de-la-saison-dhiver-202526-la-france-redevient-premieres-destination-mondia/,primary
+Germany,2024/25,6,https://www.seilbahnen.de/wp-content/uploads/Pressemappe-VDS-Pressekonferenz-2025.pdf,primary
+Germany,2025/26,5.43,https://www.seilbahnen.de/2026/10/29/deutsche-seilbahntagung-im-fichtelgebirge/,primary
+Italy,2003/04,27,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Italy,2024/25,34.1,https://snowbrains.com/the-top-9-countries-with-the-most-skier-visits-in-2024-25/,opened
+Japan,2023/24,24.4,https://snowbrains.com/the-top-9-countries-with-the-most-skier-visits-in-2024-25/,opened
+Japan,2024/25,28.2,https://snowbrains.com/the-top-9-countries-with-the-most-skier-visits-in-2024-25/,opened
+Russia,2024/25,12.7,https://snowbrains.com/the-top-9-countries-with-the-most-skier-visits-in-2024-25/,opened
+Switzerland,2003/04,28,https://www.oecd.org/content/dam/oecd/en/publications/reports/2007/01/climate-change-in-the-european-alps_g1gh7c4d/9789264031692-en.pdf,primary
+Switzerland,2005/06,28.3,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2006/07,24.2,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2007/08,28.7,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2008/09,29.3,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2009/10,27.3,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2010/11,26.0,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2011/12,24.8,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2012/13,25.4,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2013/14,23.9,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2014/15,22.6,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2015/16,21.6,https://www.bbgr.ch/wp-content/uploads/2025/11/SBS_Fakten_Zahlen_2025_d.pdf,"primary, read off graph"
+Switzerland,2016/17,21.2,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,"primary, read off graph"
+Switzerland,2017/18,23.4,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,"primary, read off graph"
+Switzerland,2018/19,24.9,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,"primary, read off graph"
+Switzerland,2019/20,20.2,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,"primary, read off graph"
+Switzerland,2020/21,20.1,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,"primary, read off graph"
+Switzerland,2021/22,25.4,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,"primary, read off graph"
+Switzerland,2022/23,22.3,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,"primary, read off graph"
+Switzerland,2023/24,23.1,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,"primary, read off graph"
+Switzerland,2024/25,26.314894,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+Switzerland,2025/26,25.720982,https://s3-seilbahnen.novu.ch/p/asset/dateien/publikationen/saisonbilanz/saisonbilanz_25-26-1790166675.pdf,primary
+USA,1978/79,50.197,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1979/80,48.200,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1980/81,39.700,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1981/82,50.718,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1982/83,46.861,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1983/84,50.630,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1984/85,51.354,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1985/86,51.921,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1986/87,53.749,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1987/88,53.908,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1988/89,53.335,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1989/90,50.020,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1990/91,46.722,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1991/92,50.835,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1992/93,54.032,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1993/94,54.637,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1994/95,52.677,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1995/96,53.983,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1996/97,52.520,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1997/98,54.122,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1998/99,52.089,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,1999/00,52.198,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2000/01,57.337,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2001/02,54.411,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2002/03,57.594,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2003/04,57.067,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2004/05,56.882,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2005/06,58.897,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2006/07,55.068,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2007/08,60.502,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2008/09,57.354,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2009/10,59.787,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2010/11,60.540,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2011/12,50.966,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2012/13,56.904,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2013/14,56.491,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2014/15,53.578,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2015/16,52.792,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2016/17,54.761,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2017/18,53.273,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2018/19,59.343,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2019/20,51.079,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2020/21,59.004,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2021/22,60.695,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2022/23,65.387,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2023/24,60.483,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2024/25,61.648,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+USA,2025/26,53.073,https://nsaa.org/common/Uploaded%20files/webdocs/media_public/industrystats/2025-26/Historical_US_Skier_Visits_by_Region_2025-26.pdf,primary
+World,2024/25,399,https://www.linkedin.com/posts/vanat_skiindustry-mountaintourism-skiing-activity-7495029510992707584-bXjs,primary

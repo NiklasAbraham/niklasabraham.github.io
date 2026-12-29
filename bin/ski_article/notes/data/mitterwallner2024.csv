@@ -1,0 +1,8 @@
+region,scenario,baseline,period,mean_snow_days_change_pct,zero_snow_share_pct,source_url
+Andes,SSP3-7.0,1981-2010,2071-2100,-43,18,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299735
+Appalachians,SSP3-7.0,1981-2010,2071-2100,-37,14,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299735
+Australian Alps,SSP3-7.0,1981-2010,2071-2100,-78,,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299735
+European Alps,SSP3-7.0,1981-2010,2071-2100,-42,,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299735
+Japanese Alps,SSP3-7.0,1981-2010,2071-2100,-50,17,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299735
+Rocky Mountains,SSP3-7.0,1981-2010,2071-2100,-23,,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299735
+Southern Alps (NZ),SSP3-7.0,1981-2010,2071-2100,-51,,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0299735

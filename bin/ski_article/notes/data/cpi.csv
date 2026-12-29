@@ -1,0 +1,246 @@
+country,year,value,unit,definition,source_url,status
+Austria,1960,17.8241667433427,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1961,18.455541483735,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1962,19.2642261491993,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1963,19.7860491489707,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1964,20.5514850342074,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1965,21.5648615754271,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1966,22.0079807918403,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1967,22.8827260465906,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1968,23.5154024095977,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1969,24.239771851987,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1970,25.2997345138701,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1971,26.4898993337038,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1972,28.1733711452209,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1973,30.2951297121793,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1974,33.1797677975074,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1975,35.9818850038861,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1976,38.615285986686,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1977,40.7370475458803,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1978,42.1931194034279,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1979,43.7573875187357,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1980,46.5264973709467,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1981,49.6917144239983,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1982,52.3929713376217,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1983,54.1424588548863,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1984,57.2086468635507,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1985,59.0333262766436,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1986,60.0401069325368,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1987,60.8818408434714,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1988,62.0481645250985,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1989,63.6417774978375,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1990,65.7176910212226,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1991,67.910971007977,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1992,70.6415677919717,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1993,73.2071178310079,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1994,75.3692237067868,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1995,77.0600314833086,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1996,78.4940964432538,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1997,79.5192125233051,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1998,80.2527511738915,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,1999,80.7093843250226,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2000,82.6019086974074,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2001,84.7908599162323,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2002,86.3258779282456,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2003,87.4960715682981,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2004,89.2995460030087,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2005,91.3526656707508,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2006,92.66955866266,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2007,94.6791492774124,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2008,97.7239836933117,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2009,98.2187688495277,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2010,100,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2011,103.286579148753,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2012,105.853948467214,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2013,107.971192747618,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2014,109.705006933259,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2015,110.688581802368,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2016,111.675472068849,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2017,113.999739176771,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2018,116.277886952829,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2019,118.057980056249,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2020,119.689435836363,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2021,123.000843561169,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2022,133.513565675463,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2023,143.946494832533,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2024,148.175521565418,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Austria,2025,153.401960263606,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/AUT/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1960,24.041208989008,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1961,24.4848635208313,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1962,25.5416296258099,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1963,26.42031723548,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1964,27.2342102029922,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1965,28.1641152652704,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1966,29.509229586136,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1967,30.6911334953791,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1968,31.4264353896522,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1969,32.2086505867911,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1970,33.3733107111151,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1971,35.5670151642351,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1972,37.9357760873963,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1973,41.2569301151833,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1974,45.2866666333419,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1975,48.3193303767297,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1976,49.1482370043047,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1977,49.7851959173017,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1978,50.29738009001,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1979,52.1320519805885,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1980,54.229064779646,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1981,57.7486990426774,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1982,61.0144463506764,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1983,62.8142456832877,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1984,64.6556202259608,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1985,66.87679827385,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1986,67.3785807513477,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1987,68.3490498817455,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1988,69.6288635509989,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1989,71.8258425956302,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1990,75.7072815111248,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1991,80.1434225479742,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1992,83.3788382286021,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1993,86.1241894530967,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1994,86.8580654004503,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1995,88.4212934741705,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1996,89.1389587027005,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1997,89.6026633110434,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1998,89.6187381001177,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,1999,90.3414985018349,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2000,91.7494676157895,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2001,92.6568820048217,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2002,93.2524209307609,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2003,93.8476178399114,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2004,94.6011246739768,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2005,95.7098115583959,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2006,96.7238650282484,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2007,97.4321993372065,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2008,99.79597383098,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2009,99.3164662930615,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2010,100,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2011,100.23135243348,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2012,99.5372162060884,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2013,99.3208949719936,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2014,99.3077755587611,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2015,98.1717711795431,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2016,97.7451008506659,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2017,98.2668606164949,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2018,99.186955935697,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2019,99.546889142449,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2020,98.8243129036181,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2021,99.3992869739222,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2022,102.217277302564,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2023,104.400028448781,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2024,105.509092428634,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+Switzerland,2025,105.671997656045,index,"annual national CPI, 2010 = 100, FP.CPI.TOTL",https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL?format=json&per_page=100,opened
+USA,1913,9.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1914,10.0,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1915,10.1,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1916,10.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1917,12.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1918,15.0,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1919,17.3,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1920,20.0,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1921,17.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1922,16.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1923,17.1,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1924,17.1,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1925,17.5,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1926,17.7,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1927,17.4,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1928,17.2,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1929,17.2,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1930,16.7,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1931,15.2,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1932,13.6,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1933,12.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1934,13.4,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1935,13.7,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1936,13.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1937,14.4,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1938,14.1,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1939,13.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1940,14.0,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1941,14.7,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1942,16.3,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1943,17.3,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1944,17.6,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1945,18.0,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1946,19.5,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1947,22.3,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1948,24.0,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1949,23.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1950,24.1,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1951,26.0,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1952,26.6,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1953,26.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1954,26.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1955,26.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1956,27.2,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1957,28.1,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1958,28.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1959,29.2,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1960,29.6,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1961,29.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1962,30.3,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1963,30.6,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1964,31.0,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1965,31.5,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1966,32.5,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1967,33.4,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1968,34.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1969,36.7,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1970,38.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1971,40.5,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1972,41.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1973,44.4,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1974,49.3,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1975,53.8,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1976,56.9,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1977,60.6,index,"annual average historical CPI, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1978,65.2,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1979,72.6,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1980,82.4,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1981,90.9,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1982,96.5,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1983,99.6,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1984,103.9,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1985,107.6,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1986,109.6,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1987,113.6,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1988,118.3,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1989,124.0,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1990,130.7,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1991,136.2,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1992,140.3,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1993,144.5,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1994,148.2,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1995,152.4,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1996,156.9,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1997,160.5,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1998,163.0,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,1999,166.6,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2000,172.2,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2001,177.1,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2002,179.9,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2003,184.0,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2004,188.9,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2005,195.3,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2006,201.6,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2007,207.3,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2008,215.3,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2009,214.5,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2010,218.1,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2011,224.9,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2012,229.6,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2013,233.0,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2014,236.7,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2015,237.0,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2016,240.0,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2017,245.1,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2018,251.1,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2019,255.7,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2020,258.8,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2021,271.0,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2022,292.7,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2023,304.7,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2024,313.7,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
+USA,2025,321.9,index,"annual average CPI-U, US city average, Minneapolis Fed table rounded to tenths",https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-,opened
