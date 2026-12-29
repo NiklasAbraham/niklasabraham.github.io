@@ -1,6 +1,6 @@
 """Tiles of walk.mjs side by side -> shots/skipost/m_<width>_NN.png"""
 from PIL import Image; from pathlib import Path
-o = Path.home() / 'code/NiklasOS/040_desk/shots/skipost'
+o = Path.home() / ('code/NiklasOS/040_desk/shots/'+__import__('os').environ.get('SHOTS','skipost'))
 for W, k, s in ((1280, 3, .6), (390, 7, .65)):
     fs = sorted(o.glob(f'walk_{W}_*.png'))
     for n in range(0, len(fs), k):

@@ -17,5 +17,5 @@ export function pack(items, name, share = true) {
   const first = items.map((it) => it.svg.replace(SOLID, (svg) => { const q = look(svg); if (!q) return svg; let d = defs.find((e) => same(e, q)); if (!d) defs.push((d = { ...q, svg, uses: [] })); d.uses.push(1); return `<!--${defs.indexOf(d)} ${q.o[0]} ${q.o[1]}-->`; }));
   let shared = 0; const keep = new Map(); defs.forEach((d, i) => { if (d.uses.length > 1) { keep.set(i, `${name}-p${keep.size}`); shared += d.uses.length; } });
   const out = first.map((svg) => squeeze(svg).replace(/<!--(\d+) (\S+) (\S+)-->/g, (_, i, x, y) => (keep.has(+i) ? `<use href="#${keep.get(+i)}" x="${f(+x)}" y="${f(+y)}"/>` : squeeze(defs[i].svg))));
-  return { items: items.map((it, i) => ({ ...it, svg: out[i] })), defs: [...keep].map(([i, id]) => `<g id="${id}" class="stl-one">${squeeze(defs[i].svg, defs[i].o)}</g>`).join(''), shared };
+  return { items: items.map((it, i) => ({ ...it, svg: out[i] })), defs: [...keep].map(([i, id]) => `<g id="${id}" class="stl-one" data-m="${name}">${squeeze(defs[i].svg, defs[i].o)}</g>`).join(''), shared };
 }

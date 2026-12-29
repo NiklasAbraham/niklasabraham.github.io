@@ -2,7 +2,7 @@
 # Fast preview: renders only this post (no other posts, no image conversion) with the site's own gems. Full build = docker compose build site.
 # Needs the image tbm-base (Dockerfile up to "COPY . ."). Output: ~/.cache/ski-preview, assets linked to the repo. Usage: preview.sh [port]
 set -euo pipefail
-R=$(cd "$(dirname "$0")/../../.." && pwd); O=$HOME/.cache/ski-preview; mkdir -p "$O"
+R=$(cd "$(dirname "$0")/../../.." && pwd); O=${SKI_PREVIEW:-$HOME/.cache/ski-preview}; mkdir -p "$O"
 docker run --rm --cpus 2 -v "$R":/repo:ro -v "$O":/out tbm-base bash -c '
  mkdir /w && cd /w && cp -r /repo/_config.yml /repo/_data /repo/_includes /repo/_layouts /repo/_sass /repo/_plugins /repo/Gemfile . 2>/dev/null
  mkdir -p _posts assets && cp /repo/bin/ski_article/dev/post.md _posts/2026-12-29-skiing.md && cp -r /repo/assets/css /repo/assets/json assets/ 2>/dev/null

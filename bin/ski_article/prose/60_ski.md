@@ -2,17 +2,17 @@
 
 <h2 id="history" data-rail="From plank to machine">From a plank to a machine: 8,000 years of skis</h2>
 
-A ski solves two problems that contradict each other. It has to glide, so it should be long, smooth and soft. And it has to steer and hold, so it should be short, sharp and hard. The history of skiing is the history of having more and more of both.
+A ski has two jobs that pull in opposite directions. To glide it should be long, smooth and soft. To steer and hold it should be short, sharp and hard. Most inventions in its history gave a little more of one without losing the other.
 
-{% include sk-iso.html id="skis-model" name="skis" title="Eight thousand years of skis: <em>choose one and cut it open</em>" caption="@@CAP skis@@" %}
+{% include sk-iso.html id="skis-model" name="skis" title="Nine skis from five thousand years: <em>choose one and cut it open</em>" caption="@@CAP skis@@" %}
 
-**A board to stay on top.** The oldest pieces of wood thought to be skis come from a bog in northern Russia and are about 8,000 years old. A ski from Kalvträsk in northern Sweden is about 5,200 years old, 204 centimetres long and 15 wide {% ref k:nord %}. That was no sport. A person on foot sinks into deep snow and the reindeer does not. The Sámi often used unequal pairs, a long ski for gliding and a short one with fur beneath for pushing off {% ref k:unequal %}.
+**A board to stay on top.** The oldest pieces of wood thought to be skis come from a bog in northern Russia and are about 8,000 years old. A ski from Kalvträsk in northern Sweden is about 5,200 years old, 204 centimetres long and 15 wide {% ref k:nord %}. Such skis were tools for hunting and travelling in winter. A person on foot sinks into deep snow and the reindeer does not. The Sámi often used unequal pairs, a long ski for gliding and a short one with fur beneath for pushing off {% ref k:unequal %}.
 
 **Telemark, around 1860.** Farmers in Norway gave the ski two shapes that it still has today. The first is **camber**: the ski is bent upwards like a flat bridge. Under the skier's weight it presses its ends against the snow too, and not only the middle {% ref k:hist %}. The second is the **sidecut**. The ski is narrower in the middle than at its ends. It is older than Sondre Norheim of Telemark, but Norheim made it popular {% ref k:shape %}. Together with a binding of twisted birch or willow twigs around the heel it was now possible to turn and jump.
 
 {% include sk-photo.html ids="ski_07 old_00 old_04" title="Rock, wood, laminated wood" caption="Left, skiers carved into rock near the White Sea in Karelia. Middle, a pair of simple wooden skis. Right, a Rossignol Olympic 41 of 1958, glued from strips of hickory." %}
 
-**Wood gets clever, 1882 to 1935.** A plank from one piece warps, breaks and is heavy. So makers began to glue. From 1893 there were skis with a hard sole of ash or hickory under a light body. The glue made from animal hides came apart when wet. In 1932 a waterproof glue from milk protein arrived, and with it the ski made of three layers with a core of upright strips {% ref k:hist %}. Exactly this core is still in most skis.
+**Wood gets clever, 1882 to 1935.** A plank from one piece warps, breaks and is heavy. So makers began to glue. From 1893 there were skis with a hard sole of ash or hickory under a light body. The glue made from animal hides came apart when wet. In 1932 a waterproof glue from milk protein arrived, and with it the ski made of three layers with a core of upright strips {% ref k:hist %}. Such a core is still in most skis.
 
 **Edges, 1926.** Wood does not hold on ice. The Salzburg accountant and mountaineer Rudolf Lettner screwed short pieces of steel to the edges. They were in pieces so that the ski could still bend {% ref k:hist k:lett %}.
 
@@ -33,7 +33,7 @@ Outside, a ski is only a shape. What makes it work is in the few millimetres bet
 
 {% include sk-iso.html id="ski-model" name="ski" title="A ski, layer by layer: <em>change what is in it</em>" caption="@@CAP ski@@" %}
 
-Take a ruler and bend it. The top is stretched and the bottom compressed, while in the middle almost nothing happens. The material in the middle has only one job, to keep top and bottom apart. That is why a ski, like a steel girder or an aeroplane wing, has strong thin skins and a light core. The bending stiffness of a layer grows with its modulus $$E$$, its width $$b$$ and thickness $$t$$, and with the *square* of its distance $$z$$ from the middle:
+Take a ruler and bend it. The top is stretched and the bottom compressed, while in the middle almost nothing happens. The material in the middle has only one job, to keep top and bottom apart. That is why a ski, like a steel girder or an aeroplane wing, has strong thin skins and a light core. The bending stiffness of a layer grows with its modulus $$E$$, which says how stiff the material itself is, with its width $$b$$ and thickness $$t$$, and with the *square* of its distance $$z$$ from the middle:
 
 $$EI \approx \sum_i E_i\, b\, t_i\, z_i^2$$
 
@@ -46,9 +46,9 @@ From bottom to top:
 - **The base** is polyethylene, the plastic of a shopping bag, only with much longer molecules. In cheap skis it is melted and pressed through a slot. In better ones powder with molecules thirty times as long is pressed together under heat, **sintered**, and then peeled off a block like veneer. It is tough and slides well. Racing bases also contain soot: it makes them harder and conducts away static charge {% ref k:base k:bs k:cb %}.
 - **The edges** are strips of hardened steel with small teeth inwards, which hold them in the glue {% ref k:edge k:steel %}.
 - **Rubber foil** lies thin over the edge and evens out how differently steel and wood stretch when it gets cold. It also swallows some vibration.
-- **Glass fibre** gives the ski most of its stiffness. The direction is what matters. Threads along the ski resist bending. Threads at 45 degrees resist twisting {% ref k:cap2 %}. The maker can therefore set the two separately, and here lies much of the art.
+- **Glass fibre** gives the ski most of its stiffness. The direction is what matters. Threads along the ski resist bending. Threads at 45 degrees resist twisting {% ref k:cap2 %}. So the maker can set the two separately. Along the threads such a layer has about a seventh of the stiffness of carbon, which makes the ski bend more easily and react less sharply.
 - **Titanal** is an aluminium alloy with zinc, magnesium and copper, rolled to 0.3 to 0.8 millimetres. It breaks only at 600 megapascals or more, like good steel at a third of the weight {% ref k:titan3 k:tchem %}. It is heavy compared with glass, and this is wanted: a ski with it lies quietly on the snow.
-- **The core** is mostly wood. Poplar is the standard. Beech and ash are heavy and strong and hold the screws of the binding. Paulownia is extremely light and goes into touring skis {% ref k:core k:zero %}. Wood is no nostalgia. It is light, hard to beat in fatigue, and it dampens.
+- **The core** is mostly wood. Poplar is the standard. Beech and ash are heavy and strong and hold the screws of the binding. Paulownia is extremely light and goes into touring skis {% ref k:core k:zero %}. Wood has stayed because it is light, survives countless bends and dampens vibration.
 - **Carbon fibre** is as stiff as steel at a fifth of the weight {% ref k:faction %}. It is used where every gram counts. By itself it makes a ski nervous, because light and stiff things vibrate fast.
 - **Sidewalls** of hard plastic protect the core and pass the pressure of the boot straight to the edge. In a **cap** ski the top layer is pulled down over the side instead, which is lighter and cheaper {% ref k:cap %}.
 
@@ -64,7 +64,7 @@ Three numbers describe most of it.
 
 **Twisting stiffness** decides about grip. If a ski is on its edge on ice, the snow tries to twist tip and tail flat. If it gives way, the edges there let go, and only the middle holds. Among the measured skis this value differed by a factor of seven {% ref k:tr %}. Old wooden skis were stiff in bending and soft in twisting, exactly the wrong way round {% ref k:trend %}. It is probably the biggest hidden improvement of the last seventy years.
 
-**Mass and damping** decide how it feels. A ski is a tuning fork. On hard snow it is struck constantly, and each time it lifts off, the edge has nothing to hold. Weight makes it slower to react, metal and rubber calm it. Makers have advertised many damping devices. In a careful test of one, most of the benefit came simply from its additional weight {% ref k:damper %}. The same study compared two skis that were identical apart from a layer of Titanal. Stiffness and damping were nearly the same. The skill of the builder lies in the mix, and not in one miracle material.
+**Mass and damping** decide how it feels. A ski is a tuning fork. On hard snow it is struck constantly, and each time it lifts off, the edge has nothing to hold. Weight makes it slower to react, metal and rubber calm it. Makers have advertised many damping devices. In a careful test of one, most of the benefit came simply from its additional weight {% ref k:damper %}. The same study compared two skis that were identical apart from a layer of Titanal. The one with metal weighed 1,710 grams instead of 1,654, and stiffness and damping were nearly the same {% ref k:damper %}. How a ski feels depends on the whole mix, and the word Titanal on the topsheet says little by itself.
 
 | Ski | What is in it | How it feels |
 |---|---|---|
@@ -100,10 +100,10 @@ Now physics demands its share. Anyone who goes round a bend must be pushed inwar
 
 {% include sk-photo.html ids="race_00 race_02" title="Skidding and carving, fifty years apart" caption="Left, the instructor Olle Rimfors shows a turn in Riksgränsen in Sweden in the 1950s, on long skis that slide sideways. Right, Marlies Schild in the slalom in Aspen in 2006, on short waisted skis that stand on their edges." %}
 
-Most people do not carve. They tip the ski a little and push it sideways, and it skids round. That is no failure but the brake. On a slope that is steep enough one *cannot* carve all the way: the speed grows, with it the force, and at some point the snow breaks or the leg gives in. One simple model puts this limit between 8 and 20 degrees, depending on friction {% ref k:carve %}. A steep run is always also a braking run, and the snow pushed aside by thousands of brakings is what the groomer has to bring back up at night.
+Most people do not carve. They tip the ski a little and push it sideways, and it skids round. This is how one brakes. On a slope that is steep enough one *cannot* carve all the way: the speed grows, with it the force, and at some point the snow breaks or the leg gives in. One simple model puts this limit between 8 and 20 degrees, depending on friction {% ref k:carve %}. A steep run is always also a braking run, and the snow pushed aside by thousands of brakings is what the groomer has to bring back up at night.
 
 {: .da-bridge}
-So much for the edge. The base has a quite different task, and nobody fully understands how it does it.
+So much for the edge. The base has a different task, and how it does it is still not fully understood.
 
 <h2 id="glide" data-rail="Why it glides">Why it glides</h2>
 
@@ -146,7 +146,7 @@ What does a racing ski feel like? Imagine a car without suspension. It has two o
 
 **The part that saved the most legs** is not in the ski at all. It is the binding that opens. It holds the boot with two springs, one against twisting and one against falling forward, and lets go at a set force. In a clinic in Vermont injuries of the lower leg fell by 87 % between 1972 and 1994. At the same time severe knee sprains more than tripled {% ref k:ver2 %}. A common explanation is that the stiff boot protects the shin and hands the force on to the next joint. Even today no binding reliably protects the cruciate ligament {% ref k:tib %}, and in Switzerland almost four in ten skiing injuries are to the knee {% ref x:bfuknee %}.
 
-**So which one?** After all this the choice is fairly simple. For runs, a ski about 70 to 80 millimetres wide at the waist, somewhere between chin and nose in length, with a radius of 13 to 17 metres. Those who ski slowly or are learning take a softer one, and metal only if they are heavy or fast. For soft snow, wider. That is my reading of what the numbers in this part suggest, and no rule. More important than any of it is that the boot fits and that the edge is sharp. The best ski in the world with a blunt edge is a plank, and with that we are back at the beginning.
+**So which one?** After all this the choice is fairly simple. For runs, a ski about 70 to 80 millimetres wide at the waist, somewhere between chin and nose in length, with a radius of 13 to 17 metres. Those who ski slowly or are learning take a softer one, and metal only if they are heavy or fast. For soft snow, wider. That is my reading of what the numbers in this part suggest, and no rule. More important than any of it is that the boot fits and that the edge is sharp. With a blunt edge even the best ski holds on ice about as well as a plank.
 
 {: .da-bridge}
-That was the whole way, from a sea floor to a sharpened edge. What remains is how sure all this is.
+That is the thing under the boot. What is still missing is the person who stands on it.

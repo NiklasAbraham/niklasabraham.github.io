@@ -2,13 +2,13 @@
 
 <h2 id="already" data-rail="What has already happened">What has already happened</h2>
 
-Switzerland has become 2.9 °C warmer since the late 19th century {% ref c:ch25 %}, about twice as much as the world as a whole. In winter the zero-degree line lay at around 420 metres in 1900. Now it lies at 900 {% ref c:ch25 %}.
+Switzerland was 2.9 °C warmer in 2024 than in the late 19th century {% ref c:ch25 %}, about twice the warming of the world as a whole. In winter the zero-degree line lay at around 420 metres in 1900. In the mean of the years 1991 to 2020 it lay at 900 {% ref c:ch25 %}.
 
 {% include sk-fig.html src="ski-article/media/freezing.webp" title="Zero degrees moves uphill" caption="Mean height of the zero-degree line in winter over Switzerland. Hatched: expected at three levels of global warming. Source: climate scenarios CH2025." %}
 
 The snow has followed. More than 800 stations in the Alps show that the mean snow depth between November and May has fallen by 8.4 % per decade since 1971 {% ref c:mat %}. In Switzerland the days with snow on the ground dropped sharply at the end of the 1980s, most of all below 1,300 metres. Higher up, to 1,800 metres, they fell too, by a smaller share {% ref c:marty %}.
 
-{% include sk.html kind="winters" title="Winter by winter: <em>choose a station</em>" caption="Mean snow depth from December to February, measured each morning, zeros included. The line is the mean of ten winters. Sources: MeteoSwiss, German Weather Service. Station moves are not corrected." %}
+{% include sk.html kind="winters" title="Winter by winter: <em>choose a station</em>" caption="Mean snow depth from December to February, measured each morning, zeros included. The line is the mean of fifteen winters, seven before and seven after. Sources: MeteoSwiss, German Weather Service. Station moves are not corrected." %}
 
 In Oberstdorf at 806 metres the average winter had 34 centimetres of snow on the ground between 1961 and 1990, and 20 in the last twenty winters. On the Feldberg in the Black Forest it fell from 75 to 44, in Arosa from 80 to 67 {% ref c:dwd03730 c:dwd01346 c:aro %}. Single winters jump up and down so much that nobody notices such a change from one year to the next. That is one reason why it is so easy to argue about.
 
@@ -21,7 +21,7 @@ That is the past. The future depends on two things, how warm it gets and how man
 
 <h2 id="coming" data-rail="How much snow is left">How much snow is left</h2>
 
-First, how warm. With the policies now in force the United Nations Environment Programme expects 2.8 °C more than before industry by the end of the century, and 2.1 to 2.6 if the countries keep their promises {% ref c:un26 %}. The world as a whole will have passed 2 degrees around the middle of the century in the scenarios in which emissions fall only slowly or keep rising {% ref c:ipcc %}.
+First, how warm. With the policies now in force the United Nations Environment Programme expects 2.8 °C more than before industry by the end of the century, 2.6 if the countries keep their promises, and 2.1 if they also reach the net-zero targets that they have announced {% ref c:un26 %}. The world as a whole will have passed 2 degrees around the middle of the century in the scenarios in which emissions fall only slowly or keep rising {% ref c:ipcc %}. The studies give these two paths technical names, which also stand in some of the figures: RCP4.5 or SSP2-4.5 for the slow fall, RCP8.5 or SSP3-7.0 for the rise.
 
 {% include sk-fig.html src="ski-article/media/swe.webp" wide=true title="What is left of the snow" caption="Water stored in the snow between September and May in Switzerland, compared with 1991 to 2020, by height and global warming, in per cent. Grey: best estimate. Dark line: range of the models. Source: climate scenarios CH2025." %}
 
@@ -34,9 +34,9 @@ Natural snow is only half of the story. Which areas can still ski when the guns 
 
 <h2 id="gone" data-rail="How many areas are lost">How many areas are lost?</h2>
 
-The best answer for Europe comes from a study of 2,234 ski areas in 28 countries {% ref c:fr %}. It does not ask whether an area closes, because this depends on banks and mayors as well. It asks how often a winter comes that would have been among the worst fifth in the past. If that is the case in at least every second winter, the authors speak of **very high risk**. I use this as the best available stand-in for "gone": an area for which a bad winter is the normal one.
+The best answer for Europe comes from a study of 2,234 ski areas in 28 countries {% ref c:fr %}. It does not ask whether an area closes, because this depends on banks and mayors as well. It asks how often a winter comes that would have been among the worst fifth between 1961 and 1990. If that is the case in at least every second winter, the authors speak of **very high risk**. I use this as the best available stand-in for "gone": an area for which a bad winter is the normal one.
 
-{% include sk.html kind="risk" title="Europe's ski areas at risk: <em>choose the warming and the guns</em>" caption="Share of the ski areas in each mountain region at very high risk of too little snow. The red slice is the share at risk. With the switch, half of each area's runs have snowmaking. Source: François and others, Nature Climate Change, 2023." %}
+{% include sk.html kind="risk" title="Europe's ski areas at risk: <em>choose the warming and the guns</em>" caption="Share of the ski areas in each mountain region at very high risk of too little snow. The dark slice is the share at risk. With the switch, half of each area's runs have snowmaking. Source: François and others, Nature Climate Change, 2023." %}
 
 | Warming of the world | Without snow guns | Guns on half of the runs |
 |---|---|---|
@@ -47,14 +47,15 @@ The best answer for Europe comes from a study of 2,234 ski areas in 28 countries
 
 {: .st-table}
 
-Share of 2,234 European ski areas at very high risk {% ref c:fr %}. On the present course, a little under 3 degrees, natural snow alone would be enough for hardly one area in ten. With guns about half stay below that line. Compared with a world 1.5 degrees warmer, some 700 more areas are then at very high risk.
+Share of 2,234 European ski areas at very high risk {% ref c:fr %}. On the present course, a little under 3 degrees, natural snow alone would be enough for hardly one area in ten. With guns about half stay below that line. Compared with a world 1.5 degrees warmer, some 700 more areas are then at very high risk. In a few of the uplands the figure shows more areas at risk with guns than without. This comes from the yardstick: the study expects more of an area that has guns, so that a winter counts as bad sooner {% ref c:fr %}.
 
 The regions differ a lot, and this is what a skier wants to know:
 
 - **Safest are the high Alps.** At 3 degrees and with guns 12 % of the Swiss areas are at very high risk, 13 % of the Austrian ones and 20 % of the French ones {% ref c:fr %}.
 - **The Italian Alps depend on their guns.** Without them 98 % are at risk at 2 degrees, with them 16 {% ref c:fr %}. No other Alpine country has equipped a larger share of its runs.
-- **Bavaria is between the two:** 43 % at 3 degrees with guns and all of them without {% ref c:fr %}.
+- **The Bavarian Alps are in the middle:** 43 % at 3 degrees with guns and all of them without {% ref c:fr %}.
 - **The uplands go first.** At 3 degrees and with guns, between 73 and 100 % of the areas in the low mountain ranges of Central Europe are at very high risk, and nearly all in the Apennines and in Spain outside the Pyrenees. In Scotland this is so already at 2 {% ref c:fr %}.
+- **The other young ranges are spread out.** At 3 degrees and with guns it is 31 % in the Pyrenees, 51 in the Carpathians, 63 in the Balkans and 71 in the Slovenian Alps {% ref c:fr %}.
 - **In Scandinavia the guns work,** as it stays cold enough: 26 % at 3 degrees {% ref c:fr %}.
 
 When does this happen? The study only gives degrees. I combined it with the years in which the world passes each degree according to the IPCC {% ref c:ipcc %}.
@@ -89,19 +90,19 @@ There is no official forecast of what ski areas will earn in 2050. What there is
 
 {% include sk-fig.html src="ski-article/media/futurerev.webp" wide=true title="Austria's lift income and what of it hangs on the guns" caption="Million euros a year in the prices of 2025/26. Dark: the part that is earned on days with machine-made snow only. Own calculation: today's income multiplied by the loss of skiing days in Tyrol, and split by the share of days with natural snow. It is a rough guide and no forecast." %}
 
-Read it like this. If emissions fall slowly, income sinks by about 160 million a year by the 2030s, 240 by the 2050s and 420 by the 2080s. If they keep rising it is about 450 million by the 2050s and 1.2 billion by the 2080s. And the dark part grows. Today roughly a third of the income depends on the guns, by the 2050s it is about half. **Snowmaking turns from an insurance into the product itself.**
+If emissions fall slowly, income sinks by about 160 million a year by the 2030s, 240 by the 2050s and 420 by the 2080s. If they keep rising it is about 450 million by the 2050s and 1.2 billion by the 2080s. And the dark part grows. Today roughly a third of the income depends on the guns, by the 2050s it is about half.
 
-This calculation makes three crude assumptions, and they pull in different directions. It takes every lost day as lost income, although many guests would simply come on another day, which makes it too gloomy. It uses Tyrol for the whole of Austria, although Tyrol is high, which makes it too kind. And it lets prices stand still. The authors of the study themselves made a similar calculation for the 2050s with rising emissions. They arrived at 221 million euros less for the ski business and 731 million less for the whole economy, and warned against taking it literally {% ref c:at %}.
+This calculation makes three crude assumptions, and they pull in different directions. It takes every lost day as lost income, although many guests would simply come on another day, which makes it too gloomy. It uses Tyrol for the whole of Austria, although Tyrol is high, which makes it too kind. And it lets prices stand still. The authors of the study themselves made a similar calculation for the 2050s with rising emissions. For all of Austria they arrived at 221 million euros less for the ski business and 731 million less in value added, and warned against taking it literally {% ref c:at %}. That is about half of my 450 million for the same decades, which shows how rough such numbers are.
 
 Other estimates exist, and they measure different things:
 
-- **Europe.** At 2 degrees up to 10.1 million overnight stays a winter are at risk, if a bad season is taken that comes once in twenty years, 4.1 million of them in Austria and 3.3 in Italy {% ref c:dam %}. The *average* loss in Austria is only 0.6 to 3 % {% ref c:dam %}. The danger is the bad year and not the mean.
+- **Europe.** At 2 degrees up to 10.1 million overnight stays a winter are at risk, if a bad season is taken that comes once in twenty years, 4.1 million of them in Austria and 3.3 in Italy {% ref c:dam %}. The *average* loss in Austria is only 0.6 to 3 % {% ref c:dam %}. A single bad winter does far more harm than the average suggests.
 - **USA.** Warmer winters are said to have cost ski areas 252 million dollars a year between 2000 and 2019. By the 2050s it could be 657 million if emissions fall and 1.35 billion if not {% ref c:us %}.
 - **Canada.** In a warm winter of the middle of the century Ontario loses 78 % of its visits with today's equipment and 70 % with better, if emissions stay high and fewer people want to ski anyway {% ref h:pro %}.
 
 <h3>Who wins</h3>
 
-Losses are not the whole story. If the low area closes, its guests go to the high one, as long as there are any left. That is how I read the numbers so far: fewer areas, the same number of visits, higher prices. High areas such as Zermatt may even gain guests for a while, though no study I found puts a number on it. In a country with half the areas, skiing could become what it was a hundred years ago, a holiday for people with money.
+If the low area closes, its guests go to the high one, as long as there are any left. That is how I read the numbers so far: fewer areas, the same number of visits, higher prices. High areas such as Zermatt may even gain guests for a while, though no study I found puts a number on it. In a country with half the areas, skiing could become what it was a hundred years ago, a holiday for people with money.
 
 But every closed area on the edge of a city also takes something from the high ones. Children learn to ski on the small hill at home. Nobody starts in Zermatt. The industry lives on people who learned it once, and in Austria, where fewer and fewer do, that has already begun to show {% ref e:kfv %}.
 

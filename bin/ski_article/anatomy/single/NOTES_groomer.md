@@ -9,12 +9,15 @@ Sheet = data sheet PB 600 Polar W, 15 April 2026: https://www.pistenbully.com/_R
 - 8.92 m long, 3.32 m high with winch, blade 1.23 m high and 4.61 m wide, tracks 1.648 m wide and 4.21 m over both, seven belts, tiller 5.5 m, 13,490 kg ready to work, 382 kW, 11.8 l, six cylinders: sheet. Places of wheels, cab, winch and arm measured off its side view.
 - Winch 45 kN, rope 11 mm, 1,050 m (1,000 usable), breaks at 135 kN: sheet, and notes section D.
 - Pumps and two track motors: notes section D (drive circuit).
-- SLF handbook "Slope Preparation and Grooming" (https://www.stnet.ch/app/uploads/2025/10/PDF.pdf, also cited in `40_snow.md`), printed pages: depth from satellite height minus snow-free terrain, p. 181 footnote 3; faster means less pressed and more uneven, p. 110 and table 3.2; the winch keeps tracks from tearing out snow, p. 111 and 114; tiller depths 40 and 60 mm (cross-country example), p. 141; at least about 8 hours of rest, section 3.3.3.3; track pressure 3.5 to 5 kPa, section 3.2.1.1; grains and bonding, sections 3.2 and 3.4.3.
+- SLF handbook "Slope Preparation and Grooming" (https://www.stnet.ch/app/uploads/2025/10/PDF.pdf, also cited in `40_snow.md`), printed pages: depth from satellite height minus snow-free terrain, p. 181 footnote 3; faster means less pressed and more uneven, p. 110 and table 3.2; the winch keeps tracks from tearing out snow, p. 111 and 114; tiller depths 40 and 60 mm (cross-country example), p. 141; at least about 8 hours of rest, section 3.3.3.3; track pressure 3.5 to 5 kPa, section 3.2.1.1 (not used: it does not fit the machine drawn); grains and bonding, sections 3.2 and 3.4.3.
 
 ## Calculated in groomer.live.js (`forces`, `read`)
 - Slope pull = 13.49 t x 9.81 x sin. Snow holds = 2 kPa x 11.9 m2 of track + 0.4 x weight x cos. **2 kPa, 0.4 and the 3.6 m contact length are assumptions without a source**; they put the limit near 31 degrees. The sheet says "up to 100 %" (45 degrees) climbing ability, on snow it does not describe.
 - Winch = what is missing, 32 kN at 45 degrees. Rolling resistance and the push of blade and tiller are left out. In practice the winch also pulls where the tracks would hold.
 - Hectares = (5.5 m - 0.5 m overlap, assumed) x speed, no turns. Power for the slope = pull x speed, against 382 kW.
+
+- Pressure under the tracks = 13.49 t x 9.81 / 11.9 m2 = 11.1 kPa, weight of the machine only, blade and tiller lifted. Driver training quotes 4.4 to 6.7 kPa as a general range (`20_operations.md`), which needs a longer contact or a lighter machine than drawn.
+- Without turns: tests measured 2.1 to 2.2 worked ha per working hour (`20_operations.md`).
 
 ## Assumptions of the drawing
 Inside of the machine (engine place, pumps, hoses, frame of the winch, seat) by eye. Bumps, heap, stones, ground and the 47 to 75 cm of snow are invented. Pressed step of 3.5 cm and corduroy spacing (10 cm) are coarser than real. Half speed; tiller about half a turn a second. Slider ranges are ours. The dashed line in the cut marks the measured depth.

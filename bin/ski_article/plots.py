@@ -39,7 +39,7 @@ def gapline(a, d, kind="navy", step=1, **kw):  # breaks the line where years are
     q = seg[-1]; an.line(a, q, [d[y] for y in q], kind, last=True, **kw)
 @plot
 def density():  # s:slf s:dom
-    f, a = an.figure(8.8, 3.5); an.ranges(a, [("Fresh snow", 50, 250), ("Older snow, rounded grains", 150, 350), ("Machine snow, fresh from the gun", 350, 550, "navy"), ("Groomed run", 350, 550), ("Injected race course", 672, 912), ("Solid ice", 911, 920, "mid")], fmt=lambda u, v: f"{u} to {v}" if v != 920 else "917")
+    f, a = an.figure(8.8, 3.5); an.ranges(a, [("Fresh snow", 50, 250), ("Older snow, rounded grains", 150, 350), ("Machine snow, fresh from the gun", 350, 550, "navy"), ("Groomed run", 350, 550), ("Downhill race course, Lake Louise", 672, 912), ("Solid ice", 911, 920, "mid")], fmt=lambda u, v: f"{u} to {v}" if v != 920 else "917")
     a.set_xlim(0, 1080); an.ruler(a, range(0, 1001, 200), text="kilograms per cubic metre"); save(f, "density")
 @plot
 def droprace():  # s:slf Fig. 1.35, read off graph; fall 10 m
@@ -51,9 +51,9 @@ def droprace():  # s:slf Fig. 1.35, read off graph; fall 10 m
 def swissguns():  # u:ch19 u:ch u:f09 u:sdes u:cip u:a526 u:a10
     S = {int(r["year"]): float(r["share_pct"]) for r in rows("snowmaking_share.csv") if r["country"] == "Switzerland" and not r["region"] and r["year"].isdigit() and int(r["year"]) <= 2016}
     S2 = {2017: 43, 2018: 45, 2019: 53, 2020: 53, 2021: 54, 2022: 54, 2023: 54, 2024: 54}; f, a = an.figure(8.8, 4.4); a.set_xlim(1978, 2026); a.set_ylim(0, 100); a.set_yticks(range(0, 101, 20), [f"{v} %" for v in range(0, 101, 20)]); a.set_xticks(range(1980, 2021, 10)); an.slab(a)
-    an.line(a, list(S), list(S.values()), "navy"); an.line(a, list(S2), list(S2.values()), "navy", label="Switzerland", last=True, dx=28)
-    F = {1979: .1, 1985: .6, 1994: 6.4, 2007: 21, 2009: 21, 2013: 29, 2015: 30, 2016: 35, 2017: 35, 2023: 40}; an.line(a, list(F), list(F.values()), "slate", dots="full", label="France", last=None, dx=38)
-    A = {2003: 38, 2010: 66, 2026: 75}; an.line(a, list(A), list(A.values()), "dash", dots="open", label="Austria", last=None); an.dot(a, 2026, 90, "mid", 8); an.name(a, 2026, 90, "Italy", dx=15, color=an.TEXT); a.annotate("counted anew", (2016.6, 46), (24, 34), textcoords="offset points", ha="center", fontsize=9, color=an.TEXT, arrowprops=dict(arrowstyle="-", color=an.RULE, lw=.9)); an.unit(a, "Share of the slopes that can be covered by machine"); save(f, "swissguns")
+    an.line(a, list(S), list(S.values()), "navy"); an.line(a, list(S2), list(S2.values()), "navy", label="Switzerland", last=True, dx=36)
+    F = {1979: .1, 1985: .6, 1994: 6.4, 2007: 21, 2009: 21, 2013: 29, 2015: 30, 2016: 35, 2017: 35, 2023: 40}; an.line(a, list(F), list(F.values()), "slate", dots="full", label="France", last=None, dx=47)
+    A = {2003: 38, 2011: 66, 2026: 75}; an.line(a, list(A), list(A.values()), "dash", dots="open", label="Austria", last=None); an.dot(a, 2026, 90, "mid", 8); an.name(a, 2026, 90, "Italy", dx=15, color=an.TEXT); a.annotate("counted anew", (2016.6, 46), (24, 34), textcoords="offset points", ha="center", fontsize=9, color=an.TEXT, arrowprops=dict(arrowstyle="-", color=an.RULE, lw=.9)); an.unit(a, "Share of the slopes that can be covered by machine"); save(f, "swissguns")
 @plot
 def gunshare():  # u:cip u:ns1 u:can
     f, a = an.figure(8.8, 6.2); an.hbars(a, [("Italy", 90, "navy"), ("Austria", 75, "navy"), ("Slovenia", 75, "navy"), ("Switzerland", 54, "navy"), ("France", 40, "navy"), ("German Alps", 25, "navy"), ("Ontario", 95), ("Québec", 76), ("Alberta", 31), ("British Columbia", 14), ("US Midwest", 79), ("US Northeast", 56.3), ("US Rocky Mountains", 10.4), ("US Pacific Northwest", 1.7)], fmt="{:.0f} %", unit_text="Share of the ski terrain equipped with snowmaking", xmax=106); save(f, "gunshare")
@@ -63,7 +63,7 @@ def bavaria():  # u:ba15 u:ba u:ba20 u:ba24 u:ba22
     f, (a, b) = an.figure(11, 3.6, 1, 2, width_ratios=(1.25, 1)); a.set_xlim(1985.8, 2023.4); a.set_ylim(0, 1100); a.set_yticks(range(0, 1001, 250), [f"{v:,}" for v in range(0, 1001, 250)]); a.grid(axis="y", color=an.GRID, lw=.8); an.columns(a, list(B), list(B.values()), ["navy" if y == 2022 else "plain" for y in B], width=.72, depth=3)
     for y in (1987, 2000, 2022): an.num(a, y, B[y], f"{B[y]}", 1, 9, ha="center", halo=True)
     a.set_xticks(range(1990, 2021, 10)); an.mono_ticks(a); an.unit(a, "Bavaria: hectares of slope with snow guns", dy=2); b.set_xlim(1999.3, 2020.9); b.set_ylim(0, 11.5); b.set_yticks(range(0, 11, 2)); b.grid(axis="y", color=an.GRID, lw=.8); an.columns(b, list(W), list(W.values()), "plain", width=.7, depth=3); b.set_xticks(range(2000, 2021, 5)); an.mono_ticks(b)
-    for y in (2000, 2018, 2020): an.num(b, y, W[y], f"{W[y]:g}", 1, 9, ha="center", halo=True)
+    for y, dx in ((2000, -2), (2018, 1), (2020, 6)): an.num(b, y, W[y], f"{W[y]:g}", dx, 9 if y != 2020 else 14, ha="center", halo=True)
     an.unit(b, "South Tyrol: water for snow guns, million m³ per winter", dy=2); f.tight_layout(w_pad=2.4); save(f, "bavaria")
 @plot
 def visits():  # e:us-vis e:a1 e:fr-dsf e:at e:ch e:f0
@@ -117,8 +117,8 @@ def austriadays():  # c:at
 def oecd():  # c:oecd
     R = rows("oecd2007.csv"); f, axs = an.figure(11, 3.1, 1, 5, sharey=True)
     for ax, c in zip(axs, ("Austria", "Switzerland", "France", "Italy", "Germany")):
-        d = [r for r in R if r["region"] == c]; v = [int(r["naturally_reliable"]) for r in d]; n = int(d[0]["areas"]); ax.set_xlim(-.6, 3.8); ax.set_ylim(0, 245); ax.set_yticks([]); an.columns(ax, range(4), [[(x, "navy"), (n - x, "white")] for x in v], width=.62, depth=4); ax.set_xticks(range(4), ["now", "+1", "+2", "+4"]); an.mono_ticks(ax, "x"); an.name(ax, 0, 1.19, c, xycoords="axes fraction", size=11); an.num(ax, 0, 1.09, f"{n} areas", xycoords="axes fraction", size=8.8, color=an.TEXT)
-        for i, x in enumerate(v): an.num(ax, i, n, str(x), 2, 9, ha="center", halo=True)
+        d = [r for r in R if r["region"] == c]; v = [int(r["naturally_reliable"]) for r in d]; n = int(d[0]["areas"]); ax.set_xlim(-.6, 3.8); ax.set_ylim(0, 245); ax.set_yticks([]); an.columns(ax, range(4), [[(x, "navy"), (n - x, "white")] for x in v], width=.76, depth=3.4); ax.set_xticks(range(4), ["now", "+1", "+2", "+4"]); an.mono_ticks(ax, "x"); an.name(ax, 0, 1.19, c, xycoords="axes fraction", size=11); an.num(ax, 0, 1.09, f"{n} areas", xycoords="axes fraction", size=8.8, color=an.TEXT)
+        for i, x in enumerate(v): an.num(ax, i, x, str(x), 0 if x > 25 else 1, -9 if x > 25 else 9, ha="center", size=8.8, color="white" if x > 25 else an.INK)
         ax.spines["left"].set_visible(False)
     save(f, "oecd")
 @plot
@@ -126,8 +126,8 @@ def riskyears():  # c:fr (shares by warming) x c:ipcc (when). own interpolation
     W, R0, R50 = [1.5, 2, 3, 4], [31, 53, 91, 98], [16, 27, 47, 71]; T = {"SSP2-4.5": ([2030.5, 2052.5, 2090.5], [1.5, 2, 2.7]), "SSP3-7.0": ([2030.5, 2046.5, 2075.5, 2090.5], [1.5, 2, 3, 3.6])}; f, axs = an.figure(10.6, 3.8, 1, 2, sharey=True)
     for ax, s, t in zip(axs, T, ("Emissions fall slowly (SSP2-4.5)", "Emissions keep rising (SSP3-7.0)")):
         y = np.linspace(2030.5, 2090.5, 61); w = np.interp(y, *T[s]); ax.set_xlim(2028, 2093); ax.set_ylim(0, 100); ax.set_yticks(range(0, 101, 25), [f"{v} %" for v in range(0, 101, 25)]); ax.set_xticks(range(2030, 2091, 20)); an.slab(ax); g0, g5 = np.interp(w, W, R0), np.interp(w, W, R50); an.line(ax, y, g0, "slate"); an.line(ax, y, g5, "navy")
-        for yy in (2050, 2090.5): j = np.argmin(abs(y - yy)); an.num(ax, y[j], g0[j], f"{g0[j]:.0f} %", 0, 10, ha="center", halo=True); an.num(ax, y[j], g5[j], f"{g5[j]:.0f} %", 0, -12, ha="center", halo=True); ax.plot([y[j]] * 2, [g0[j], g5[j]], "o", ms=5.4, mfc="white", mec=an.NAVY, mew=1.2, zorder=6, clip_on=False)
-        an.unit(ax, t, dy=0)
+        for yy in (2050, 2090.5): j = np.argmin(abs(y - yy)); an.num(ax, y[j], g0[j], f"{g0[j]:.0f} %", -14 if yy == 2050 else -20, 9 if yy == 2050 else (12 if g0[j] < 90 else -13), ha="center", halo=True); an.num(ax, y[j], g5[j], f"{g5[j]:.0f} %", 0 if yy == 2050 else (-12 if s == "SSP2-4.5" else -6), -13 if s == "SSP2-4.5" or yy == 2050 else -19, ha="center", halo=True); ax.plot([y[j]] * 2, [g0[j], g5[j]], "o", ms=5.4, mfc="white", mec=an.NAVY, mew=1.2, zorder=6, clip_on=False)
+        an.unit(ax, t)
         if s == "SSP2-4.5": an.name(ax, 2066, 66, "natural snow only", ha="center", dy=16, dx=-22, color=an.TEXT); an.name(ax, 2068, 29, "guns on half\nof the slopes", dy=-20, ha="center")
     f.tight_layout(w_pad=2); save(f, "riskyears")
 @plot
@@ -135,7 +135,7 @@ def worldsnow():  # c:plos
     R = sorted(rows("mitterwallner2024.csv"), key=lambda r: -float(r["mean_snow_days_change_pct"])); f, a = an.figure(8.8, 3.6); an.hbars(a, [(r["region"].replace("Southern Alps (NZ)", "Southern Alps, New Zealand"), -float(r["mean_snow_days_change_pct"]), "navy" if r["region"] == "European Alps" else None) for r in R], fmt="{:.0f} %", unit_text="Days with natural snow lost by 2071 to 2100", xmax=92); save(f, "worldsnow")
 @plot
 def glacier():  # c:ice c:glamos: yearly changes chained between the two published volumes
-    R = rows("glamos.csv"); v = [75.2]; [v.append(v[-1] * (1 + float(r["change_relative_to_previous_year_pct"]) / 100)) for r in R[1:]]; k = np.log(42.6 / v[-1]) / 25; v = [x * np.exp(k * i) for i, x in enumerate(v)]; f, a = an.figure(8.8, 3.2); Y = range(2001, 2027); a.set_xlim(2000.2, 2027); a.set_ylim(0, 86); a.set_yticks(range(0, 81, 20)); a.grid(axis="y", color=an.GRID, lw=.8); an.columns(a, Y, v, ["navy" if y == 2026 else "plain" for y in Y], width=.7, depth=3.4); a.set_xticks(range(2005, 2026, 5)); an.mono_ticks(a); [an.num(a, y, q, f"{q:.1f}", 1, 9, ha="center", halo=True) for y, q in ((2001, 75.2), (2026, 42.6))]; an.unit(a, "Ice of all Swiss glaciers, cubic kilometres", dy=2); print("drift", round(k, 4)); save(f, "glacier")
+    R = rows("glamos.csv"); v = [75.2]; [v.append(v[-1] * (1 + float(r["change_relative_to_previous_year_pct"]) / 100)) for r in R[1:]]; k = np.log(42.6 / v[-1]) / 25; v = [x * np.exp(k * i) for i, x in enumerate(v)]; f, a = an.figure(8.8, 3.2); Y = range(2001, 2027); a.set_xlim(2000.2, 2027); a.set_ylim(0, 86); a.set_yticks(range(0, 81, 20)); a.grid(axis="y", color=an.GRID, lw=.8); an.columns(a, Y, v, ["navy" if y == 2026 else "plain" for y in Y], width=.7, depth=3.4); a.set_xticks(range(2005, 2026, 5)); an.mono_ticks(a); [an.num(a, y, q, f"{q:.1f}", dx, dy, ha="center", halo=True) for y, q, dx, dy in ((2001, 75.2, 1, 9), (2026, 42.6, 4, 17))]; an.unit(a, "Ice of all Swiss glaciers, cubic kilometres", dy=2); print("drift", round(k, 4)); save(f, "glacier")
 @plot
 def nonski():  # e:kfv
     f, a = an.figure(8.8, 2.9); D = {1987: 47, 1993: 47, 2011: 66, 2014: 64, 2017: 62}; a.set_xlim(1985, 2019); a.set_ylim(0, 80); a.set_yticks(range(0, 81, 20), [f"{v} %" for v in range(0, 81, 20)]); a.set_xticks(list(D)); an.slab(a); an.line(a, list(D), list(D.values()), "navy", dots="open", last=True); [an.num(a, y, v, str(v), 0, 11, ha="center", halo=True) for y, v in D.items()]; an.unit(a, "Austrians who say they never ski"); save(f, "nonski")
@@ -163,7 +163,7 @@ def orogenies():  # m: ages of the range profiles; where a note names stages onl
     f, a = an.figure(9.6, 5.6); D = [("Scottish Highlands", 480, 460, "navy"), ("Scandinavian Mountains", 430, 410, "navy"), ("Black Forest, Vosges, Harz,\nBohemia, Massif Central", 380, 280, "mid"), ("Urals", 323, 251, "mid"), ("Dinarides, Pindos", 80, 28, "white"), ("Alps", 84, 0, "white"), ("Pyrenees, Cantabrians", 75, 15, "white"), ("Carpathians", 34, 12, "white"), ("Apennines", 23, 0, "white"), ("Greater Caucasus", 23, 0, "white"), ("Jura", 12, 4, "white")]
     an.rows(a, [d[0] for d in D]); n = len(D); a.set_xlim(495, -8)
     for i, (t, u, v, k) in enumerate(D): an.Block(a, u, n - 1 - i - .27, v, n - 1 - i + .27, k, depth=5)
-    a.axvspan(200, 130, color=an.GRID, alpha=.55, zorder=0, lw=0); an.name(a, 165, n - .75, "the Alpine ocean\nopens", ha="center", dy=2, size=9, color=an.TEXT); an.ruler(a, [400, 300, 200, 100, 0], text="million years ago"); save(f, "orogenies")
+    a.axvspan(200, 130, color=an.GRID, alpha=.55, zorder=0, lw=0); a.set_ylim(-.7, n + .35); an.name(a, 165, n - .75, "the Alpine ocean\nopens", ha="center", dy=2, size=9, color=an.TEXT); an.ruler(a, [400, 300, 200, 100, 0], text="million years ago"); save(f, "orogenies")
 @plot
 def dailycost():  # e:al3
     f, axs = an.figure(10.4, 3.2, 1, 2); P = ("Lifts", "Snowmaking", "Grooming", "Slope safety", "Office, sales, marketing")
@@ -194,7 +194,7 @@ def futurerev():  # c:at (terrain days, days with natural snow) x e:f0 (gross tu
 def revenue():  # e:at e:f0 e:a1 e:ch
     S = {"France, constant euros": {int(r["season"][:4]) + 1: float(r["value"]) for r in rows("revenue.csv") if r["definition"].startswith("Approximate constant-euro")}, "Austria, euros of the day": {int(r["season"][:4]) + 1: float(r["value"]) for r in rows("revenue.csv") if "slide 4" in r["definition"]}, "Switzerland, francs of the day": {**{int(r["season"][:4]) + 1: float(r["value"]) for r in rows("revenue.csv") if r["definition"].startswith("Winter passenger transport")}, **{int(r["season"][:4]) + 1: float(r["value"]) for r in rows("revenue.csv") if r["country"] == "Switzerland" and "ransport receipts" in r["definition"]}}}
     f, axs = an.figure(11, 3.2, 1, 3, sharey=True)
-    for ax, (t, d) in zip(axs, S.items()): d = dict(sorted(d.items())); ax.set_xlim(2001.2, 2027); ax.set_ylim(0, 1800); ax.set_yticks(range(0, 1601, 400), [f"{v:,}" for v in range(0, 1601, 400)]); ax.grid(axis="y", color=an.GRID, lw=.8); an.columns(ax, list(d), list(d.values()), "plain", width=.7, depth=3); ax.set_xticks([2005, 2010, 2015, 2020, 2025]); an.mono_ticks(ax); an.unit(ax, t, dy=2); [an.num(ax, y, d[y], f"{d[y]:,.0f}", 1, 9, ha="center", halo=True, size=9) for y in (min(d), max(d))]
+    for ax, (t, d) in zip(axs, S.items()): d = dict(sorted(d.items())); ax.set_xlim(2001.2, 2027); ax.set_ylim(0, 1800); ax.set_yticks(range(0, 1601, 400), [f"{v:,}" for v in range(0, 1601, 400)]); ax.grid(axis="y", color=an.GRID, lw=.8); an.columns(ax, list(d), list(d.values()), "plain", width=.7, depth=3); ax.set_xticks([2005, 2010, 2015, 2020, 2025]); an.mono_ticks(ax); an.unit(ax, t, dy=2); [an.num(ax, y, max(d[y], d.get(y + s, 0), d.get(y + 2 * s, 0)), f"{d[y]:,.0f}", 1 + 3 * s, 11, ha="center", halo=True, size=9) for y, s in ((min(d), 1), (max(d), -1))]
     f.tight_layout(w_pad=1.2); save(f, "revenue")
 @plot
 def prices():  # h:uspr2 h:uspr3 h:cpus; day ticket at the window in two resorts of Vermont, in money of 2025

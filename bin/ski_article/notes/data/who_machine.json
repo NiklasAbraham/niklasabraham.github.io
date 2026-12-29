@@ -1,0 +1,256 @@
+{
+ "_": "Share of each group that skis, percent. Bands and definitions differ between countries; the readout must name year and definition. Source keys: file and survey in notes/8*.md",
+ "countries": [
+  {
+   "id": "CH",
+   "name": "Switzerland",
+   "year": "2019",
+   "def": "went skiing (without ski touring), any amount",
+   "all": 34.9,
+   "allNote": "15 and older",
+   "age": [
+    [
+     "10 to 14",
+     59.2
+    ],
+    [
+     "15 to 29",
+     39.2
+    ],
+    [
+     "30 to 44",
+     41.2
+    ],
+    [
+     "45 to 59",
+     42.2
+    ],
+    [
+     "60 and over",
+     19.6
+    ]
+   ],
+   "income": [
+    [
+     "up to 5,000 francs a month",
+     18.2
+    ],
+    [
+     "5,001 to 9,000",
+     36.0
+    ],
+    [
+     "over 9,000",
+     52.7
+    ]
+   ],
+   "src": "Sport Schweiz 2020, notes/81"
+  },
+  {
+   "id": "AT",
+   "name": "Austria",
+   "year": "2017",
+   "def": "ski at least now and then in winter (100 minus never)",
+   "all": 38,
+   "allNote": "15 and older",
+   "age": [
+    [
+     "15 to 34",
+     54
+    ],
+    [
+     "35 to 54",
+     47
+    ],
+    [
+     "over 55",
+     18
+    ]
+   ],
+   "income": [
+    [
+     "under 1,500 euros a month",
+     16
+    ],
+    [
+     "1,500 to 3,000",
+     42
+    ],
+    [
+     "over 3,000",
+     52
+    ]
+   ],
+   "src": "Spectra survey in KFV 2018, notes/81"
+  },
+  {
+   "id": "DE",
+   "name": "Germany",
+   "year": "2024",
+   "def": "ski or snowboard, regularly or less than before",
+   "all": 14,
+   "allNote": "18 to 74",
+   "age": [
+    [
+     "18 to 29",
+     24
+    ],
+    [
+     "30 to 39",
+     25
+    ],
+    [
+     "40 to 49",
+     10
+    ],
+    [
+     "50 to 59",
+     9
+    ],
+    [
+     "60 to 69",
+     5
+    ],
+    [
+     "70 to 74",
+     4
+    ]
+   ],
+   "src": "GfK panel, notes/81 (sum of 'regular' and 'still go but much less')"
+  },
+  {
+   "id": "NO",
+   "name": "Norway",
+   "year": "2024",
+   "def": "alpine skiing, snowboard or ski touring in the past 12 months",
+   "all": 21.1,
+   "allNote": "16 and older",
+   "age": [
+    [
+     "6 to 15",
+     58.5
+    ],
+    [
+     "16 to 24",
+     43.9
+    ],
+    [
+     "25 to 44",
+     28.0
+    ],
+    [
+     "45 to 66",
+     16.7
+    ],
+    [
+     "67 and over",
+     2.3
+    ]
+   ],
+   "src": "Statistics Norway 13372 and 14406, notes/83"
+  },
+  {
+   "id": "SE",
+   "name": "Sweden",
+   "year": "2021",
+   "def": "downhill skiing in the past 12 months",
+   "all": 19,
+   "allNote": "16 and older",
+   "age": [
+    [
+     "16 to 29",
+     32
+    ],
+    [
+     "30 to 49",
+     24
+    ],
+    [
+     "50 to 64",
+     17
+    ],
+    [
+     "65 and over",
+     4
+    ]
+   ],
+   "src": "Friluftsliv survey, notes/83"
+  },
+  {
+   "id": "FI",
+   "name": "Finland",
+   "year": "2019 to 2021",
+   "def": "downhill skiing in the past 12 months",
+   "all": 11.2,
+   "allNote": "15 to 80",
+   "age": [
+    [
+     "15 to 24",
+     23.3
+    ],
+    [
+     "25 to 44",
+     13.6
+    ],
+    [
+     "45 to 64",
+     10.1
+    ],
+    [
+     "65 to 74",
+     3.2
+    ]
+   ],
+   "src": "LVVI, notes/83"
+  },
+  {
+   "id": "CZ",
+   "name": "Czechia",
+   "year": "2026",
+   "def": "any kind of skiing or snowboarding in the last three years",
+   "all": 41,
+   "allNote": "18 and older",
+   "age": [
+    [
+     "18 to 29",
+     52
+    ],
+    [
+     "30 to 39",
+     50
+    ],
+    [
+     "40 to 49",
+     48
+    ],
+    [
+     "50 to 59",
+     44
+    ],
+    [
+     "60 to 69",
+     29
+    ],
+    [
+     "70 and over",
+     25
+    ]
+   ],
+   "income": [
+    [
+     "below average",
+     27
+    ],
+    [
+     "average",
+     44
+    ],
+    [
+     "above average",
+     61
+    ]
+   ],
+   "src": "CzechTourism, notes/83"
+  }
+ ]
+}

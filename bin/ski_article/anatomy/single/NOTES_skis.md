@@ -17,5 +17,7 @@ Files: machines/skis.mjs, skis.live.js, skis.layers.json. 1 unit = 1 cm. Cut spe
 - Tip and tail widths: Kalvträsk, VR17 (from depth), downhill 88/78 (from radius 50 m). VR17 radius 54 m = 168 cm contact / 6.5 mm depth.
 - All thicknesses, bent tips, tails, bindings, patterns; the inside of the cuts follows the construction named in the notes, layer by layer it is drawn, not measured.
 
+- Poles between the skis (29 Dec 2026): lengths 116 to 178 cm, baskets and materials as commonly described for each time (single staff until about 1900, bamboo, steel, aluminium, carbon); not in the notes, no source opened, drawn as types.
+
 ## Audit
 Left: `loose skis.spec` (0.5 units over its stand on purpose); items without shape are the engraved years, the turn and the skier.

@@ -461,6 +461,20 @@
   date: 2015-12
   url: https://www.osttirol-heute.at/menschen/die-schneibmeister-von-obertilliach/
   status: primary
+- key: c-glacier
+  short: Mayer et al.
+  pub: International Journal of Biometeorology
+  title: Development of summer skiing days in Austrian glacier ski areas in the first two decades of the twenty-first century
+  date: 2022-10
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC9525926/
+  status: primary
+- key: c-aug
+  short: PlanetSKI
+  pub: PlanetSKI
+  title: Summer Glacier Skiing Ends in The Alps
+  date: 2026-08
+  url: https://planetski.eu/2026/08/15/summer-glacier-skiing-ends-in-the-alps/
+  status: opened
 - key: o-55
   short: Saalbach, day shift
   pub: Tourismusverband Saalbach Hinterglemm
@@ -474,6 +488,13 @@
   title: 24 Stunden am Berg - Die Nachtschicht
   date: '2026'
   url: https://www.saalbach.com/de/service/stories/24-stunden-am-berg-die-nachtschicht_m_371889
+  status: primary
+- key: o-14
+  short: Montafon
+  pub: Silberberg GmbH Montafon
+  title: 'Top-Pisten im Skigebiet: Frau Holle wird’s schon richten?'
+  date: 2019-01
+  url: https://www.silberbergmontafon.at/top-pisten-im-skigebiet/
   status: primary
 - key: o-1
   short: PistenBully 600
@@ -496,12 +517,12 @@
   date: '2018'
   url: https://www.stnet.ch/app/uploads/2025/09/A1_PistenpraparationPistenpflege.pdf
   status: primary
-- key: o-14
-  short: Montafon
-  pub: Silberberg GmbH Montafon
-  title: 'Top-Pisten im Skigebiet: Frau Holle wird’s schon richten?'
-  date: 2019-01
-  url: https://www.silberbergmontafon.at/top-pisten-im-skigebiet/
+- key: x-productivity
+  short: Polytech Savoie
+  pub: Polytech Savoie / IdO2
+  title: Résumé des résultats du PFE 2012-13 « Analyse de la solution AlpEvolution optimisation dameuse »
+  date: 2013-04
+  url: https://www.vtk-uct.ch/media/8119/expos%C3%A9s_alp_evolution.pdf
   status: primary
 - key: o-15
   short: FLOTTE
@@ -636,19 +657,19 @@
   date: 2014-08
   url: https://www.intron-plus.com/en/img/PRESS/ARTICLE/EN/3_ElectromagneticInspectionAndDiag.pdf
   status: primary
-- key: l-direct2
-  short: Leitner DirectDrive
-  pub: LEITNER-POMA of America
-  title: LEITNER DirectDrive
-  date: 2026-12
-  url: https://www.leitner-poma.com/products/leitner-directdrive
-  status: primary
 - key: l-ts4
   short: Leitner, drive
   pub: LEITNER
   title: Drive
   date: 2026-12
   url: https://www.leitner.com/en/support-spare-parts/components/drive
+  status: primary
+- key: l-direct2
+  short: Leitner DirectDrive
+  pub: LEITNER-POMA of America
+  title: LEITNER DirectDrive
+  date: 2026-12
+  url: https://www.leitner-poma.com/products/leitner-directdrive
   status: primary
 - key: l-tow0
   short: Leitner, drag lifts
@@ -1274,7 +1295,7 @@
   url: https://www.tameteo.com/actualites/actualite/combien-de-domaines-de-ski-on-ferme-en-france-puis-1951-la-reponse-va-vous-etonner.html
   status: opened
 - key: e-kfv
-  short: KFV
+  short: IFT 2017
   pub: KFV
   title: Entwicklung des Bergsports im Winter und im Sommer
   date: 2018-01
@@ -1924,3 +1945,339 @@
   date: 2026-11
   url: https://www.bfu.ch/de/die-bfu/medien/skibindung-stoesst-an-ihre-grenzen
   status: primary
+- key: v-etc
+  short: ETC wave 26
+  pub: European Travel Commission
+  title: 'Monitoring Sentiment for Intra-European Travel: Autumn & Winter 2026/2027'
+  date: 2026-11
+  url: https://etc-corporate.org/uploads/2026/11/MSIET-W26-Report.pdf
+  status: primary
+- key: v-eb
+  short: Flash Eurobarometer 432
+  pub: European Commission
+  title: Preferences of Europeans towards tourism – Desk research
+  date: 2016-01
+  url: https://webgate.ec.europa.eu/circabc-ewpp/rest/download/de9d71ff-a36c-4bf1-a54b-c41876b98303
+  status: primary
+- key: v-es
+  short: Eurostat trips
+  pub: Eurostat
+  title: Air travel made up 17.2% of trips in 2025
+  date: 2026-11
+  url: https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261119-2
+  status: primary
+- key: v-v22
+  short: Vanat 2022
+  pub: Laurent Vanat
+  title: 2022 International Report on Snow & Mountain Tourism
+  date: 2022-04
+  url: https://de.cdn-website.com/64e34689550d402aa147af5bbc27524d/files/uploaded/RM-world-report-2022.pdf
+  status: primary
+- key: v-pop
+  short: OWID population
+  pub: Our World in Data
+  title: Population
+  date: '2024'
+  url: https://ourworldindata.org/grapher/population.csv
+  status: primary
+- key: a-f20
+  short: Sport Schweiz 2020
+  pub: BASPO
+  title: Sport Schweiz 2020 – Factsheets Sportarten
+  date: '2021'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/yf5AyqbGaegB/Sport-Schweiz-2020-factsheets_DE.pdf
+  status: primary
+- key: a-m26
+  short: Sport Schweiz 2026
+  pub: BASPO
+  title: Sport Schweiz 2026 – Sportaktivität und Sportinteresse der Schweizer Bevölkerung
+  date: '2026'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/2dI5D4Dk92Om/Bro-Sport-Schweiz-2026_DE.pdf
+  status: primary
+- key: n-cz-tour
+  short: CzechTourism
+  pub: CzechTourism
+  title: Analýza zkušeností a potřeb návštěvníků českých hor v zimní sezóně
+  date: 2026-03
+  url: https://tourdata.cz/wp-content/uploads/2026/04/Zima-na-horach-report.pdf
+  status: primary
+- key: n-no-13372
+  short: SSB 13372
+  pub: Statistics Norway
+  title: '13372: Sex, age and outdoor activities 2021-2024'
+  date: 2024-11
+  url: https://www.ssb.no/en/statbank/table/13372
+  status: primary
+- key: n-se21a
+  short: Friluftsliv 2021
+  pub: Naturvårdsverket
+  title: Bilagor till rapporten ”Friluftsliv 2021 – Nationell undersökning av svenska folkets friluftsvanor”
+  date: 2025-05
+  url: https://www.naturvardsverket.se/globalassets/media/publikationer-pdf/7100/bilagor-978-91-620-7189-9.pdf
+  status: primary
+- key: n-fi-ski
+  short: LVVI Finland
+  pub: Luonnonvarakeskus
+  title: 16 Hiihto- ja lasketteluharrastukset
+  date: 2021-07
+  url: https://px.luke.fi/PxWeb/pxweb/fi/Ulkoilu/Ulkoilu__02_Ulkoiluharrastuksiin_osallistuminen_ja_harrastuskerrat/16_Hiihto-ja_lasketteluharrastukset_2.px/
+  status: primary
+- key: f-fr
+  short: ENPPS 2020
+  pub: INJEP / Direction des sports
+  title: Les sports de montagne
+  date: 2023-03
+  url: https://injep.fr/wp-content/uploads/2023/03/ENPPS_chap3_Montagne.pdf#page=5
+  status: primary
+- key: v-cred
+  short: CRÉDOC 2024
+  pub: CRÉDOC
+  title: Moins d’un Français sur dix part aux sports d’hiver
+  date: 2024-01
+  url: https://www.credoc.fr/download/pdf/Sou/Sou2024-4917.pdf
+  status: primary
+- key: a-d18
+  short: German study 2017
+  pub: Stiftung Sicherheit im Skisport / Deutsche Sporthochschule Köln
+  title: Nationale Grundlagenstudie Wintersport Deutschland 2018
+  date: '2018'
+  url: https://www.stiftung.ski/fileadmin/Forschung_und_Entwicklung/Wintersportstudie_2018_05.pdf
+  status: primary
+- key: n-pl-gus
+  short: GUS Poland
+  pub: Główny Urząd Statystyczny
+  title: Uczestnictwo w sporcie i rekreacji ruchowej w 2025 r.
+  date: 2026-05
+  url: https://stat.gov.pl/download/gfx/portalinformacyjny/pl/defaultaktualnosci/5495/5/3/1/uczestnictwo_w_sporcie_i_rekreacji_ruchowej_w_2025r.pdf
+  status: primary
+- key: n-dk-idan
+  short: Idan 2024
+  pub: Idrættens Analyseinstitut
+  title: Danskernes motions- og sportsvaner 2024 – Hovedrapport med fokus på udviklingstendenser
+  date: 2025-04
+  url: https://www.idan.dk/media/51nm13vg/danskernes-motions-og-sportsvaner-2024.pdf
+  status: primary
+- key: n-gb-mtn
+  short: Ski Club GB
+  pub: Mountain Trade Network / Ski Club of Great Britain
+  title: 'State of the Snowsports Market: May 2024'
+  date: 2024-05
+  url: https://www.skiclub.co.uk/wp-content/uploads/2024/10/STATE-OF-THE-SNOWSPORTS-MARKET-MAY-2024.pdf
+  status: primary
+- key: f-es24
+  short: Spain 2024/25
+  pub: Ministerio de Educación, Formación Profesional y Deportes
+  title: Encuesta de Hábitos Deportivos en España 2024/25
+  date: '2026'
+  url: https://www.educacionfpydeportes.gob.es/dam/jcr:135deb27-725f-4cc2-bbdd-ebd67b63836d/ehd-2024-25-publicacion-monografica.pdf
+  status: primary
+- key: f-jrep
+  short: JFC 2026
+  pub: JFC – Osservatorio Italiano del Turismo Montano
+  title: Situazione Congiunturale Montagna Bianca Italiana – Inverno 2026/2027
+  date: 2026-11
+  url: https://media.agenziagiornalisticaopinione.it/2026/11/Osservatorio-Italiano-del-turismo-montano-2026_2027pdf.pdf
+  status: primary
+- key: a-sp25
+  short: Spectra 2025
+  pub: Spectra Marktforschung
+  title: Wintersport in Österreich 2025
+  date: 2025-11
+  url: https://spectra.at/fileadmin/blog/2025/44-5482_PR_Schifahren.pdf
+  status: primary
+- key: f-ips
+  short: Ipsos 2020
+  pub: TendanceHôtellerie
+  title: 'Étude IPSOS pour Domaines Skiables de France : plus de 80% des Français ont une image positive du ski'
+  date: 2021-03
+  url: https://www.tendancehotellerie.fr/articles-breves/communique-de-presse/15066-article/etude-ipsos-pour-domaines-skiables-de-france-plus-de-80-des-francais-ont-une-image-positive-du-ski
+  status: opened
+- key: n-fi-can
+  short: LVVI skills
+  pub: Luonnonvarakeskus
+  title: 01 Harrastustaidot, % ulkoilijoista
+  date: 2021-07
+  url: https://px.luke.fi/PxWeb/pxweb/fi/Ulkoilu/Ulkoilu__05_Ulkoilun_resurssit/01_Harrastustaidot_2000_2010_2020.px/
+  status: primary
+- key: a-aw27
+  short: NIT 2026
+  pub: Oberösterreich Tourismus, reporting NIT / Österreich Werbung
+  title: Ergebnisse der Winterpotenzialstudie 2026/2027
+  date: 2026-10
+  url: https://www.oberoesterreich-tourismus.at/fileadmin/user_upload/oberoesterreich-tourismus/Dokumente/Marktforschung/Winterpotenzial_2026-2027_Summary.pdf
+  status: opened
+- key: v-man16
+  short: MANOVA 2016
+  pub: MANOVA
+  title: Marktanalyse alpine Wintersportler Schweiz 2016
+  date: '2016'
+  url: https://www.bbgr.ch/wp-content/uploads/2020/08/Manova_Alpine%20Wintersportler%2011-2016.pdf
+  status: primary
+- key: a-y08
+  short: Swiss youth 2008
+  pub: BASPO
+  title: Sport Schweiz 2008 – Kinder- und Jugendbericht
+  date: '2008'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/4FjEN0RU913S/sport-schweiz-2008-kinder-und-jugendbericht_DE.pdf
+  status: primary
+- key: a-y20
+  short: Swiss youth 2020
+  pub: BASPO
+  title: Sport Schweiz 2020 – Kinder- und Jugendbericht
+  date: '2021'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/hRlWaiBtV4O7/kinder-und-jugendbericht-2020_DE.pdf
+  status: primary
+- key: n-no-14410
+  short: SSB 14410
+  pub: Statistics Norway
+  title: '14410: Parents'' income level and how often children and young people participated in outdoor activities 2024'
+  date: 2025-01
+  url: https://www.ssb.no/en/statbank/table/14410
+  status: primary
+- key: a-m00
+  short: Sport Schweiz 2000
+  pub: Schweizerischer Olympischer Verband / Sport-Toto-Gesellschaft
+  title: Sport Schweiz 2000. Sportaktivität und Sportkonsum der Schweizer Bevölkerung
+  date: '2000'
+  url: https://www.academia.edu/27003242/Sport_Schweiz_2000_Sportaktivit%C3%A4t_und_Sportkonsum_der_Schweizer_Bev%C3%B6lkerung
+  status: primary
+- key: v-ch26
+  short: Sport Schweiz 2026
+  pub: Bundesamt für Sport BASPO
+  title: 'Sport Schweiz 2026: Sportaktivität und Sportinteresse der Schweizer Bevölkerung'
+  date: '2026'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/2dI5D4Dk92Om/Bro-Sport-Schweiz-2026_FR.pdf
+  status: primary
+- key: f-od
+  short: Odoxa 2025
+  pub: Odoxa
+  title: Baromètre sport – Les Français et le ski
+  date: 2025-02
+  url: https://www.odoxa.fr/wp-content/uploads/2025/02/Barometre-Sport-Odoxa_Winamax_RTL-Les-Francais-et-le-ski.pdf
+  status: primary
+- key: f-bn
+  short: BNPS 2020
+  pub: INJEP
+  title: Les sports de nature en France. Points de repère et tendances 2020
+  date: 2022-02
+  url: https://injep.fr/wp-content/uploads/2022/02/rapport-2022-06-Sports-de-nature.pdf#page=6
+  status: primary
+- key: v-nl
+  short: Snowplaza
+  pub: Skiinformatie.nl and Snowplaza
+  title: Winter sports survey 2024-2025
+  date: 2024-09
+  url: https://www.spalder.com/wp-content/uploads/2024/09/Wintersport-onderzoek-2024-2025_vENG67.pdf
+  status: primary
+- key: n-cz-stem
+  short: STEM/MARK 2025
+  pub: STEM/MARK / Asociace horských středisek ČR
+  title: LYŽOVÁNÍ – 2025 – část 1 základní souhrnné výsledky
+  date: 2025-12
+  url: https://www.ahscr.cz/media/uploads/analyzy_studie/lyzovani_-_2025_vyber.pdf
+  status: primary
+- key: a-if24
+  short: Allensbach 2024
+  pub: Institut für Demoskopie Allensbach
+  title: Mehr als nur Fußball? Aktive und passive Sportbegeisterung in Deutschland
+  date: '2024'
+  url: https://www.ifd-allensbach.de/fileadmin/AWA/AWA_Praesentationen/2024/AWA2024_Sommer_Mehr_als_nur_Fussball.pdf
+  status: primary
+- key: v-cost
+  short: Post Office
+  pub: Post Office Travel Money and Crystal Ski Holidays
+  title: Ski Resort Report 2026
+  date: 2025-12
+  url: https://www.postoffice.co.uk/dam6/jcr%3A05b70c01-ab06-4fe7-9301-965ba57c93a0/ski_resort_report_findings_brochure_2025-26.pdf
+  status: primary
+- key: v-inc
+  short: ONS income
+  pub: Office for National Statistics
+  title: 'Average household income, UK: financial year ending 2025'
+  date: 2026-10
+  url: https://www.ons.gov.uk/peoplepopulationandcommunity/personalandhouseholdfinances/incomeandwealth/bulletins/householddisposableincomeandinequality/financialyearending2025
+  status: primary
+- key: f-es15
+  short: Spain 2015
+  pub: Ministerio de Educación, Cultura y Deporte
+  title: Encuesta de Hábitos Deportivos en España 2015
+  date: 2015-12
+  url: https://www.educacionfpydeportes.gob.es/dam/jcr:1e24ae4f-6378-4053-9e43-f16be992656a/encuesta-de-habitos-deportivos-2015.pdf
+  status: primary
+- key: n-no-05777
+  short: SSB 05777
+  pub: Statistics Norway
+  title: '05777: Outdoorlife, by sex and age (per cent) (closed series) 1997-2007'
+  date: 2009-03
+  url: https://www.ssb.no/en/statbank/table/05777
+  status: primary
+- key: n-no-09100
+  short: SSB 09100
+  pub: Statistics Norway
+  title: '09100: Outdoor activities during the last 12 months, by sex and age (per cent) (closed series) 2011-2020'
+  date: 2021-01
+  url: https://www.ssb.no/en/statbank/table/09100
+  status: primary
+- key: n-se18
+  short: Friluftsliv 2018
+  pub: Naturvårdsverket
+  title: Friluftsliv 2018 – Nationell undersökning av svenska folkets friluftsvanor
+  date: 2019-04
+  url: https://www.naturvardsverket.se/globalassets/media/publikationer-pdf/6800/978-91-620-6887-5.pdf
+  status: primary
+- key: a-f08
+  short: Sport Schweiz 2008
+  pub: BASPO
+  title: Sport Schweiz 2008 – Factsheets Sportarten
+  date: 2009-11
+  url: https://www.baspo.admin.ch/dam/de/sd-web/kQFS-Kox1fPE/sport-schweiz-2008-factsheets-sportarten_DE.pdf
+  status: primary
+- key: a-f14
+  short: Sport Schweiz 2014
+  pub: BASPO
+  title: Sport Schweiz 2014 – Factsheets Sportarten
+  date: '2015'
+  url: https://www.baspo.admin.ch/dam/de/sd-web/S4eg8YCG6YMr/sport-schweiz2014-factsheets_DE.pdf
+  status: primary
+- key: v-at18
+  short: Ministry 2018
+  pub: Austrian Ministry of Education, Science and Research
+  title: 1767/AB XXVI. GP – Anfragebeantwortung betreffend Wintersportwochen
+  date: 2018-11
+  url: https://www.parlament.gv.at/dokument/XXVI/AB/1767/imfname_723491.pdf
+  status: primary
+- key: v-at23
+  short: Ministry 2023
+  pub: Austrian Ministry of Education, Science and Research
+  title: 14688/AB XXVII. GP – Anfragebeantwortung betreffend Abhaltung und Förderung von mehrtägigen Schulveranstaltungen
+  date: 2023-07
+  url: https://www.parlament.gv.at/dokument/XXVII/AB/14688/imfname_1577819.pdf
+  status: primary
+- key: v-j
+  short: Federal Council
+  pub: Swiss Federal Council
+  title: Drei bis vier dezentrale Wintersportzentren anstelle eines nationalen Schneesportzentrums
+  date: 2021-09
+  url: https://www.baspo.admin.ch/dam/it/sd-web/qBNCxeylqVfD/bericht-bundesrat-postulat-engler_DE.pdf
+  status: primary
+- key: v-proj
+  short: Der Standard
+  pub: Der Standard
+  title: 'Folgen einer alternden Bevölkerung: Gehen dem Wintertourismus die Skifahrer aus?'
+  date: 2026-12
+  url: https://www.derstandard.at/story/3000000355203/folgen-einer-alternden-bevoelkerung-gehen-dem-wintertourismus-die-skifahrer-aus
+  status: opened
+- key: v-man
+  short: MANOVA 2024
+  pub: MANOVA / Wirtschaftskammer Österreich
+  title: Das hat doch alles keine Zukunft! Oder doch? Erste Überlegungen & Fakten zu einer Wintersportstrategie 2040
+  date: '2024'
+  url: https://www.wko.at/sbg/transport-verkehr/seilbahnen/seilbahn-tagung-2024-zukunft-wintersport.pdf
+  status: primary
+- key: v-steiger
+  short: Steiger
+  pub: ClimateChangePost
+  title: 'Scenarios for skiing tourism in Austria: demographics versus climate change'
+  date: 2013-05
+  url: https://www.climatechangepost.com/news/scenarios-for-skiing-tourism-in-austria-demographics-versus-climate-change/
+  status: opened

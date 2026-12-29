@@ -10,7 +10,7 @@ $$\begin{aligned}\rho_c\,h &= (\rho_m - \rho_c)\,r\\ r &= \frac{2700}{3300-2700}
 
 so every kilometre of extra height needs about four and a half kilometres of root. Real plates are stiff and spread the load sideways, so this holds for a whole range and not for a single peak. Earthquake waves show the root under the Alps: along one section the base of the European crust drops from about 30 to about 55 kilometres {% ref m:moho %}.
 
-The same balance explains a slow surprise. When rain, rivers and ice remove the top, the root pushes the rest up again. Mountains rise partly because they are being worn down. River sand in the Central Alps tells of about 0.9 millimetres of erosion a year, and in places the rock there comes up by more than one {% ref m:den %}. In the north-western Alps satellites and levelling find up to 2.5 millimetres a year, although the plates there have practically stopped pushing {% ref m:nocxml %}. How much of that is still the rebound from the weight of the Ice Age glaciers is disputed. One model says about 90 % {% ref m:meyxml %}, others put erosion and lost ice together at half or at most 60 %, unless the crust below is unusually weak, and look for the rest deep in the mantle {% ref m:ste m:nocxml %}.
+The same balance has a slow effect. When rain, rivers and ice remove the top, the root pushes the rest up again. Mountains rise partly because they are being worn down. River sand in the Central Alps tells of about 0.9 millimetres of erosion a year, and in places the rock there comes up by more than one {% ref m:den %}. In the north-western Alps satellites and levelling find up to 2.5 millimetres a year, although the plates there have practically stopped pushing {% ref m:nocxml %}. How much of that is still the rebound from the weight of the Ice Age glaciers is disputed. One model says about 90 % {% ref m:meyxml %}, others put erosion and lost ice together at half or at most 60 %, unless the crust below is unusually weak, and look for the rest deep in the mantle {% ref m:ste m:nocxml %}.
 
 {: .da-bridge}
 Two continents, an ocean between them, and time. In the Alps one can follow the whole story.
@@ -23,7 +23,7 @@ About 200 million years ago Europe and Africa hung together in the supercontinen
 
 Around 84 million years ago Africa turned north, and the ocean floor began to sink beneath Adria. Until 35 million years ago the two sides came about 420 kilometres closer. Then the ocean was gone, the continents met, and another 260 kilometres of approach went into folding, stacking and pushing down {% ref m:pl %}. Nearly two thirds of everything that disappeared had been thin continental margin and not ocean at all {% ref m:pl %}.
 
-What followed built today's landscape. Between 34 and 28 million years ago magma rose along the great seam that runs from Piedmont to Slovenia {% ref m:pl %}. The young mountains shed gravel and sand into a trough in front of them, now the Swiss Plateau and the Bavarian foreland {% ref m:mol %}. Blocks of old European basement, among them Mont Blanc and the Aar massif, were pushed up from below in the Miocene {% ref m:aar %}. Last came the Jura. From about 12 to 4 million years ago the push ran under the foreland west of Lake Constance along a slippery layer of salt and wrinkled the limestone on the far side by up to 32 kilometres {% ref m:aar %}.
+What followed built today's landscape. Between 34 and 28 million years ago magma rose along the great seam that runs from Piedmont to Slovenia {% ref m:pl %}. The young mountains shed gravel and sand into a trough in front of them, now the Swiss Plateau and the Bavarian foreland {% ref m:mol %}. Blocks of Europe's **basement**, the old granite and gneiss under the younger layers, were pushed up from below from about 20 million years ago, among them Mont Blanc and the Aar massif {% ref m:aar %}. Last came the Jura. From about 12 to 4 million years ago the push ran under the foreland west of Lake Constance along a slippery layer of salt and wrinkled the limestone on the far side by up to 32 kilometres {% ref m:aar %}.
 
 <h3>Where one can see it</h3>
 
@@ -74,7 +74,7 @@ The Alps are the youngest act of a much longer play. Europe has mountains from t
 | **Massif Central** | Puy de Sancy, 1,885 m | Old basement with young volcanoes on top {% ref m:r8 %} | Super Besse |
 | **Alps** | Mont Blanc, 4,807 m | Adria against Europe, from 84 million years ago {% ref m:pl m:snowtop %} | almost three quarters of Europe's runs {% ref x:osm %} |
 | **Jura** | Crêt de la Neige, 1,721 m | Folded cover of the Alpine foreland {% ref m:aar %} | small areas, cross-country |
-| **Pyrenees** | Aneto, 3,404 m | Iberia against France, peak in the Eocene {% ref m:canta m:r10 %} | Grandvalira |
+| **Pyrenees** | Aneto, 3,404 m | Iberia against France, highest activity 56 to 34 million years ago {% ref m:canta m:r10 %} | Grandvalira |
 | **Cantabrian Mountains** | Torre de Cerredo, 2,648 m | Continuation of the Pyrenean belt to the west {% ref m:pyre %} | Alto Campoo |
 | **Sierra Nevada** | Mulhacén, 3,479 m | Buried schist, brought up 8 to 6 million years ago {% ref m:bet %} | Pradollano |
 | **Apennines** | Corno Grande, 2,912 m | Limestone sheets, pushed first, now pulled apart {% ref m:apen %} | Roccaraso |

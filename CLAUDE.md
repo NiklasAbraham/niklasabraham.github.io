@@ -130,6 +130,7 @@ energy-market post, whose scenes, map and concept cards it reuses: check both wh
 ## Skiing post
 `_posts/2026-12-29-skiing.md` is generated: edit `bin/ski_article/prose/*.md` and run `python3 bin/ski_article/assemble.py --publish`
 (README there). Charts are `{% include sk.html kind="wetbulb|season|winters|risk|carve" %}` (`assets/js/ski-charts.js`, physics in `ski-phys-core.js`), pictures
-`sk-fig.html`, photos `sk-photo.html`, maps `sk-map.html`, the seven drawn machines `sk-iso.html` (sources and build in `bin/ski_article/anatomy/`); sources
+`sk-fig.html`, photos `sk-photo.html`, maps `sk-map.html`, the eight drawn machines `sk-iso.html` (sources and build in `bin/ski_article/anatomy/`); sources
 `_data/ski_article/refs.yml` and photo credits `photos.yml` are written by the scripts. It wears the steel post's style (`.stl`) plus `_sass/_ski_article.scss`. Plots and maps are in
-the anatomy chart style; draw a preview with `SKI_PLOTS=/tmp/x python3 bin/ski_article/plots.py <name>`.
+the anatomy chart style; draw a preview with `SKI_PLOTS=/tmp/x python3 bin/ski_article/plots.py <name>` (`plots_who.py` for the part on who skis). Count up `V` in
+`assets/js/ski-figs.js` and `?v=` in `sk-fig.html` and `sk-iso.html` when pictures or machines change: browsers keep them for a week.

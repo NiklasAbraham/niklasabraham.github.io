@@ -40,7 +40,7 @@ The slope is built once. The work on it starts again every spring.
 
 <h2 id="year" data-rail="The year of a ski area">The year of a ski area</h2>
 
-Guests see four months. The staff see twelve. This calendar is put together from several Austrian and Swiss areas, because no single one publishes everything.
+Guests see about four months of the year, the staff all twelve. This calendar is put together from several Austrian and Swiss areas, because no single one publishes everything.
 
 - **April.** The day after closing, groomers in Bad Kleinkirchheim break up the remaining snow, so that it melts faster and the farmers get their meadows back. The inspection of more than 20 lifts begins and will last until late November {% ref o:47 o:48 %}.
 - **May and June.** Lifts that also run in summer come first. Meltwater fills the reservoirs for next winter's snow {% ref o:48 o:49 %}.
@@ -51,11 +51,13 @@ Guests see four months. The staff see twelve. This calendar is put together from
 - **December.** Fences, pads, signs, and the opening. At the Golzentipp in East Tyrol five snowmakers worked in shifts, aiming for 30 centimetres on the flat parts and up to 70 on the parts that get worn {% ref o:53 %}.
 - **January to March.** Daily operation, from early December to the end of March in the SkiWelt {% ref o:54 %}.
 
+Skiing in summer still exists on a few glaciers, and it is ending. In the Austrian glacier areas the days of operation between June and August fell by 65 % from 2002 to 2019, partly for lack of snow and partly for lack of demand {% ref c:glacier %}. In 2026 the Stelvio in Italy stopped on 15 August, because the snow no longer froze hard at night. Hintertux, Zermatt, Saas-Fee and Tignes had stopped before {% ref c:aug %}.
+
 <h3>And the day</h3>
 
 At Saalbach the winter day begins at 6:30. The lift crew runs the empty rope to shake off ice and checks brakes and conveyors. The patrol goes out at seven, looks at barriers, signs and runs, and only when it gives the all-clear may the first guest get in {% ref o:55 o:59 %}. The last ride up is at 16:15. Patrollers then sweep down behind the last skiers and close each run from the top.
 
-At 16:00 ten groomer drivers meet and divide up the mountain. From 17:00 the runs belong to the machines {% ref o:59 %}. This is the reason why a closed run is really closed. A groomer on a steep slope hangs on a steel rope as thin as a finger, up to a kilometre long, which can snap up from the snow anywhere along its length. The snowmakers work in pairs from 19:00 to 7:00. They go from gun to gun, check the snow, adjust the output and wait for alarms from the pump station {% ref o:59 %}.
+At 16:00 ten groomer drivers meet and divide up the mountain. From 17:00 the runs belong to the machines {% ref o:59 %}. In the Montafon about 20 of 30 groomers go out on a normal night, from four in the afternoon until midnight, and again before dawn if snow has fallen {% ref o:14 %}. For skiers a closed run is then dangerous. A groomer on a steep slope hangs on a steel rope as thin as a finger, up to a kilometre long, which can snap up from the snow anywhere along its length. The snowmakers work in pairs from 19:00 to 7:00. They go from gun to gun, check the snow, adjust the output and wait for alarms from the pump station {% ref o:59 %}.
 
 {: .da-bridge}
 The most expensive hours of the night belong to a machine that hardly anyone ever sees from close by.
@@ -64,11 +66,11 @@ The most expensive hours of the night belong to a machine that hardly anyone eve
 
 {% include sk-photo.html ids="op_03 op_08" title="What happens after five" caption="Left, a groomer at work after dark. Right, the result: fine parallel ribs, pressed by the comb behind the tiller." %}
 
-A groomer has to do something contradictory. It weighs as much as eight or nine cars and must not sink in. It must push snow uphill and not slide down. And it must leave behind a layer that is loose enough for an edge and firm enough for thousands of people.
+A groomer weighs as much as eight or nine cars and must not sink in. It has to push snow uphill without sliding down, and the layer it leaves behind should be soft enough for an edge to bite and firm enough for thousands of people.
 
 {% include sk-iso.html id="groomer-model" name="groomer" title="The groomer: <em>make the hill steeper</em>" caption="@@CAP groomer@@" %}
 
-**The weight is spread.** A PistenBully 600 with tracks, blade and tiller weighs 10.8 tonnes, with a winch 13.2. Each of its tracks is 1.65 metres wide, so that the machine is 4.2 metres across {% ref o:1 %}. The pressure on the snow is about 4 to 7 kilopascals {% ref o:60 %}. A person in walking boots presses several times harder.
+**The weight is spread.** A PistenBully 600 with tracks, blade and tiller weighs 10.8 tonnes, with a winch 13.2. Each of its tracks is 1.65 metres wide, so that the machine is 4.2 metres across {% ref o:1 %}. The drawing shows the heavier sister model with a winch and a stronger engine. A training manual puts the pressure of such machines on the snow at about 4 to 7 kilopascals {% ref o:60 %}. A person in walking boots presses several times harder.
 
 **The power goes through oil.** The diesel engine, 339 kilowatts and up to 2,250 newton metres, does not drive the tracks directly {% ref o:1 %}. It turns hydraulic pumps. One feeds the motor of the left track, one that of the right, a third the tiller {% ref o:60 %}. That is why a groomer can turn on the spot, one track forwards and one back, and why it brakes without using a brake.
 
@@ -78,11 +80,11 @@ A groomer has to do something contradictory. It weighs as much as eight or nine 
 
 {% include sk-photo.html id="op_07" title="The part that does the work" caption="Model of a tiller shaft at a trade fair. Real ones turn behind the machine, hidden under a hood." %}
 
-**Then the snow must rest.** This is the part that surprises. The freshly tilled layer is not hard. Its grains touch, and at the points of contact ice grows into little necks, because water vapour moves from the curved surfaces into the corners. Snow scientists call it **sintering**, the same word as for metal powder and ceramics. The Swiss avalanche institute recommends at least eight undisturbed hours {% ref o:26 %}. That is why grooming is done in the evening if possible and not at dawn, except when snow falls overnight.
+**Then the snow must rest.** The freshly tilled layer is still soft. Its grains touch, and at the points of contact ice grows into little necks, because water vapour moves from the curved surfaces into the corners. Snow scientists call it **sintering**, the same word as for metal powder and ceramics. The Swiss avalanche institute recommends at least eight undisturbed hours {% ref o:26 %}. That is why grooming is done in the evening if possible and not at dawn, except when snow falls overnight.
 
 **On steep ground it needs a rope.** Tracks hold only as much as the snow under them, and when they spin they tear up what they should repair. A winch machine is anchored at the top of the slope. The winch of the 600 W pulls with 45 kilonewtons, the weight of four and a half tonnes, on an 11-millimetre rope that breaks at 135 {% ref o:1 %}.
 
-All this is thirsty. A manager in the Montafon reckoned with 30 litres of diesel per machine and hour, and 6,000 to 8,000 litres on a night with fresh snow, when the whole fleet is out {% ref o:14 %}. A new machine of this class was quoted at 380,000 euros in 2022 {% ref o:15 %}, and it runs for 10,000 to 12,000 hours before it is replaced after ten or twelve years {% ref o:59 %}.
+How much ground does a machine cover? In tests at Crans-Montana and Verbier it finished a little over two hectares of run per hour of work, and burned 14 to 15 litres of diesel for each {% ref x:productivity %}. The drawing shows more, because it counts straight passes without turns. A manager in the Montafon reckoned with 30 litres of diesel per machine and hour, and 6,000 to 8,000 litres on a night with fresh snow, when the whole fleet is out {% ref o:14 %}. A new machine of this class was quoted at 380,000 euros in 2022 {% ref o:15 %}, and it runs for 10,000 to 12,000 hours before it is replaced after ten or twelve years {% ref o:59 %}.
 
 Two inventions reduce that. The first is a map. The operators measure the bare ground in summer, and a satellite receiver on the roof then tells the driver how much snow lies under the tracks. In France 95 % of the areas with more than six machines now measure the depth of their snow at many points {% ref o:19 %}. Nobody pushes snow any more to where there is already enough. The second is the electric drive. PistenBully's small battery model works for up to three hours {% ref o:30 %}. Prinoth's large one, shown in April 2026, is said to manage five {% ref o:31 %}. A night shift is eight.
 
@@ -90,7 +92,7 @@ Two inventions reduce that. The first is a map. The operators measure the bare g
 
 {% include sk-photo.html id="op_05" title="An early one" caption="A historic Ratrac on the Grimmialp in the Bernese Oberland." %}
 
-Who built the first one is disputed. A report of January 1951 has Steve Bradley of Winter Park in Colorado shaving off moguls with a machine modelled on a road grader {% ref o:33 %}. Machines with their own tracks came around 1960. The South Tyrolean racing driver Ernst Prinoth built his P60 in 1962 and dates series production to 1964 {% ref o:35 %}; a regional history puts the Swiss Ratrac S one year earlier {% ref o:36 %}. The bus maker Karl Kässbohrer saw such machines on the Seiser Alm in 1967 and delivered the first PistenBully in 1969 {% ref o:37 %}. In February 2024 number 25,000 left the works {% ref o:38 %}.
+Who built the first one is disputed. A report of January 1951 has Steve Bradley of Winter Park in Colorado shaving off moguls, the bumps that skiers' turns pile up, with a machine modelled on a road grader {% ref o:33 %}. Machines with their own tracks came around 1960. The South Tyrolean racing driver Ernst Prinoth built his P60 in 1962 and dates series production to 1964 {% ref o:35 %}; a regional history puts the Swiss Ratrac S one year earlier {% ref o:36 %}. The bus maker Karl Kässbohrer saw such machines on the Seiser Alm in 1967 and delivered the first PistenBully in 1969 {% ref o:37 %}. In February 2024 number 25,000 left the works {% ref o:38 %}.
 
 {: .da-bridge}
 Before the runs can open, one danger has to be dealt with that no machine can groom away.
@@ -107,7 +109,7 @@ It works. In the ten winters from 1968/69 eight people died in avalanches on ope
 
 {% include sk-fig.html src="ski-article/media/avalanche.webp" title="Deaths on open runs" caption="People killed by avalanches on open ski runs in Switzerland, by ten-winter period. Source: WSL Institute for Snow and Avalanche Research SLF." %}
 
-One winter later, on 19 February 2019, an avalanche came down on the Kandahar run at Crans-Montana in the middle of the afternoon and killed one person {% ref o:20 %}. It was a reminder that the risk has become small and not zero. Most injuries on the runs have a more ordinary cause, falls and collisions. In Switzerland about three people are hurt per 1,000 days of skiing {% ref o:46 %}.
+One winter later, on 19 February 2019, an avalanche came down on the Kandahar run at Crans-Montana in the middle of the afternoon and killed one person {% ref o:20 %}. A small risk remains. Most injuries on the runs have a more ordinary cause, falls and collisions. In Switzerland about three people are hurt per 1,000 days of skiing {% ref o:46 %}.
 
 {: .da-bridge}
 Safe, smooth and hard. Now the guest has to get up there.
@@ -126,7 +128,7 @@ How many people a lift carries depends on three numbers, the places on a chair $
 
 $$Q = \frac{3600\; n\; v}{s}$$
 
-A six-seater with 2,335 people an hour at 5 metres per second has a chair every 46 metres, or every nine seconds. That is the Jöchle lift in the Montafon, 963 metres long with a rise of 305 metres {% ref l:chair2 %}. A slower lift with the same capacity needs chairs closer together. The number of people per hour stays the same, only more of them hang in the air. Speed buys a shorter ride and nothing else.
+A six-seater with 2,335 people an hour at 5 metres per second has a chair every 46 metres, or every nine seconds. That is the Jöchle lift in the Montafon, 963 metres long with a rise of 305 metres {% ref l:chair2 %}. A slower lift with the same capacity needs chairs closer together. The number of people per hour stays the same, only more of them hang in the air. A faster rope gives a shorter ride and needs fewer chairs, but it carries no more people.
 
 What power does it take? Take 80 kilograms per person with skis. To lift 2,335 people by 305 metres every hour needs
 
@@ -142,7 +144,7 @@ The rope is a bundle of six strands around a core, and it has no end. Two ends a
 
 The grip works by friction as well. That code demands that it does not slip even at three times the force that pulls it down on the steepest section, with a rope worn 10 % thinner and greasy {% ref l:grip0 %}. Each time a chair leaves the station the lift measures whether the grip has closed properly, and stops if not {% ref l:grip0 %}. Broken wires inside the rope are found with magnets: a ring around the rope magnetises it, and at each break the field leaks out {% ref o:57 %}.
 
-A heavy steel rope hangs through between the towers and lengthens under load and in the sun. So the wheel at one end sits on a carriage, and a hydraulic cylinder pulls it back all the time. On the towers the rope runs over rubber-lined wheels, and a switch stops the lift if it jumps off {% ref l:grip0 %}.
+A heavy steel rope hangs through between the towers and lengthens under load and in the sun. So the wheel at one end sits on a carriage, and a hydraulic cylinder pulls it back all the time. On the towers the rope runs over rubber-lined wheels, and a switch stops the lift if it jumps off {% ref l:grip0 %}. Two brakes work independently of each other, one on the motor side for every normal stop and one that grips the large wheel itself. If the power fails, a diesel engine can still move the rope and bring everybody in {% ref l:ts4 %}.
 
 The newest drives have lost a part. The usual electric motor turns fast and needs a gearbox, which costs about five per cent of the power. A direct drive is a flat motor as large as the rope wheel itself and turns just as slowly. According to the maker about 94 % of the electricity arrives, instead of 89 {% ref l:direct2 l:ts4 %}.
 
@@ -169,7 +171,7 @@ In 1908 Robert Winterhalder in Schollach in the Black Forest took a water-driven
 
 Since then the trend has been fewer lifts and bigger ones. In 2010 France had 2,503 drag lifts, in 2025 only 1,837, while the conveyor belts for beginners rose from 255 to 494 {% ref l:parc l:frp %}.
 
-{% include sk-fig.html src="ski-article/media/francelifts.webp" title="Fewer drag lifts, more carpets" caption="Lifts in France by type. Source: STRMTG, the French supervisory authority." %}
+{% include sk-fig.html src="ski-article/media/francelifts.webp" title="Fewer drag lifts, more carpets" caption="Lifts in France by type, 2010 to 2022. Source: STRMTG, the French supervisory authority." %}
 
 Whoever wants to buy one has little choice. Doppelmayr of Vorarlberg had a turnover of 1.3 billion euros in its business year 2025/26 {% ref l:dopp0 %}. The South Tyrolean group HTI, with Leitner, Poma and Bartholet and also with Prinoth's groomers, had 1.6 billion {% ref l:ht2 %}. Ropeways are also moving into cities. In December 2025 a line with 105 cabins opened near Paris {% ref l:city1 l:city2 %}.
 

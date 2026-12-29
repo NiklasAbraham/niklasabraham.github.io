@@ -22,7 +22,7 @@ export const PARTS = {
   pile: ['Snow in front of the blade', 'rolls over itself and fills the hollows'],
   blade: ['Blade', '1.23 m high, with folding wings. Cylinders lift, tilt and turn it'],
   push: ['Push frame and cylinders', 'carry the blade and move it'],
-  track: ['Track', '1.65 m wide, drawn cut. Metal crossbars on seven rubber belts press the snow with only 3.5 to 5 kilopascals'],
+  track: ['Track', '1.65 m wide, drawn cut. Metal crossbars on seven rubber belts press the snow. As drawn, 13.5 tonnes stand on 11.9 m² of track: about 11 kilopascals'],
   wheel: ['Road wheels', 'they roll on the rubber belts and spread the weight'],
   sprocket: ['Sprocket', 'an oil motor on each side turns it. Two motors, so the machine can turn on the spot'],
   engine: ['Diesel engine', 'six cylinders, 11.8 litres, 382 kilowatts'],
@@ -90,9 +90,9 @@ export function forces(slope) { const a = (slope * PI) / 180, w = M * G, ask = w
 const depthNow = (s) => -soil(4.3 + s.run);
 export function read(s) {
   const f = forces(s.set.slope), v = s.set.speed, ha = ((WIDTH - OVER) * v * 1000) / 10000, lift = (f.ask * v) / 3.6, on = s.mode === 'pass' || s.mode === 'down', done = Math.min(PASS, s.run - s.from);
-  const a = `At ${fmt(v, v % 1 ? 1 : 0)} km/h the machine finishes <b>${fmt(ha, 1)} hectares an hour</b>${v > 9 ? ', but the snow is pressed less and stays uneven' : ''}. `;
+  const a = `At ${fmt(v, v % 1 ? 1 : 0)} km/h the machine finishes <b>${fmt(ha, 1)} hectares an hour</b>, turns not counted${v > 9 ? ', but the snow is pressed less and stays uneven' : ''}. `;
   const b = s.set.slope === 0 ? 'On the flat nothing pulls it back.' : lift > ENGINE * 0.8 ? `Carrying its own weight up this slope so fast would take ${fmt(lift)} kilowatts, nearly all of the engine’s ${ENGINE}. In reality it goes slower.` : f.need > 0 ? `Here the snow would give way under the tracks. <b>The winch adds ${fmt(f.need)} kN</b> of the ${ROPE} it can pull, and the snow stays whole.` : f.ask > f.hold * 0.8 ? 'The tracks just hold. A little steeper, and they would dig themselves in without the rope.' : 'The tracks hold with ease, and the rope only has to be kept tight.';
-  return { cells: [['piste per hour', `${fmt(ha, 1)} ha`], ['slope pulls with', `${fmt(f.ask)} kN`], ['snow can hold', `${fmt(f.hold)} kN`], ['winch must add', `${fmt(f.need)} kN`]], say: a + b,
+  return { cells: [['piste per hour, without turns', `${fmt(ha, 1)} ha`], ['slope pulls with', `${fmt(f.ask)} kN`], ['snow can hold', `${fmt(f.hold)} kN`], ['winch must add', `${fmt(f.need)} kN`]], say: a + b,
     status: on ? `${fmt(Math.max(0, done))} of ${PASS} m · snow under the machine ${fmt(Math.round(depthNow(s) * 100))} cm` : s.mode === 'rest' || s.mode === 'up' ? 'pass done, blade and tiller are up' : `snow under the machine ${fmt(Math.round(depthNow(s) * 100))} cm`,
     buttons: { pass: { label: on ? 'Stop' : 'Run one pass' } } };
 }

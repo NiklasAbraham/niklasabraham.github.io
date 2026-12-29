@@ -2,7 +2,7 @@
 """Joins prose/*.md into the post and writes _data/ski_article/refs.yml with the sources that are used.
 Edit the prose, never the post.  python3 bin/ski_article/assemble.py            -> dev/post.md (draft)
                                  python3 bin/ski_article/assemble.py --publish  -> _posts/2026-12-29-skiing.md
-In the prose a source is `{% ref p:key %}`: m, o, l, s, u, e, c, k = the Refs list of notes/10, 20, 30, 40, 45, 50, 60, 70; x = extra_refs.yml.
+In the prose a source is `{% ref p:key %}`: m, o, l, s, u, e, c, k, a, f, n, v = the Refs list of notes/10, 20, 30, 40, 45, 50, 60, 70, 81, 82, 83, 84; x = extra_refs.yml.
 Two keys with the same address become one entry; labels.yml overrides the short label of an entry."""
 import glob, re, sys, yaml
 from pathlib import Path
@@ -13,8 +13,9 @@ import html
 def cap(m):  # the caption of a machine is written where the machine is built
     t = (H / f"anatomy/single/out/{m[1]}/index.html").read_text(); c = re.findall(r"<figcaption[^>]*>(.*?)</figcaption>", t, re.S)[-1]; return html.unescape(re.sub(r"\s+", " ", re.sub("<[^>]+>", "", c))).strip().replace('"', "”")
 body = re.sub(r"@@CAP (\w+)@@", cap, body)
+body = re.sub(r"(?<=\d) %(?!})", "\u00a0%", body)  # number and sign stay on one line
 SRC = {}; err = []
-for pre, f in dict(m="notes/10_mountains.md", o="o_refs.yml", l="notes/30_lifts.md", s="notes/40_snow.md", u="notes/45_snow_use.md", e="notes/50_economics.md", c="notes/60_climate.md", k="notes/70_ski.md", h="notes/55_long_series.md", x="extra_refs.yml").items():
+for pre, f in dict(m="notes/10_mountains.md", o="o_refs.yml", l="notes/30_lifts.md", s="notes/40_snow.md", u="notes/45_snow_use.md", e="notes/50_economics.md", c="notes/60_climate.md", k="notes/70_ski.md", a="notes/81_who_alps.md", f="notes/82_who_south.md", n="notes/83_who_north_east.md", v="notes/84_who_europe.md", h="notes/55_long_series.md", x="extra_refs.yml").items():
     if not (H / f).exists(): continue
     t = (H / f).read_text(); t = re.split(r"\n#+ Refs\s*\n", t)[-1] if f.endswith("md") else t
     for ln in t.splitlines():

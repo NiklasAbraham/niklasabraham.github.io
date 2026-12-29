@@ -1,0 +1,14 @@
+
+TOPIC OF THIS BRIEF: WHO SKIS IN EUROPE. The article gets a new part of statistics for a reader who said: "I want trends on how many people in Europe can actually ski, what are the percentages, adults, throughout the age groups, how often do they ski, number of ski days a year, how many people go twice a year, three times a year, how many days, how does that break down by age group, economic background, country."
+For each country collect, with exact definition, sample size, age range and fieldwork year of the survey:
+ a) share of the population that skis (did it in the last 12 months / at least once a year / regularly) and, separately, the share that CAN ski or ever learned it, if ever asked. Never mix the two. Say whether alpine skiing alone, with snowboard, with cross-country.
+ b) the same by AGE GROUP (all groups, also children) and by sex.
+ c) FREQUENCY: distribution of ski days per year (1 to 3, 4 to 7, 8 to 14 ... whatever the survey used), median and mean days; number of ski TRIPS or holidays per year (once, twice, three times and more), day trips against week holidays.
+ d) SOCIO-ECONOMIC: by household income band, education, occupation class, urban/rural, nationality or migration background. Give all bands with numbers, not only the extremes.
+ e) TREND: the same question asked in earlier years, as far back as possible.
+ Statistical office tables and the original survey PDFs beat press articles. Open data tables (px-web APIs, xlsx) are welcome. If a table gives absolute numbers, also give the base.
+CSV files (append nothing to existing ones): one file per brief, named below, columns: country,survey,fieldwork_year,population,activity_definition,breakdown (total|age|sex|income|education|occupation|region|frequency|trips|can_ski),group,value,unit,source_url,status,note
+The article already has: Austria non-skiers 47 % (1987) to 62 % (2017) from KFV; Switzerland 34.9 % of residents 15+ (Sport Schweiz 2020), median 8 days. Re-check them.
+Save your notes and CSV after each country. Hard limit 25 minutes, then finish.
+
+Write notes/83_who_north_east.md and notes/data/who_north_east.csv. Your countries: NORWAY (SSB levekar friluftsliv statbank: skiing trips, alpine/slalom by age, education, income, over years), SWEDEN (SCB ULF / Naturvardsverket Friluftsliv survey 2018 and 2023: downhill skiing by age, income; SLAO), FINLAND (Luke LVVI outdoor recreation survey, alpine skiing, SHKS), DENMARK (Idan Danskernes motions- og sportsvaner, ski), UNITED KINGDOM (Ski Club of Great Britain consumer research, Mintel, LHTR / Crystal ski industry report, ONS travel, Sport England Active Lives; ski holidays per year, income), NETHERLANDS (NSkiV, NBTC, CBS wintersport holidays, Sociaal en Cultureel Planbureau, by age and income over years), BELGIUM, POLAND (GUS participation in sport, CBOS), CZECHIA, SLOVAKIA, HUNGARY, BULGARIA, ROMANIA, BALTICS where available.

@@ -54,12 +54,12 @@ def ranges():
     st = dict(c=dict(fc="#04204b", ec="#04204b", tc="white"), v=dict(fc="#d9dee7", ec="#7f8aa0", tc=an.INK), a=dict(fc="white", ec="#04204b", tc=an.INK), r=dict(fc="white", ec="#adb5c4", tc=an.TEXT))
     for t, lon, lat, k, dx, dy in RANGES:
         x, y = P(lon, lat); s = st[k]; ax.annotate(t, (x, y), (dx, dy), textcoords="offset points", ha="center", va="center", fontsize=9.4 if t != "ALPS" else 13, weight="bold", color=s["tc"], linespacing=1.1, bbox=dict(boxstyle="round,pad=.32,rounding_size=.35", fc=s["fc"], ec=s["ec"], lw=.9), zorder=6)
-    scale(ax, 500); an.save(fig, OUT / "map_ranges.webp", dpi=170)
+    scale(ax, 500, x=.215, y=.95); an.save(fig, OUT / "map_ranges.webp", dpi=170)
 def _dots(ax, P, A, k, face, z=4, lw=.45):
     A = sorted(A, key=lambda a: -a["km"]); x, y = P([a["lon"] for a in A], [a["lat"] for a in A]); ax.scatter(x, y, s=[max(3.0, k * a["km"]) for a in A], c=[face(a) for a in A], edgecolors="white", linewidths=lw, zorder=z)
 def areas_map():
     P = Laea(15, 52); A = areas(); fig, ax = plt.subplots(figsize=(11, 8.6)); relief(ax, "europe", P, (-2150, -1900, 2850, 2150), 2000, exag=6, deep=.42); _dots(ax, P, A, .55, lambda a: an.NAVY)
-    for i, km in enumerate((10, 100, 400)): ax.scatter([-2020], [1000 - i * 140], s=max(3, .55 * km), c=an.NAVY, edgecolors="white", linewidths=.4, zorder=6); an.num(ax, -1920, 1000 - i * 140, f"{km} km of piste", size=8.8, halo=True)
+    for i, km in enumerate((10, 100, 400)): ax.scatter([-2020], [1420 - i * 120], s=max(3, .55 * km), c=an.NAVY, edgecolors="white", linewidths=.4, zorder=6); an.num(ax, -1920, 1420 - i * 120, f"{km} km of piste", size=8.8, halo=True)
     an.save(fig, OUT / "map_areas.webp", dpi=170)
 TOWNS = [("Geneva", 6.14, 46.2, -5, 0, "right"), ("Milan", 9.19, 45.46, 6, 0, "left"), ("Munich", 11.58, 48.14, 6, 0, "left"), ("Innsbruck", 11.4, 47.27, 6, 8, "left"), ("Turin", 7.68, 45.07, 6, 0, "left"), ("Zürich", 8.54, 47.37, 0, 8, "center"), ("Vienna", 16.37, 48.2, -6, 0, "right"), ("Salzburg", 13.05, 47.8, 6, 4, "left"), ("Grenoble", 5.72, 45.19, -6, 0, "right"), ("Ljubljana", 14.5, 46.05, 6, 0, "left")]
 def alps_map():
@@ -70,9 +70,9 @@ def alps_map():
     cm = LinearSegmentedColormap.from_list("h", ["#ffffff", "#c5ccd8", "#7f8aa0", "#04204b"]); f = lambda a: cm(np.clip((a["mid"] - 900) / 1400, 0, 1))
     A = sorted(A, key=lambda a: -a["km"]); x, y = P([a["lon"] for a in A], [a["lat"] for a in A]); ax.scatter(x, y, s=[max(9, 1.15 * a["km"]) for a in A], c=[f(a) for a in A], edgecolors="#04204b", linewidths=.55, zorder=4)
     for t, lo, la, dx, dy, ha in TOWNS: u, v = P(lo, la); ax.plot(u, v, "s", ms=3.4, mfc=an.TEXT, mec="white", mew=.5, zorder=5); an.name(ax, u, v, t, dx=dx, dy=dy, ha=ha, size=9, color=an.TEXT, weight=500, halo=True)
-    ax.add_patch(plt.Rectangle((218, -262), 238, 128, fc="white", ec="#cfd6e2", lw=.8, zorder=5.5))
-    for i, (z, t) in enumerate(((900, "900 m or lower"), (1400, "1,400 m"), (1900, "1,900 m"), (2300, "2,300 m or higher"))): ax.scatter([235], [-175 - i * 24], s=80, c=[cm((z - 900) / 1400)], edgecolors="#04204b", linewidths=.55, zorder=6); an.num(ax, 250, -175 - i * 24, t, size=9, halo=True)
-    an.name(ax, 228, -149, "Middle height of the pistes", size=9.4, halo=True); scale(ax, 100, x=.3); an.save(fig, OUT / "map_alps.webp", dpi=170); print(len(A), "areas")
+    ax.add_patch(plt.Rectangle((212, -256), 238, 128, fc="white", ec="#cfd6e2", lw=.8, zorder=5.5))
+    for i, (z, t) in enumerate(((900, "900 m or lower"), (1400, "1,400 m"), (1900, "1,900 m"), (2300, "2,300 m or higher"))): ax.scatter([229], [-169 - i * 24], s=80, c=[cm((z - 900) / 1400)], edgecolors="#04204b", linewidths=.55, zorder=6); an.num(ax, 244, -169 - i * 24, t, size=9, halo=True)
+    an.name(ax, 222, -143, "Middle height of the pistes", size=9.4, halo=True); scale(ax, 100, x=.3); an.save(fig, OUT / "map_alps.webp", dpi=170); print(len(A), "areas")
 if __name__ == "__main__":
     an.use()
     for w in sys.argv[1:] or ["ranges", "areas", "alps"]: dict(ranges=ranges, areas=areas_map, alps=alps_map)[w]()
