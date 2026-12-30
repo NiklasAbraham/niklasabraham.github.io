@@ -12,6 +12,11 @@ Files: machines/binding.mjs, binding.live.js, binding.layers.json. 1 unit = 1 cm
 - Travel to release 2 cm at the tip of the boot. The first 35 % of the torque moves nothing.
 - Sizes of springs, axles and housings are drawn, not measured.
 
+## Motion (30 Dec 2026)
+- Niklas: the way the boot comes out looked wrong. It had stopped halfway with its heel still held, and "Fall forward" never reached the release torque, because the slider stood at 70 N m.
+- Now each button turns the slider up to what its fall needs and plays it to the end: the open half lets go, the boot leaves the other half and stands beside the ski, the brake drops. 1.7 s, slowed down. Untouched, the boot steps in again and the twist repeats. Slider up to 400 N m (DIN 10 needs 380).
+- The path of the free boot is drawn, not calculated.
+
 ## Checks
 - 562 shapes, 172 KB, three pictures. States hold, twist open, lean, lean open and side at 1000 and 390 px in Chromium without console messages; page loads in WebKit.
 - Audit reports 9 pairs of parts inside each other (toe and heel lugs against the boot), because the boot is entered as one box. Depth order 0, crowding 0.

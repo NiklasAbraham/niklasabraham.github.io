@@ -14,7 +14,7 @@ function mount(root) {
   const frameOne = (dt, jump) => { LIVE.step(S, dt, jump); LIVE.draw(api, S); show(); if (small && LIVE.pan) view(); };
   const tell = () => { clearTimeout(quiet); quiet = setTimeout(() => { const r = LIVE.read(S); sr.textContent = (r.cells ?? []).map((c) => `${c[0]} ${c[1]}`).join(', ') + '. ' + (r.say ?? r.status ?? '').replace(/<[^>]*>/g, ''); }, 800); };
   root.addEventListener('input', (e) => { const c = e.target.dataset?.c; if (!c) return; const v = +e.target.value, t = LIVE.format(c, v); S.set[c] = v; e.target.nextElementSibling.textContent = t; e.target.setAttribute('aria-valuetext', t); if (still) frameOne(0, true); tell(); });
-  root.addEventListener('click', (e) => { const c = e.target.closest('button[data-c]')?.dataset.c; if (!c) return; LIVE.act?.(S, c, still); if (still) frameOne(0, true); else show(); tell(); });
+  root.addEventListener('click', (e) => { const c = e.target.closest('button[data-c]')?.dataset.c; if (!c) return; LIVE.act?.(S, c, still); root.querySelectorAll('input[data-c]').forEach((i) => { const v = S.set[i.dataset.c]; if (v !== undefined && +i.value !== v) { i.value = v; i.nextElementSibling.textContent = LIVE.format(i.dataset.c, v); i.setAttribute('aria-valuetext', LIVE.format(i.dataset.c, v)); } }); /* a button may move a slider */ if (still) frameOne(0, true); else show(); tell(); });
   // names: hover, tap, or arrow keys while the stage has the focus
   const keys = Object.keys(LIVE.PARTS).filter((p) => $(`[data-n="${p}"]`));
   function name(p) { if (p === named) return; named = p; $$('[data-n][data-lit]').forEach((n) => n.removeAttribute('data-lit')); if (p) $$(`[data-n="${p}"]`).forEach((n) => n.setAttribute('data-lit', '')); show(); }

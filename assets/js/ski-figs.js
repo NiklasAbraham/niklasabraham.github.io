@@ -5,7 +5,7 @@ import { h } from './tbm-ui.js?v=2';
 import { CHART } from './ski-charts.js?v=4';
 import { ten } from './ski-ten.js?v=1';
 CHART.ten = ten; // the map of the next ten years
-const V = 5; // count up when a file in ski-article/iso/ changes
+const V = 6; // count up when a file in ski-article/iso/ changes
 const near = (list, margin, fn) => { const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { io.unobserve(e.target); fn(e.target); } }), { rootMargin: margin + 'px 0px' }); list.forEach((f) => io.observe(f)); };
 near(document.querySelectorAll('figure[data-iso]'), 1400, async (f) => {
   const slot = f.querySelector('.si-slot');

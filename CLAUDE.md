@@ -5,6 +5,10 @@ al-folio Jekyll site, self-hosted on niklas-abraham.de. Deploy from this folder 
 
 ## Blog posts (`_posts/`, `/blog/:year/:title/`)
 
+**Read `bin/LONG_READS.md` before writing, extending or redrawing a post: it holds the binding rules** (what a post is, look, text, sources and people,
+which figure to choose, the five-question test every 3D or moving model has to pass, the film check, the steps before going live). Then run
+`python3 bin/check_post.py <post>`. The points below are the short form; where the two differ, `bin/LONG_READS.md` counts.
+
 - **Always the site's own look (CI), never the look of the source.** When a post is inspired by a video, reel or
   article, take the content, not its style: no dark sheets, condensed display fonts, blueprint title blocks or
   slide-like figures. Figures are the light `.concept.bx` cards of the food and AI posts (white stage, ink #04204b,
