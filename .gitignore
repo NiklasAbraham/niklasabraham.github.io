@@ -74,3 +74,4 @@ bin/ski_article/anatomy/*/shots/
 
 # cartels-and-mafias post: draft preview (regenerable)
 bin/mafia_article/dev/post.html
+bin/mafia_article/thumb/raw/

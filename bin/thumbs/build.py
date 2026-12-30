@@ -166,23 +166,9 @@ def paperify():
 
 
 def mafia():
-    """Cartels and mafias: a pale world, the home bases of the atlas as dots, the main cocaine and heroin routes as arcs."""
-    A_ = json.load(open(A / "mafia-article/atlas.json")); fig, ax = canvas("#f3f5f9")
-    x0, y0, w = 150, 40, 610; sc = W / w; tr = lambda p: (np.array(p) - [x0, y0]) * sc
-    for name, d in A_["land"].values():
-        for r in d.replace("z", "Z").split("Z"):
-            p = [tuple(map(float, m)) for m in re.findall(r"(-?[\d.]+)[ ,]+(-?[\d.]+)", r)]
-            if len(p) > 2: ax.add_patch(Polygon(tr(p), closed=True, fc="#d3dae6", ec="#f3f5f9", lw=0.6))
-    def arc(a, b, bend, c, lw):
-        a, b = tr(a), tr(b); m = (a + b) / 2 + np.array([(b - a)[1], -(b - a)[0]]) * bend; t = np.linspace(0, 1, 80)[:, None]
-        q = (1 - t) ** 2 * a + 2 * t * (1 - t) * m + t ** 2 * b; ax.plot(q[:, 0], q[:, 1], color=c, lw=lw, alpha=0.9, solid_capstyle="round", zorder=3)
-    at = lambda n: next([o["x"], o["y"]] for o in A_["orgs"] if n in o["name"])
-    nl, es, mx, co, ec, br, tr_, it = at("Marengo"), at("Bouyakh"), at("Nueva Gen"), at("Clan del Golfo"), at("Los Choneros"), at("Primeiro"), at("Daltonlar"), at("Piromalli")
-    for a, b, k, c, lw in [(ec, nl, 0.22, RUST, 5), (co, mx, 0.25, RUST, 5), (br, es, 0.18, RUST, 4), (mx, [mx[0] + 32, mx[1] - 52], 0.12, RUST, 5), (br, it, 0.1, RUST, 2.4), (tr_, nl, 0.2, INK, 3.4)]: arc(a, b, k, c, lw)
-    for o in A_["orgs"]:
-        p = tr([o["x"], o["y"]]); ax.scatter(*p, s=95, color=INK, ec="white", lw=1.6, zorder=5)
-    for p in (nl, mx, ec, br, es): ax.scatter(*tr(p), s=230, color=RUST, ec="white", lw=2.2, zorder=6)
-    save(fig, "cartels-and-mafias")
+    """Cartels and mafias: a banana container cut open, rendered by bin/mafia_article/thumb/render.sh container (the raw picture is not in git)."""
+    im = Image.open(ROOT / "bin/mafia_article/thumb/raw/container.png").convert("RGB")
+    im.resize((W, H), Image.LANCZOS).save(OUT / "cartels-and-mafias-2.webp", quality=84, method=6)
 
 
 def skiing():
@@ -192,6 +178,6 @@ def skiing():
 
 
 ALL = {f.__name__: f for f in (energy, food, budget, ai, oil, paperify, skiing, mafia)}
-for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify", "skiing", "mafia"]):
+for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify", "skiing"]):  # mafia only by name: it needs the raw picture
     ALL[name]()
 print(sorted(p.name for p in OUT.iterdir()))

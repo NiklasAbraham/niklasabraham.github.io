@@ -16,7 +16,8 @@ python3 bin/mafia_article/assemble.py --publish   # _posts/2026-12-30-cartels-an
 | `import.py` | Brings sources, data series and the atlas over from the research notes in the private ConceptsPlots repository. Needed only when the notes change or the text uses a new source |
 | `assets/js/mafia-atlas.js`, `assets/mafia-article/atlas.json` | The clickable atlas of 160 organisations |
 | `_sass/_mafia_article.scss` | Styles; the colours also sit on `svg.oc`, because an enlarged figure lives outside the article |
-| `bin/thumbs/build.py mafia` | The picture on the blog index |
+| `thumb/scenes.py`, `thumb/render.sh` | 3D scenes for the picture on the blog index, in the look of the steel and grid posts: `container` (chosen), `box`, `port`, `kilo`. Rendered on gpu133 into `thumb/raw/` (not in git) |
+| `bin/thumbs/build.py mafia` | Writes the chosen picture to `assets/blog-thumbs/cartels-and-mafias-2.webp` |
 
 Rules for the text: a living person is named only where a court, a prosecutor, a sanctions list, the police or a public office has named
 them, always with the legal position and a date. `import.py` filters the atlas by that rule and says if a name on its list is still there.
