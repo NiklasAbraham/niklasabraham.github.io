@@ -1,0 +1,372 @@
+# written by bin/hf_article/assemble.py from data/refs.yml
+- key: spring
+  short: Hugging Face, spring 2026
+  pub: Hugging Face
+  title: State of Open Source, Spring 2026
+  url: https://huggingface.co/blog/huggingface/state-of-os-hf-spring-2026
+  date: 17 March 2026
+  status: primary
+- key: hubstats
+  short: Hub archive
+  pub: Hugging Face / cfahlgren1
+  title: hub-stats, daily archive of all models, data sets and Spaces on the Hub
+  url: https://huggingface.co/datasets/cfahlgren1/hub-stats
+  date: daily files, June to December 2026
+  status: data
+- key: hubdocs
+  short: Hub documentation
+  pub: Hugging Face
+  title: Models download stats
+  url: https://huggingface.co/docs/hub/en/models-download-stats
+  date: read in December 2026
+  status: primary
+- key: datasetdocs
+  short: Hub data set documentation
+  pub: Hugging Face
+  title: Datasets download stats
+  url: https://huggingface.co/docs/hub/datasets-download-stats
+  date: read on 30 December 2026
+  status: primary
+- key: hub126
+  short: huggingface_hub 1.26
+  pub: Hugging Face, GitHub
+  title: huggingface_hub v1.26.0, release notes
+  url: https://github.com/huggingface/huggingface_hub/releases/tag/v1.26.0
+  date: 30 July 2026
+  status: primary
+- key: tf518
+  short: Transformers 47611
+  pub: Hugging Face, GitHub
+  title: Transformers, pull request 47611
+  url: https://github.com/huggingface/transformers/pull/47611
+  date: September 2026
+  status: primary
+- key: vllm
+  short: vLLM 49990
+  pub: vLLM, GitHub
+  title: Pull request 49990
+  url: https://github.com/vllm-project/vllm/pull/49990
+  date: August 2026
+  status: primary
+- key: diffusers
+  short: diffusers 14340
+  pub: Hugging Face, GitHub
+  title: diffusers, pull request 14340
+  url: https://github.com/huggingface/diffusers/pull/14340
+  date: August 2026
+  status: primary
+- key: st61
+  short: Sentence Transformers 3890
+  pub: Hugging Face, GitHub
+  title: Sentence Transformers, pull request 3890
+  url: https://github.com/huggingface/sentence-transformers/pull/3890
+  date: September 2026
+  status: primary
+- key: lambert
+  short: Lambert 2026
+  pub: Nathan Lambert, Interconnects
+  title: Can you trust Hugging Face downloads as a metric of success?
+  url: https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads
+  date: 15 December 2026, read up to the paywall
+  status: opened
+- key: clickpy
+  short: ClickPy
+  pub: ClickHouse
+  title: ClickPy, downloads of Python packages by version
+  url: https://raw.githubusercontent.com/ClickHouse/clickpy/main/README.md
+  date: daily data, June to December 2026
+  status: data
+- key: vllm028
+  short: vLLM 0.28
+  pub: vLLM, GitHub
+  title: vLLM 0.28.0, release notes
+  url: https://github.com/vllm-project/vllm/releases/tag/v0.28.0
+  date: 26 August 2026
+  status: primary
+- key: tfrel
+  short: Transformers 5.18
+  pub: Hugging Face, GitHub
+  title: Transformers 5.18.0, release notes
+  url: https://github.com/huggingface/transformers/releases/tag/v5.18.0
+  date: 30 September 2026
+  status: primary
+- key: difrel
+  short: Diffusers 0.41
+  pub: Hugging Face, GitHub
+  title: Diffusers 0.41.0, release notes
+  url: https://github.com/huggingface/diffusers/releases/tag/v0.41.0
+  date: 6 October 2026
+  status: primary
+- key: strel
+  short: Sentence Transformers 6.2
+  pub: Hugging Face, GitHub
+  title: Sentence Transformers 6.2.0, release notes
+  url: https://github.com/huggingface/sentence-transformers/releases/tag/v6.2.0
+  date: 21 October 2026
+  status: primary
+- key: pypi
+  short: PyPI 2026
+  pub: Python Package Index
+  title: Metadata requests no longer tracked in PyPI download counts
+  url: https://blog.pypi.org/posts/2026-08-31-download-counts/
+  date: 31 August 2026
+  status: primary
+- key: june
+  short: June fault
+  pub: Hugging Face, GitHub
+  title: huggingface_hub, issue 4365, “downloadsAllTime decreasing”, answer of a maintainer
+  url: https://github.com/huggingface/huggingface_hub/issues/4365
+  date: 16 June 2026
+  status: primary
+- key: basalt
+  short: huggingface.js 2904
+  pub: Hugging Face, GitHub
+  title: Pull request 2904, counting rule for .basalt files
+  url: https://github.com/huggingface/huggingface.js/pull/2904
+  date: November 2026
+  status: primary
+- key: summer
+  short: Hugging Face, summer 2026
+  pub: Hugging Face
+  title: State of Open Models, Summer 2026
+  url: https://huggingface.co/blog/state-of-open-models-summer-2026
+  date: 14 August 2026
+  status: primary
+- key: orgs
+  short: Organisation list
+  pub: mrfakename, Hugging Face
+  title: huggingface-organizations, list of organisations and their type
+  url: https://huggingface.co/datasets/mrfakename/huggingface-organizations
+  date: 10 May 2026
+  status: data
+- key: hubapi
+  short: Hub file lists
+  pub: Hugging Face
+  title: File list of wegrthj/l36l5h-qi9l-data, read through the Hub API
+  url: https://huggingface.co/datasets/wegrthj/l36l5h-qi9l-data
+  date: 30 December 2026
+  status: data
+- key: agibot
+  short: AgiBot World 2026
+  pub: agibot-world, Hugging Face
+  title: AgiBotWorld2026, data set card
+  url: https://huggingface.co/datasets/agibot-world/AgiBotWorld2026
+  date: read on 30 December 2026
+  status: primary
+- key: docbuild
+  short: doc-build
+  pub: Hugging Face
+  title: doc-build, “all the docs published on huggingface.co/docs”
+  url: https://huggingface.co/datasets/hf-doc-build/doc-build
+  date: read on 30 December 2026
+  status: primary
+- key: speakers
+  short: Languages by speakers
+  pub: Wikipedia, after Ethnologue 2026
+  title: List of languages by total number of speakers
+  url: https://en.wikipedia.org/wiki/List_of_languages_by_total_number_of_speakers
+  date: version of 27 November 2026
+  status: opened
+- key: api
+  short: Hub API
+  pub: Hugging Face
+  title: Hugging Face Hub API, model list sorted by downloads
+  url: https://huggingface.co/models?sort=downloads
+  date: 25 December 2026
+  status: data
+- key: gte
+  short: GTE history
+  pub: Alibaba-NLP, Hugging Face
+  title: gte-multilingual-base, history of changes
+  url: https://huggingface.co/Alibaba-NLP/gte-multilingual-base/commits/main
+  date: November 2026
+  status: primary
+- key: tei
+  short: TEI 998
+  pub: Hugging Face, GitHub
+  title: text-embeddings-inference, pull request 998, “gte-multilingual-base fails on every backend”
+  url: https://github.com/huggingface/text-embeddings-inference/pull/998
+  date: 23 November 2026
+  status: primary
+- key: citadel
+  short: AceTeam 1934
+  pub: AceTeam, GitHub
+  title: citadel-cli, pull request 1934, pin the embedding model revision
+  url: https://github.com/aceteam-ai/citadel-cli/pull/1934
+  date: 25 November 2026
+  status: primary
+- key: whisperkit
+  short: WhisperKit 544
+  pub: Argmax, GitHub
+  title: argmax-oss-swift, pull request 544
+  url: https://github.com/argmaxinc/argmax-oss-swift/pull/544
+  date: '2026'
+  status: primary
+- key: slovo
+  short: Slovo 221
+  pub: Slovo, GitHub
+  title: Pull request 221, load the cached speech model offline
+  url: https://github.com/Akurganow/slovo/pull/221
+  date: 12 November 2026
+  status: primary
+- key: whisperx
+  short: WhisperX source
+  pub: m-bain, GitHub
+  title: WhisperX, default alignment models in the source code
+  url: https://github.com/m-bain/whisperX/blob/main/whisperx/alignment.py
+  date: read in December 2026
+  status: primary
+- key: chronossrc
+  short: AutoGluon source
+  pub: AutoGluon, GitHub
+  title: chronos2.py, default model path
+  url: https://raw.githubusercontent.com/autogluon/autogluon/master/timeseries/src/autogluon/timeseries/models/chronos/chronos2.py
+  date: read on 30 December 2026
+  status: primary
+- key: autogluon
+  short: AutoGluon releases
+  pub: AutoGluon, GitHub
+  title: Releases
+  url: https://github.com/autogluon/autogluon/releases
+  date: read in December 2026
+  status: primary
+- key: kaye
+  short: Kaye et al. 2026
+  pub: Kaye, Smith and Thompson
+  title: Birth, Life, and Death of AI Models
+  url: https://kazimiersmith.us/docs/birth_life_death_models.pdf
+  date: 8 November 2026
+  status: primary
+- key: tftests
+  short: Transformers tests
+  pub: Hugging Face
+  title: Common pipeline tests of Transformers, source code
+  url: https://raw.githubusercontent.com/huggingface/transformers/main/tests/pipelines/test_pipelines_common.py
+  date: opened 30 December 2026
+  status: primary
+- key: qwen4
+  short: Qwen4 card
+  pub: Qwen, Hugging Face
+  title: Qwen4-35B-A3B, model card
+  url: https://huggingface.co/Qwen/Qwen4-35B-A3B
+  date: December 2026
+  status: primary
+- key: atom
+  short: ATOM 2026
+  pub: Nathan Lambert and Florian Brand, arXiv
+  title: 'The ATOM Report: Measuring the Open Language Model Ecosystem'
+  url: https://arxiv.org/abs/2604.07190
+  date: May 2026
+  status: primary
+- key: ukp
+  short: TU Darmstadt 2025
+  pub: UKP Lab, Technical University of Darmstadt
+  title: UKP Lab transfers maintenance and further development of Sentence Transformers to Hugging Face
+  url: https://www.informatik.tu-darmstadt.de/ukp/ukp_home/ukp_news_details_327040.en.jsp
+  date: October 2025
+  status: primary
+- key: minilm6
+  short: MiniLM-L6 card
+  pub: nreimers
+  title: MiniLM-L6-H384-uncased, “a 6 layer version of microsoft/MiniLM-L12-H384-uncased”
+  url: https://huggingface.co/nreimers/MiniLM-L6-H384-uncased
+  date: read in December 2026
+  status: primary
+- key: minilmcard
+  short: MiniLM card
+  pub: sentence-transformers
+  title: all-MiniLM-L6-v2, model card
+  url: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+  date: read in December 2026
+  status: primary
+- key: mteb
+  short: MTEB results
+  pub: Embeddings Benchmark, GitHub
+  title: MTEB result files
+  url: https://github.com/embeddings-benchmark/results
+  date: read in December 2026
+  status: data
+- key: ettin
+  short: Ettin card
+  pub: cross-encoder, Hugging Face
+  title: ettin-reranker-32m-v1, model card
+  url: https://huggingface.co/cross-encoder/ettin-reranker-32m-v1
+  date: read in December 2026
+  status: primary
+- key: asr
+  short: Open ASR board
+  pub: Hugging Face and partners
+  title: Open ASR Leaderboard, version 1.21.0
+  url: https://huggingface.co/spaces/hf-audio/open_asr_leaderboard
+  date: read in December 2026
+  status: data
+- key: chronos3
+  short: Chronos-3 card
+  pub: Amazon, Hugging Face
+  title: chronos-3-base, model card
+  url: https://huggingface.co/amazon/chronos-3-base
+  date: read in December 2026
+  status: primary
+- key: openclip
+  short: OpenCLIP results
+  pub: OpenCLIP, GitHub
+  title: Zero-shot results
+  url: https://github.com/mlfoundations/open_clip/blob/main/docs/openclip_results.csv
+  date: read in December 2026
+  status: data
+- key: siglip
+  short: SigLIP 2
+  pub: Tschannen et al., arXiv
+  title: 'SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features'
+  url: https://arxiv.org/abs/2502.14786
+  date: '2025'
+  status: primary
+- key: modernbert
+  short: ModernBERT
+  pub: Warner et al., arXiv
+  title: 'Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference'
+  url: https://arxiv.org/abs/2412.13663
+  date: '2024'
+  status: primary
+- key: zimage
+  short: Z-Image
+  pub: Z-Image team, arXiv
+  title: 'Z-Image: An Efficient Image Generation Foundation Model with Single-Stream Diffusion Transformer'
+  url: https://arxiv.org/abs/2511.22699
+  date: '2025'
+  status: primary
+- key: minimax
+  short: MiniMax licence
+  pub: MiniMax, Hugging Face
+  title: MiniMax-H3, licence
+  url: https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE
+  date: read in December 2026
+  status: primary
+- key: aicoustics
+  short: ai-coustics licence
+  pub: ai-coustics
+  title: Model License
+  url: https://ai-coustics.com/legal/model-license
+  date: read in December 2026
+  status: primary
+- key: nolic
+  short: No licence
+  pub: Choose a License, GitHub
+  title: No License
+  url: https://choosealicense.com/no-permission/
+  date: opened 30 December 2026
+  status: primary
+- key: chains
+  short: Licence chains 2026
+  pub: arXiv
+  title: 'Don’t Trust the Label: License Laundering in AI Supply Chains'
+  url: https://arxiv.org/abs/2607.20300
+  date: 22 July 2026
+  status: primary
+- key: inkling
+  short: Inkling card
+  pub: Thinking Machines, Hugging Face
+  title: Inkling-2-Mini, model card
+  url: https://huggingface.co/thinkingmachines/Inkling-2-Mini
+  date: read in December 2026
+  status: primary

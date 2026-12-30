@@ -144,3 +144,10 @@ the anatomy chart style; draw a preview with `SKI_PLOTS=/tmp/x python3 bin/ski_a
 (README there). Figures are inline SVG from `bin/mafia_article/figs.py` and `maps.py` in `_includes/mafia-article/`, the atlas is `assets/js/mafia-atlas.js`
 with `assets/mafia-article/atlas.json`, sources `_data/mafia_article/refs.yml` are written by the script (tags `{% include mf-ref.html k=… %}`). **A living person is
 named only where a court, a prosecutor, a sanctions list, the police or a public office has named them**, with the legal position and a date.
+
+## Hugging-Face-downloads post
+`_posts/2026-12-30-hugging-face-downloads.html` is generated: edit `bin/hf_article/prose/*`, `figures.yml` or `data/refs.yml` and run
+`python3 bin/hf_article/assemble.py --publish` (README there; draft and preview on a port with `dev/preview.sh`). The 47 figures are drawn in the browser by
+`assets/js/hf-figs.js`, `hf-more.js` and `hf-explorer.js` from `assets/hf-article/*.json`; `build_data.py` and `build_more.py` write those from the tables in the private
+ConceptsPlots repository (`700_outputs/210_hf_downloads/`). No 3D model: the subject is counts. A download is a counted request, never "a user"; a cause is named only where a
+release note, a source file or an employee says so. Utility classes of the site (`.blue`, `.note`) paint with `!important`: do not reuse such names in a figure.

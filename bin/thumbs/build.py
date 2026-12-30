@@ -171,13 +171,19 @@ def mafia():
     im.resize((W, H), Image.LANCZOS).save(OUT / "cartels-and-mafias-2.webp", quality=84, method=6)
 
 
+def huggingface():
+    """Hugging Face downloads: a storage server with its drawer open, rendered by bin/hf_article/thumb/render.sh drawer (the raw picture is not in git)."""
+    im = Image.open(ROOT / "bin/hf_article/thumb/raw/drawer.png").convert("RGB")
+    im.resize((W, H), Image.LANCZOS).save(OUT / "hugging-face-downloads.webp", quality=84, method=6)
+
+
 def skiing():
     """The drawn ski area of the post (poster of its figure), cropped to the mountain and the runs."""
     im = Image.open(A / "ski-article/iso/resort.webp").convert("RGB"); w = im.width; y = 212
     im.crop((0, y, w, y + w * H // W)).resize((W, H), Image.LANCZOS).save(OUT / "skiing.webp", quality=84, method=6)
 
 
-ALL = {f.__name__: f for f in (energy, food, budget, ai, oil, paperify, skiing, mafia)}
-for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify", "skiing"]):  # mafia only by name: it needs the raw picture
+ALL = {f.__name__: f for f in (energy, food, budget, ai, oil, paperify, skiing, mafia, huggingface)}
+for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify", "skiing"]):  # mafia and huggingface only by name: they need the raw picture
     ALL[name]()
 print(sorted(p.name for p in OUT.iterdir()))

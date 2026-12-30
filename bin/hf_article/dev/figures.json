@@ -1,0 +1,163 @@
+[
+{
+"k": "sky",
+"html": "<div class=\"viz sky\" data-sky></div>",
+"title": "The 30,000 most downloaded models",
+"wide": 1
+},
+{
+"k": "requests",
+"title": "Requests per program start, old and new library",
+"wide": 0
+},
+{
+"k": "library",
+"title": "Python libraries lost, home-user tools gained",
+"wide": 0
+},
+{
+"k": "tasks",
+"title": "Downloads by task, July and December",
+"wide": 0
+},
+{
+"k": "tree",
+"title": "The December downloads as a map of models",
+"wide": 1
+},
+{
+"k": "defaults",
+"title": "Default models of well-known programs",
+"wide": 0
+},
+{
+"k": "who",
+"title": "The fifty most downloaded models",
+"wide": 1
+},
+{
+"k": "fall",
+"title": "From July to December, what fell and what rose",
+"wide": 0
+},
+{
+"k": "movers",
+"title": "Who moved most",
+"wide": 0
+},
+{
+"k": "phase",
+"title": "Model families, size against growth",
+"wide": 0
+},
+{
+"k": "lines",
+"title": "Single models over time",
+"wide": 1
+},
+{
+"k": "strip",
+"title": "When each model had its best week",
+"wide": 1
+},
+{
+"k": "vintage",
+"title": "Downloads by year of release",
+"wide": 1
+},
+{
+"k": "race",
+"title": "How fast new models spread",
+"wide": 1
+},
+{
+"k": "generations",
+"title": "The Qwen generations on top of each other",
+"wide": 0
+},
+{
+"k": "survival",
+"title": "How fast models fade",
+"wide": 0
+},
+{
+"k": "retention",
+"title": "How long the top 100 stays the top 100",
+"wide": 0
+},
+{
+"k": "ridge",
+"title": "Downloads by model size, month by month",
+"wide": 0
+},
+{
+"k": "taskband",
+"title": "Model size by task",
+"wide": 0
+},
+{
+"k": "fit",
+"title": "Which machine holds the downloaded language models",
+"wide": 0
+},
+{
+"k": "context",
+"title": "The longest input a model accepts, by month of upload",
+"wide": 0
+},
+{
+"k": "geo",
+"title": "Downloads by country",
+"wide": 0
+},
+{
+"k": "shift",
+"title": "Uploaded here, built there",
+"wide": 0
+},
+{
+"k": "orgs",
+"title": "The organisations behind the originals",
+"wide": 0
+},
+{
+"k": "flow",
+"title": "From family to uploader to format",
+"wide": 1
+},
+{
+"k": "eco",
+"title": "Copies by third parties",
+"wide": 0
+},
+{
+"k": "own",
+"title": "Who serves a family, its maker or others",
+"wide": 1
+},
+{
+"k": "copies",
+"title": "The copies of one model in its first three weeks",
+"wide": 1
+},
+{
+"k": "languages",
+"title": "Languages that models name",
+"wide": 0
+},
+{
+"k": "quality",
+"title": "Search quality against downloads",
+"wide": 1
+},
+{
+"k": "lic",
+"title": "The licences of the 200 most downloaded models",
+"wide": 1
+},
+{
+"k": "likes",
+"title": "Likes against downloads",
+"wide": 1
+}
+]

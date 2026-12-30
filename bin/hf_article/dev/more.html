@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Additional Hugging Face figures</title>
+<link rel="stylesheet" href="/assets/vendor/fonts/inter/inter.css">
+<!-- From the repository root run python3 -m http.server 4037 --bind 127.0.0.1
+     http://127.0.0.1:4037/bin/hf_article/dev/more.html?f=tail,births -->
+<style>body{margin:0;background:#fff;font:16px/1.6 Inter,system-ui,sans-serif;color:#2b3240}article{max-width:760px;margin:0 auto;padding:16px}figure{margin:0 0 28px;border:1px solid #e3e6ec;border-radius:12px;overflow:hidden}figure.w{margin-inline:-90px}@media(max-width:960px){figure.w{margin-inline:0}}header{padding:10px 14px;border-bottom:1px solid #e3e6ec;font-weight:650;font-size:15px}</style>
+<article class="da mfa hfa" id="a"></article>
+<script type="module">
+const css = await fetch('/_sass/_hf_article.scss?' + Date.now()).then(r => r.text());
+const st = document.createElement('style'); st.textContent = css.replace(/^\s*\/\/.*$/gm, ''); document.head.append(st);
+const figures = {
+  tail: 'How many models get how many downloads?',
+  births: 'New models, data sets and Spaces per month',
+  alltime: 'The most downloaded models of all time',
+  publishers: 'Model repositories and downloads by type of publisher',
+  formats: 'Model downloads by file format',
+  datasets: 'The most downloaded data sets in December',
+  speakers: 'Models per million speakers',
+  hublic: 'Licences across the Hub',
+  clients: 'Did the fall wait for the new version?',
+  explain: 'How much of the fall could fewer checks explain?',
+  installs: 'Package and model downloads since September',
+  days: 'Sudden changes in daily downloads',
+  calendar: 'Ten weeks, day by day',
+  weekend: 'Downloads at the weekend for every 100 in midweek',
+  home: 'Weekends and Christmas side by side'
+};
+const want = new URLSearchParams(location.search).get('f')?.split(',');
+const wide = new Set(['births', 'clients']);
+document.getElementById('a').innerHTML = Object.entries(figures).filter(([k]) => !want || want.includes(k))
+  .map(([k, title]) => `<figure class="${wide.has(k) ? 'w' : ''}" id="fig-${k}"><header>${title}</header><div class="viz" data-fig="${k}"></div></figure>`).join('');
+for (const s of ['hf-figs.js', 'hf-more.js']) {
+  const e = document.createElement('script');
+  e.src = '/assets/js/' + s + '?' + Date.now();
+  e.async = false;
+  // check.py waits for every card, including those outside the viewport.
+  if (s === 'hf-more.js' && !location.search.includes('lazy')) {
+    e.onload = () => window.dispatchEvent(new Event('beforeprint'));
+  }
+  document.body.append(e);
+}
+</script></html>

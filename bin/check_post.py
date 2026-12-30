@@ -5,7 +5,7 @@ import re, sys
 from pathlib import Path
 from PIL import Image, ImageStat
 R = Path(__file__).resolve().parents[1]; bad = 0
-FOLDER = {"german-energy-market": "energy", "national-budgets": "budget", "ai-money": "ai", "world-food": "food", "oil-market": "oil", "irrawaddy-rice-boat": "rice_boat", "tunnel-boring-machine": "tbm", "electrical-grid": "grid", "skiing": "ski", "cartels-and-mafias": "mafia", "butterfly-wing": "butterfly"}
+FOLDER = {"hugging-face-downloads": "hf", "german-energy-market": "energy", "national-budgets": "budget", "ai-money": "ai", "world-food": "food", "oil-market": "oil", "irrawaddy-rice-boat": "rice_boat", "tunnel-boring-machine": "tbm", "electrical-grid": "grid", "skiing": "ski", "cartels-and-mafias": "mafia", "butterfly-wing": "butterfly"}
 for f in sorted((R / "_posts").glob("2026-1*")) + sorted((R / "_posts").glob("202[7-9]-*")):
     if len(sys.argv) > 1 and not any(a in f.name for a in sys.argv[1:]): continue
     s = f.read_text(); date, slug = f.name[:10], f.stem[11:]; out = []; new = date >= "2026-12-30"
