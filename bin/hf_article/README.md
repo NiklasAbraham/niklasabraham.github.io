@@ -20,7 +20,7 @@ python3 bin/hf_article/assemble.py --publish   # _posts/2026-12-30-hugging-face-
 | `build_data.py`, `build_more.py` | Write `assets/hf-article/{figs,explorer,more}.json` from the tables of the private ConceptsPlots repository (`700_outputs/210_hf_downloads/`, scripts in `100_code/300_hf_downloads/`). Needed only when the numbers change |
 | `_sass/_hf_article.scss`, `_includes/hf-ref.html`, `_includes/hf-refs.html` | Styles, source numbers |
 | `dev/check.py`, `dev/interactions.py` | Geometry and interaction tests of the figures in Chromium and WebKit at 1280 and 390 px |
-| `thumb/scenes.py`, `thumb/render.sh` | The picture on the blog index: `drawer` (chosen), `rack`. Rendered on gpu133 into `thumb/raw/` (not in git); `bin/thumbs/build.py huggingface` writes the final file |
+| `thumb/logo3d.py`, `thumb/outlines.py`, `thumb/logo.svg`, `thumb/render.sh` | The picture on the blog index, a download symbol with the Hugging Face logo: `badge` (chosen), `inside`, `above`. Rendered on gpu133 into `thumb/raw/` (not in git); `bin/thumbs/build.py huggingface` writes the final file |
 
 Rules for the text:
 

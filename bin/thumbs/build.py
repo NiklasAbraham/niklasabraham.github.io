@@ -172,9 +172,9 @@ def mafia():
 
 
 def huggingface():
-    """Hugging Face downloads: a storage server with its drawer open, rendered by bin/hf_article/thumb/render.sh drawer (the raw picture is not in git)."""
-    im = Image.open(ROOT / "bin/hf_article/thumb/raw/drawer.png").convert("RGB")
-    im.resize((W, H), Image.LANCZOS).save(OUT / "hugging-face-downloads.webp", quality=84, method=6)
+    """Hugging Face downloads: a download symbol in relief with the logo as a badge, rendered by bin/hf_article/thumb/render.sh badge (the raw picture is not in git)."""
+    im = Image.open(ROOT / "bin/hf_article/thumb/raw/badge.png").convert("RGB")
+    im.resize((W, H), Image.LANCZOS).save(OUT / "hugging-face-downloads-2.webp", quality=92, method=6)
 
 
 def skiing():
