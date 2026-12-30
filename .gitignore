@@ -71,3 +71,6 @@ bin/ski_article/photos/n6.txt
 bin/ski_article/anatomy/single/out/
 bin/ski_article/anatomy/single/shots/
 bin/ski_article/anatomy/*/shots/
+
+# cartels-and-mafias post: draft preview (regenerable)
+bin/mafia_article/dev/post.html

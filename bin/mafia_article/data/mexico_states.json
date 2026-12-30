@@ -1,0 +1,149 @@
+{
+"Cártel Jalisco Nueva Generación": {
+"figure": "2",
+"significant_presence": [
+"Baja California",
+"Chihuahua",
+"Zacatecas",
+"San Luis Potosí",
+"Tamaulipas",
+"Aguascalientes",
+"Nayarit",
+"Jalisco",
+"Colima",
+"Guanajuato",
+"Michoacán",
+"Querétaro",
+"Hidalgo",
+"Estado de México",
+"Ciudad de México",
+"Tlaxcala",
+"Puebla",
+"Veracruz",
+"Guerrero",
+"Chiapas",
+"Campeche",
+"Quintana Roo"
+],
+"presence": [
+"Baja California Sur",
+"Sonora",
+"Durango",
+"Sinaloa",
+"Coahuila",
+"Nuevo León",
+"Morelos",
+"Oaxaca",
+"Tabasco",
+"Yucatán"
+],
+"source": "https://www.safemedicines.org/wp-content/uploads/2025/05/2025-National-Drug-Threat-Assessment_Web-5-12-2025-1.pdf#page=20"
+},
+"Cártel de Sinaloa": {
+"figure": "1",
+"significant_presence": [
+"Baja California",
+"Baja California Sur",
+"Sonora",
+"Chihuahua",
+"Coahuila",
+"Sinaloa",
+"Durango",
+"Zacatecas",
+"Aguascalientes",
+"San Luis Potosí",
+"Ciudad de México",
+"Morelos",
+"Oaxaca",
+"Chiapas",
+"Tabasco",
+"Campeche",
+"Yucatán",
+"Quintana Roo"
+],
+"presence": [
+"Nuevo León",
+"Tamaulipas",
+"Nayarit",
+"Colima",
+"Michoacán",
+"Guanajuato",
+"Querétaro",
+"Hidalgo",
+"Estado de México",
+"Guerrero",
+"Tlaxcala",
+"Puebla",
+"Veracruz"
+],
+"source": "https://www.safemedicines.org/wp-content/uploads/2025/05/2025-National-Drug-Threat-Assessment_Web-5-12-2025-1.pdf#page=20"
+},
+"Cártel del Golfo": {
+"figure": "7",
+"significant_presence": [
+"Coahuila",
+"Nuevo León",
+"Tamaulipas",
+"Veracruz",
+"Ciudad de México"
+],
+"presence": [
+"Nayarit",
+"Jalisco",
+"Tabasco"
+],
+"source": "https://www.safemedicines.org/wp-content/uploads/2025/05/2025-National-Drug-Threat-Assessment_Web-5-12-2025-1.pdf#page=20"
+},
+"Cártel del Noreste": {
+"figure": "4",
+"significant_presence": [
+"Tamaulipas",
+"Nuevo León",
+"Zacatecas",
+"Ciudad de México"
+],
+"presence": [
+"Chihuahua",
+"Coahuila",
+"Hidalgo",
+"Veracruz"
+],
+"source": "https://www.safemedicines.org/wp-content/uploads/2025/05/2025-National-Drug-Threat-Assessment_Web-5-12-2025-1.pdf#page=20"
+},
+"La Nueva Familia Michoacana": {
+"figure": "6, overlap map",
+"significant_presence": [],
+"presence": [
+"Michoacán",
+"Guerrero",
+"Morelos",
+"Estado de México",
+"Ciudad de México"
+],
+"source": "https://www.safemedicines.org/wp-content/uploads/2025/05/2025-National-Drug-Threat-Assessment_Web-5-12-2025-1.pdf#page=20"
+},
+"Cárteles Unidos": {
+"figure": "6, overlap map, extent outside Michoacán uncertain",
+"significant_presence": [],
+"presence": [
+"Michoacán",
+"Guerrero",
+"Estado de México",
+"Ciudad de México"
+],
+"source": "https://www.safemedicines.org/wp-content/uploads/2025/05/2025-National-Drug-Threat-Assessment_Web-5-12-2025-1.pdf#page=20"
+},
+"La Familia Michoacana": {
+"figure": "5",
+"significant_presence": [
+"Michoacán",
+"Guerrero",
+"Morelos",
+"Estado de México"
+],
+"presence": [
+"Ciudad de México"
+],
+"source": "https://www.safemedicines.org/wp-content/uploads/2025/05/2025-National-Drug-Threat-Assessment_Web-5-12-2025-1.pdf#page=20"
+}
+}
