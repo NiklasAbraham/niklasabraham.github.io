@@ -67,13 +67,21 @@ def shares(rows, label, w=720, bh=44, left=120):
         y += bh + 14
     return wrap(w, y, ''.join(o), label)
 
-def cols(d, label, cls='ink', w=720, h=280, ymax=None, yt=(), hi=(), left=52, xt=None, fmt='{:,.0f}', unit='', last=True, tag=()):
-    ks = sorted(d); ymax = ymax or max(d.values()) * 1.08; B = h - 26; T0 = 28
+def cols(d, label, cls='ink', w=720, h=280, ymax=None, yt=(), hi=(), left=52, xt=None, fmt='{:,.0f}', unit='', last=True, tag=(), names=None):
+    names = names or {}; ks = sorted(d); ymax = ymax or max(d.values()) * 1.08; B = h - 26; T0 = 28
     st = (w - left - 8) / len(ks); Y = lambda y: B - y / ymax * (B - T0); o = [T(8, 14, unit, 'm')]
     for y in yt: o.append(f'<line x1="{left}" x2="{w}" y1="{Y(y):.1f}" y2="{Y(y):.1f}" class="grid"/>' + T(left - 6, Y(y) + 4, fmt.format(y), 'm', 'end'))
     for i, k in enumerate(ks):
         x = left + i * st
-        o.append(f'<rect x="{x+st*.12:.1f}" y="{Y(d[k]):.1f}" width="{st*.76:.1f}" height="{B-Y(d[k]):.1f}" rx="1.5" class="f-{"warm" if k in hi else cls}"><title>{k}: {fmt.format(d[k])}</title></rect>')
+        o.append(f'<rect x="{x+st*.12:.1f}" y="{Y(d[k]):.1f}" width="{st*.76:.1f}" height="{B-Y(d[k]):.1f}" rx="1.5" class="f-{"warm" if k in hi else cls}"><title>{names.get(k, k)}: {fmt.format(d[k])}</title></rect>')
         if k in tag: o.append(T(x + st / 2, Y(d[k]) - 6, fmt.format(d[k]), 'mono b', 'middle'))
-        if xt is None or k in xt: o.append(T(x + st / 2, h - 8, k, 'm', 'middle'))
+        if xt is None or k in xt: o.append(T(x + st / 2, h - 8, names.get(k, k), 'm', 'middle'))
     return wrap(w, h, ''.join(o), label)
+
+def stack(label, *parts, w=720, gap=16):
+    """parts: (heading, svg text from one of the functions above, height); one drawing under the other"""
+    y = 0; o = []
+    for head, s, h in parts:
+        o.append(T(0, y + 14, head, 'b')); y += 24
+        o.append(f'<svg x="0" y="{y}" width="{w}" height="{h}" viewBox="0 0 {w} {h}">' + s[s.index('>') + 1:]); y += h + gap
+    return wrap(w, y - gap, ''.join(o), label)

@@ -1,4 +1,4 @@
-%% Part III | Latin America
+%% Part IV | Latin America
 
 ## mexico-history | How Mexico took over | From paid couriers to owners of the business
 

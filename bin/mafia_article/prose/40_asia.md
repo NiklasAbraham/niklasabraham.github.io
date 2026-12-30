@@ -1,4 +1,4 @@
-%% Part V | Asia, the Middle East and Africa
+%% Part VI | Asia, the Middle East and Africa
 
 ## poppy | Opium's two homes | Afghanistan and Myanmar take turns
 

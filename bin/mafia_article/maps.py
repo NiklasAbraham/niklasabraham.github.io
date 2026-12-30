@@ -123,3 +123,18 @@ def andes():
     P(-67.6,10.25,'Aragua\nTren de Aragua',10,-14); P(-73.83,-12.52,'VRAEM valley\nMPCP, family clans',12,2); P(-63.18,-17.79,'Santa Cruz\nMarset’s base',-4,24,'middle')
     m.text(-88,12.6,'to Mexico',0,0,'middle','it'); m.arrow((-77.5,8.6),(-86,14.2),-.1,w=3); m.arrow((-81,-3.6),(-88,-5.4),.1,w=3); m.text(-88,-5.4,'to Europe\nand the US',0,18,'middle','it')
     return m.svg('Map of the Andes with the base regions of the main armed groups and gangs')
+
+def voyages():
+    m = M(equal_earth(-95), (-207, -40, 8, 53), (980, 470), scale='110m'); m.m.geo_box = shapely.box(-180, -89, 180, 89)
+    m.base({'CO':'p3','PE':'p2','BO':'p1','EC':'t1','BR':'t1','GY':'t1','AU':'c1','NZ':'c1','ES':'c1','PT':'c1'})
+    m.arrow((-50,1),(-10.2,42),0,w=3.5,via=(-34,27)); m.arrow((-79.5,1.6),(-107,9.6),.06,w=3); m.arrow((-111,10),(162.5,-7),.1,'s-mid',2); m.arrow((166,-12),(154,-26),-.15,'s-mid',2)
+    def ring(lon, lat, t, dx, dy, a='start'):
+        x, y = m.m.xy(lon, lat); m.o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="5" class="ring"/>'); m.text(lon, lat, t, dx, dy, a, 'b')
+    m.place(-8.8,42.3,'Galicia\n2019: 3.1 t\n2025: 3.6 t suspected\n2023, 2025: empty',10,-24)
+    ring(-33,38.5,'Near the Azores\n2026: about 9 t',-10,-14,'end'); ring(-26,29.4,'South of the Azores\n2025: 6.6 t',10,4); ring(-31,34.2,'2025: 1.7 t',-10,5,'end')
+    ring(-60.2,11.6,'Off Trinidad\n2025: 5 t',-9,-16,'end'); m.place(-13.2,8.4,'Sierra Leone\n2025: empty',10,2)
+    m.place(-58.6,6.6,'',0,0,r=4,cls='f-accent'); m.place(-48.6,-1.2,'Yards found in\nGuyana and Pará',12,2,r=4,cls='f-accent')
+    ring(-83,-.6,'Near Ecuador\n2024: 4.1 t',-9,8,'end'); ring(-109.2,10.3,'Near Clipperton\n2024: 5 t',0,-24,'middle')
+    m.place(159.35,-5.27,'Ontong Java\n2024: empty',4,-24); m.place(159.18,-8.03,'',0,0); m.place(160.95,-9.02,'Santa Isabel, Malaita\n2025: empty',11,8); m.place(177.8,-17.5,'Fiji\n2026: 2 t suspected',9,10)
+    m.text(142,-25,'Australia',0,0,'middle','b')
+    return m.svg('Map of semi-submersibles stopped or found on the way across the Atlantic and the Pacific, 2019 to 2026')

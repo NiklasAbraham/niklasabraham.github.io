@@ -14,7 +14,7 @@ The money is better understood than the shares. Consumers in the European Union 
 Every number carries a source tag, and each claim about a share or an income carries a grade. <span class="g A">A</span> is measured or official data. <span class="g B">B</span> is an estimate whose method is published. <span class="g C">C</span> is a claim repeated without a calculation behind it. People are described by their legal position: *convicted of*, *charged with*, *sanctioned as* or *alleged to be*. A charge is not a verdict. Living people are named only where a court, a prosecutor, a sanctions list, the police or a public office has named them, and names that rest on press rumour or fan sites are left out. Leadership changes quickly, so the text gives the date of the last status that could be confirmed.
 !!!
 
-> The first part explains the trade itself: what it sells, what it costs, who does which job. The parts after it go through the organisations, region by region.
+> The first part explains the trade itself: what it sells, what it costs, who does which job. The second follows the goods across land and sea. The parts after that go through the organisations, region by region.
 
 %% Part I | How the trade works
 
@@ -62,29 +62,7 @@ The best like-for-like breakdown is a UN model of 2008 {1:50}. It is old, but no
 
 The last step takes the largest share because it employs the most people. It is spread over an enormous number of sellers, most of whom earn little, as the section on jobs shows. The middle steps involve far fewer people, so the income per head there is much higher.
 
-> The steps are the same nearly everywhere. The routes between them are what the organisations compete for.
-
-## routes | The routes | Cocaine flows out of three countries, everything else has its own map
-
-Cocaine leaves the Andes in two main directions. The older one runs through Central America and Mexico to the United States. The newer one runs by sea to Europe, in containers among bananas and other legal cargo. Ecuador grows little coca, but it lies between the two largest producers and has large container ports.
-
-{{fig:route_coca}}
-
-The EU's drug agency collected the seizures that could be tied to a port of departure between January 2019 and June 2024. Ecuador stood first with 306 tonnes in 455 cases, Brazil had 97 tonnes in 273 cases, and Sierra Leone 13 tonnes in only three {4:12}. Seizures show where police looked as well as where goods passed, so they are a guide to the routes and not a market share.
-
-West Africa has become a storage and transfer point. The research network GI-TOC says roughly 30 % of Europe's cocaine passed through it in 2025, but the figure comes from a closed discussion among analysts <span class="g C">C</span> {4:33,35}. One case shows the scale: on 1 May 2026 Spain intercepted a ship with more than 30 tonnes that had left West Africa {4:39}.
-
-The other drugs move on different lines.
-
-{{fig:route_other}}
-
-- **Heroin** goes from Afghanistan through Iran and Türkiye into Europe, where Turkish groups dominate the wholesale trade {6:63}, and also by sea to East Africa and on to South Africa {4:92}.
-- **Methamphetamine** made in Myanmar's Shan State supplies the whole region. Thai narcotics officers put a kilogram at $400 in Myanmar, $3,000 in Thailand, $15,000 in Malaysia and $30,000 in Australia {7:33}.
-- **Fentanyl** starts as chemicals from China and India, becomes pills and powder in Mexico, and enters the United States mostly at official border crossings {2:6}{8:4}.
-- **Captagon**, an amphetamine-type pill, was made on an industrial scale in Syria for customers in the Gulf {4:74,75}.
-- **Cannabis resin** comes from the Rif mountains of Morocco. Official output is given as 800 tonnes a year, but studies using seizures suggest 2,500 to 3,000 {4:87,88}.
-
-> Goods and routes are half of the picture. The other half is work: the trade employs people in very specific jobs.
+> The steps are the same nearly everywhere, and each one is somebody's work. The trade employs people in very specific jobs.
 
 ## jobs | Who does what | The trade is a labour market with specialists, middlemen and a very cheap bottom
 
@@ -124,7 +102,7 @@ The differences matter when the police arrive. A pyramid can be decapitated. A f
 
 A fifth form has spread in the past decade. In **crime as a service**, independent specialists sell one task (transport, killing, encrypted phones, laundering) to whoever pays {8:43}. Europol's lists show how fluid this is: of the 821 networks it judged most threatening in 2024, only 198 were still on the list of 731 in 2026 {6:2}. Dropping off can mean broken up, reorganised or reassessed.
 
-> With goods, routes, jobs and structures in place, the central question can be taken up: how much does each one control?
+> With goods, jobs and structures in place, the central question can be taken up: how much does each one control?
 
 ## shares | How much each one controls | The famous percentages, traced to where they came from
 
@@ -146,41 +124,4 @@ A market share needs three things: a market (cocaine sold in Europe in 2025, say
 
 **Which numbers do hold up?** Territory, members and seizures can be counted. Comando Vermelho was present in 51 % of the areas under criminal control in Rio state in 2025, militias in 20 % {4:20}. Gangs hold about 70 % of greater Port-au-Prince {3:125}. A model of Italy gave mafias together between a third and a half of the income from the illegal markets it covered {5:2}. Those statements describe land, people and income, and they are the firmest measure of power available.
 
-> The next part puts all of the organisations on one map. After that come their stories.
-
-%% Part II | The atlas
-
-## atlas-sec | The atlas | Every organisation in this article, where it sits and who is named in it
-
-Choose a region, then a point, or pick a name from the list. Numbers on a point mean that several organisations share a town. Shaded countries are those where the sources document activity or links, which is much less than control. Points mark a home town or region and never a person's whereabouts.
-
-{{fig:atlas}}
-
-### The names to know
-
-| Organisation | Base | Leading figure and last confirmed status | What it lives from |
-|---|---|---|---|
-| **CJNG** | Jalisco, Mexico | Juan Carlos Valencia González, "El 03": named leader by the US Treasury, wanted {2:1,2} | Fentanyl, meth, cocaine, fuel theft, timeshare fraud |
-| **Sinaloa: Los Chapitos** | Culiacán, Mexico | Iván Archivaldo and Jesús Alfredo Guzmán: charged in the US, at large {2:9,10} | Fentanyl, meth, cocaine |
-| **Sinaloa: La Mayiza** | Sinaloa, Mexico | Ismael Zambada Sicairos, "El Mayito Flaco": sanctioned and indicted, at large {2:16,10} | The same trade, the other half of the war |
-| **Clan del Golfo** | Urabá, Colombia | Jobanis Ávila Villadiego, "Chiquito Malo": charged in the US, at large {3:17,18} | Taxing and trading cocaine, gold, extortion |
-| **ELN** | Arauca and Catatumbo | Eliécer Chamorro, "Antonio García": sentenced at first instance to 16 years in Colombia, custody unverified {3:28,29} | Insurgency, cocaine, illegal mining |
-| **Los Choneros** | Manabí, Ecuador | José Adolfo Macías, "Fito": extradited to the US, pleaded not guilty {3:57,58} | Prison command, security and transport for cocaine |
-| **Los Lobos** | Ecuador | Wilmer Chavarría, "Pipo": held in Spain, fighting extradition {3:63,64} | The same, and illegal gold |
-| **PCC** | São Paulo, Brazil | Marcos Herbas Camacho, "Marcola": in federal prison {4:81} | Cocaine export, prison control, fuel sector (alleged) |
-| **Comando Vermelho** | Rio de Janeiro | Edgar Alves de Andrade, "Doca": alleged leader in Penha, at large {4:18,54} | Territory, retail drugs |
-| **'Ndrangheta** | Calabria, Italy | A federation without one boss {5:14,128} | Cocaine wholesale, extortion, public contracts |
-| **Camorra** | Naples and Caserta | Several clans; Roberto Mazzarella arrested April 2026 {5:120} | Drugs, extortion, counterfeits |
-| **Cosa Nostra** | Palermo | Nobody identified as head of a working commission {5:1,123} | Extortion, drugs |
-| **Kinahan group** | Dublin, later Dubai | Daniel Kinahan: extradited to Ireland in August 2026, awaiting trial {6:36,37} | Cocaine import and brokerage (alleged) |
-| **Taghi network** | Netherlands | Ridouan Taghi: life sentence in 2024, appeal pending {6:29,31} | Cocaine import |
-| **Leijdekkers network** | Netherlands, Sierra Leone | Jos Leijdekkers: 24 years in absentia, fugitive {6:32} | Cocaine import |
-| **Kavač and Škaljari clans** | Kotor, Montenegro | Radoje Zvicer (Kavač): sentenced, wanted {6:20,106} | Cocaine by sea |
-| **Foxtrot** | Sweden | Rawa Majid: sanctioned by the US and UK, custody unclear {6:48,107} | Retail drugs, contract violence |
-| **Sam Gor** | Shan State, Hong Kong, Macau | Tse Chi Lop, head according to police: 16 years in Australia for a drug conspiracy of 2012–13 {7:1} | Methamphetamine wholesale |
-| **United Wa State Army** | Panghsang, Myanmar | Bao Youxiang {7:96} | Land and protection for producers (reported) |
-| **Yamaguchi-gumi** | Kobe, Japan | Kenichi Shinoda {7:19} | Extortion, fraud, stimulants |
-| **D-Company** | India, Pakistan | Dawood Ibrahim: wanted by India, sanctioned by the US {7:67,68} | Smuggling, heroin, extortion |
-| **Tren de Aragua** | Aragua, Venezuela | Niño Guerrero: death announced June 2026 {3:85} | Extortion, trafficking in people, drugs |
-
-> Several of those rows changed this year. The biggest change was in Mexico, which is where the detail starts.
+> What nobody can measure for an organisation can be measured for the goods, at least where they are caught. The next part follows them over land and sea.

@@ -1,4 +1,4 @@
-%% Part IV | Europe
+%% Part V | Europe
 
 ## ndrangheta | The 'Ndrangheta | Calabria's families, and why buyers and sellers trust them
 
@@ -74,9 +74,7 @@ The polling institute **Demoskopika** arrived at **€53 billion** for the 'Ndra
 
 ## brokers | Europe's cocaine brokers | Small networks, very large loads
 
-Most cocaine enters Europe through a handful of ports. When one closes its gaps, the traffic moves.
-
-{{fig:ports}}
+Most cocaine enters Europe through a handful of ports. When one closes its gaps, the traffic moves, as the curves in [Part II](#harbours) show.
 
 Seizures in the whole EU fell from 419 tonnes in 2023 to 330 tonnes in 2024 {6:4}. The EU's drug agency reports a shift to smaller ports, so less was found, which is not the same as less arriving {6:4}.
 

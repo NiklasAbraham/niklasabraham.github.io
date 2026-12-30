@@ -1,4 +1,4 @@
-%% Part VI | The United States, the money and the state
+%% Part VII | The United States, the money and the state
 
 ## lcn | The American Mafia | Five families, and mostly history
 
@@ -72,7 +72,7 @@ The common pattern follows from the price structure in Part I. As long as a kilo
 
 > That leaves the question of what to take away from all this.
 
-%% Part VII | Taking stock
+%% Part VIII | Taking stock
 
 ## takeaways | What to remember | Seven things the names tend to hide
 
