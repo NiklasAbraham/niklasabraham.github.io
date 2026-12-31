@@ -21,7 +21,7 @@ The steel wheel saves the energy only once the energy has reached it, and that j
 
 <h2 id="physics" data-rail="From wire to wheel">From the wire to the wheel</h2>
 
-An electric train carries no fuel and no engine in the sense of a car. It is a very long extension lead with motors at the end. In Germany the wire carries **15,000 volts of alternating current that swings 16.7 times a second**, a third of the frequency in your wall socket. The choice is more than a hundred years old: early motors sparked badly at 50 swings. New high-speed lines abroad use 25,000 volts at 50, so a train that crosses borders must accept both.
+An electric train carries no fuel and no engine in the sense of a car. It is a very long extension lead with motors at the end. In Germany the wire carries **15,000 volts of alternating current that swings 16.7 times a second**, a third of the frequency in your wall socket. The choice is more than a hundred years old: early motors sparked badly at 50 swings. New high-speed lines abroad use 25,000 volts at 50, so a train that crosses borders must accept both. Where the railway gets this odd current from is told in [a power grid of its own](#power); how ordinary power stations make theirs is the subject of [the post on power plants](/blog/2026/power-plants/).
 
 Why such a high voltage? Power is voltage times current. A Vectron draws 6.4 megawatts at full power {% ref bwvec %}, as much as 3,200 kettles. At 15,000 volts that is about 430 amperes, which a thin carbon strip can pick up while sliding along at 200 km/h. At 230 volts it would be 28,000 amperes, and the wire would have to be as thick as a leg.
 
@@ -40,7 +40,7 @@ All this energy must also be taken out again, and that is the harder half of run
 
 <h2 id="brakes" data-rail="Stopping">How to stop 2,000 tonnes</h2>
 
-A freight train of 2,000 tonnes at 100 km/h holds 214 kilowatt-hours of motion. An ICE 3neo with passengers, about 500 tonnes, at 300 km/h holds 480 {% ref bown %}, what a two-person household uses in about two months. Every stop has to put that somewhere.
+A freight train of 2,000 tonnes at 100 km/h holds 214 kilowatt-hours of motion. An ICE 3neo with passengers, about 500 tonnes, at 300 km/h holds 480 {% ref bown %}, what a two-person household uses in about two months. Every stop has to put that somewhere. (Why a train must be told so early that it has to stop is in the part on [signals](#signals).)
 
 **First choice: back into the wire.** The three-phase motor also works as a generator. The converter lets its field turn a little slower than the wheels, the motor pushes back, and current flows up through the pantograph to other trains. This is **regenerative braking**. It wears nothing. But a locomotive can only brake with its own four axles, and behind it hang forty wagons with no motor and, on ordinary freight trains, no electric cable at all.
 
@@ -77,7 +77,7 @@ With grip, power and brakes understood, the trains themselves are easy to read: 
 - **ICE T** (1996 to 2005): it leaned into curves to go faster on old winding lines, 230 km/h. The five-car trains left service in 2026, and DB is considering doing the same with the seven-car trains between 2028 and 2030 {% ref bwt %}.
 - **ICE 4** (2013 to 2023, 137 trains): built for seats more than for speed. The longest has 13 cars, 374 metres and 918 seats, 265 km/h {% ref bw4 bicegraf %}. This is the backbone.
 - **ICE 3neo** (from 2022): eight cars, 201 metres, 460 tonnes empty, 439 seats, 320 km/h {% ref bneo bneodb %}. 90 are ordered; 39 were running at the end of 2025 {% ref bfleet %} and 44 in May 2026 {% ref bw3 %}; DB planned to take 16 during 2026 {% ref bic1 %}. 17 of them cost 600 million euros in 2023, about **35 million each** {% ref bneoprice %}.
-- **ICE L** (from December 2025): low floor without steps, pulled by a locomotive, 230 km/h, made by Talgo. DB cut the order from 79 to 60 trains in 2025 because of the delays {% ref bwl %}. Nine were there by the end of June 2026 {% ref bicl %}.
+- **ICE L** (from December 2025): low floor without steps, pulled by a locomotive, 230 km/h, made by Talgo. DB cut the order from 79 to 60 trains in 2025 because of the delays {% ref bwl %}. Nine were there by the end of June 2026 {% ref bwl %}.
 
 The old **Intercity** with single-deck coaches was retired in 2026. The Intercity 2, a double-deck regional train in white paint, runs 160 km/h and was cheap: 17 million euros for the first trains {% ref bwic2 %}. DB has about 70 {% ref bic1 %}.
 

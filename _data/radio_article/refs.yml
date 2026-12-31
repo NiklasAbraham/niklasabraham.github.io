@@ -447,12 +447,19 @@
   date: read 2026-12
   url: https://en.wikipedia.org/wiki/Ku_band
   status: opened
-- key: borb
-  short: Orbital Radar
-  pub: Orbital Radar
-  title: How many Starlink satellites are in orbit?
-  date: 2026-12
-  url: https://orbitalradar.com/how-many-starlink-satellites
+- key: Lmcd
+  short: McDowell, 23 Dec 2026
+  pub: Jonathan's Space Report
+  title: Satellite and debris population
+  date: '2026-12-23'
+  url: https://planet4589.org/space/stats/active.html
+  status: opened
+- key: Lcon
+  short: McDowell, 28 Dec 2026
+  pub: Jonathan's Space Report
+  title: Enormous (mega) satellite constellations
+  date: '2026-12-28'
+  url: https://planet4589.org/space/con/conlist.html
   status: opened
 - key: b60
   short: 'Wikipedia: EHF'
@@ -909,26 +916,12 @@
   date: '2026-12-31'
   url: https://celestrak.org/NORAD/elements/
   status: own
-- key: Lmcd
-  short: McDowell, 23 Dec 2026
-  pub: Jonathan's Space Report
-  title: Satellite and debris population
-  date: '2026-12-23'
-  url: https://planet4589.org/space/stats/active.html
-  status: opened
 - key: Lsdup
   short: ESA debris office, Nov 2026
   pub: ESA Space Debris Office
   title: Space environment statistics
   date: '2026-11-17'
   url: https://sdup.esoc.esa.int/discosweb/statistics/
-  status: opened
-- key: Lcon
-  short: McDowell, 28 Dec 2026
-  pub: Jonathan's Space Report
-  title: Enormous (mega) satellite constellations
-  date: '2026-12-28'
-  url: https://planet4589.org/space/con/conlist.html
   status: opened
 - key: Lacc
   short: GPS.gov, accuracy

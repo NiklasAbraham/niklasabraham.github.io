@@ -3,9 +3,9 @@ import json,collections as C
 L=json.load(open('../../assets/industry-article/layout.json')); D=json.load(open('../../assets/industry-article/graph_detail.json'))
 n=len(L['ids']); T=[L['types'][t] for t in L['type']]; et=L['etypes']; nm=L['name']
 adj=C.defaultdict(set); own=C.defaultdict(set); ctx={'makes','located_in','founded_in','flows_to'}
-for a,b,t,*_ in L['e']:
+for a,b,t,v,*_ in L['e']:
   if et[t] not in ctx and '(until ' not in nm[a]+nm[b]: adj[a].add(b); adj[b].add(a)
-  if et[t]=='owns': own[b].add(a)
+  if et[t]=='owns' and (v or 0)>50: own[b].add(a)
   if et[t]=='subsidiary_of': own[a].add(b)
 print(n,len(L['e']),C.Counter(T)); print('edges',C.Counter(et[e[2]] for e in L['e']))
 seen={};comp=[]
@@ -26,5 +26,5 @@ for t in('owner_foundation','owner_fund','owner_family'):
 print('fund->',[(nm[a],nm[b],v[0]) for a,b,k,*v in L['e'] if et[k]=='owns' and T[a]=='owner_fund'])
 print('investors',C.Counter(nm[a] for a,b,k,*_ in L['e'] if et[k]=='invested_in').most_common(6),T[next(a for a,b,k,*_ in L['e'] if et[k]=='invested_in')])
 su=[i for i in range(n) if T[i]=='startup']; print('su',C.Counter(L['states'][L['state'][i]] for i in su).most_common(6),C.Counter(D['n'][i][0] for i in su).most_common(5))
-print('two owners',sum(len(own[i])>1 for i in range(n)), 'no link', sum(1 for i in range(n) if T[i] in('group','company') and not adj[i]))
+print('majority owners more than one',sum(len(own[i])>1 for i in range(n)), 'no link', sum(1 for i in range(n) if T[i] in('group','company') and not adj[i]))
 si=[i for i in range(n) if T[i]=='site']; print('sites',C.Counter(L['states'][L['state'][i]] for i in si).most_common(6))

@@ -11,7 +11,7 @@ const put = (e, a, kids) => {
   for (const k in a || {}) { const v = a[k]; if (v === undefined || v === null || v === false) continue; if (k.startsWith('on') && typeof v === 'function') e.addEventListener(k.slice(2), v); else if (k === 'html') e.innerHTML = v; else if (k === 'style' && typeof v === 'object') Object.assign(e.style, v); else e.setAttribute(k, v === true ? '' : v); }
   e.append(...kids.flat(3).filter((x) => x !== null && x !== undefined && x !== false)); return e;
 };
-export const s = (t, a, ...k) => put(document.createElementNS(SVG, t), a, k);
+export const s = (t, a, ...k) => { if (a && (a.width < 0 || a.height < 0)) a = { ...a, width: Math.max(0, a.width), height: Math.max(0, a.height) }; return put(document.createElementNS(SVG, t), a, k); };
 export const h = (t, a, ...k) => put(document.createElement(t), a, k);
 const rgb = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
 export const mix = (a, b, t) => { const p = rgb(a), q = rgb(b); return '#' + p.map((v, i) => Math.round(v + (q[i] - v) * Math.max(0, Math.min(1, t))).toString(16).padStart(2, '0')).join(''); };

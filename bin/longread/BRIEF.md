@@ -10,7 +10,7 @@ Token budget: about 250k tokens of context per session. The weekly quota is almo
 
 ## Read first (quickly)
 `bin/LONG_READS.md` (binding: text, sources, the five questions for a moving figure; where this brief differs, the brief counts). For drawn objects: skill `anatomy`
-(`~/.claude/skills/anatomy/SKILL.md`, `references/craft.md`, kit `kit/iso-kit.mjs`, copied to `assets/js/lr/iso-kit.mjs` for use in the browser).
+(`~/.claude/skills/anatomy/SKILL.md`, `references/craft.md`, kit `kit/iso-kit.js`, copied to `assets/js/lr/iso-kit.js` for use in the browser).
 For a chart: right form, direct labels, unit and year on it. Do not read other posts' code at length.
 
 ## Files: you write only your own

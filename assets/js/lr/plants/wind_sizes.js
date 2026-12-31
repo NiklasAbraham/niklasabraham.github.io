@@ -1,6 +1,6 @@
 export default async function (el, K) {
   const { c, s, txt, mix } = K, box = K.h('div', {}); el.append(box);
-  const D = [{ n: '2009', m: 'reference 5 MW', hub: 90, R: 63, P: '5 MW' }, { n: 'Land 2025', m: 'average, 5.5 MW', hub: 146, R: 75.5, P: '5.46 MW' }, { n: 'Sea 2026', m: 'He Dreiht, 15 MW', hub: 142, R: 118, P: '15 MW', sea: true }];
+  const D = [{ n: '2009', m: '5 MW', hub: 90, R: 63, P: '5 MW' }, { n: 'Land 2025', m: '5.5 MW', hub: 146, R: 75.5, P: '5.46 MW' }, { n: 'Sea 2026', m: '15 MW', hub: 142, R: 118, P: '15 MW', sea: true }];
   let rots = [];
   K.fit(box, (W) => { const n = W < 560, H = n ? 330 : 400, B = H - 48, k = Math.min((B - 14) / 262, (W - 24) / (n ? 610 : 680)), sv = s('svg', { viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': 'Turbine sizes to scale' }), y = (m) => B - m * k; rots = [];
     [0, 50, 100, 150, 200, 250].forEach((m) => sv.append(s('line', { x1: n ? 0 : 38, x2: W, y1: y(m), y2: y(m), stroke: m ? c.line : c.mut }), txt(n ? 0 : 32, y(m) - (n ? 7 : 0), m + (n && m === 250 ? ' m' : n ? '' : ' m'), { a: n ? 'start' : 'end', size: 11.5, c: c.mut })));

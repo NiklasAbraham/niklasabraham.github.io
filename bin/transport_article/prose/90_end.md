@@ -30,3 +30,5 @@ If you want to test one idea from this article yourself, look at the next freigh
 - **The forecast for 2040** starts in 2019 and assumes growth that the years since have not shown.
 - **The models** (train graph, wear, costs, ship at Kaub) are simple calculations with the assumptions written under each figure. They show how things depend on each other, and they are no use for planning a real line or a real trip.
 - **The maps** are simplified from OpenStreetMap, which volunteers draw. Two tracks appear as one line, and points stand at the town.
+
+**Read on.** Who makes the goods, and who owns the companies, is in [the post on German industry](/blog/2026/german-industry/). Where the current in the overhead wire begins is in [the post on power plants](/blog/2026/power-plants/).

@@ -9,7 +9,7 @@ const X = [
   [0, 2027, 'Böhlen and Schkopau', 12.2, 51.3, 'Dow', 'Steam cracker, chlorine and vinyl plants close at the end of 2027.', 550, 'jobs affected'],
   [0, 2027, 'Gifhorn', 10.55, 52.48, 'Continental', 'Air supply systems for cars end by the end of 2027.', null, ''],
   [0, 2028, 'Bochum', 7.22, 51.48, 'thyssenkrupp Steel', 'One site in Bochum closes in 2028.', null, ''],
-  [1, 2025, 'Unterlüß', 10.29, 52.85, 'Rheinmetall', 'Plant for up to 350,000 artillery shells a year, opened in September 2025.', 500, 'new jobs planned'],
+  [1, 2025, 'Unterlüß', 10.29, 52.85, 'Rheinmetall', 'Plant for up to 350,000 artillery shells a year, opened in September 2025.', 500, 'new jobs planned, at most'],
   [1, 2026, 'Irlbach-Straßkirchen', 12.73, 48.82, 'BMW', 'High-voltage batteries for the German car plants, opened on 1 October 2026.', null, ''],
   [1, 2027, 'Dresden', 13.72, 51.13, 'ESMC (TSMC, Bosch, Infineon, NXP)', 'Chips for cars and industry. Production planned for autumn 2027.', 2000, 'jobs planned in the end'],
   [1, 2027, 'Frankfurt and Offenbach', 8.75, 50.11, 'Siemens', 'Switchgear for data centres and power grids; the supplier plant in Offenbach starts in spring 2027.', 700, 'new jobs by 2030'],

@@ -171,7 +171,7 @@ pos={}
 for c,o in cp.items():
   for r,(x,y) in o.items():
     for m,(a,b) in PK[r][0].items(): pos[m]=(a+x+O[c][0],b+y+O[c][1])
-LAB=dict(_startups='Start-ups',_owners='Owners of many',_other='Services and other goods',_none='Branch not recorded',_states='The states')
+LAB=dict(_startups='Start-ups',_owners='Funds and investors',_other='Services and other goods',_none='Branch not recorded',_states='The states')
 cl=[dict(k=c,name=LAB.get(c) or BIG[c][0],x=round(O[c][0],1),y=round(O[c][1],1),px=round(O2[c][0],1),py=round(O2[c][1],1),r=round(cr[c],1),n=sum(len(members[r]) for r in C[c])) for c in order]
 for i in ids:
   if by[i]['type']=='sector':
@@ -182,6 +182,8 @@ K=math.cos(math.radians(51.2)); mp=lambda lo,la:((lo-10.45)*K*100,(51.2-la)*100)
 SP=dict(BW=(48.55,9.0),BY=(48.95,11.45),BE=(52.52,13.4),BB=(51.95,13.75),HB=(53.08,8.8),HH=(53.55,10.0),HE=(50.6,9.0),MV=(53.75,12.6),NI=(52.75,9.1),NW=(51.5,7.5),RP=(49.95,7.35),SL=(49.38,6.95),SN=(51.05,13.35),ST=(51.95,11.7),SH=(54.2,9.75),TH=(50.9,11.0))
 for s_,(a,b) in SP.items():
   if 'state:'+s_ in by: by['state:'+s_].update(lat=a,lon=b,state=s_)
+for i in ids:  # the open data gives the foundation's Berlin office; its seat is Stuttgart
+  if by[i]['name']=='Robert Bosch Stiftung' and (num(by[i].get('lat')) or 0)>52: by[i].update(lat=48.78,lon=9.2,place='Stuttgart',state='BW')
 same=defaultdict(list)
 for i in ids:
   n=by[i]; la,lo=num(n.get('lat')),num(n.get('lon'))
@@ -236,6 +238,6 @@ for f in sorted(glob.glob('refs/*.yml')):
 used={k for z in [n.get('src') for n in by.values()]+[e.get('src') for e in E] for k in re.split(r'[\s;,|]+',z or '')}
 D=dict(src={k:v for k,v in src.items() if k in used},cols=F,n=[[ (num(by[i].get(f)) if f in('founded','ended','revenue_eur_m','year') and num(by[i].get(f)) is not None else by[i].get(f)) or 0 for f in F] for i in ids],e=[[e.get('unit') or 0,e.get('year') or 0,e.get('note') or 0,e.get('src') or 0] for e in E])
 for f,d in(('layout.json',L),('graph_detail.json',D)):
-  s=json.dumps(d,ensure_ascii=False,separators=(',',':')); open(A+f,'w').write(s); print(f,len(s)//1000,'KB')
+  s=json.dumps(d,ensure_ascii=False,separators=(',',':')); open(A+f+'.tmp','w').write(s); os.replace(A+f+'.tmp',A+f); print(f,len(s)//1000,'KB')
 big=sorted(members,key=lambda r:-PK[r][1])[:12]; print([(r,round(PK[r][1]),len(members[r])) for r in big])
 print(len(ids),'nodes',len(E),'edges',{c['name']:(c['n'],c['r']) for c in cl},Counter(secof(by[r]) for r in C['_other']),[round(v) for v in L['box']])

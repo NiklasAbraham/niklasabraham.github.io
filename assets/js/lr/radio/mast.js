@@ -1,5 +1,5 @@
-// A mobile mast, drawn with the anatomy kit (iso-kit.mjs), part by part. Mast shortened, head enlarged. Three sectors, 120 degrees apart.
-import * as k from '../iso-kit.mjs';
+// A mobile mast, drawn with the anatomy kit (iso-kit.js), part by part. Mast shortened, head enlarged. Three sectors, 120 degrees apart.
+import * as k from '../iso-kit.js';
 const S = [
   { t: 'The whole station', p: null, d: 'Steel carries antennas high above the roofs. The computers stand in a grey cabinet at the foot. Between them run glass fibre and power cables. In town the same parts sit on a roof, without the mast.' },
   { t: 'The mast', p: ['mast'], d: 'Height matters because this kind of radio travels almost in a straight line, and every house and tree in the way costs signal. Planners reckon with about 30 metres above ground in town and 45 in the country. The open lattice saves steel and lets the wind through.' },

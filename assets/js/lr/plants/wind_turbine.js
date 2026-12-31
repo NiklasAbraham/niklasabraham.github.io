@@ -1,5 +1,5 @@
 // From the wind to the grid: a geared turbine with the housing off, isometric, twelve steps.
-import { iso, fitProjection } from '../iso-kit.mjs';
+import { iso, fitProjection } from '../iso-kit.js';
 const TAU = Math.PI * 2;
 const STEPS = [
   ['Wind arrives', 'Air flows towards the rotor. At 8 m/s about 175 tonnes pass through a 151 m rotor every second. The turbine slows this air down and keeps part of its energy.', 'wind', 'Moving air'],

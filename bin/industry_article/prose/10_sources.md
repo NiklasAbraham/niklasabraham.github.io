@@ -68,7 +68,7 @@ The **Handelsregister**, the commercial register kept by the local courts, is th
 
 The **Unternehmensregister** publishes annual accounts. {% ref aur %} The treasure lies at the back: the law requires a parent to list its subsidiaries with name, seat and share of capital. {% ref ahgb %} For a large group this list is the real graph, checked by auditors. Every firm lays it out differently, though, and it comes as text on a page. The part on owners works from such reports for the largest groups.
 
-**BaFin**, the financial supervisor, keeps the best data on ownership anywhere in Germany. Whoever crosses 3, 5, 10 or more per cent of the votes in a listed company must report it. {% ref awphg %} The export on 31 December 2026 had 1,907 rows on 330 companies, each with a date. {% ref abf %} Volkswagen is in it, Bosch and Aldi are not, because only listed companies have to report.
+**BaFin**, the financial supervisor, keeps the best data on ownership anywhere in Germany. Whoever crosses 3, 5, 10 or more per cent of the votes in a listed company must report it. {% ref awphg %} The export on 31 December 2026 had 1,907 rows on 330 companies, each with a date. {% ref abf %} Volkswagen is in it, Bosch and Aldi are not, because only listed companies have to report. For the graph I took the organisations with at least 3 per cent, counted a block reported by a whole chain of holding companies once, and left out private persons. The date matters: a notice stays in the file until the next threshold is crossed, and some are more than ten years old.
 
 ### Plants, and the giants’ list
 
@@ -119,13 +119,13 @@ At the very top it looks different. When the wide base and the hand-checked part
 
 @@FIG id="a-coverage" js="coverage" title="The hundred largest firms, and what is known about each" caption="Each tile is one firm, its area the value added in Germany in 2024. Green: the graph has the answer. Switch between the questions; touch a tile for its figures. Source: Monopolkommission 2026, table 1.1; graph: own count."@@
 
-About six in ten have an owner or parent on record, fewer have plants with an address. Grey does not always mean a failure. A bank has no plants, and a company whose shares are spread over thousands of holders may have no owner worth a line. For others it is honest ignorance, and the tile shows where to look next.
+About seven in ten have an owner or parent on record; for many of those the line is a fund with a few per cent of the votes. Fewer than a third have plants with an address. Grey does not always mean a failure. A bank has no plants, and a company whose shares are spread over thousands of holders may have no owner worth a line. For others it is honest ignorance, and the tile shows where to look next.
 
 ### How the pieces were joined
 
 Five groups of data were collected separately and merged by a script: the wide base, owners, plants, start-ups and trade. The danger in such a merge is the double. “Merck”, “Merck KGaA” and “Merck Group” must become one node, while Aldi Nord and Aldi Süd, two groups with nearly one name, must stay two. The script compares the Wikidata number and the LEI first and the cleaned name last, and a hand-checked entry always beats one from the wide base. About 300 doubles were found that way. An automatic match can be wrong in both directions, and a few surely are.
 
-On 31 December 2026 the graph held about 5,200 nodes and 7,600 edges: some 2,400 companies and groups, 2,000 start-ups, 540 plants and 150 owners. {% ref aown %} Among the edges, the shortest list is the one that would matter most to anybody asking what happens when a factory stops: only a handful say who supplies whom. Contracts between companies are private, and no office collects them.
+On 31 December 2026 the graph held about 5,300 nodes and 7,800 edges: some 2,400 companies and groups, 2,000 start-ups, 540 plants and 240 owners. {% ref aown %} Among the edges, the shortest list is the one that would matter most to anybody asking what happens when a factory stops: only a handful say who supplies whom. Contracts between companies are private, and no office collects them.
 
 Every edge carries its source, and what could not be documented was left out. Missing lines are therefore the normal case, and two circles without a line between them may well do business every day.
 

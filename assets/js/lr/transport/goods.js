@@ -46,7 +46,7 @@ const J = {
   combi: { n: 'Lorry and train', cost: 'one semi-trailer, 24 t', s: [
     ['Mon 15:00', 0, 'lorry', 0, 'Loaded in Augsburg', 'A trailer with reinforced edges for the crane.', '', 'Augsburg', P.aug],
     ['Mon 16:45', 83, 'lorry', 200, 'To the terminal', 'The lorry drops the trailer at Riem, takes another one and is home for dinner.', 'road:kvA', 'München-Riem', P.riem],
-    ['Mon 18:30', 83, 'gantry crane', 240, 'Lifted onto the wagon', 'Three minutes per lift. The whole train takes hours, so there is a closing time.', '', 'München-Riem', P.riem],
+    ['Mon 18:30', 83, 'gantry crane', 240, 'Lifted onto the wagon', 'About three minutes per lift by my estimate. The whole train takes hours, so there is a closing time.', '', 'München-Riem', P.riem],
     ['Tue 10:30', 860, 'freight train', 1015, 'Through the night', 'One driver pulls thirty or more trailers. Drivers and sometimes locomotives change on the way.', 'rail:par', 'Hamburg-Billwerder', P.bill],
     ['Tue 12:30', 860, 'gantry crane', 1055, 'Lifted off', 'The other lorry has a time window and a pick-up number.', '', 'Hamburg-Billwerder', P.bill],
     ['Tue 14:30', 928, 'lorry', 1240, 'Delivered in Lübeck', 'By road alone: 804 km and about 1,760 euros. Greenhouse gases for 24 t: about 0.6 t like this, 1.9 t by road.', 'road:kvB', 'Lübeck', P.lub]] },

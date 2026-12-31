@@ -882,12 +882,12 @@
   url: https://www.iea.org/reports/energy-technology-perspectives-2026/energy-technology-manufacturing-and-trade
   status: snippet
 - key: dnoo
-  short: SolarPACES, Noor III
-  pub: NREL / SolarPACES
-  title: NOOR III CSP Project
-  date: '2025'
-  url: https://solarpaces.nrel.gov/project/noor-iii
-  status: snippet
+  short: 'Wikipedia: Ouarzazate'
+  pub: Wikipedia
+  title: 'Ouarzazate Solar Power Station (Noor III: 150 MW, tower 250 m, 7 hours of storage)'
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Ouarzazate_Solar_Power_Station
+  status: opened
 - key: dine
   short: Energy-Storage.news 2026
   pub: Energy-Storage.news

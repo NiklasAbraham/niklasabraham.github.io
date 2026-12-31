@@ -293,13 +293,13 @@
   date: '2026-12-07'
   url: https://de.wikipedia.org/wiki/Merck_KGaA
   status: opened
-- key: bwhenkel
-  short: 'Wikipedia: Henkel (Unternehmen)'
-  pub: Wikipedia (German)
-  title: Henkel (Unternehmen)
-  date: '2026-11-19'
-  url: https://de.wikipedia.org/wiki/Henkel_%28Unternehmen%29
-  status: opened
+- key: bhenkel
+  short: Henkel 2026
+  pub: Henkel
+  title: 'Shares: shareholder structure (19 March 2026)'
+  date: 2026-03
+  url: https://www.henkel.com/investors-and-analysts/shares
+  status: primary
 - key: bwknorrbremse
   short: 'Wikipedia: Knorr-Bremse'
   pub: Wikipedia (German)
@@ -307,13 +307,13 @@
   date: '2026-12-16'
   url: https://de.wikipedia.org/wiki/Knorr-Bremse
   status: opened
-- key: bwbeiersdorf
-  short: 'Wikipedia: Beiersdorf AG'
-  pub: Wikipedia (German)
-  title: Beiersdorf AG
-  date: '2026-12-04'
-  url: https://de.wikipedia.org/wiki/Beiersdorf_AG
-  status: opened
+- key: bbdf
+  short: Beiersdorf 2026
+  pub: Beiersdorf
+  title: Shareholder structure
+  date: '2026'
+  url: https://www.beiersdorf.com/investor-relations/shares/shareholder-structure
+  status: primary
 - key: bwunitedinternet
   short: 'Wikipedia: United Internet'
   pub: Wikipedia (German)
@@ -706,19 +706,12 @@
   date: '2026-08-17'
   url: https://de.wikipedia.org/wiki/Kl%C3%B6ckner_%26_Co
   status: opened
-- key: buc
-  short: Il Sole 24 Ore 2026
-  pub: Il Sole 24 Ore
-  title: UniCredit at 47.59 per cent of Commerzbank, offer closed
-  date: 2026-07
-  url: https://en.ilsole24ore.com/art/unicredit-4759-per-cent-commercial-operations-closed-subscriptions-1760-per-cent-AJvaFVC
-  status: snippet
-- key: bzaw
-  short: Zawya 2026
-  pub: Reuters via Zawya
-  title: UniCredit secures 47.6% of Commerzbank after buyout offer extension
-  date: 2026-07
-  url: https://www.zawya.com/en/business/unicredit-secures-47.6-of-commerzbank-after-buyout-offer-extension-400150
+- key: bcbk
+  short: Euronext/Reuters 2026
+  pub: Reuters via Euronext
+  title: UniCredit's voting rights in Commerzbank exceed 50 per cent, filing shows
+  date: 2026-12
+  url: https://live.euronext.com/en/financial-news/unicredits-voting-rights-commerzbank-exceed-50-filing-shows
   status: opened
 - key: bwceconomy
   short: 'Wikipedia: Ceconomy'
@@ -762,12 +755,12 @@
   date: '2026-11-26'
   url: https://de.wikipedia.org/wiki/Daimler_Truck
   status: opened
-- key: bwsiemensenergy
-  short: 'Wikipedia: Siemens Energy'
-  pub: Wikipedia (German)
-  title: Siemens Energy
-  date: '2026-12-18'
-  url: https://de.wikipedia.org/wiki/Siemens_Energy
+- key: bsenergy
+  short: Voting rights notice 2026
+  pub: Siemens Energy via pressetext
+  title: 'Release according to Article 40 WpHG: Siemens AG at 4.98 per cent (8 September 2026)'
+  date: 2026-09
+  url: https://www.pressetext.com/news/20260909011
   status: opened
 - key: bsieh
   short: Börsen-Zeitung on Siemens
@@ -831,7 +824,7 @@
   title: Standortportrait Werk Dingolfing
   date: 2026-04
   url: https://www.bmwgroup-werke.com/content/dam/grpw/websites/bmwgroup-werke_com/dingolfing/unser-werk/PR_2604_Standortportrait_BMW_DGF_DE.pdf
-  status: snippet
+  status: opened
 - key: Cbmwirl
   short: BMW, October 2026
   pub: BMW Group
@@ -894,7 +887,7 @@
   title: 'BASF: 4.800 Stellen weggefallen'
   date: 2026-02
   url: https://www.volksstimme.de/deutschland-und-welt/wirtschaft/rotstift-und-kostendruck-bei-basf-4-800-stellen-weggefallen-4206746
-  status: snippet
+  status: opened
 - key: Cleuna
   short: Wikipedia, Leuna works
   pub: German Wikipedia
@@ -909,6 +902,13 @@
   date: '2025-07-07'
   url: https://chemanager-online.com/de/news/dow-schliesst-anlagen-in-schkopau-und-boehlen
   status: opened
+- key: Cdowz
+  short: ZDF 2025, Dow
+  pub: ZDFheute
+  title: Dow schließt Chemieanlagen in Sachsen und Sachsen-Anhalt
+  date: 2025-07
+  url: https://www.zdfheute.de/wirtschaft/unternehmen/dow-chemieanlagen-sachsen-anhalt-100.html
+  status: snippet
 - key: Cduis
   short: Wikipedia, Duisburg
   pub: German Wikipedia
@@ -922,6 +922,13 @@
   title: 'Harter Sparkurs bei Thyssenkrupp: Lohn sinkt, Jobs fallen weg'
   date: 2025-07
   url: https://www.zdfheute.de/wirtschaft/stahlindustrie-thyssenkrupp-sparkurs-100.html
+  status: opened
+- key: Comt
+  short: Wikipedia, Siemens Energy
+  pub: German Wikipedia
+  title: Siemens Energy (renamed Omterra on 1 December 2026)
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Siemens_Energy
   status: opened
 - key: Csiloc
   short: Siemens, locations
@@ -943,21 +950,21 @@
   title: Siemens to invest over 200 million euros in the factory of the future in Amberg
   date: 2026-03
   url: https://press.siemens.com/global/en/pressrelease/siemens-invest-over-eu200-million-build-factory-future-amberg-germany
-  status: snippet
+  status: opened
 - key: Csiffm
   short: Siemens, Frankfurt 2026
   pub: Siemens
   title: Siemens investiert 300 Millionen Euro in Deutschland und schafft 700 Arbeitsplätze
   date: '2026-07-01'
   url: https://press.siemens.com/de/de/pressemitteilung/siemens-investiert-300-millionen-euro-deutschland-und-schafft-700-arbeitsplaetze
-  status: snippet
+  status: opened
 - key: Cairbus
   short: Airbus in Germany
   pub: Airbus
   title: Airbus commercial aircraft in Germany
   date: '2026'
   url: https://www.airbus.com/en/about-us/our-worldwide-presence/airbus-in-europe/airbus-in-germany/airbus-commercial-aircraft-in-germany
-  status: snippet
+  status: opened
 - key: Ctkms
   short: Wikipedia, TKMS
   pub: German Wikipedia
@@ -1046,9 +1053,9 @@
   short: Mercedes, Dec 2026
   pub: Mercedes-Benz Group
   title: Zustimmung zum Zukunftspaket
-  date: '2026-12-05'
+  date: '2026-12-10'
   url: https://group.mercedes-benz.com/unternehmen/news/zustimmung-zum-zukunftspaket.html
-  status: snippet
+  status: opened
 - key: Czf
   short: Börsen-Zeitung 2024, ZF
   pub: Börsen-Zeitung
@@ -1062,7 +1069,7 @@
   title: Autozulieferer ZF rutscht tiefer in die roten Zahlen
   date: '2026'
   url: https://web.de/magazine/wirtschaft/autozulieferer-zf-rutscht-tiefer-roten-zahlen-42024744
-  status: snippet
+  status: opened
 - key: Cbosch
   short: ingenieur.de 2026, Bosch
   pub: ingenieur.de
@@ -1076,14 +1083,14 @@
   title: Bosch will in Nürnberg rund 900 von 1.800 Stellen streichen
   date: '2026-09-29'
   url: https://www.electrive.net/2026/09/29/bosch-nuernberg-kahlschlag/
-  status: snippet
+  status: opened
 - key: Cbsh
   short: evertiq 2025, BSH
   pub: evertiq
   title: BSH to adjust German production network, closing Nauen and Bretten sites
   date: '2025-10-21'
   url: https://evertiq.com/news/2025-10-21-bsh-to-adjust-german-production-network-closing-nauen-and-bretten-sites
-  status: snippet
+  status: opened
 - key: Cconti
   short: Wikipedia, Continental
   pub: German Wikipedia
@@ -1097,6 +1104,13 @@
   title: Intel abandons chip plants in Germany and Poland, confirms more layoffs
   date: '2025-07-25'
   url: https://www.theregister.com/2025/07/25/intel_european_retreat/
+  status: opened
+- key: Cintelj
+  short: CIO 2025, Intel
+  pub: cio.de
+  title: Magdeburg hofft nach Intel-Aus auf andere Investoren
+  date: 2025-07
+  url: https://www.cio.de/article/4029367/magdeburg-hofft-nach-intel-aus-auf-andere-investoren.html
   status: snippet
 - key: dkfw
   short: KfW 2026
@@ -1104,7 +1118,7 @@
   title: KfW-Gründungsmonitor 2026
   date: '2026-05-19'
   url: https://www.kfw.de/PDF/Download-Center/Konzernthemen/Research/PDF-Dokumente-Gründungsmonitor/KfW-Gründungsmonitor-2026.pdf
-  status: snippet
+  status: opened
 - key: dsurv
   short: Eurostat 2026
   pub: Eurostat, figures of Destatis
@@ -1188,14 +1202,14 @@
   title: Presidential award for space start-up (115 start-ups in 2025)
   date: '2026-06-26'
   url: https://www.tum.de/en/news-and-events/all-news/press-releases/details/presidential-award-for-space-start-up
-  status: snippet
+  status: opened
 - key: dtumred
   short: TUM on Redstone 2026
   pub: Technical University of Munich
   title: TUM among the top in European start-up ranking
   date: '2026-05-27'
   url: https://www.tum.de/en/news-and-events/all-news/press-releases/details/tum-among-the-top-in-european-start-up-ranking
-  status: snippet
+  status: opened
 - key: dng
   short: Startup-Verband H1 2026
   pub: Startup-Verband and startupdetector
@@ -1265,20 +1279,27 @@
   title: PLUTA attorney sells Lilium patent portfolio to Archer Aviation
   date: '2025-10-15'
   url: https://www.pluta.net/en/press/press-release/pluta-attorney-willrodt-sells-lilium-patent-portfolio-to-u-s-listed-company-archer-aviation.html
-  status: snippet
+  status: opened
 - key: dlilium2
   short: TechCrunch 2025
   pub: TechCrunch
   title: Defunct electric aircraft startup Lilium's tech lives on over at Archer
   date: '2025-10-16'
   url: https://techcrunch.com/2025/10/16/defunct-electric-aircraft-startup-liliums-tech-lives-on-over-at-archer
-  status: snippet
+  status: opened
 - key: dvolo
   short: Forecast International 2025
   pub: Forecast International
   title: Insolvent Volocopter acquired by Wanfeng Auto Holding Group
   date: '2025-03-14'
   url: https://flightplan.forecastinternational.com/2025/03/14/insolvent-volocopter-acquired-by-wanfeng-auto-holding-group/
+  status: opened
+- key: dvolo2
+  short: Volocopter 2025
+  pub: Volocopter
+  title: Diamond Aircraft reorganized Volocopter, securing its future in Germany
+  date: '2025'
+  url: https://www.volocopter.com/en/newsroom/vc-reorganization-success
   status: snippet
 - key: dey22
   short: EY January 2022
@@ -1287,6 +1308,13 @@
   date: 2022-01
   url: https://www.ey.com/content/dam/ey-unified-site/ey-com/de-de/ey-startup/documents/ey-startup-barometer-januar-2022.pdf
   status: opened
+- key: dgetir2
+  short: Bloomberg 2022
+  pub: Bloomberg
+  title: Rapid-delivery startup Getir buys rival Gorillas in $1.2 billion deal
+  date: '2022-12-09'
+  url: https://www.bloomberg.com/news/articles/2022-12-09/getir-buys-quick-commerce-rival-gorillas-in-1-2-billion-deal
+  status: snippet
 - key: dgetir
   short: t3n 2024
   pub: t3n
@@ -1407,12 +1435,12 @@
   url: https://www.automotivelogistics.media/vehicle-logistics/blg-deals-with-tariffs-and-turmoil-with-investment-at-bremerhaven/2660771
   status: snippet
 - key: epower
-  short: BN Rosenheim 2025
-  pub: BUND Naturschutz Rosenheim
-  title: Presentation on power supply without sun and wind, Bavaria 2024
-  date: '2025-04-02'
-  url: https://rosenheim.bund-naturschutz.de/fileadmin/kreisgruppen/rosenheim/bilder/Kreis/RosenheimerEnergiedialoge/250402Dunkelflaute/250402VortragProbst.pdf
-  status: snippet
+  short: Bayern 2025
+  pub: Bayerische Staatsregierung
+  title: Erneuerbare Energien erreichen mit 75 Prozent Rekordwert an der Stromerzeugung in Bayern (figures for 2024)
+  date: '2025-12-16'
+  url: https://www.bayern.de/erneuerbare-energien-erreichen-mit-75-prozent-rekordwert-an-der-stromerzeugung-in-bayern/
+  status: opened
 - key: enitsch
   short: Nitsch and Wolf 2009
   pub: University of Warwick
@@ -1432,22 +1460,22 @@
   pub: Automotive Logistics
   title: 'Audi special report: strong at the core'
   date: '2014'
-  url: https://automotivelogistics.media/intelligence/audi-special-report-strong-at-the-core
-  status: snippet
+  url: https://www.automotivelogistics.media/plant-logistics/audi-special-report-strong-at-the-core/206144
+  status: opened
 - key: ezf
-  short: Schwäbische 2025
+  short: Schwäbische 2026
   pub: Schwäbische Zeitung
-  title: Changes at ZF and the workforce in Friedrichshafen
-  date: '2025'
-  url: https://www.schwaebische.de/wirtschaft/anderungen-bei-zf-dafuer-muessen-die-mitarbeiter-einen-hohen-preis-zahlen-4585559
-  status: snippet
+  title: ZF bremst Niedergang des Geschäfts ab
+  date: '2026'
+  url: https://www.schwaebische.de/wirtschaft/zf-bremst-niedergang-des-geschaefts-ab-4753113
+  status: opened
 - key: ezfs
   short: Industriemagazin 2025
   pub: Industriemagazin
   title: 'ZF: the drive division and its plants'
   date: '2025'
   url: https://industriemagazin.at/automotive/zf-ohne-antrieb-was-bleibt-vom-einstigen-getriebegiganten/
-  status: snippet
+  status: opened
 - key: ebosch
   short: Bosch
   pub: Robert Bosch
@@ -1456,19 +1484,19 @@
   url: https://www.bosch-mobility.com/en/company/
   status: snippet
 - key: ebosch2
-  short: IG Metall 2024
+  short: 'IG Metall: Bosch in Bavaria'
   pub: IG Metall Bayern
-  title: Bavarian pages of the members magazine, May 2024
-  date: '2024-05-01'
-  url: https://bayern.igmetall.de/download/20240501_Wechselseiten_Bayern.pdf
-  status: snippet
+  title: 'Bosch: Sorgen an bayerischen Standorten vor Folgen der Abbaupläne'
+  date: '2025'
+  url: https://bayern.igmetall.de/aktuell/bosch-sorgen-an-bayerischen-standorten-vor-abbauplaenen
+  status: opened
 - key: ebus
   short: Daimler Buses 2023
   pub: Electrive, Daimler Truck
   title: 'Daimler Buses: Mannheim for city buses, Neu-Ulm for coaches'
   date: '2023-03-02'
   url: https://www.electrive.net/2023/03/02/daimler-buses-fokussiert-werk-mannheim-auf-e-stadtbusse/
-  status: snippet
+  status: opened
 - key: estart
   short: EY 2026
   pub: EY
@@ -1517,7 +1545,7 @@
   title: CATL doubles testing capacity in Germany
   date: '2025-10-15'
   url: https://www.electrive.com/2025/10/15/catl-doubles-testing-capacity-in-germany
-  status: snippet
+  status: opened
 - key: etek
   short: BMW 2024
   pub: BMW Group
@@ -1547,11 +1575,11 @@
   url: https://filings.xbrl.org/724500Y6DUVHQD6OXN27/2025-12-31/ESEF/NL/0/asml-2025-12-31-1-en/reports/asml-2025-12-31-1-en.xhtml
   status: primary
 - key: eoptics
-  short: Optics.org, Implicator 2026
-  pub: optics.org
-  title: 'Zeiss: results 2025/26 and the semiconductor division'
-  date: 2026-12
-  url: https://optics.org/news/zeiss-looks-to-reorganize-on-structural-risk-of-semiconductor-success
+  short: Zeiss 2026
+  pub: Zeiss
+  title: 'Zeiss Group: results of fiscal year 2025/26'
+  date: '2026-12-17'
+  url: https://www.zeiss.com/corporate/en/about-zeiss/present/newsroom/press-releases/2026/end-of-year.html
   status: snippet
 - key: eesmc
   short: Taiwan News 2026
@@ -1563,9 +1591,9 @@
 - key: eknds
   short: BMWE 2026
   pub: Bundeswirtschaftsministerium
-  title: France and Germany equal shareholders of KNDS
+  title: France and Germany become equal shareholders in KNDS
   date: '2026-12-18'
-  url: https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2026/12/20261218-france-and-germany-equal-shareholders.html
+  url: https://www.bundeswirtschaftsministerium.de/Redaktion/EN/Pressemitteilungen/2026/12/20261218-france-and-germany-shareholders-knds.html
   status: snippet
 - key: eschuon
   short: Eurotransport 2023

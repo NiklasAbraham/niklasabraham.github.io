@@ -1,5 +1,5 @@
 // Small isometric drawing set for coal.js and gas.js on top of iso-kit. World: x to the right, y towards the viewer, z up.
-import { iso, slabOf, cylinder, extrude, fitProjection } from '../iso-kit.mjs';
+import { iso, slabOf, cylinder, extrude, fitProjection } from '../iso-kit.js';
 
 export function world(K, pts, w, h, o = {}) {
   const { s, c, mix } = K, P = fitProjection(pts, w, h, { pad: o.pad ?? 10, azimuth: o.az ?? 60, elevation: o.el ?? 28, headroom: o.headroom || 0 });

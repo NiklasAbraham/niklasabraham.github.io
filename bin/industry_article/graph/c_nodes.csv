@@ -570,7 +570,7 @@ site:thyssenkrupp-steel-andernach,site,"thyssenkrupp Steel Europe, Andernach",or
 site:thyssenkrupp-steel-finnentrop,site,"thyssenkrupp Steel Europe, Finnentrop",org:thyssenkrupp-steel,NW,Finnentrop,51.1701,7.9658,,,,,,sector:steel,,,galvanising; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-966012-900-0800943,Cprtr
 site:thyssenkrupp-steel-hagen,site,"thyssenkrupp Steel Europe, Hagen",org:thyssenkrupp-steel,NW,Hagen,51.3608,7.4717,,,,,,sector:steel,,,medium-wide strip (Hohenlimburg),Cwiki_thyssenkrupp-steel-europe
 site:thyssenkrupp-steel-gelsenkirchen,site,"thyssenkrupp Steel Europe, Gelsenkirchen",org:thyssenkrupp-steel,NW,Gelsenkirchen,51.5051,7.0965,,,,,,sector:steel,,,electrical steel,Cwiki_thyssenkrupp-steel-europe
-site:tkms-kiel,site,"TKMS, Kiel",org:tkms,SH,Kiel,54.3209,10.1526,,,,,,sector:defence,,,submarines; PRTR https://registry.gdi-de.org/id/de.sh/50080591,Cprtr
+site:tkms-kiel,site,"TKMS, Kiel",org:tkms,SH,Kiel,54.3213,10.1349,,,,,,sector:defence,,,submarines,Cprtr
 site:tkms-wismar,site,"TKMS, Wismar",org:tkms,MV,Wismar,53.8922,11.4556,,,,,,sector:defence,,,submarines and surface ships (from the former MV yards),Cwiki_tkms
 site:tkms-hamburg,site,"TKMS, Hamburg",org:tkms,HH,Hamburg,53.5507,9.993,,,,,,sector:defence,,,ship design,Cwiki_tkms
 site:salzgitter-ag-salzgitter,site,"Salzgitter, Salzgitter",org:salzgitter-ag,NI,Salzgitter,52.1548,10.4031,,,,,,sector:steel,,,"blast furnaces, flat steel, hydrogen direct reduction (Salcos); PRTR https://registry.gdi-de.org/id/de.ni.mu/01211092310",Cprtr
@@ -609,13 +609,12 @@ site:zeiss-goettingen,site,"Carl Zeiss, Göttingen",org:zeiss,NI,Göttingen,51.5
 site:zeiss-aalen,site,"Carl Zeiss, Aalen",org:zeiss,BW,Aalen,48.8378,10.0933,,,,,,sector:optics,,,spectacle lenses,Cwiki_carl-zeiss-ag
 site:zeiss-rossdorf,site,"Carl Zeiss, Rossdorf",org:zeiss,HE,Rossdorf,49.8597,8.7617,,,,,,sector:optics,,,mask repair systems,Cwiki_carl-zeiss-ag
 site:airbus-de-hamburg-finkenwerder,site,"Airbus, Hamburg-Finkenwerder",org:airbus-de,HH,Hamburg-Finkenwerder,53.5416,9.8371,,,18000,,,sector:aerospace,,,"final assembly of the A320 family, fuselages; PRTR https://registry.gdi-de.org/id/de.hh/pf.bube-eureg_/12275",Cairbus
-site:airbus-de-bremen,site,"Airbus, Bremen",org:airbus-de,HB,Bremen,53.0534,8.7963,,,4500,,,sector:aerospace,,,"wings: fitting out, high-lift systems; PRTR https://registry.gdi-de.org/id/de.hb/de.hb.pf.bube-eureg.06-04-11/2000110/0/0",Cairbus
-site:airbus-de-stade,site,"Airbus, Stade",org:airbus-de,NI,Stade,53.5941,9.473,,,1700,,,sector:aerospace,,,"vertical tails, carbon parts",Cairbus
+site:airbus-de-bremen,site,"Airbus, Bremen",org:airbus-de,HB,Bremen,53.0534,8.7963,,,5000,,,sector:aerospace,,,"wings: fitting out, high-lift systems; PRTR https://registry.gdi-de.org/id/de.hb/de.hb.pf.bube-eureg.06-04-11/2000110/0/0",Cairbus
+site:airbus-de-stade,site,"Airbus, Stade",org:airbus-de,NI,Stade,53.5941,9.473,,,,,,sector:aerospace,,,"vertical tails, carbon parts",Cairbus
 site:airbus-de-buxtehude,site,"Airbus, Buxtehude",org:airbus-de,NI,Buxtehude,53.4699,9.6897,,,,,,sector:aerospace,,,cabin electronics,Cwiki_airbus
 site:airbus-de-augsburg,site,"Airbus, Augsburg",org:airbus-de,BY,Augsburg,48.3211,10.9113,,,,,,sector:aerospace,,,fuselage sections; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00996,Cprtr
 site:airbus-de-varel,site,"Airbus, Varel",org:airbus-de,NI,Varel,53.3569,8.1192,,,,,,sector:aerospace,,,milled parts; PRTR https://registry.gdi-de.org/id/de.ni.mu/09281445360,Cprtr
 site:airbus-de-nordenham,site,"Airbus, Nordenham",org:airbus-de,NI,Nordenham,53.5118,8.5178,,,,,,sector:aerospace,,,fuselage shells; PRTR https://registry.gdi-de.org/id/de.ni.mu/09261004150,Cprtr
-site:airbus-de-laupheim,site,"Airbus, Laupheim",org:airbus-de,BW,Laupheim,48.2279,9.8787,,,,,,sector:aerospace,,,cabin linings (Aerotec/Diehl),Cwiki_airbus
 site:airbus-de-donauwoerth,site,"Airbus, Donauwörth",org:airbus-de,BY,Donauwörth,48.711,10.7711,,,,,,sector:aerospace,,,helicopters; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S01158,Cprtr
 site:airbus-de-manching,site,"Airbus, Manching",org:airbus-de,BY,Manching,48.7166,11.4939,,,,,,sector:aerospace,,,"Eurofighter final assembly, drones",Cwiki_airbus
 site:airbus-de-friedrichshafen,site,"Airbus, Friedrichshafen",org:airbus-de,BW,Friedrichshafen,47.6569,9.4755,,,,,,sector:aerospace,,,satellites,Cwiki_airbus
@@ -643,10 +642,10 @@ site:rheinmetall-ag-kiel,site,"Rheinmetall, Kiel",org:rheinmetall-ag,SH,Kiel,54.
 site:rheinmetall-ag-bremen,site,"Rheinmetall, Bremen",org:rheinmetall-ag,HB,Bremen,53.0758,8.8072,,,,,,sector:defence,,,"electronics, simulators",Cwiki_rheinmetall
 site:rheinmetall-ag-neuenburg-am-rhein,site,"Rheinmetall, Neuenburg am Rhein",org:rheinmetall-ag,BW,Neuenburg am Rhein,47.8143,7.5601,,,,,,sector:defence,,,medium-calibre ammunition fuzes,Cwtown
 site:rheinmetall-ag-oberndorf-am-neckar,site,"Rheinmetall, Oberndorf am Neckar",org:rheinmetall-ag,BW,Oberndorf am Neckar,48.2905,8.5722,,,,,,sector:defence,,,automatic cannon,Cwiki_rheinmetall
-site:rheinmetall-ag-trittau,site,"Rheinmetall, Trittau",org:rheinmetall-ag,SH,Trittau,53.5944,10.4027,,,,,,sector:defence,,,pyrotechnics; PRTR https://registry.gdi-de.org/id/de.sh/30030167,Cprtr
+site:rheinmetall-ag-trittau,site,"Rheinmetall, Trittau",org:rheinmetall-ag,SH,Trittau,53.6104,10.4057,,,,,,sector:defence,,,pyrotechnics,Cprtr
 site:rheinmetall-ag-aschau-am-inn,site,"Rheinmetall, Aschau am Inn",org:rheinmetall-ag,BY,Aschau am Inn,48.1985,12.35,,,,,,sector:defence,,,propellant powder,Cwiki_rheinmetall
-site:rheinmetall-ag-neuss,site,"Rheinmetall, Neuss",org:rheinmetall-ag,NW,Neuss,51.2039,6.6931,,,,,,sector:defence,,,car parts plant being turned to defence; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2018-162024-100-9995319,Cprtr
-site:rheinmetall-ag-neckarsulm,site,"Rheinmetall, Neckarsulm",org:rheinmetall-ag,BW,Neckarsulm,49.1951,9.2195,,,,,,sector:defence,,,pistons and engine blocks; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-9345086-00000000,Cprtr
+site:rheinmetall-ag-neuss,site,"Rheinmetall, Neuss",org:rheinmetall-ag,NW,Neuss,51.1981,6.685,,,,,,sector:defence,,,car parts plant being turned to defence,Cprtr
+site:rheinmetall-ag-neckarsulm,site,"Rheinmetall, Neckarsulm",org:rheinmetall-ag,BW,Neckarsulm,49.1891,9.2253,,,,,,sector:defence,,,pistons and engine blocks,Cprtr
 site:rheinmetall-ag-weeze,site,"Rheinmetall, Weeze",org:rheinmetall-ag,NW,Weeze,51.6268,6.1979,,,,,,sector:defence,,,centre fuselages for the F-35,Cwiki_rheinmetall
 site:rheinmetall-ag-wien,site,"Rheinmetall, Wien",org:rheinmetall-ag,,Wien,48.2085,16.3721,,,,,,sector:defence,,,region:AT; military lorries,Cwiki_rheinmetall
 site:rheinmetall-ag-varpalota,site,"Rheinmetall, Várpalota",org:rheinmetall-ag,,Várpalota,47.1994,18.1395,,,,,,sector:defence,,,region:HU; ammunition,Cwiki_rheinmetall
@@ -667,8 +666,8 @@ site:thales-de-ditzingen,site,"Thales Deutschland, Ditzingen",org:thales-de,BW,D
 site:thales-de-ulm,site,"Thales Deutschland, Ulm",org:thales-de,BW,Ulm,48.3984,9.9916,,,,,,sector:defence,,,travelling-wave tubes for satellites,Cwtown
 site:thales-de-wilhelmshaven,site,"Thales Deutschland, Wilhelmshaven",org:thales-de,NI,Wilhelmshaven,53.5476,8.1039,,,,,,sector:defence,,,naval systems,Cwiki_thales-group
 site:diehl-group-ueberlingen,site,"Diehl, Überlingen",org:diehl-group,BW,Überlingen,47.7698,9.1714,,,,,,sector:defence,,,"guided missiles, IRIS-T",Cwiki_diehl
-site:diehl-group-roethenbach-an-der-pegnitz,site,"Diehl, Röthenbach an der Pegnitz",org:diehl-group,BY,Röthenbach an der Pegnitz,49.4741,11.2242,,,,,,sector:defence,,,"brass, ammunition, missile systems; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00802",Cprtr
-site:diehl-group-nonnweiler,site,"Diehl, Nonnweiler",org:diehl-group,SL,Nonnweiler,49.6112,6.9369,,,,,,sector:defence,,,"ammunition, rocket motors; PRTR https://registry.gdi-de.org/id/de.sl.inspire.pf/0099288-G",Cprtr
+site:diehl-group-roethenbach-an-der-pegnitz,site,"Diehl, Röthenbach an der Pegnitz",org:diehl-group,BY,Röthenbach an der Pegnitz,49.483,11.2412,,,,,,sector:defence,,,"brass, ammunition, missile systems",Cprtr
+site:diehl-group-nonnweiler,site,"Diehl, Nonnweiler",org:diehl-group,SL,Nonnweiler,49.6076,6.9699,,,,,,sector:defence,,,"ammunition, rocket motors",Cprtr
 site:diehl-group-laupheim,site,"Diehl, Laupheim",org:diehl-group,BW,Laupheim,48.2279,9.8787,,,,,,sector:defence,,,aircraft cabins,Cwiki_diehl
 site:diehl-group-frankfurt-am-main,site,"Diehl, Frankfurt am Main",org:diehl-group,HE,Frankfurt am Main,50.1155,8.6842,,,,,,sector:defence,,,avionics,Cwiki_diehl
 site:diehl-group-nuernberg,site,"Diehl, Nürnberg",org:diehl-group,BY,Nürnberg,49.4542,11.0775,,,,,,sector:defence,,,"head office, controls, meters",Cwiki_diehl

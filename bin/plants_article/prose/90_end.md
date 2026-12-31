@@ -23,3 +23,5 @@ Not all of this is equally certain.
 - **The year 2026.** The German values run to 27 December and are preliminary. They are my own sums from quarter-hour data. Generation, trade and load come from different measurements and do not add up exactly, and solar power that is used in the same house hardly appears in them. Most figures for the world end with 2025, because those for 2026 do not exist yet.
 - **German coal.** Whether the country still has 22 or 28 gigawatts depends on whether plants in reserve are counted. By law the end comes in 2038 at the latest. When the last plant really stops depends on prices and on what replaces it.
 - **The drawings.** The machines in the figures are simplified: shortened, cut open, with fewer blades and pipes than real ones. The models calculate with round values that are named in the captions. They show how something works and do not replace a design calculation.
+
+**Read on.** What happens to the electricity after the plant is the subject of [the post on the electrical grid](/blog/2026/electrical-grid/). Who trades it and at what price is in [the post on the energy market](/blog/2026/german-energy-market/).

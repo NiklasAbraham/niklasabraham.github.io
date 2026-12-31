@@ -1299,9 +1299,6 @@ site:airbus-de-varel,state:NI,located_in,,,,,Cprtr
 site:airbus-de-nordenham,org:airbus-de,site_of,,,,,Cprtr
 site:airbus-de-nordenham,sector:aerospace,makes,,,,fuselage shells,Cprtr
 site:airbus-de-nordenham,state:NI,located_in,,,,,Cprtr
-site:airbus-de-laupheim,org:airbus-de,site_of,,,,,Cwiki_airbus
-site:airbus-de-laupheim,sector:aerospace,makes,,,,cabin linings (Aerotec/Diehl),Cwiki_airbus
-site:airbus-de-laupheim,state:BW,located_in,,,,,Cwiki_airbus
 site:airbus-de-donauwoerth,org:airbus-de,site_of,,,,,Cprtr
 site:airbus-de-donauwoerth,sector:aerospace,makes,,,,helicopters,Cprtr
 site:airbus-de-donauwoerth,state:BY,located_in,,,,,Cprtr

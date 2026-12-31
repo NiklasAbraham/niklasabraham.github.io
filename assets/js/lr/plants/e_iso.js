@@ -1,5 +1,5 @@
-// Small helpers on top of the anatomy kit (iso-kit.mjs): solids in the post's colours, prisms along y, camera on the viewBox.
-import * as I from '../iso-kit.mjs';
+// Small helpers on top of the anatomy kit (iso-kit.js): solids in the post's colours, prisms along y, camera on the viewBox.
+import * as I from '../iso-kit.js';
 export { I };
 export const make = (K, P) => {
   const { s, mix } = K, d2 = (pts, close = true) => 'M' + pts.map((p) => p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join('L') + (close ? 'Z' : '');

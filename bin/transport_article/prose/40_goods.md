@@ -10,11 +10,11 @@ For 2025 the federal statistics office counts 3,338 million tonnes by road, Germ
 
 @@FIG id="x-modal" js="goods:modal" kind="chart" title="Twenty-five years of moving goods" h="430" caption="Billion tonne-kilometres within Germany, by carrier. Switch to shares to see how little the split has moved. Rail numbers are counted by a wider survey from 2016, so the step between 2015 and 2016 is partly a change of method. Rail for 2025: 130 billion after the Bundesnetzagentur. Source: Destatis, Bundesnetzagentur."@@
 
-Between 2000 and 2025 the lorry went from 346 to 471 billion tonne-kilometres. The inland ship fell from 66 to 43. The railway grew from 83 to a peak of 144 in 2022 and has lost ground since. Policy has asked for more freight on rails for decades; the chart shows how far that has come.
+Between 2000 and 2025 the lorry went from 346 to 471 billion tonne-kilometres. The inland ship fell from 66 to 43. The railway grew from 83 to a peak of 144 in 2022 and has lost ground since (the regulator, counting its own way, has 150 for 2022, the figure used in the railway part). Policy has asked for more freight on rails for decades; the chart shows how far that has come.
 
 Dividing one count by the other gives the average trip: 141 km by lorry in 2025, 368 km by train in 2024, 249 km by inland ship in 2025 {% ref dmodes down %}. The lorry is mostly a short-distance vehicle, and this explains a lot of what follows.
 
-@@FIG id="x-what" js="goods:what" kind="chart" title="What is on board" h="460" caption="Goods carried in 2025 by German lorries, railways and inland ships. Switch between tonnes and tonne-kilometres: gravel shrinks, food grows. Foreign lorries are not in this table. Containers whose content the railway does not know are listed as unknown. Source: Destatis, state of 9 November 2026."@@
+@@FIG id="x-what" js="goods:what" kind="chart" title="What is on board" h="460" caption="Goods carried in 2025 by German lorries, railways and inland ships. Switch between tonnes and tonne-kilometres: gravel shrinks, food grows. Foreign lorries are not in this table. Containers whose content the railway does not know are listed as unknown. The rail figures come from the monthly survey of the larger rail firms, which gives 328 million tonnes for 2025 and leaves out the smaller ones. Source: Destatis, state of 9 November 2026."@@
 
 The heaviest group on German lorries is ores, stones and earth, mostly sand and gravel: 764 million of 2,804 million tonnes. Yet it makes only 26 of 277 billion tonne-kilometres, because gravel travels 34 km on average {% ref dtons dtkm down %}. It is so cheap that a longer trip would cost more than the stones. Food is the opposite: 311 million tonnes, but 49 billion tonne-kilometres, the largest group of all. The railway carries metals (49 million tonnes), oil products (45), ores and stones (47), and above all boxes whose content it does not record, 95 million tonnes and 43 % of its tonne-kilometres {% ref dtons dtkm %}.
 
@@ -30,7 +30,7 @@ A transport is a chain: somebody collects, something is bundled with other thing
 
 The map lets you walk through six such chains. Each step shows the clock, the kilometres covered, the vehicle and the money spent so far. Road distances are real routes {% ref droute %}. Clock times and costs are typical values worked out by me from the sources in the following sections, since no company publishes the full bill of a single parcel {% ref down %}.
 
-@@FIG id="x-journeys" js="goods:journeys" kind="step by step" title="Six journeys, stop by stop" h="640" caption="Choose a journey, then go through it step by step. Red: by road. Blue: by rail. Yellow: by sea. Rail lines are drawn through the main junctions and simplified. Costs are own estimates in euros of late 2026, for the whole consignment. Routes by road: OpenStreetMap contributors, OSRM."@@
+@@FIG id="x-journeys" js="goods:journeys" kind="step by step" title="Six journeys, stop by stop" h="640" caption="Choose a journey, then go through it step by step. Red: by road. Blue: by rail. Yellow: by sea. Rail lines are drawn through the main junctions and simplified. Clock times are own estimates, and so are the costs, in euros of late 2026, for the whole consignment. Routes by road: OpenStreetMap contributors, OSRM."@@
 
 Two things stand out when you go through all six. The long stretch is usually the cheap part. And the goods spend much of their time standing still, waiting for the next departure.
 
@@ -41,9 +41,11 @@ The parcel is the journey everybody knows from one end, so it comes first.
 
 In 2025 courier, express and parcel firms carried 4.37 billion consignments in Germany, 1.8 % more than the year before, for 28.4 billion euros of revenue and with about 270,000 people {% ref dkep %}. DHL alone carried 2,024 million parcels {% ref ddhl %}. On an ordinary working day it delivers around 7.5 million; on one day at the start of December 2026 it sorted 13 million, its record {% ref drekord %}.
 
+The clock times below are my own estimate of a typical run, built on the deadlines that paketda.de describes.
+
 **17:00, the shop.** The sender hands over a box of 4 kg. The label carries a number, and from now on every hand-over is a scan. A driver collects the parcels of all shops nearby and takes them to a delivery base, from there they go on to the regional parcel centre. To be processed the same day they should be there by 19 or 20 o'clock {% ref dpaketda %}.
 
-**20:00, the first sorting.** DHL runs 38 parcel centres in Germany {% ref ddhlnet %}. The one at Aschheim near Munich is the strongest and can sort up to 72,000 parcels an hour {% ref daschheim %}. That is 20 per second. No person reads the addresses. Parcels are put on a belt one behind the other, a camera reads the label from several sides, scales and lasers take weight and size, and each parcel lands on a tray of a long moving loop. When the tray passes the chute for Hamburg, it tips or pushes the parcel off. Behind the chute stands an open container that fills up.
+**20:00, the first sorting.** DHL runs 38 parcel centres in Germany {% ref ddhlnet %}. The one at Aschheim near Munich is among the largest and can sort up to 72,000 parcels an hour {% ref daschheim %}. That is 20 per second. No person reads the addresses. Parcels are put on a belt one behind the other, a camera reads the label from several sides, scales and lasers take weight and size, and each parcel lands on a tray of a long moving loop. When the tray passes the chute for Hamburg, it tips or pushes the parcel off. Behind the chute stands an open container that fills up.
 
 **22:00, the departure.** Lorries for the far regions leave by about 22 or 23 o'clock {% ref dpaketda %}. The container is a **swap body** (Wechselbrücke), a box on four fold-out legs. The lorry drives under it, lifts it by its air springs, the legs fold away, and nobody has to wait for loading. A road train carries two.
 
@@ -80,7 +82,7 @@ The difficulty is arithmetic. A forwarder in Regensburg has perhaps 200 consignm
 
 One such hub, that of the forwarders' cooperative CargoLine, stands in Niederaula in the hills south of Kassel, close to the middle of the country and to three motorways. It works while others sleep: start at 19 o'clock, end around 3, the main rush between 22 and 1 o'clock. In a night it handles 110 lorries and 6,000 packages in and out, 930 to 1,000 tonnes, with 12,000 forklift moves, through 126 doors {% ref dhub %}.
 
-Follow the pallet from Regensburg to Bremen:
+Follow the pallet from Regensburg to Bremen, with clock times and load figures that are my own estimate:
 
 1. **14:00** A small lorry on its collection round picks it up from the factory. Somebody signs the consignment note.
 2. **17:00** At the forwarder's depot it is unloaded, scanned, measured, and put on the floor space for the hub.
@@ -122,7 +124,7 @@ In **combined transport** the box changes vehicle and the goods inside stay unto
 
 @@FIG id="x-terminal" js="terminal" kind="step by step" title="One hour at the terminal" h="560" caption="A small piece of a combined transport terminal, drawn to one scale: semi-trailer, pocket wagon, gantry crane, a worker 1.75 m tall. The crane is narrower than a real one, which spans three or four tracks. Load limit of the crane after the DUSS data sheet for Duisburg; three minutes per lift is an own estimate. Own drawing."@@
 
-The data sheet of a terminal in Duisburg gives a feeling for the size: four tracks of 710 m under the crane, two gantry cranes that lift up to 40 tonnes, room for about 100,000 loading units a year {% ref dduss %}. München-Riem was extended to 360,000 units a year {% ref driem %}, and Köln-Eifeltor is the largest terminal of the DUSS network with its 23 sites {% ref deifel %}.
+The data sheet of a terminal in Duisburg gives a feeling for the size: four tracks of 710 m under the crane, two gantry cranes that lift up to 40 tonnes, room for about 100,000 loading units a year {% ref dduss %}. München-Riem was extended in 2012 to 360,000 units a year {% ref driem %}, and a trade report calls Köln-Eifeltor the largest of the 23 terminals of the operator DUSS {% ref deifel %}.
 
 The crane needs a grip. Containers and swap bodies have fittings for it. An ordinary semi-trailer often does not: it is built too lightly to be lifted {% ref diml %}. Craneable trailers have four reinforced edges for the crane's grapple arms and cost and weigh a little more. That is one plain reason why so many trailers never see a train.
 
@@ -157,7 +159,7 @@ After the hump comes hand work. In Germany wagons are still joined by a screw co
 
 ### Why it is shrinking
 
-Each wagon touches several yards and several locomotives, and waits hours at each. My estimate for a tank wagon from the chemical region at Burghausen to Hamburg is three to four days, of which it rolls about 16 hours {% ref down %}. In the accounts of DB Cargo wagonload lost 284 million euros in 2025, while block trains earned 189 million and combined transport 41 million {% ref dcargo %}. The European Commission allowed help from the state only with conditions, so the company is rebuilding: the technical sorting is to be concentrated in four large yards, Köln-Gremberg, Seelze, Mannheim and Nürnberg, five others work as flexible second-line sites, and the number of yards falls from 32 to 20 {% ref dcargo %}. Maschen is not among the four named.
+Each wagon touches several yards and several locomotives, and waits hours at each. My estimate for a tank wagon from the chemical region at Burghausen to Hamburg is about three days (67 hours in the figure above), of which it rolls about 16 hours {% ref down %}. In the accounts of DB Cargo wagonload lost 284 million euros in 2025, while block trains earned 189 million and combined transport 41 million {% ref dcargo %}. The European Commission allowed help from the state only with conditions, so the company is rebuilding: the technical sorting is to be concentrated in four large yards, Köln-Gremberg, Seelze, Mannheim and Nürnberg, five others work as flexible second-line sites, and the number of yards falls from 32 to 20 {% ref dcargo %}. Maschen is not among the four named.
 
 The stake is larger than one company. A steel works or a chemical plant that loses its wagonload service sends lorries, one or two for every wagon.
 
@@ -210,7 +212,7 @@ Some goods never see a wheel, others cannot wait for one.
 
 **Pipelines** are the quietest carrier. In 2025 they moved 81 million tonnes of crude oil within Germany, almost half as much as all inland ships {% ref dmodes %}. The Transalpine Pipeline takes the oil of 422 tankers a year from Trieste over the Alps to refineries in Austria, Germany and Czechia: 41.6 million tonnes in 2025, through 753 km of pipe {% ref dtal %}. In 24-tonne lorries that would be 4,700 a day. A pipe has no empty return trip, no driver and no weather. It has only one product and one route.
 
-**Air freight** is the other extreme. German airports handled 4.86 million tonnes in 2025, Frankfurt 2.07 million, Leipzig/Halle 1.39 million {% ref dluft %}. That is a tenth of one percent of all tonnes, and much of the value: chips, medicines, spare parts, flowers. Leipzig is a night hub like Niederaula, only with planes. DHL's freighters land in the late evening, the consignments are sorted in a few hours, and before dawn the planes leave again. Frankfurt lives more from the freight in the bellies of passenger planes.
+**Air freight** is the other extreme. German airports handled 4.86 million tonnes in 2025, Frankfurt 2.07 million, Leipzig/Halle 1.39 million {% ref dluft %}. That is a tenth of one percent of all tonnes, and much of the value: chips, medicines, spare parts, flowers. Leipzig is a night hub like Niederaula, only with planes. DHL's freighters land in the late evening, the consignments are sorted in a few hours, and before dawn the planes leave again. Frankfurt also carries much of its freight in the bellies of passenger planes.
 
 The price follows the hurry. A plane burns its fuel for every kilogram, a ship for every ten thousand containers. Nobody flies gravel.
 
@@ -260,9 +262,9 @@ The figure of 2 euros per kilometre is close to the market: in the third quarter
 
 Seen per tonne-kilometre, a full lorry comes to about 8 cents. A real average lorry comes to nearly 20, because German lorries carry about 10 tonnes per kilometre driven if the empty trips are counted {% ref dbmv dtkm down %}. DB Cargo took in 9.2 cents per tonne-kilometre in 2025, logistics services included {% ref dcargo down %}.
 
-The environment gives a clear order. Per tonne-kilometre an articulated lorry causes 101 g of greenhouse gases, an inland ship 32 g, a freight train 14 g {% ref duba %}. A small lorry of up to 7.5 tonnes causes 561 g, more than five times the large one. The size of the vehicle matters as much as its kind.
+The environment gives a clear order. Per tonne-kilometre an articulated lorry causes 101 g of greenhouse gases (all lorries together, small ones included, 118 g), an inland ship 32 g, a freight train 14 g {% ref duba %}. A small lorry of up to 7.5 tonnes causes 561 g, more than five times the large one. The size of the vehicle matters as much as its kind.
 
-Play with the sliders and a pattern appears that explains the first chart of this part. Below 200 km the lorry wins nearly always. With little tonnage it wins at every distance, because nobody else comes to the door. The train needs distance and volume, the ship needs a river and patience. And as most goods travel less than 150 km, the lorry's 71 % has as much to do with geography as with policy.
+Play with the sliders and a pattern appears that explains the first chart of this part. With a few lorry loads and less than about 290 km the lorry wins, and it also wins whenever the goods are wanted too soon for anything else. A box on the train pays beyond that distance. The block train and the ship need volume, and the ship also needs a river and patience. And as the average lorry trip is only 141 km, the lorry's 71 % has as much to do with geography as with policy.
 
 What is worth remembering: a journey is a chain, its long middle is cheap, its ends are expensive, and the clock is lost at the hand-overs. Whoever wants more freight on rails must make the hand-overs cheaper and the trains punctual. How crowded the rails and roads are on which all this runs is the next question.
 {: .da-bridge}

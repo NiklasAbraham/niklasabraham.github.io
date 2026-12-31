@@ -43,5 +43,8 @@ Some of the numbers in this article are firm: the speed of light, the frequencie
 - **Health** is the field in which certainty is most wanted and least available. What is established here is what the radiation protection office, the WHO's agencies and the reviews state, with their dates. The cancer agency has put a new evaluation on its list, and its result could change the wording.
 
 The source tags in the text lead to the list below. It says for each source whether it was opened, or known only from a search result.
+
+**Read on.** Every mast hangs on a cable and on the power supply: [how the electrical grid works](/blog/2026/electrical-grid/) and [how a power plant works](/blog/2026/power-plants/).
+
 {: .da-bridge}
 If you want to try one thing after reading: switch on an old radio at night, turn the knob on medium wave slowly, and count the countries.

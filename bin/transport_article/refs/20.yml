@@ -22,7 +22,6 @@
 - {key: bwt, short: "Wikipedia: ICE T", pub: "Wikipedia", title: "ICE T", date: "2026-12", url: "https://de.wikipedia.org/wiki/ICE_T", status: opened}
 - {key: bw4, short: "Wikipedia: ICE 4", pub: "Wikipedia", title: "ICE 4", date: "2026-12", url: "https://de.wikipedia.org/wiki/ICE_4", status: opened}
 - {key: bwl, short: "Wikipedia: ICE L", pub: "Wikipedia", title: "ICE L", date: "2026-12", url: "https://de.wikipedia.org/wiki/ICE_L", status: opened}
-- {key: bicl, short: "DB on the ICE L", pub: "Deutsche Bahn AG", title: "ICE L (9 trains, 30 June 2026)", date: "2026-06-30", url: "https://www.bahn.de/service/ueber-uns/zugtypen/ice-l", status: snippet}
 - {key: bwic2, short: "Wikipedia: Intercity 2", pub: "Wikipedia", title: "Intercity 2 (Deutsche Bahn)", date: "2026-12", url: "https://de.wikipedia.org/wiki/Intercity_2_(Deutsche_Bahn)", status: opened}
 - {key: bw423, short: "Wikipedia: class 423", pub: "Wikipedia", title: "DB-Baureihe 423", date: "2026-12", url: "https://de.wikipedia.org/wiki/DB-Baureihe_423", status: opened}
 - {key: bwcor, short: "Wikipedia: Coradia", pub: "Wikipedia", title: "Alstom Coradia Continental", date: "2026-12", url: "https://de.wikipedia.org/wiki/Alstom_Coradia_Continental", status: opened}

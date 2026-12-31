@@ -150,3 +150,10 @@ and tables (`mfa`, `mf-card`, `mf-table`).
 `assets/js/hf-figs.js`, `hf-more.js` and `hf-explorer.js` from `assets/hf-article/*.json`; `build_data.py` and `build_more.py` write those from the tables in the private
 ConceptsPlots repository (`700_outputs/210_hf_downloads/`). No 3D model: the subject is counts. A download is a counted request, never "a user"; a cause is named only where a
 release note, a source file or an employee says so. Utility classes of the site (`.blue`, `.note`) paint with `!important`: do not reuse such names in a figure.
+
+## The four posts of 31 Dec 2026: power plants, radio spectrum, German industry, German transport
+`_posts/2026-12-31-{power-plants,radio-spectrum,german-industry,german-transport}.md` are generated: edit `bin/{plants,radio,industry,transport}_article/prose/*.md` and run
+`python3 bin/longread/assemble.py <plants|radio|industry|transport> --publish` (`bin/longread/README.md`: preview, single figures, walk through all of them, traps). Figures are modules in
+`assets/js/lr/<x>/` on the small kit `assets/js/lr/kit.js`, style `_sass/_lr.scss`. Each post has a palette and a thumbnail of its own (Niklas, 31 Dec 2026: not the same colours
+and look in every new post; the simple clean style stays). Power plants and the electrical grid belong together and link both ways: check both when one changes.
+The industry graph names no living private persons ("the founding family"), and the defence map marks towns, never plants.

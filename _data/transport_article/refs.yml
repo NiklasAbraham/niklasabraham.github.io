@@ -104,20 +104,27 @@
   date: '2010'
   url: https://irfca.org/docs/thermit-welding.html
   status: opened
-- key: Lhz
-  short: DB on heat 2020
-  pub: Deutsche Bahn AG
-  title: 'Themendienst: Hitze'
-  date: '2020'
-  url: https://dbzeitarbeit-mitarbeiterportal.extranet.deutschebahn.com/resource/blob/4362004/3661ed7acdf7a0b0cc18675ae0621063/themendienst_hitze-data.pdf
-  status: snippet
-- key: Ling
-  short: ingenieur.de, June 2026
-  pub: ingenieur.de
-  title: 'Bahn im Hitzestress: was alles passieren könnte'
-  date: '2026-06-25'
-  url: https://www.ingenieur.de/technik/fachbereiche/verkehr/bahn-im-hitzestress-was-alles-passieren-koennte/
-  status: snippet
+- key: Lel
+  short: Goldschmidt SkV-Elite
+  pub: Goldschmidt
+  title: Welding process Thermit SkV-Elite L25
+  date: '2024'
+  url: https://www.goldschmidt.com/fileadmin/user_upload/portfolio/thermit_skv-elite_l25/brochures/welding-process-flat-bottom-rail-thermit-skv-elite-l25-brochure-en.pdf
+  status: primary
+- key: Ltz
+  short: taz 2003
+  pub: taz
+  title: Locker bis 70 Grad
+  date: '2003-08-08'
+  url: https://taz.de/Locker-bis-70-Grad/!728616/
+  status: opened
+- key: Lsmc
+  short: Science Media Center 2026
+  pub: Science Media Center Germany
+  title: 'Hitzewellen: Wie Bahnen in Mitteleuropa mit den künftigen Spitzentemperaturen zurechtkommen wollen'
+  date: '2026'
+  url: https://www.sciencemediacenter.de/angebote/hitzewellen-wie-bahnen-in-mitteleuropa-mit-den-kuenftigen-spitzentemperaturen-zurechtkommen-wollen-26160
+  status: opened
 - key: Lzb
   short: InfraGO condition report 2025
   pub: DB InfraGO AG
@@ -225,24 +232,31 @@
   status: primary
 - key: Lri
   short: DB on the Riedbahn, Dec 2024
-  pub: Deutsche Bahn AG
+  pub: Deutsche Bahn AG (reprinted by Ahrtalbahnfreunde)
   title: 'Nach fünf Monaten Generalsanierung: Riedbahn wieder in Betrieb'
   date: 2024-12
-  url: https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Nach-fuenf-Monaten-Generalsanierung-DB-nimmt-Riedbahn-zwischen-Frankfurt-Main-und-Mannheim-wieder-in-Betrieb--13195996
-  status: snippet
-- key: Lts
-  short: Tagesspiegel 2025
-  pub: Der Tagesspiegel
-  title: Riedbahn-Sanierung viel weniger erfolgreich als versprochen
-  date: '2025'
-  url: https://www.tagesspiegel.de/politik/pilotprojekt-der-deutschen-bahn-riedbahn-sanierung-viel-weniger-erfolgreich-als-versprochen-15238048.html
-  status: snippet
+  url: https://www.ahrtalbahnfreunde.de/2024/12/14/nach-fuenf-monaten-generalsanierung-db-nimmt-riedbahn-zwischen-frankfurt-main-und-mannheim-wieder-in-betrieb/
+  status: opened
+- key: Lbn
+  short: Bundesnetzagentur 2026
+  pub: Bundesnetzagentur
+  title: Marktuntersuchung Eisenbahnen, Sonderausgabe Sommer 2026
+  date: '2026'
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Berichte/2026/MUEisenbahnenSonderausgabeSommer2026.pdf
+  status: primary
 - key: Lin
   short: ingenieur.de, Aug 2026
   pub: ingenieur.de
   title: Bahn ändert Strategie für 40 Strecken
   date: '2026-08-12'
   url: https://www.ingenieur.de/technik/fachbereiche/verkehr/vollsperrung-verzoegerung-restarbeiten-bahn-aendert-strategie-fuer-40-strecken/
+  status: opened
+- key: Lhw
+  short: regionalverkehr.de 2026
+  pub: regionalverkehr.de
+  title: Wiederinbetriebnahme Hamburg–Berlin
+  date: '2026'
+  url: https://regionalverkehr.de/wiederinbetriebnahme-hamburg-berlin-offen/
   status: opened
 - key: Lpl
   short: DB, corridor plan
@@ -412,13 +426,6 @@
   date: 2026-12
   url: https://de.wikipedia.org/wiki/ICE_L
   status: opened
-- key: bicl
-  short: DB on the ICE L
-  pub: Deutsche Bahn AG
-  title: ICE L (9 trains, 30 June 2026)
-  date: '2026-06-30'
-  url: https://www.bahn.de/service/ueber-uns/zugtypen/ice-l
-  status: snippet
 - key: bwic2
   short: 'Wikipedia: Intercity 2'
   pub: Wikipedia
@@ -1205,11 +1212,11 @@
   status: opened
 - key: dretkost
   short: Bamberg 2022
-  pub: Universität Bamberg
-  title: Erste europäische Händlerbefragung zum Retourenmanagement (figures for 2021)
-  date: '2022'
-  url: https://www.uni-bamberg.de/presse/pm/artikel/erste-europaeische-haendlerbefragung-retourenmanagement/
-  status: snippet
+  pub: LOGISTIK HEUTE, after Universität Bamberg
+  title: 'Retouren: Deutschland ist Europameister in Sachen Rücksendungen (figures for 2021)'
+  date: '2022-09-19'
+  url: https://logistik-heute.de/news/retouren-deutschland-ist-europameister-sachen-ruecksendungen-38001.html
+  status: opened
 - key: ddslv
   short: DSLV 2026
   pub: DSLV
@@ -1580,13 +1587,6 @@
   title: Bundeseisenbahnverkehrsverwaltungsgesetz, section 3
   date: '2026'
   url: https://www.gesetze-im-internet.de/bevvg/__3.html
-  status: primary
-- key: ebns
-  short: Bundesnetzagentur, summer 2026
-  pub: Bundesnetzagentur
-  title: Marktuntersuchung Eisenbahnen, special edition summer 2026
-  date: 2026-07
-  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Berichte/2026/MUEisenbahnenSonderausgabeSommer2026.pdf
   status: primary
 - key: etrass
   short: Logistik Heute 2026
