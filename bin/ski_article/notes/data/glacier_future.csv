@@ -1,0 +1,32 @@
+study,region,metric,base_year,horizon,scenario,warming_C,remaining_pct,pm_pp,remaining_absolute,method,source_url,status
+Zekollari 2019,European Alps,volume_km3,2017,2050,1988-2017 balance,,74.1,7.4,71.4,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,volume_km3,2017,2100,1988-2017 balance,,63.1,6.3,60.8,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,area_km2,2017,2050,1988-2017 balance,,76.7,7.7,1277.9,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,area_km2,2017,2100,1988-2017 balance,,65.5,6.5,1091.2,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,volume_km3,2017,2050,RCP2.6,,53,10.3,51.7,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,volume_km3,2017,2100,RCP2.6,,36.8,11.1,35.9,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,area_km2,2017,2050,RCP2.6,,56.1,9.7,1037.6,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,area_km2,2017,2100,RCP2.6,,37.9,8.4,701.7,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,volume_km3,2017,2050,RCP4.5,,51.2,9.2,50,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,volume_km3,2017,2100,RCP4.5,,21.2,8.8,20.7,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,area_km2,2017,2050,RCP4.5,,54.4,8,1006.9,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,area_km2,2017,2100,RCP4.5,,25.1,8.3,464.2,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,volume_km3,2017,2050,RCP8.5,,48.2,11.5,47.1,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,volume_km3,2017,2100,RCP8.5,,5.6,4.4,5.4,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,area_km2,2017,2050,RCP8.5,,51.2,9.2,948.2,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Zekollari 2019,European Alps,area_km2,2017,2100,RCP8.5,,8.9,5.4,165.4,Table 1,https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf,primary
+Cook,European Alps,volume_km3,2022,2050,warming stops in 2022,,66,,,UNIL summary,https://wp.unil.ch/geoblog/files/2024/01/CP2024_glacier-2050_EN.pdf,primary
+Cook,European Alps,volume_km3,2022,2050,20-year trend,,54,,,UNIL summary,https://wp.unil.ch/geoblog/files/2024/01/CP2024_glacier-2050_EN.pdf,primary
+Cook,European Alps,volume_km3,2022,2050,10-year trend,,35,,,UNIL summary,https://wp.unil.ch/geoblog/files/2024/01/CP2024_glacier-2050_EN.pdf,primary
+Rounce 2023,global,mass,2015,2100,warming,1.5,74,6,,abstract,https://iceandclimate.org/wp-content/uploads/2023/01/202301_Rounce_etal_2023_Science.pdf,primary
+Rounce 2023,global,mass,2015,2100,warming,4,59,11,,abstract,https://iceandclimate.org/wp-content/uploads/2023/01/202301_Rounce_etal_2023_Science.pdf,primary
+Rounce 2023,Central Europe,mass,2015,2100,warming,1.5,16,,,"read off graph, Fig. 3, approximate arc fraction",https://iceandclimate.org/wp-content/uploads/2023/01/202301_Rounce_etal_2023_Science.pdf,primary
+Rounce 2023,Central Europe,mass,2015,2100,warming,2,13,,,"read off graph, Fig. 3, approximate arc fraction",https://iceandclimate.org/wp-content/uploads/2023/01/202301_Rounce_etal_2023_Science.pdf,primary
+Rounce 2023,Central Europe,mass,2015,2100,warming,3,4,,,"read off graph, Fig. 3, approximate arc fraction",https://iceandclimate.org/wp-content/uploads/2023/01/202301_Rounce_etal_2023_Science.pdf,primary
+Rounce 2023,Central Europe,mass,2015,2100,warming,4,2,,,"read off graph, Fig. 3, approximate arc fraction",https://iceandclimate.org/wp-content/uploads/2023/01/202301_Rounce_etal_2023_Science.pdf,primary
+Zekollari 2025,global,mass,2020,equilibrium,stabilized,1.5,53,,,multicentury,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40440393&format=json&resultType=core,primary
+Zekollari 2025,global,mass,2020,equilibrium,stabilized,2.7,24,,,multicentury,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40440393&format=json&resultType=core,primary
+Van Tricht 2025,Central Europe,count,2025,2100,warming,1.5,13.321,,426,100 plus signed percentage field,https://zenodo.org/records/17371642/files/results_csv.zip,primary
+Van Tricht 2025,Central Europe,count,2025,2100,warming,2.0,8.412,,269,100 plus signed percentage field,https://zenodo.org/records/17371642/files/results_csv.zip,primary
+Van Tricht 2025,Central Europe,count,2025,2100,warming,2.7,3.44,,110,100 plus signed percentage field,https://zenodo.org/records/17371642/files/results_csv.zip,primary
+Van Tricht 2025,Central Europe,count,2025,2100,warming,4.0,0.625,,20,100 plus signed percentage field,https://zenodo.org/records/17371642/files/results_csv.zip,primary

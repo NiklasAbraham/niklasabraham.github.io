@@ -1,0 +1,14 @@
+// styles of the part ski-glacier of /blog/2026/skiing/ (figures in assets/js/ski-glacier.js); every rule starts with .ski
+.ski .gl-canvas { display: block; width: 100%; touch-action: pan-y; }
+.ski .gl-map { cursor: crosshair; }
+.ski .gl-mapbox { max-width: 620px; margin: 0 auto; }
+.ski #sk-glacier-flowline .tb-param { display: grid; grid-template-columns: 9.4rem minmax(0, 1fr) 7.4rem; width: 100%; .bx-range { width: 100%; min-width: 0; } }
+.ski .gl-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(20rem, 1fr)); gap: 0.4rem 1.6rem; .tb-param { display: grid; grid-template-columns: 9.4rem minmax(0, 1fr) 6rem; gap: 0.6rem; width: 100%; } .bx-range { width: 100%; min-width: 0; } }
+@media (max-width: 640px) { .ski .gl-grid { grid-template-columns: minmax(0, 1fr); .tb-param { grid-template-columns: 9rem minmax(0, 1fr) 5.6rem; } } }
+.ski .gl-at { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.35rem; width: 100%; }
+.ski .gl-k { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; padding: 0.35rem 0.25rem 0.45rem; border: 1px solid transparent; border-radius: 8px; background: none; font: inherit; font-size: 0.8rem; line-height: 1.25; color: #1c2b48; text-align: center; cursor: pointer;
+  i { width: 100%; aspect-ratio: 10 / 9; background-size: 700% 200%; } &:hover { border-color: #c5cede; } &.on { border-color: #04204b; background: #f4f7fb; } &:focus-visible { outline: 2px solid #0b4fc0; outline-offset: 1px; } }
+.ski .gl-det { grid-column: 1 / -1; border: 1px solid #c5cede; border-radius: 10px; padding: 0.9rem 1.1rem; background: #fff; }
+.ski .gl-plate { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 0.5rem 1.8rem; align-items: center; text-align: left; b { display: block; font-size: 1.2rem; color: #04204b; } em { display: block; font-style: normal; font-size: 0.9rem; color: #5a667d; margin-bottom: 0.5rem; } p { margin: 0 0 0.6rem; font-size: 0.95rem; line-height: 1.5; color: #1c2b48; } a { font-size: 0.8rem; color: #5a667d; } .gl-num { border-top: 1px solid #dbe1eb; padding-top: 0.6rem; strong { display: block; font-size: 1.35rem; line-height: 1.3; font-weight: 600; color: #04204b; } } }
+.ski .gl-pic { position: relative; img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; box-shadow: none; } span { position: absolute; transform: translate(-50%, -50%); font-size: 0.82rem; font-weight: 600; line-height: 1.1; color: #04204b; background: rgba(255, 255, 255, 0.82); padding: 0.1rem 0.35rem; border-radius: 3px; white-space: nowrap; } }
+@media (max-width: 640px) { .ski .gl-at { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.2rem; } .ski .gl-det { padding: 0.6rem 0.75rem; } .ski .gl-plate { grid-template-columns: minmax(0, 1fr); } .ski .gl-k { font-size: 0.78rem; hyphens: auto; } }

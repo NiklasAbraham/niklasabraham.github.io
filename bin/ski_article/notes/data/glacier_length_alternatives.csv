@@ -1,0 +1,47 @@
+glacier,sgi_id,start_date,end_date,change_m,observer,source_url,status
+Glatscher da Lavaz,A14f-15,1985-09-10,1989-10-04,-41.70,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Glatscher da Lavaz,A14f-15,1993-09-21,2004-09-02,-354.00,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Griessgletscher,A51c-02,2021-10-01,2025-10-01,-23.20,AFJ/UR; Roland Wüthrich,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Dammagletscher,A51f-10,2006-09-12,2011-09-23,-41.00,AFJ/UR; Martin Planzer,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Steigletscher,A54e-12,2016-09-07,2018-08-28,-36.00,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Steigletscher,A54e-12,2018-08-28,2021-08-12,-80.00,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Steigletscher,A54e-12,2021-08-12,2024-08-23,-40.00,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Triftgletscher (BE),A54e-24,1861-09-01,1929-09-01,-1202.00,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Triftgletscher (BE),A54e-24,1959-08-26,1970-08-18,-55.10,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Triftgletscher (BE),A54e-24,1970-08-18,1980-09-05,-11.50,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Triftgletscher (BE),A54e-24,1980-09-16,1986-08-15,10.30,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Triftgletscher (BE),A54e-24,1995-10-13,2000-08-24,-179.20,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Triftgletscher (BE),A54e-24,2000-10-06,2001-08-26,-250.00,Otto Lüthi,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Unterer Grindelwaldgletscher,A54l-19,2007-09-12,2013-09-23,-1005.00,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Unterer Grindelwaldgletscher,A54l-19,2019-08-25,2022-07-13,-49.10,VAW/ETHZ; Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Unterer Grindelwaldgletscher,A54l-19,2022-07-13,2023-08-22,-23.80,VAW/ETHZ; Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Unterer Grindelwaldgletscher,A54l-19,2023-08-22,2024-08-22,-350.00,VAW/ETHZ; Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Tschingelgletscher,A54m-21,2021-08-31,2024-08-24,-26.20,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Blüemlisalpgletscher,A55b-02,2008-08-24,2011-09-13,-47.10,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Blüemlisalpgletscher,A55b-02,2011-09-13,2014-08-28,-16.40,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Blüemlisalpgletscher,A55b-02,2014-08-28,2018-09-27,-91.80,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Blüemlisalpgletscher,A55b-02,2018-09-27,2021-09-23,-68.90,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Wildstrubelgletscher,A55c-13,2023-09-26,2025-10-01,-6.00,KAWA/BE; Michel Brügger,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Tungelgletscher,A56d-01,1960-09-01,1973-09-01,-75.00,-,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Riedgletscher,B54-03,2020-08-07,2024-09-02,-118.10,DN/VS; Alban Brigger,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Gornergletscher,B56-07,1977-09-14,1981-10-08,-55.00,VAW/ETHZ; M. Aellen,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Gornergletscher,B56-07,1983-07-10,1985-10-23,-42.70,A. Bodenmann,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Gornergletscher,B56-07,1985-10-23,1987-11-03,-33.80,A. Bodenmann,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Gornergletscher,B56-07,1987-11-03,1989-11-02,-24.80,A. Bodenmann,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Gornergletscher,B56-07,2018-09-11,2020-08-21,-79.80,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Turtmanngletscher,B60-09,2019-10-04,2021-09-08,-474.00,DWFL/VS; Alban Brigger,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Turtmanngletscher,B60-09,2018-10-02,2024-09-20,-561.80,DN/VS; Alban Brigger,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Glacier du Mont Miné,B72-15,2016-08-25,2020-08-21,-12.00,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Glacier du Brenay,B82-19,2016-08-25,2017-09-05,-15.10,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Glacier du Brenay,B82-19,2017-09-05,2020-08-15,-98.70,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Glacier du Mont Durand,B82-36,2016-08-26,2020-08-15,-9.60,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Ghiacciaio di Valleggia,C33-08,2023-09-12,2025-09-18,-31.50,SF/TI; Mattia Soldati,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vadrec del Forno,C83-12,1897-09-01,1899-09-01,-34.70,AfW/GR & VAW/ETHZ,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vadrec del Forno,C83-12,1918-09-01,1921-09-01,-34.40,AfW/GR & VAW/ETHZ,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vadrec del Forno,C83-12,1951-09-01,1954-09-01,-86.70,AfW/GR & VAW/ETHZ,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vadrec del Forno,C83-12,1999-09-01,2000-09-01,-22.20,AfW/GR & VAW/ETHZ,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vadret dal Cambrena,C93-09,1963-10-05,1965-09-19,1.60,Aldo Godenzi,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vedreit da Camp,C95-01,1963-10-19,1965-09-26,-6.50,Aldo Godenzi,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vadret da Roseg,E23-11,2015-08-29,2019-09-03,-27.70,VAW/ETHZ; Andreas Bauder,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vadret da Roseg,E23-11,2020-09-18,2022-09-16,-82.70,AWN/GR; Gian Andri Godly,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary
+Vadret Tiatscha,E50-07,2000-10-28,2006-08-18,-249.50,AfW/GR; Giachem Bott,https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip,primary

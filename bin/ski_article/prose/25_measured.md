@@ -161,4 +161,4 @@ The other young countries are far behind. The map shows 24 areas with lifts in T
 In the southern hemisphere skiing is old and stays small. New Zealand has 24 areas, Chile 16, Argentina 15 and Australia 13. Little land lies at the right latitude there, and most of it is sea.
 
 {: .da-bridge}
-A ski area needs a slope that is steep enough, faces the right way and gets its snow in time. The number of places that have all three by nature is limited, and it is not growing. So the industry began to make the third one itself.
+A ski area needs a slope that is steep enough, faces the right way and gets its snow in time. The number of places that have all three by nature is limited, and it is not growing. Slope and direction stay as they are. The snow is the part that comes and goes, so it deserves a closer look, beginning with a single crystal.

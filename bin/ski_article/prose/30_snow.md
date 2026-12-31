@@ -1,16 +1,10 @@
-<p class="da-part">Part III<strong>The snow</strong></p>
+<p class="da-part">Part III<strong>The snow that is made</strong></p>
 
-<h2 id="crystal" data-rail="Real snow">Real snow: a crystal that grows on its way</h2>
+<h2 id="crystal" data-rail="Star and ball">A star takes minutes, a ball takes seconds</h2>
 
-A snowflake begins with a frozen drop, a tiny cloud droplet that sits around a speck of dust and freezes. Most of the flake comes later. Very clean water can stay liquid down to about −38 °C {% ref s:dust %}, but dust gives the ice something to hold on to, and with it freezing starts much earlier.
+A natural crystal begins with a frozen drop, a tiny cloud droplet that sits around a speck of dust. Very clean water can stay liquid down to about −38 °C {% ref s:dust %}, but dust gives the ice something to hold on to, and with it freezing starts much earlier. Everything after that is [growth out of vapour](#cr-grow), and it takes time.
 
-After that the crystal takes its water from the air. In a cloud below zero the vapour is more than saturated over ice, but not over liquid water. So droplets evaporate and crystals grow, both in the same air {% ref s:wbf %}. The molecules settle one at a time in a lattice with six sides. A corner reaches further into the moist air than a face and grows faster, a branch comes out, and then branches grow on the branch.
-
-{% include sk-photo.html ids="crystal_08 crystal_05 bentley_00" title="Grown out of vapour" caption="Left, a six-armed star under the electron microscope, coloured afterwards. Middle, a column with a plate at each end and frost on it. Right, crystals photographed by Wilson Bentley in Vermont around 1900." %}
-
-Which shape comes out depends on temperature, and in an odd way. In moist air there are plates at −2 °C, columns and needles around −5, plates and the great six-armed stars around −15 {% ref s:lib %}. Nobody can derive this order simply from the laws of physics, even now. A flake that falls through several layers carries them all, a column with a plate at each end, for instance.
-
-Such an arm takes time. In the laboratory the tip of a branch at −15 °C moves by 3 to 4 thousandths of a millimetre a second, so that one millimetre takes about five minutes {% ref s:morph %}. A real flake falls for longer than that. A snow gun has five to fifteen seconds. Everything that separates the two kinds of snow follows from this.
+In the laboratory the tip of a branch at −15 °C moves by 3 to 4 thousandths of a millimetre a second, so that one millimetre takes about five minutes {% ref s:morph %}. A real flake falls for longer than that. A snow gun has five to fifteen seconds. Everything that separates the two kinds of snow follows from this.
 
 {: .da-bridge}
 Five seconds are too short for a star, but long enough to freeze a drop.

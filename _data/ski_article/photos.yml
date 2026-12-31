@@ -1,4 +1,54 @@
 # written by bin/ski_article/photos.py
+gl_00:
+  w: 1280
+  h: 862
+  ar: 1.485
+  by: Falk2
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:C3.07_Aletschgletscher,_Konkordiaplatz.jpg
+  cut: false
+  alt: A broad glacier with dark stripes curving away between mountains, seen across a white snow field.
+gl_01:
+  w: 1216
+  h: 840
+  ar: 1.448
+  by: Photochrom Print Collection, Library of Congress
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:The_Rhone_Glacier,_Valais,_Alps_of,_Switzerland-LCCN2001703311.jpg
+  cut: true
+  alt: A steep glacier broken into towers and cracks above a green slope, in an old coloured print.
+cr_00:
+  w: 1280
+  h: 960
+  ar: 1.333
+  by: Alexey Kljatov
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Real_snowflake_macro_photo_2021-02-11_1.jpg
+  cut: false
+  alt: A six-armed snow crystal with a six-sided centre and feathered arms on a blue ground.
+cr_01:
+  w: 1158
+  h: 1200
+  ar: 0.965
+  by: LiWei
+  lic: CC BY-SA 4.0
+  lurl: https://creativecommons.org/licenses/by-sa/4.0
+  page: https://commons.wikimedia.org/wiki/File:Schneeflocke_wird_zu_Graupel.jpg
+  cut: false
+  alt: A six-armed star whose arms are thick with frozen droplets.
+cr_02:
+  w: 1280
+  h: 832
+  ar: 1.538
+  by: Beltsville Agricultural Research Center Electron and Confocal Microscopy Unit
+  lic: public domain
+  lurl: null
+  page: https://commons.wikimedia.org/wiki/File:LightLTSEM.jpg
+  cut: false
+  alt: A stepped, cup-shaped crystal, left under the light microscope, right under the electron microscope.
 measured_00:
   w: 1280
   h: 969

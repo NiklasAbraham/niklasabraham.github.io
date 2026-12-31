@@ -1,0 +1,21 @@
+region,area_2000_km2,volume_equivalent_2000_km3,loss_pct_approx,gt_per_year,sea_level_mm,mass_2000_gt,area_pm_km2,mass_pm_gt,mwe_per_year,mwe_per_year_pm,gt_per_year_pm,sea_level_pm_mm,source_url,status
+01 Alaska,90055,18330.0,8.85,-60.8,4.03,16497,4503,4190,-0.72,0.08,6.6,0.44,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+02 Western Canada and USA,14602,1055.6,22.74,-9.0,0.60,950,730,243,-0.68,0.06,0.9,0.06,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+03 Arctic Canada north,105037,26783.3,3.04,-30.5,2.02,24105,5252,6264,-0.29,0.02,2.6,0.17,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+04 Arctic Canada south,40888,8497.8,7.25,-23.1,1.53,7648,2044,1981,-0.57,0.05,2.1,0.14,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+05 Greenland periphery,89717,13916.7,6.73,-35.1,2.32,12525,4486,3249,-0.44,0.08,7.1,0.47,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+06 Iceland,11020,3746.7,5.91,-8.3,0.55,3372,551,880,-0.79,0.11,1.3,0.08,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+07 Svalbard and Jan Mayen,34489,7230.0,5.05,-13.7,0.91,6507,1724,1675,-0.41,0.04,1.4,0.10,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+08 Scandinavia,2965,305.6,14.84,-1.7,0.11,275,148,72,-0.58,0.03,0.1,0.01,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+09 Russian Arctic,51633,13260.0,3.24,-16.1,1.06,11934,2582,3095,-0.32,0.04,2.1,0.14,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+10 North Asia,2493,152.2,22.77,-1.3,0.09,137,125,36,-0.56,0.06,0.1,0.01,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+11 Central Europe,2150,135.6,39.34,-2.0,0.13,122,108,27,-1.06,0.04,0.1,0.01,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+12 Caucasus and Middle East,1286,55.6,33.6,-0.7,0.05,50,64,18,-0.62,0.04,0.1,0.00,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+13 Central Asia,49747,3273.3,8.47,-10.4,0.69,2946,2487,765,-0.22,0.06,2.7,0.18,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+14 South Asia west,33568,2870.0,5.02,-5.4,0.36,2583,1678,666,-0.17,0.05,1.6,0.10,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+15 South Asia east,14942,906.7,21.47,-7.3,0.48,816,747,207,-0.52,0.08,1.2,0.08,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+16 Low latitudes,2369,100.0,21.33,-0.8,0.05,90,118,27,-0.38,0.06,0.1,0.01,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+17 Southern Andes,29429,5302.2,13.33,-26.5,1.68,4772,1471,1242,-0.93,0.22,6.5,0.41,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+18 New Zealand,986,73.3,29.09,-0.8,0.05,66,49,19,-0.96,0.08,0.1,0.01,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+19 Antarctic and subantarctic islands,127845,29262.2,1.54,-16.9,1.07,26336,6392,6734,-0.14,0.06,8.2,0.52,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary
+Global total,705221,135253.3,5.38,-273,18.05,121728,11631,11509,-0.41,0.02,16,1.07,https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf,primary

@@ -21,6 +21,7 @@ That is the answer as far as the sources carry it. Some of them carry less than 
 - **Injuries.** Every count has its own definition, so countries cannot be ranked by them. The deaths per hour rest on assumed hours.
 - **Races.** Victories, careers and cancellations are counted from the season pages of Wikipedia. The straight run, the Lauberhorn comparison and the ski jump are my own models.
 - **Years.** The dates in the figure on risk are my own combination of two sources, and so are the future incomes. The assumptions are given beside them.
+- **Crystals and glaciers in the simulators.** The growing crystal is flat, and which weather belongs to which setting is my own choice after laboratory pictures. The glacier has one dimension and six numbers adjusted to the measurements, so its future lengths show the size of the lag and are no forecast.
 - **Snow depth in the past.** The stations have partly been moved. Most neighbouring stations and the study with more than 800 of them {% ref c:mat %} show the same direction. The Säntis, at 2,500 metres, does not: its snow became deeper.
 - **Why ice is slippery** and how much of the uplift of the Alps goes back to the melted ice are open questions in research. I have reported the disagreement and not decided it.
 - **The machines** are drawn to scale after data sheets, but simplified. The numbers they show are computed from simple formulas, and each caption says what was assumed.

@@ -1014,6 +1014,559 @@
   date: 2022-04
   url: https://de.cdn-website.com/64e34689550d402aa147af5bbc27524d/files/uploaded/RM-world-report-2022.pdf
   status: primary
+- key: y-tak
+  short: Takahashi et al.
+  pub: Journal of the Meteorological Society of Japan
+  title: Vapor diffusional growth of free-falling snow crystals between −3 and −23 °C
+  date: 1991-02
+  url: https://www.jstage.jst.go.jp/article/jmsj1965/69/1/69_1_15/_pdf
+  status: primary
+- key: y-ice
+  short: Chaplin, ice Ih
+  pub: Martin Chaplin, Water Structure and Science
+  title: Hexagonal ice (ice Ih)
+  date: 2022-08
+  url: https://vitroid.github.io/water-science/water/hexagonal_ice.html
+  status: opened
+- key: y-kepler
+  short: OU, Kepler
+  pub: University of Oklahoma History of Science Collections
+  title: Kepler and the snowflake
+  date: 2011-02
+  url: https://ouhos.org/2011/02/01/kepler-and-the-snowflake/
+  status: opened
+- key: y-us
+  short: USGS density
+  pub: U.S. Geological Survey
+  title: Water Density
+  date: 2026-08
+  url: https://www.usgs.gov/water-science-school/science/water-density
+  status: opened
+- key: y-g2
+  short: Gravner & Griffeath, 2D
+  pub: Physica D
+  title: 'Modeling Snow Crystal Growth II: A mesoscopic lattice map with plausible dynamics'
+  date: '2008'
+  url: https://www.math.ucdavis.edu/~gravner/papers/h2l.pdf
+  status: primary
+- key: y-hok
+  short: Hokkaido, laboratory history
+  pub: Hokkaido University
+  title: 'Low temperature science: the past, present, and future'
+  date: 2021-01
+  url: https://www.global.hokudai.ac.jp/blog/low-temperature-science-the-past-present-and-future/index.htm
+  status: opened
+- key: y-twins
+  short: Libbrecht, twins
+  pub: SnowCrystals.com
+  title: Identical-Twin Snowflakes
+  date: 2026-12
+  url: https://snowcrystals.com/identicaltwins/identicaltwins.html
+  status: primary
+- key: y-lib
+  short: Libbrecht, review
+  pub: Reports on Progress in Physics
+  title: The physics of snow crystals
+  date: '2005'
+  url: https://www.its.caltech.edu/~atomic/publist/rpp5_4_R03.pdf
+  status: opened
+- key: y-sda
+  short: Libbrecht, SDAK
+  pub: arXiv
+  title: A Quantitative Physical Model of the Snow Crystal Morphology Diagram
+  date: 2019-10
+  url: https://arxiv.org/pdf/1910.09067
+  status: primary
+- key: y-mag
+  short: Magono & Lee
+  pub: Hokkaido University
+  title: Meteorological Classification of Natural Snow Crystals
+  date: 1966-11
+  url: https://eprints.lib.hokudai.ac.jp/repo/huscap/all/8672/2%284%29_p321-335.pdf
+  status: primary
+- key: y-kik
+  short: Kikuchi et al.
+  pub: Atmospheric Research
+  title: A global classification of snow crystals, ice crystals, and solid precipitation based on observations from middle latitudes to polar regions
+  date: '2013'
+  url: https://www.patarnott.com/seniorthesis/pdf/SnowClassificationScheme2013_AtmosphericResearch.pdf
+  status: primary
+- key: y-nakclass
+  short: Nakaya & Sekido
+  pub: Hokkaido Imperial University
+  title: General Classification of Snow Crystals and their Frequency of Occurrence
+  date: 1936-12
+  url: https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/34459/1/1_P243-264.pdf
+  status: primary
+- key: y-snow
+  short: Libbrecht, science
+  pub: SnowCrystals.com
+  title: Snowflake Science
+  date: 2026-12
+  url: https://www.snowcrystals.com/science/science.html
+  status: opened
+- key: y-masc
+  short: Garrett & Yuter
+  pub: Geophysical Research Letters
+  title: Observed influence of riming, temperature, and turbulence on the fallspeed of solid precipitation
+  date: '2014'
+  url: https://www.environmentanalytics.com/pdfs/GarrettYuter_GRL_2014_fallspeedofgraupel.pdf
+  status: primary
+- key: y-monster
+  short: Libbrecht, Cochrane
+  pub: SnowCrystals.com
+  title: Monster Snowflake
+  date: 2026-12
+  url: https://www.snowcrystals.com/monster/monster.html
+  status: primary
+- key: y-ncsu
+  short: NC State, Yuter
+  pub: NC State News
+  title: How Big Can Snowflakes Be?
+  date: 2018-12
+  url: https://news.ncsu.edu/2018/12/how-big-can-snowflakes-be/
+  status: opened
+- key: y-dom
+  short: Domine et al.
+  pub: 'Journal of Geophysical Research: Earth Surface'
+  title: A parameterization of the specific surface area of seasonal snow for field use and for models of snowpack evolution
+  date: 2007-06
+  url: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006JF000512
+  status: primary
+- key: y-leg1
+  short: Cabanes, Legagneux & Domine
+  pub: Environmental Science & Technology
+  title: Rate of evolution of the specific surface area of surface snow layers
+  date: 2003-02
+  url: https://pubmed.ncbi.nlm.nih.gov/12636262/
+  status: primary
+- key: y-szweb
+  short: Szabo & Schneebeli
+  pub: Applied Physics Letters
+  title: Subsecond sintering of ice
+  date: 2007-04
+  url: https://scispace.com/pdf/subsecond-sintering-of-ice-vobfqnvbk6.pdf
+  status: primary
+- key: y-neck
+  short: van Herwijnen & Miller
+  pub: Journal of Glaciology
+  title: Experimental and numerical investigation of the sintering rate of snow
+  date: '2013'
+  url: https://www.cambridge.org/core/journals/journal-of-glaciology/article/experimental-and-numerical-investigation-of-the-sintering-rate-of-snow/0EE38666F876660D5D5176418E1A8356
+  status: primary
+- key: y-pin
+  short: Pinzer, Schneebeli & Kaempfer
+  pub: The Cryosphere
+  title: Vapor flux and recrystallization during dry snow metamorphism under a steady temperature gradient as observed by time-lapse micro-tomography
+  date: 2012-10
+  url: https://tc.copernicus.org/articles/6/1141/2012/tc-6-1141-2012.pdf
+  status: primary
+- key: y-taill
+  short: Taillandier et al.
+  pub: 'Journal of Geophysical Research: Earth Surface'
+  title: 'Rate of decrease of the specific surface area of dry snow: Isothermal and temperature gradient conditions'
+  date: 2007-07
+  url: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2006JF000514
+  status: primary
+- key: y-mar
+  short: Marbouty
+  pub: Journal of Glaciology
+  title: An Experimental Study of Temperature-Gradient Metamorphism
+  date: '1980'
+  url: https://www.cambridge.org/core/journals/journal-of-glaciology/article/an-experimental-study-of-temperaturegradient-metamorphism/67457CF43ECAEF86053FB1101C94F627
+  status: primary
+- key: y-surf
+  short: Feick et al.
+  pub: 'Journal of Geophysical Research: Earth Surface'
+  title: Field observations on spatial variability of surface hoar at the basin scale
+  date: 2007-04
+  url: https://www.slf.ch/fileadmin/user_upload/WSL/Mitarbeitende/schweizj/Feick_etal_SurfaceHoar_Variability_2006JF000587.pdf
+  status: primary
+- key: y-pit
+  short: Wever pits
+  pub: WSL / EnviDat
+  title: Manual bi-weekly snow profiles from Weissfluhjoch, Davos, Switzerland
+  date: 2015-09
+  url: https://www.envidat.ch/api/3/action/package_show?id=10-16904-2
+  status: primary
+- key: y-hel
+  short: Helfricht et al.
+  pub: Hydrology and Earth System Sciences
+  title: Obtaining sub-daily new snow density from automated measurements in high mountain regions
+  date: 2018-05
+  url: https://hess.copernicus.org/articles/22/2655/2018/hess-22-2655-2018.pdf
+  status: primary
+- key: y-firn
+  short: Cogley et al., B6
+  pub: UNESCO-IHP / IACS
+  title: Glossary of glacier mass balance and related terms
+  date: '2011'
+  url: https://pure.manchester.ac.uk/ws/portalfiles/portal/53855620/Glossary_of_glacier_mass_balance.pdf
+  status: primary
+- key: y-piste
+  short: Keller et al.
+  pub: Annals of Glaciology
+  title: Impact of artificial snow and ski-slope grooming on snowpack properties and soil thermal regime in a sub-alpine ski area
+  date: '2004'
+  url: https://www.cambridge.org/core/journals/annals-of-glaciology/article/impact-of-artificial-snow-and-skislope-grooming-on-snowpack-properties-and-soil-thermal-regime-in-a-subalpine-ski-area/0C3524AF032DD7EA67C64EE777B84E87
+  status: primary
+- key: y-stn
+  short: 5WJ0 station
+  pub: WSL Institute for Snow and Avalanche Research SLF
+  title: SLF Measurement Site «Weissfluhjoch»
+  date: 2026-12
+  url: https://stationdocu.slf.ch/pdf/BEOB_5WJ0_EN.pdf
+  status: primary
+- key: y-daily
+  short: 5WJ0 daily depth
+  pub: WSL Institute for Snow and Avalanche Research SLF
+  title: 5WJ0.csv
+  date: 2026-12
+  url: https://measurement-data.slf.ch/study-plot/data/by_station/5WJ0.csv
+  status: primary
+- key: y-warr
+  short: Warren, Fig. 5b
+  pub: Philosophical Transactions of the Royal Society A
+  title: Optical properties of ice and snow
+  date: '2019'
+  url: https://www.math.utah.edu/~golden/resources/julie/Sea_Ice_Bio_Optics/Warren_Optical_Props_ice_and_snow_Phil_trans_2018.pdf
+  status: opened
+- key: y-alpx2
+  short: Roussel et al.
+  pub: Proceedings of the National Academy of Sciences
+  title: Snowmelt duration controls red algal blooms in the snow of the European Alps
+  date: 2024-09
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11474047/fullTextXML
+  status: primary
+- key: y-st
+  short: Sturm et al.
+  pub: Journal of Glaciology
+  title: The thermal conductivity of seasonal snow
+  date: '1997'
+  url: https://www.cambridge.org/core/journals/journal-of-glaciology/article/thermal-conductivity-of-seasonal-snow/7888DCB1F06AFFC755B6D4D567833925
+  status: primary
+- key: y-scb
+  short: Iwase, Sakuma & Yoshihisa
+  pub: 17th International Congress on Acoustics
+  title: Measurements on Sound Propagation Characteristics in Snow Layer
+  date: '2001'
+  url: https://www.researchgate.net/publication/268361036_Measurements_on_Sound_Propagation_Characteristics_in_Snow_Layer
+  status: primary
+- key: y-sq2
+  short: Squeaking snow
+  pub: University of Wisconsin–Madison, CIMSS
+  title: Squeaking Snow
+  date: 2026-12
+  url: https://cimss.ssec.wisc.edu/wxwise/squeak.html
+  status: opened
+- key: y-fric
+  short: Ice friction review
+  pub: Frontiers in Mechanical Engineering
+  title: Assessing the Mechanisms Thought to Govern Ice and Snow Friction and Their Interplay With Substrate Brittle Behavior
+  date: 2021-06
+  url: https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2021.690425/full
+  status: opened
+- key: y-ic
+  short: Fierz et al., ICSSG
+  pub: UNESCO-IHP / IACS
+  title: The International Classification for Seasonal Snow on the Ground
+  date: '2009'
+  url: https://www.geobotany.uaf.edu/library/pubs/FierzeC2009_snow_classif_UNESCO.pdf
+  status: primary
+- key: y-krup
+  short: Krupnik & Müller-Wille
+  pub: Springer
+  title: 'Franz Boas and Inuktitut Terminology for Ice and Snow: From the Emergence of the Field to the “Great Eskimo Vocabulary Hoax”'
+  date: '2010'
+  url: https://gwern.net/doc/psychology/linguistics/2010-krupnik.pdf
+  status: primary
+- key: j-va
+  short: Iizuka et al. 2017
+  pub: Arctic, Antarctic, and Alpine Research
+  title: A firn densification process in the high accumulation dome of southeastern Greenland
+  date: '2017'
+  url: https://cryoscience.net/pub/pdf/2017aaar_iizuka.pdf
+  status: primary
+- key: j-pit
+  short: Ambach and Eisner 1966
+  pub: Journal of Glaciology
+  title: Analysis of a 20 m. Firn Pit on the Kesselwandferner (Ötztal Alps)
+  date: '1966'
+  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE0606B44AB9C91E9CB11963DC659424/S0022143000019237a.pdf/div-class-title-analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps-a-href-fn1-ref-type-fn-a-div.pdf
+  status: primary
+- key: j-old
+  short: Beyond EPICA, Univ. of Bern
+  pub: University of Bern
+  title: “Beyond EPICA” project honored with 1 million Swiss francs in prize money
+  date: 2026-12
+  url: https://mediarelations.unibe.ch/media_releases/2026/media_releases_2026/beyond_epica_project_honored/index_eng.html
+  status: primary
+- key: j-alp
+  short: Tödi ice core, 2026
+  pub: The Cryosphere
+  title: A 10 ka ice core from Tödi (Switzerland) reveals recent surface loss and refined insight into Holocene ice persistence in the Alps
+  date: 2026-12
+  url: https://tc.copernicus.org/articles/20/7797/2026/tc-20-7797-2026.html
+  status: primary
+- key: j-gm
+  short: GLAMOS, mass balance
+  pub: GLAMOS
+  title: Swiss Glacier Mass Balance (release 2026)
+  date: '2026'
+  url: https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html
+  status: primary
+- key: j-grab
+  short: Grab et al. 2021
+  pub: Journal of Glaciology
+  title: Ice thickness distribution of all Swiss glaciers based on extended ground-penetrating radar data and glaciological modeling
+  date: 2021-05
+  url: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CB6685222A664FD3FCE1367E2B5245D8/S0022143021000551a.pdf/div-class-title-ice-thickness-distribution-of-all-swiss-glaciers-based-on-extended-ground-penetrating-radar-data-and-glaciological-modeling-div.pdf#page=8
+  status: primary
+- key: j-bore
+  short: Hock et al. 1999
+  pub: Annals of Glaciology
+  title: Tracer experiments and borehole observations in the over-deepening of Aletschgletscher, Switzerland
+  date: '1999'
+  url: https://www.cambridge.org/core/journals/annals-of-glaciology/article/tracer-experiments-and-borehole-observations-in-the-overdeepening-of-aletschgletscher-switzerland/072C0A7BD774D240131D22FD3E719C65
+  status: primary
+- key: j-fl
+  short: Univ. of Washington, flow of a slab
+  pub: University of Washington
+  title: Determining a Vertical Along-Flow Velocity Profile in an Ice-Sheet Flowline model
+  date: '2018'
+  url: https://courses.washington.edu/ess431/LECTURES/LECTURE_2018/vertical_profile_ice_sheet_derivation.pdf
+  status: opened
+- key: j-sped
+  short: Argentière wheel, 2020
+  pub: The Cryosphere
+  title: Quantification of seasonal and diurnal dynamics of subglacial channels using seismic observations on an Alpine glacier
+  date: 2020-05
+  url: https://tc.copernicus.org/articles/14/1475/2020/
+  status: primary
+- key: j-rhv
+  short: Nishimura et al. 2013
+  pub: Arctic, Antarctic, and Alpine Research
+  title: Changes in Ice-Flow Velocity and Surface Elevation from 1874 to 2006 in Rhonegletscher, Switzerland
+  date: '2013'
+  url: https://www2.lowtem.hokudai.ac.jp/gisg/sugishin/research/paper/nishimura_others2013.pdf
+  status: primary
+- key: j-rh81
+  short: Rhone survey, 1881
+  pub: Swiss Alpine Club
+  title: Bericht über die Arbeiten am Rhonegletscher im Jahr 1881
+  date: '1881'
+  url: https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/
+  status: primary
+- key: j-rh86
+  short: Rhone survey, 1886
+  pub: Swiss Alpine Club
+  title: Bericht über die Vermessungsarbeiten am Rhonegletscher 1886
+  date: '1886'
+  url: https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-vermessungsarbeiten-am-rhonegletscher-1886-7774/
+  status: primary
+- key: j-ale2
+  short: Swiss Alpine Club, Aletsch
+  pub: Swiss Alpine Club
+  title: Grosser Aletschgletscher
+  date: '1988'
+  url: https://www.sac-cas.ch/de/die-alpen/grosser-aletschgletscher-12520/
+  status: opened
+- key: j-ff
+  short: Joughin et al. 2014
+  pub: The Cryosphere
+  title: 'Brief Communication: Further summer speedup of Jakobshavn Isbræ'
+  date: 2014-02
+  url: https://tc.copernicus.org/articles/8/209/2014/tc-8-209-2014.pdf
+  status: primary
+- key: j-var
+  short: Kamb et al. 1985
+  pub: Science
+  title: 'Glacier Surge Mechanism: 1982-1983 Surge of Variegated Glacier, Alaska'
+  date: 1985-02
+  url: https://pages.uoregon.edu/rempel/kamb_veriegated_science1985.pdf
+  status: primary
+- key: j-bod
+  short: ETH Zurich, 2014
+  pub: ETH Zürich
+  title: Glacier simulation sheds light on accident after 88 years
+  date: 2014-02
+  url: https://ethz.ch/content/dam/ethz/main/news/eth-news/medienmitteilungen/2014/PDF/140213_MM_Aletschgletscher_en.pdf
+  status: primary
+- key: j-cr
+  short: Crevasse patterns, 1958
+  pub: American Alpine Journal
+  title: Crevasse Patterns in Glaciers
+  date: '1958'
+  url: https://publications.americanalpineclub.org/articles/12195804400/Crevasse-Patterns-in-Glaciers
+  status: opened
+- key: j-dep
+  short: Melosh, chapter on ice
+  pub: Cambridge University Press
+  title: Ice
+  date: '2011'
+  url: https://sseh.uchicago.edu/doc/Melosh_ch_11.pdf
+  status: opened
+- key: j-loe
+  short: Loewe 1955
+  pub: Journal of Glaciology
+  title: The Depth of Crevasses
+  date: '1955'
+  url: https://www.cambridge.org/core/journals/journal-of-glaciology/article/depth-of-crevasses/3C491CBBB402F427D6C552ED06246D27
+  status: primary
+- key: j-glos
+  short: Glossary of glacier mass balance
+  pub: IACS / UNESCO
+  title: Glossary of Glacier Mass Balance and Related Terms
+  date: '2011'
+  url: https://www.unesco-floods.eu/wp-content/uploads/2022/06/192525eng.pdf
+  status: primary
+- key: j-tab
+  short: Mer de Glace, 80 rocks, 2022
+  pub: The Cryosphere
+  title: 'Formation of glacier tables caused by differential ice melting: field observation and modelling'
+  date: 2022-06
+  url: https://tc.copernicus.org/articles/16/2617/2022/
+  status: primary
+- key: j-co
+  short: Warren 2019
+  pub: Philosophical Transactions of the Royal Society A
+  title: Optical properties of ice and snow
+  date: 2019-04
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC6501920/
+  status: opened
+- key: j-gsb
+  short: MeteoSwiss, Great St Bernard
+  pub: MeteoSwiss
+  title: Homogeneous monthly temperature, Col du Grand St-Bernard, 1818 to 2026 (NBCN)
+  date: 2026-12
+  url: https://data.geo.admin.ch/ch.meteoschweiz.ogd-nbcn/gsb/ogd-nbcn_gsb_m.csv
+  status: primary
+- key: j-jo
+  short: Jóhannesson et al. 1989
+  pub: Journal of Glaciology
+  title: Time–Scale for Adjustment of Glaciers to Changes in Mass Balance
+  date: '1989'
+  url: https://www.cambridge.org/core/journals/journal-of-glaciology/article/timescale-for-adjustment-of-glaciers-to-changes-in-mass-balance/B34E832DC10EADCF6DF4220695F34B9A
+  status: primary
+- key: j-rt
+  short: Hoelzle et al. 2007
+  pub: Global and Planetary Change
+  title: 'The application of glacier inventory data for estimating past climate change effects on mountain glaciers: A comparison between the European Alps and the Southern Alps of New Zealand'
+  date: '2007'
+  url: https://user.geo.uzh.ch/mzemp/Docs/Hoelzle_etal_GPC_2007.pdf
+  status: primary
+- key: j-rt3
+  short: Zekollari et al. 2020
+  pub: Geophysical Research Letters
+  title: On the Imbalance and Response Time of Glaciers in the European Alps
+  date: '2020'
+  url: https://pure.tudelft.nl/ws/portalfiles/portal/71094884/Final_85578.pdf
+  status: primary
+- key: j-le
+  short: Leclercq et al. 2014
+  pub: The Cryosphere / Copernicus
+  title: A data set of worldwide glacier length fluctuations
+  date: 2014-04
+  url: https://tc.copernicus.org/articles/8/659/2014/index.html
+  status: primary
+- key: j-len
+  short: GLAMOS, length change
+  pub: GLAMOS
+  title: Swiss Glacier Length Change, release 2026
+  date: '2026'
+  url: https://doi.glamos.ch/data/lengthchange/lengthchange_2025_r2026.zip
+  status: primary
+- key: j-latest
+  short: WGMS, latest balances
+  pub: World Glacier Monitoring Service
+  title: latest glacier mass balance data
+  date: 2026-12
+  url: https://wgms.ch/latest-glacier-mass-balance-data/
+  status: primary
+- key: j-lia
+  short: Reinthaler and Paul 2025
+  pub: The Cryosphere / Copernicus
+  title: Reconstructed glacier area and volume changes in the European Alps since the Little Ice Age
+  date: 2025-02
+  url: https://tc.copernicus.org/articles/19/753/2025/
+  status: primary
+- key: j-s4
+  short: Reinthaler and Paul, supplement
+  pub: The Cryosphere / Copernicus
+  title: Supplement of Reconstructed glacier area and volume changes in the European Alps since the Little Ice Age
+  date: 2025-02
+  url: https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf
+  status: primary
+- key: j-gm-pdf
+  short: GlaMBIE 2025
+  pub: Nature / The GlaMBIE Team
+  title: Community estimate of global glacier mass changes from 2000 to 2023
+  date: 2025-02
+  url: https://pure.ulster.ac.uk/ws/files/218354961/Community_estimate_of_global-Final_version.pdf
+  status: primary
+- key: j-n25
+  short: WGMS, glaciers in 2025
+  pub: World Glacier Monitoring Service
+  title: Global glacier mass change in 2025
+  date: '2026'
+  url: https://wgms.ch/ncc_glaciers_in_2025/
+  status: primary
+- key: j-zekp
+  short: Zekollari et al. 2019
+  pub: The Cryosphere / Copernicus
+  title: Modelling the future evolution of glaciers in the European Alps under the EURO-CORDEX RCM ensemble
+  date: 2019-04
+  url: https://tc.copernicus.org/articles/13/1125/2019/tc-13-1125-2019.pdf
+  status: primary
+- key: j-ethvt
+  short: ETH Zurich, 2025
+  pub: ETH Zurich
+  title: The Alps to lose a record number of glaciers in the next decade
+  date: 2025-12
+  url: https://ethz.ch/en/news-and-events/eth-news/news/2025/12/the-alps-to-lose-record-number-of-glaciers-in-the-next-decade.html
+  status: primary
+- key: j-eup
+  short: Zekollari et al. 2025
+  pub: Science / AAAS via Europe PMC
+  title: Glacier preservation doubled by limiting warming to 1.5°C versus 2.7°C
+  date: 2025-05
+  url: https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:40440393&format=json&resultType=core
+  status: primary
+- key: j-pyl
+  short: Internationale Seilbahn-Rundschau
+  pub: Internationale Seilbahn-Rundschau
+  title: Gletscherstützen mit Halteseil
+  date: 2024-04
+  url: https://isr.at/gletscherstuetzen-mit-halteseil/
+  status: primary
+- key: j-sks
+  short: Glacier ski areas, 2023
+  pub: Frontiers in Human Dynamics
+  title: 'The exceptional year of 2022: “deathblow” to glacier summer skiing in the Alps?'
+  date: 2023-05
+  url: https://www.frontiersin.org/journals/human-dynamics/articles/10.3389/fhumd.2023.1154245/full
+  status: primary
+- key: j-huss
+  short: Huss et al. 2021
+  pub: Cold Regions Science and Technology / Elsevier
+  title: Quantifying the overall effect of artificial glacier melt reduction in Switzerland, 2005–2019
+  date: 2021-04
+  url: https://www.research-collection.ethz.ch/bitstream/20.500.11850/501530/2/1-s2.0-S0165232X21000185-main.pdf#page=10
+  status: primary
+- key: j-rescue
+  short: Crevasse accidents 2010 to 2020
+  pub: Injury
+  title: Crevasse accidents in the Swiss Alps Epidemiology and mortality of 405 victims of crevasse accidents from 2010 to 2020
+  date: 2022-01
+  url: https://www.sciencedirect.com/science/article/pii/S0020138321006884
+  status: primary
+- key: j-river
+  short: Huss 2011
+  pub: Water Resources Research / AGU
+  title: Present and future contribution of glacier storage change to runoff from macroscale drainage basins in Europe
+  date: '2011'
+  url: https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2010WR010299
+  status: primary
 - key: s-dust
   short: Vergara-Palacio et al.
   pub: Atmospheric Chemistry and Physics
@@ -1021,20 +1574,6 @@
   date: 2026-06
   url: https://acp.copernicus.org/articles/26/9113/2026/acp-26-9113-2026.html
   status: primary
-- key: s-wbf
-  short: Mixed-phase interactions
-  pub: Atmospheric Chemistry and Physics
-  title: Towards a bulk approach to local interactions of hydrometeors
-  date: '2018'
-  url: https://acp.copernicus.org/articles/18/2525/2018/acp-18-2525-2018.html
-  status: primary
-- key: s-lib
-  short: Libbrecht 2005
-  pub: Institute of Physics
-  title: The physics of snow crystals
-  date: '2005'
-  url: https://doi.org/10.1088/0034-4885/68/4/R03
-  status: opened
 - key: s-morph
   short: Libbrecht, Caltech
   pub: Engineering & Science
@@ -2232,13 +2771,6 @@
   date: 2019-07
   url: https://arxiv.org/abs/1907.01316
   status: primary
-- key: k-assess
-  short: Ice friction review
-  pub: Frontiers in Mechanical Engineering
-  title: Assessing the Mechanisms Thought to Govern Ice and Snow Friction and Their Interplay With Substrate Brittle Behavior
-  date: 2021-06
-  url: https://www.frontiersin.org/journals/mechanical-engineering/articles/10.3389/fmech.2021.690425/full
-  status: opened
 - key: k-swix
   short: Swix
   pub: Swix

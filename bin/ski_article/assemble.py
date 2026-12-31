@@ -2,7 +2,7 @@
 """Joins prose/*.md into the post and writes _data/ski_article/refs.yml with the sources that are used.
 Edit the prose, never the post.  python3 bin/ski_article/assemble.py            -> dev/post.md (draft)
                                  python3 bin/ski_article/assemble.py --publish  -> _posts/2026-12-29-skiing.md
-In the prose a source is `{% ref p:key %}`: m, o, l, s, u, e, c, k, a, f, n, v, r, w, t, d, g, b, q = the Refs list of notes/10, 20, 30, 40, 45, 50, 60, 70, 81, 82, 83, 84, 91, 92, 93, 95, 96, 97, 98; x = extra_refs.yml.
+In the prose a source is `{% ref p:key %}`: m, o, l, s, u, e, c, k, a, f, n, v, r, w, t, d, g, b, q, y, j = the Refs list of notes/10, 20, 30, 40, 45, 50, 60, 70, 81, 82, 83, 84, 91, 92, 93, 95, 96, 97, 98, 85, 86; x = extra_refs.yml.
 Two keys with the same address become one entry; labels.yml overrides the short label of an entry."""
 import glob, os, re, sys, yaml
 from pathlib import Path
@@ -16,7 +16,7 @@ def cap(m):  # the caption of a machine is written where the machine is built
 body = re.sub(r"@@CAP (\w+)@@", cap, body)
 body = re.sub(r"(?<=\d) %(?!})", "\u00a0%", body)  # number and sign stay on one line
 SRC = {}; err = []
-for pre, f in dict(m="notes/10_mountains.md", o="o_refs.yml", l="notes/30_lifts.md", s="notes/40_snow.md", u="notes/45_snow_use.md", e="notes/50_economics.md", c="notes/60_climate.md", k="notes/70_ski.md", a="notes/81_who_alps.md", f="notes/82_who_south.md", n="notes/83_who_north_east.md", v="notes/84_who_europe.md", h="notes/55_long_series.md", r="notes/91_snow_regions_alps.md", w="notes/92_snow_regions_world.md", t="notes/93_ten_years.md", d="notes/95_measured.md", g="notes/96_speed.md", b="notes/97_body.md", q="notes/98_who_what.md", x="extra_refs.yml").items():
+for pre, f in dict(m="notes/10_mountains.md", o="o_refs.yml", l="notes/30_lifts.md", s="notes/40_snow.md", u="notes/45_snow_use.md", e="notes/50_economics.md", c="notes/60_climate.md", k="notes/70_ski.md", a="notes/81_who_alps.md", f="notes/82_who_south.md", n="notes/83_who_north_east.md", v="notes/84_who_europe.md", h="notes/55_long_series.md", r="notes/91_snow_regions_alps.md", w="notes/92_snow_regions_world.md", t="notes/93_ten_years.md", d="notes/95_measured.md", g="notes/96_speed.md", b="notes/97_body.md", q="notes/98_who_what.md", y="notes/85_crystal.md", j="notes/86_glacier.md", x="extra_refs.yml").items():
     if not (H / f).exists(): continue
     t = (H / f).read_text(); t = re.split(r"\n#+ Refs\s*\n", t)[-1] if f.endswith("md") else t
     for ln in t.splitlines():
@@ -43,7 +43,7 @@ def dim(m):  # width and height of every picture, so that the page does not jump
     if not f.exists(): return m[0]
     with Image.open(f) as im: return f'sk-fig.html src="{m[1]}" w="{im.width}" h="{im.height}"'
 body = re.sub(r'sk-fig\.html src="([^"{]+)"', dim, body)
-n = 0; toc = []; ROM = "I II III IV V VI VII VIII IX X XI XII".split(); part = 0
+n = 0; toc = []; ROM = "I II III IV V VI VII VIII IX X XI XII XIII XIV".split(); part = 0
 def walk(m):
     global n, part
     if m["part"]:

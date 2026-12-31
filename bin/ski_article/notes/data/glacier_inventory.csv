@@ -1,0 +1,21 @@
+country,epoch,count,area_km2,definition,outlines_url,boundary_url,source_url,status
+France,c.1850,508,569.28,"outline centroids, published areas",https://zenodo.org/records/14336827/files/LIA_glacier_outlines_Alps.zip,https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_01M_2024_4326.geojson,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+France,c.2015,,225.63,Table S4,,,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Switzerland,c.1850,2368,1789.02,"outline centroids, published areas",https://zenodo.org/records/14336827/files/LIA_glacier_outlines_Alps.zip,https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_01M_2024_4326.geojson,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Switzerland,c.2015,,889.88,Table S4,,,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Italy,c.1850,912,970.62,"outline centroids, published areas",https://zenodo.org/records/14336827/files/LIA_glacier_outlines_Alps.zip,https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_01M_2024_4326.geojson,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Italy,c.2015,,318.59,Table S4,,,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Austria,c.1850,645,910.97,"outline centroids, published areas",https://zenodo.org/records/14336827/files/LIA_glacier_outlines_Alps.zip,https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_01M_2024_4326.geojson,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Austria,c.2015,,358.27,Table S4,,,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Germany,c.1850,6,3.74,"outline centroids, published areas",https://zenodo.org/records/14336827/files/LIA_glacier_outlines_Alps.zip,https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_01M_2024_4326.geojson,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Germany,c.2015,,0.3,Table S4,,,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Slovenia,c.1850,9,0.82,"outline centroids, published areas",https://zenodo.org/records/14336827/files/LIA_glacier_outlines_Alps.zip,https://gisco-services.ec.europa.eu/distribution/v2/countries/geojson/CNTR_RG_01M_2024_4326.geojson,https://tc.copernicus.org/articles/19/753/2025/tc-19-753-2025-supplement.pdf,primary
+Italy,c.2015,879,325.253,Paul Country field,,,https://store.pangaea.de/Publications/PaulF-etal_2019/c3s_gi_rgi11_s2_2015_v2.zip,primary
+France,c.2015,520,227.064,Paul Country field,,,https://store.pangaea.de/Publications/PaulF-etal_2019/c3s_gi_rgi11_s2_2015_v2.zip,primary
+Switzerland,c.2015,1807,892.089,Paul Country field,,,https://store.pangaea.de/Publications/PaulF-etal_2019/c3s_gi_rgi11_s2_2015_v2.zip,primary
+Austria,c.2015,1189,361.478,Paul Country field,,,https://store.pangaea.de/Publications/PaulF-etal_2019/c3s_gi_rgi11_s2_2015_v2.zip,primary
+Switzerland,1850,2204,1788.258,"distinct SGI identifiers, sum of feature areas",,,https://doi.glamos.ch/data/inventory/inventory_sgi1850_r1992.zip,primary
+Switzerland,1973,2732,1310.855,"distinct SGI identifiers, sum of feature areas",,,https://doi.glamos.ch/data/inventory/inventory_sgi1973_r1976.zip,primary
+Switzerland,2016,1400,961.268,"distinct SGI identifiers, sum of feature areas",,,https://doi.glamos.ch/data/inventory/inventory_sgi2016_r2020.zip,primary
+Switzerland,2023,1291,860.074,"distinct SGI identifiers, sum of feature areas",,,https://doi.glamos.ch/data/inventory/inventory_sgi2023_r2026.zip,primary
+Austria,2021-23,799,285,"AGI5, ±12 km2",,,https://tc.copernicus.org/articles/20/5157/2026/,primary

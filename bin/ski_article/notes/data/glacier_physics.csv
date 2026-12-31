@@ -1,0 +1,730 @@
+series,x,x_unit,y,y_unit,condition,note,source_url,status
+firn_Colle_Gnifetti,0.1,m,365,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,0.3,m,470,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,0.5,m,610,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,0.7,m,520,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,0.9,m,395,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,1.2,m,445,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,1.4,m,425,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,1.6,m,465,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,1.8,m,485,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,2,m,520,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,2.2,m,575,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,2.4,m,485,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,2.6,m,500,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,2.8,m,465,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,3,m,450,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,3.2,m,460,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,3.4,m,430,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,3.6,m,470,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,4,m,505,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,4.2,m,455,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,4.4,m,565,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,4.6,m,480,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,4.8,m,460,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,5,m,465,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,5.2,m,455,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Colle_Gnifetti,5.4,m,435,kg/m3,unifr-2019 at 4452 m,"read off graph, Fig. A1, approximate section midpoint and density",https://tc.copernicus.org/articles/15/3181/2021/,primary
+firn_Kesselwandferner,13,m,800,kg/m3,L58 summer 1963,annual net accumulation mean age 8 yr,https://www.cambridge.org/core/journals/journal-of-glaciology/article/analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps/CE0606B44AB9C91E9CB11963DC659424,primary
+firn_Kesselwandferner,16,m,820,kg/m3,L58 summer 1963,ice layers excluded age 10 yr,https://www.cambridge.org/core/journals/journal-of-glaciology/article/analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps/CE0606B44AB9C91E9CB11963DC659424,primary
+firn_SE_Dome,13.8,m,550,kg/m3,2015,reported thresholds,https://cryoscience.net/pub/pdf/2017aaar_iizuka.pdf,primary
+firn_SE_Dome,86.8,m,830,kg/m3,2015,reported thresholds,https://cryoscience.net/pub/pdf/2017aaar_iizuka.pdf,primary
+firn_Summit,7.65,m,482.00,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,7.70,m,459.91,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,7.75,m,448.40,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,7.80,m,470.07,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,7.85,m,465.22,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,25.03,m,600.03,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,25.08,m,605.01,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,25.13,m,605.76,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,25.18,m,611.51,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,25.23,m,620.24,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,25.28,m,610.33,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,37.30,m,673.72,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,37.35,m,689.81,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,37.40,m,674.20,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,37.45,m,692.10,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,37.50,m,693.79,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,37.55,m,667.26,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,37.60,m,665.58,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,47.13,m,703.76,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,47.18,m,704.82,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,47.23,m,726.64,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,47.28,m,737.79,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,47.33,m,734.23,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,47.38,m,720.53,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,47.43,m,709.59,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,47.58,m,712.41,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,51.50,m,761.23,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,51.55,m,735.63,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,51.60,m,734.77,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,51.65,m,742.92,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,51.70,m,756.81,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,51.75,m,766.02,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,51.80,m,763.03,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,51.85,m,751.72,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,61.62,m,768.90,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,61.67,m,794.86,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,61.72,m,767.18,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,61.77,m,771.15,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,61.82,m,766.81,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,61.87,m,785.37,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,61.92,m,807.51,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,61.97,m,767.64,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.35,m,807.43,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.40,m,789.36,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.45,m,778.84,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.50,m,802.57,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.55,m,809.44,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.60,m,792.71,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.65,m,790.22,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.70,m,782.20,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,65.78,m,813.79,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.00,m,815.18,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.05,m,796.33,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.10,m,775.05,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.15,m,776.38,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.20,m,793.51,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.25,m,800.82,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.33,m,783.89,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.38,m,785.41,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.43,m,768.42,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.48,m,777.79,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.53,m,814.48,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,66.58,m,799.52,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,67.85,m,788.97,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,67.90,m,808.55,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,67.95,m,806.34,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.00,m,793.95,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.05,m,795.80,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.10,m,786.86,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.15,m,779.39,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.20,m,794.91,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.25,m,786.13,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.45,m,782.50,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.50,m,813.71,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.55,m,805.04,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.60,m,794.67,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.65,m,782.85,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.70,m,797.58,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.75,m,818.11,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.80,m,810.61,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.90,m,819.69,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,68.95,m,811.74,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,69.00,m,802.84,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,69.05,m,807.07,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,69.10,m,802.48,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,69.15,m,818.47,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,70.13,m,798.46,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,70.18,m,812.28,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,70.23,m,810.77,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,70.28,m,803.03,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,70.33,m,816.74,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,70.38,m,821.70,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,71.69,m,820.27,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,71.74,m,814.89,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,71.79,m,812.84,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,71.84,m,817.95,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,71.89,m,828.88,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.45,m,801.24,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.50,m,806.93,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.55,m,803.65,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.60,m,823.21,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.65,m,830.45,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.70,m,824.83,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.75,m,819.64,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.80,m,818.70,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,72.85,m,838.68,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.00,m,813.09,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.05,m,834.41,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.10,m,831.38,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.15,m,808.81,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.25,m,817.52,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.30,m,812.48,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.35,m,801.35,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.40,m,829.91,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,73.45,m,841.29,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,75.95,m,813.34,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.00,m,831.14,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.05,m,830.40,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.10,m,818.97,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.15,m,817.42,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.20,m,811.15,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.25,m,842.03,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.30,m,826.28,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.35,m,825.19,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.40,m,822.73,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.62,m,827.16,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.67,m,823.65,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.72,m,819.98,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,76.77,m,843.51,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.25,m,821.15,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.30,m,822.08,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.35,m,823.92,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.40,m,838.81,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.45,m,829.69,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.50,m,822.91,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.55,m,817.87,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.60,m,833.99,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,77.65,m,843.56,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,78.98,m,846.36,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,79.03,m,839.29,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,79.08,m,839.61,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,79.13,m,823.53,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,79.18,m,825.86,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,79.23,m,835.17,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,79.28,m,849.00,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,79.33,m,832.13,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,79.38,m,836.52,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,80.37,m,834.38,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,80.42,m,833.01,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,80.47,m,847.73,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,80.52,m,835.92,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,80.57,m,833.18,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,80.62,m,836.80,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,80.67,m,833.29,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,80.72,m,840.76,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.18,m,830.50,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.20,m,831.93,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.23,m,848.77,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.28,m,854.25,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.30,m,857.39,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.33,m,836.73,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.35,m,842.42,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.38,m,836.39,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.40,m,840.51,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.43,m,833.69,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.48,m,843.84,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.53,m,855.32,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.78,m,852.41,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.82,m,841.27,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,81.87,m,838.29,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,83.33,m,852.48,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,83.38,m,845.10,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,83.43,m,831.77,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,83.48,m,841.85,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,83.53,m,839.15,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,83.58,m,864.84,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,83.63,m,852.75,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.30,m,857.97,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.35,m,845.77,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.40,m,847.56,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.45,m,863.15,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.50,m,859.77,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.55,m,856.30,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.60,m,856.89,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.65,m,860.80,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,84.70,m,865.59,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,85.08,m,843.24,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,85.13,m,857.88,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,85.18,m,845.39,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,85.23,m,844.03,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,85.28,m,842.98,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,85.33,m,856.98,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,85.38,m,842.23,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,85.38,m,845.50,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,89.52,m,861.58,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,89.57,m,867.22,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,89.62,m,873.33,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,89.67,m,866.90,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,89.72,m,869.99,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,89.77,m,862.90,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,89.82,m,850.52,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Summit,89.87,m,855.21,kg/m3,Summit_firn Greenland 2019 release,"gas pycnometry, g/cm3 multiplied by 1000",https://doi.pangaea.de/10.1594/PANGAEA.907675,primary
+firn_Dome_C,23,m,565.785416427184,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_23 m",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,38,m,618.640574798677,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_38 m_c1",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,51,m,674.435464721689,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_51 m",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,60,m,718.118280497878,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_60 m-old-s",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,70,m,752.621001634478,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_70 m",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,80,m,784.646013242045,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_80 m_c2_0",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,86,m,807.699199090487,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_86 m",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,91,m,815.646665547268,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_91 m-1-ter",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,95,m,829.3630875074,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_95 m",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,96,m,836.441216467659,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_96 m",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,98,m,837.678523738986,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_98 m-1",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,101,m,848.747081419883,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_101 m",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+firn_Dome_C,133,m,887.654436945101,kg/m3,Dome C 2022 supplement,"Deff_Keff_data.xlsx, voxel density, DomeC_133 m",https://tc.copernicus.org/articles/16/967/2022/tc-16-967-2022.html,primary
+Findel_FIN1_cumulative,2019-07-01,date,-0.4,m w.e.,FIN 1 2564 m relative to camera setup,"read off graph, Fig. 7a green solid line, approx 0.1 m precision",https://tc.copernicus.org/articles/15/5017/2021/tc-15-5017-2021.pdf,primary
+Findel_FIN1_cumulative,2019-07-15,date,-1.3,m w.e.,FIN 1 2564 m relative to camera setup,"read off graph, Fig. 7a green solid line, approx 0.1 m precision",https://tc.copernicus.org/articles/15/5017/2021/tc-15-5017-2021.pdf,primary
+Findel_FIN1_cumulative,2019-08-01,date,-2.7,m w.e.,FIN 1 2564 m relative to camera setup,"read off graph, Fig. 7a green solid line, approx 0.1 m precision",https://tc.copernicus.org/articles/15/5017/2021/tc-15-5017-2021.pdf,primary
+Findel_FIN1_cumulative,2019-08-15,date,-3.7,m w.e.,FIN 1 2564 m relative to camera setup,"read off graph, Fig. 7a green solid line, approx 0.1 m precision",https://tc.copernicus.org/articles/15/5017/2021/tc-15-5017-2021.pdf,primary
+Findel_FIN1_cumulative,2019-09-01,date,-4.9,m w.e.,FIN 1 2564 m relative to camera setup,"read off graph, Fig. 7a green solid line, approx 0.1 m precision",https://tc.copernicus.org/articles/15/5017/2021/tc-15-5017-2021.pdf,primary
+Findel_FIN1_cumulative,2019-09-15,date,-5.4,m w.e.,FIN 1 2564 m relative to camera setup,"read off graph, Fig. 7a green solid line, approx 0.1 m precision",https://tc.copernicus.org/articles/15/5017/2021/tc-15-5017-2021.pdf,primary
+Ostrem_Rakhiot,0,mm debris,65,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,1,mm debris,75,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,5,mm debris,82,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,10,mm debris,121,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,15,mm debris,103,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,20,mm debris,75,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,30,mm debris,63,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,40,mm debris,52,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,50,mm debris,49,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,60,mm debris,45,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,80,mm debris,40,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,100,mm debris,34,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,200,mm debris,15,mm ice/day,1986-06-22 to 1986-08-08,"printed mean, inconsistent extrema",https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+Ostrem_Rakhiot,400,mm debris,10,mm ice/day,1986-06-22 to 1986-08-08,Table 1 mean daily ablation,https://iahs.info/uploads/dms/9559.289-296-218-Mattson.pdf,primary
+gradient_Storbreen,1991,year,1.18,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Storbreen,1992,year,0.77,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Storbreen,2005,year,0.72,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Storbreen,2008,year,0.71,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,1968,year,0.58,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,1971,year,0.67,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,1979,year,0.7,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,1992,year,0.52,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,1994,year,0.68,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,1995,year,0.65,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,1998,year,0.61,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,2000,year,0.71,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Hellstugubreen,2008,year,0.74,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Grasubreen,1968,year,0.17,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Grasubreen,1994,year,0.18,m w.e./100 m/yr,near-zero balance years,Table 1,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+gradient_Grasubreen,1995,year,-0.09,m w.e./100 m/yr,near-zero balance years,excluded from mean by authors,https://www.erdkunde.uni-bonn.de/article/download/2651/2640/2654,primary
+Gries_winter,1962-04-30,end date,1906,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1961-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1963-04-30,end date,1894,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1962-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1964-04-30,end date,1733,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1963-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1965-04-30,end date,1509,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1964-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1966-04-30,end date,2014,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1965-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1967-04-30,end date,1836,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1966-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1968-04-30,end date,1489,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1967-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1969-04-30,end date,1395,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1968-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1970-04-30,end date,1602,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1969-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1971-04-30,end date,1442,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1970-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1972-04-30,end date,1675,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1971-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1973-04-30,end date,957,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1972-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1974-04-30,end date,1795,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1973-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1975-04-30,end date,2092,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1974-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1976-04-30,end date,830,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1975-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1977-04-30,end date,2983,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1976-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1978-04-30,end date,2328,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1977-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1979-04-30,end date,1487,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1978-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1980-04-30,end date,2160,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1979-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1981-04-30,end date,1455,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1980-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1982-04-30,end date,1524,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1981-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1983-04-30,end date,2160,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1982-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1984-04-30,end date,1291,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1983-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1985-04-30,end date,1954,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1984-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1986-04-30,end date,2406,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1985-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1987-04-30,end date,1244,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1986-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1988-04-30,end date,2083,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1987-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1989-04-30,end date,2114,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1988-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1990-04-30,end date,1468,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1989-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1991-04-30,end date,1902,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1990-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1992-04-30,end date,1556,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1991-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1993-04-30,end date,1171,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1992-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1994-04-30,end date,1788,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1993-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1995-04-30,end date,1558,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1994-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1996-04-30,end date,899,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1995-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1997-04-30,end date,1823,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1996-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1998-04-30,end date,1585,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1997-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,1999-04-30,end date,2052,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1998-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2000-04-30,end date,1753,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1999-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2001-04-30,end date,2119,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2000-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2002-04-30,end date,970,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2001-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2003-04-30,end date,1799,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2002-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2004-04-30,end date,1689,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2003-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2005-04-30,end date,1448,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2004-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2006-04-30,end date,1342,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2005-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2007-04-30,end date,1068,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2006-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2008-04-30,end date,1073,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2007-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2009-04-30,end date,2156,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2008-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2010-04-30,end date,1138,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2009-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2011-04-30,end date,949,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2010-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2012-04-30,end date,1597,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2011-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2013-04-30,end date,1502,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2012-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2014-04-30,end date,1601,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2013-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2015-04-30,end date,1764,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2014-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2016-04-30,end date,1517,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2015-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2017-04-30,end date,1538,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2016-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2018-04-30,end date,2061,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2017-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2019-04-30,end date,2185,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2018-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2020-04-30,end date,1796,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2019-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2021-04-30,end date,1684,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2020-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2022-04-30,end date,1090,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2021-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2023-04-30,end date,936,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2022-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2024-04-30,end date,2250,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2023-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2025-04-30,end date,1462,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2024-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_winter,2026-04-30,end date,1109,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2025-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1962-09-30,end date,-2612,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1961-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1963-09-30,end date,-1934,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1962-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1964-09-30,end date,-2368,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1963-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1965-09-30,end date,-1094,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1964-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1966-09-30,end date,-1846,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1965-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1967-09-30,end date,-1584,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1966-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1968-09-30,end date,-1218,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1967-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1969-09-30,end date,-1716,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1968-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1970-09-30,end date,-2363,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1969-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1971-09-30,end date,-2228,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1970-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1972-09-30,end date,-1442,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1971-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1973-09-30,end date,-2048,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1972-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1974-09-30,end date,-1986,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1973-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1975-09-30,end date,-1633,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1974-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1976-09-30,end date,-2071,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1975-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1977-09-30,end date,-1606,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1976-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1978-09-30,end date,-1685,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1977-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1979-09-30,end date,-2395,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1978-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1980-09-30,end date,-1665,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1979-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1981-09-30,end date,-1610,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1980-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1982-09-30,end date,-2851,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1981-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1983-09-30,end date,-2823,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1982-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1984-09-30,end date,-1217,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1983-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1985-09-30,end date,-2180,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1984-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1986-09-30,end date,-3519,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1985-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1987-09-30,end date,-1918,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1986-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1988-09-30,end date,-2931,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1987-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1989-09-30,end date,-3029,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1988-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1990-09-30,end date,-3393,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1989-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1991-09-30,end date,-2891,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1990-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1992-09-30,end date,-2825,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1991-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1993-09-30,end date,-2133,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1992-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1994-09-30,end date,-3350,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1993-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1995-09-30,end date,-1677,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1994-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1996-09-30,end date,-1239,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1995-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1997-09-30,end date,-2534,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1996-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1998-09-30,end date,-3606,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1997-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,1999-09-30,end date,-2691,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1998-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2000-09-30,end date,-2613,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1999-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2001-09-30,end date,-2266,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2000-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2002-09-30,end date,-1656,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2001-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2003-09-30,end date,-4299,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2002-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2004-09-30,end date,-2729,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2003-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2005-09-30,end date,-2947,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2004-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2006-09-30,end date,-3641,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2005-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2007-09-30,end date,-2417,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2006-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2008-09-30,end date,-2756,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2007-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2009-09-30,end date,-2971,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2008-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2010-09-30,end date,-2198,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2009-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2011-09-30,end date,-2959,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2010-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2012-09-30,end date,-3446,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2011-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2013-09-30,end date,-1999,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2012-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2014-09-30,end date,-2324,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2013-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2015-09-30,end date,-3238,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2014-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2016-09-30,end date,-3442,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2015-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2017-09-30,end date,-3579,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2016-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2018-09-30,end date,-4130,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2017-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2019-09-30,end date,-3373,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2018-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2020-09-30,end date,-2875,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2019-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2021-09-30,end date,-2462,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2020-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2022-09-30,end date,-4949,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2021-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2023-09-30,end date,-4066,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2022-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2024-09-30,end date,-3566,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2023-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2025-09-30,end date,-3639,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2024-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_summer,2026-09-30,end date,-4908,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2025-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1962-09-30,end date,-706,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1961-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1963-09-30,end date,-40,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1962-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1964-09-30,end date,-635,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1963-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1965-09-30,end date,415,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1964-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1966-09-30,end date,168,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1965-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1967-09-30,end date,252,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1966-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1968-09-30,end date,271,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1967-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1969-09-30,end date,-321,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1968-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1970-09-30,end date,-761,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1969-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1971-09-30,end date,-786,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1970-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1972-09-30,end date,233,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1971-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1973-09-30,end date,-1091,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1972-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1974-09-30,end date,-191,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1973-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1975-09-30,end date,459,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1974-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1976-09-30,end date,-1241,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1975-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1977-09-30,end date,1377,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1976-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1978-09-30,end date,643,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1977-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1979-09-30,end date,-908,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1978-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1980-09-30,end date,495,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1979-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1981-09-30,end date,-155,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1980-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1982-09-30,end date,-1327,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1981-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1983-09-30,end date,-663,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1982-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1984-09-30,end date,74,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1983-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1985-09-30,end date,-226,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1984-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1986-09-30,end date,-1113,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1985-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1987-09-30,end date,-674,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1986-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1988-09-30,end date,-848,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1987-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1989-09-30,end date,-915,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1988-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1990-09-30,end date,-1925,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1989-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1991-09-30,end date,-989,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1990-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1992-09-30,end date,-1269,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1991-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1993-09-30,end date,-962,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1992-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1994-09-30,end date,-1562,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1993-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1995-09-30,end date,-119,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1994-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1996-09-30,end date,-340,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1995-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1997-09-30,end date,-711,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1996-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1998-09-30,end date,-2021,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1997-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,1999-09-30,end date,-639,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1998-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2000-09-30,end date,-860,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1999-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2001-09-30,end date,-147,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2000-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2002-09-30,end date,-686,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2001-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2003-09-30,end date,-2500,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2002-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2004-09-30,end date,-1040,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2003-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2005-09-30,end date,-1499,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2004-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2006-09-30,end date,-2299,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2005-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2007-09-30,end date,-1349,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2006-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2008-09-30,end date,-1683,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2007-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2009-09-30,end date,-815,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2008-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2010-09-30,end date,-1060,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2009-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2011-09-30,end date,-2010,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2010-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2012-09-30,end date,-1849,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2011-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2013-09-30,end date,-497,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2012-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2014-09-30,end date,-723,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2013-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2015-09-30,end date,-1474,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2014-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2016-09-30,end date,-1925,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2015-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2017-09-30,end date,-2041,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2016-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2018-09-30,end date,-2069,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2017-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2019-09-30,end date,-1188,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2018-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2020-09-30,end date,-1079,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2019-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2021-09-30,end date,-778,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2020-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2022-09-30,end date,-3859,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2021-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2023-09-30,end date,-3130,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2022-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2024-09-30,end date,-1316,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2023-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2025-09-30,end date,-2177,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2024-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_annual,2026-09-30,end date,-3799,mm w.e.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2025-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1962-09-30,end date,2965,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1961-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1963-09-30,end date,2775,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1962-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1964-09-30,end date,3045,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1963-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1965-09-30,end date,2745,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1964-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1966-09-30,end date,2765,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1965-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1967-09-30,end date,2745,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1966-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1968-09-30,end date,2745,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1967-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1969-09-30,end date,2795,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1968-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1970-09-30,end date,3095,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1969-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1971-09-30,end date,3065,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1970-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1972-09-30,end date,2745,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1971-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1973-09-30,end date,3305,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1972-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1974-09-30,end date,2795,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1973-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1975-09-30,end date,2675,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1974-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1976-09-30,end date,3318,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1975-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1977-09-30,end date,2645,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1976-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1978-09-30,end date,2705,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1977-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1979-09-30,end date,3135,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1978-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1980-09-30,end date,2675,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1979-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1981-09-30,end date,2795,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1980-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1982-09-30,end date,3323,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1981-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1983-09-30,end date,2845,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1982-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1984-09-30,end date,2765,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1983-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1985-09-30,end date,2805,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1984-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1986-09-30,end date,3145,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1985-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1987-09-30,end date,3075,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1986-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1988-09-30,end date,3035,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1987-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1989-09-30,end date,3065,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1988-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1990-09-30,end date,3383,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1989-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1991-09-30,end date,3085,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1990-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1992-09-30,end date,3305,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1991-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1993-09-30,end date,3095,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1992-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1994-09-30,end date,3305,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1993-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1995-09-30,end date,2805,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1994-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1996-09-30,end date,2845,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1995-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1997-09-30,end date,3035,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1996-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1998-09-30,end date,3421,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1997-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,1999-09-30,end date,2955,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1998-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2000-09-30,end date,3085,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1999-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2001-09-30,end date,2775,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2000-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2002-09-30,end date,2965,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2001-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2003-09-30,end date,3460,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2002-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2004-09-30,end date,3195,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2003-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2005-09-30,end date,3331,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2004-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2006-09-30,end date,3415,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2005-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2007-09-30,end date,3165,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2006-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2008-09-30,end date,3175,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2007-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2009-09-30,end date,3065,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2008-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2010-09-30,end date,3055,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2009-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2011-09-30,end date,3175,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2010-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2012-09-30,end date,3345,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2011-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2013-09-30,end date,2935,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2012-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2014-09-30,end date,3015,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2013-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2015-09-30,end date,3404,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2014-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2016-09-30,end date,3451,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2015-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2017-09-30,end date,3450,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2016-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2018-09-30,end date,3463,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2017-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2019-09-30,end date,3389,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2018-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2020-09-30,end date,3045,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2019-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2021-09-30,end date,3065,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2020-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2022-09-30,end date,3589,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2021-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2023-09-30,end date,3556,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2022-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2024-09-30,end date,3433,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2023-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2025-09-30,end date,3429,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2024-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_ELA,2026-09-30,end date,3599,m a.s.l.,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2025-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1962-09-30,end date,35,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1961-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1963-09-30,end date,64,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1962-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1964-09-30,end date,29,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1963-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1965-09-30,end date,69,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1964-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1966-09-30,end date,68,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1965-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1967-09-30,end date,69,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1966-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1968-09-30,end date,69,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1967-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1969-09-30,end date,59,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1968-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1970-09-30,end date,16,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1969-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1971-09-30,end date,20,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1970-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1972-09-30,end date,69,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1971-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1973-09-30,end date,3,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1972-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1974-09-30,end date,61,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1973-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1975-09-30,end date,72,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1974-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1976-09-30,end date,1,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1975-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1977-09-30,end date,79,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1976-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1978-09-30,end date,71,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1977-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1979-09-30,end date,9,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1978-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1980-09-30,end date,72,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1979-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1981-09-30,end date,63,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1980-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1982-09-30,end date,2,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1981-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1983-09-30,end date,36,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1982-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1984-09-30,end date,69,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1983-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1985-09-30,end date,61,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1984-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1986-09-30,end date,11,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1985-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1987-09-30,end date,26,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1986-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1988-09-30,end date,32,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1987-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1989-09-30,end date,23,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1988-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1990-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1989-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1991-09-30,end date,18,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1990-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1992-09-30,end date,3,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1991-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1993-09-30,end date,9,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1992-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1994-09-30,end date,4,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1993-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1995-09-30,end date,65,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1994-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1996-09-30,end date,54,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1995-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1997-09-30,end date,33,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1996-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1998-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1997-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,1999-09-30,end date,41,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1998-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2000-09-30,end date,15,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 1999-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2001-09-30,end date,67,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2000-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2002-09-30,end date,37,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2001-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2003-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2002-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2004-09-30,end date,3,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2003-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2005-09-30,end date,1,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2004-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2006-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2005-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2007-09-30,end date,3,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2006-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2008-09-30,end date,1,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2007-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2009-09-30,end date,20,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2008-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2010-09-30,end date,20,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2009-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2011-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2010-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2012-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2011-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2013-09-30,end date,50,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2012-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2014-09-30,end date,34,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2013-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2015-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2014-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2016-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2015-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2017-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2016-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2018-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2017-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2019-09-30,end date,2,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2018-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2020-09-30,end date,26,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2019-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2021-09-30,end date,16,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2020-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2022-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2021-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2023-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2022-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2024-09-30,end date,3,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2023-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2025-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2024-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+Gries_AAR,2026-09-30,end date,0,%,B45-04 fixed dates glacier-wide,"GLAMOS (2026), hydrological year starting 2025-10-01",https://doi.glamos.ch/data/massbalance/massbalance_2026_r2026.html,primary
+A_Cuffey_Paterson_ETH,-50,degC,2.6e-27,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_ETH,-40,degC,1.0e-26,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_ETH,-30,degC,3.7e-26,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_ETH,-20,degC,1.2e-25,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_ETH,-15,degC,2.1e-25,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_ETH,-10,degC,3.5e-25,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_ETH,-5,degC,9.3e-25,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_ETH,-2,degC,1.7e-24,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_ETH,0,degC,2.4e-24,Pa^-3 s^-1,n=3,Table B.1,https://people.ee.ethz.ch/~fwalter/download/pdf/pdg_1_3.pdf,opened
+A_Cuffey_Paterson_S1,-50,degC,2.6e-27,Pa^-3 s^-1,n=3,"Table S1, MPa^-3 to Pa^-3",https://api.repository.cam.ac.uk/server/api/core/bitstreams/425b14e2-7dc6-41d0-a7d1-4825a70fbb09/content,primary
+A_Cuffey_Paterson_S1,-40,degC,1.0e-26,Pa^-3 s^-1,n=3,"Table S1, MPa^-3 to Pa^-3",https://api.repository.cam.ac.uk/server/api/core/bitstreams/425b14e2-7dc6-41d0-a7d1-4825a70fbb09/content,primary
+A_Cuffey_Paterson_S1,-30,degC,3.7e-26,Pa^-3 s^-1,n=3,"Table S1, MPa^-3 to Pa^-3",https://api.repository.cam.ac.uk/server/api/core/bitstreams/425b14e2-7dc6-41d0-a7d1-4825a70fbb09/content,primary
+A_Cuffey_Paterson_S1,-20,degC,1.2e-25,Pa^-3 s^-1,n=3,"Table S1, MPa^-3 to Pa^-3",https://api.repository.cam.ac.uk/server/api/core/bitstreams/425b14e2-7dc6-41d0-a7d1-4825a70fbb09/content,primary
+A_Cuffey_Paterson_S1,-10,degC,3.5e-25,Pa^-3 s^-1,n=3,"Table S1, MPa^-3 to Pa^-3",https://api.repository.cam.ac.uk/server/api/core/bitstreams/425b14e2-7dc6-41d0-a7d1-4825a70fbb09/content,primary
+A_Cuffey_Paterson_S1,-5,degC,9.3e-25,Pa^-3 s^-1,n=3,"Table S1, MPa^-3 to Pa^-3",https://api.repository.cam.ac.uk/server/api/core/bitstreams/425b14e2-7dc6-41d0-a7d1-4825a70fbb09/content,primary
+A_Cuffey_Paterson_S1,-2,degC,1.7e-24,Pa^-3 s^-1,n=3,"Table S1, MPa^-3 to Pa^-3",https://api.repository.cam.ac.uk/server/api/core/bitstreams/425b14e2-7dc6-41d0-a7d1-4825a70fbb09/content,primary
+A_Cuffey_Paterson_S1,0,degC,2.0e-24,Pa^-3 s^-1,n=3,"Table S1, MPa^-3 to Pa^-3",https://api.repository.cam.ac.uk/server/api/core/bitstreams/425b14e2-7dc6-41d0-a7d1-4825a70fbb09/content,primary
+Argentiere_basal_sliding,2017-05,month,5,mm/h,basal wheel,approximate values stated in text,https://tc.copernicus.org/articles/14/1475/2020/,primary
+Argentiere_basal_sliding,2017-06,month,7,mm/h,basal wheel,approximate values stated in text,https://tc.copernicus.org/articles/14/1475/2020/,primary
+Argentiere_basal_sliding,2018-04,month,5,mm/h,basal wheel,approximate values stated in text,https://tc.copernicus.org/articles/14/1475/2020/,primary
+Argentiere_basal_sliding,2018-05,month,7,mm/h,basal wheel,approximate values stated in text,https://tc.copernicus.org/articles/14/1475/2020/,primary
+Jakobshavn_peak,2011,summer year,13.3,km/yr,immediately above front,annualized summer peak,https://tc.copernicus.org/articles/8/209/2014/tc-8-209-2014.pdf,primary
+Jakobshavn_peak,2012,summer year,17.1,km/yr,immediately above front,annualized summer peak,https://tc.copernicus.org/articles/8/209/2014/tc-8-209-2014.pdf,primary
+Geant_speed,La Bédière,site,350,m/yr,historical longitudinal profile,Reynaud,https://www.geoglaciaire.net/images/documents/Reynaud_Louis_Mer_de_glace.pdf,opened
+Geant_speed,Géant icefall,site,950,m/yr,historical longitudinal profile,Reynaud,https://www.geoglaciaire.net/images/documents/Reynaud_Louis_Mer_de_glace.pdf,opened
+Geant_speed,Salle à Manger,site,350,m/yr,historical longitudinal profile,Reynaud,https://www.geoglaciaire.net/images/documents/Reynaud_Louis_Mer_de_glace.pdf,opened
+Geant_thickness,La Bédière,site,80,m,historical longitudinal profile,Reynaud,https://www.geoglaciaire.net/images/documents/Reynaud_Louis_Mer_de_glace.pdf,opened
+Geant_thickness,Géant icefall,site,40,m,historical longitudinal profile,Reynaud,https://www.geoglaciaire.net/images/documents/Reynaud_Louis_Mer_de_glace.pdf,opened
+Geant_thickness,Salle à Manger,site,260,m,historical longitudinal profile,Reynaud,https://www.geoglaciaire.net/images/documents/Reynaud_Louis_Mer_de_glace.pdf,opened
+Rhone_red_annualized,1875,survey end year,98,m/yr,maximum reported annual motion,"1881 report, annualized",https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red_annualized,1876,survey end year,94,m/yr,maximum reported annual motion,"1881 report, annualized",https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red_annualized,1877,survey end year,105,m/yr,maximum reported annual motion,"1881 report, annualized",https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red_annualized,1878,survey end year,103,m/yr,maximum reported annual motion,"1881 report, annualized",https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red_annualized,1879,survey end year,102,m/yr,maximum reported annual motion,"1881 report, annualized",https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red_annualized,1880,survey end year,123,m/yr,maximum reported annual motion,"1881 report, annualized",https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red_annualized,1881,survey end year,120,m/yr,maximum reported annual motion,"1881 report, annualized",https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_yellow_annualized,1881,survey end year,132,m/yr,stone 26,annualized,https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red_displacement,1881,survey end year,109,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_yellow_displacement,1881,survey end year,122,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_green_displacement,1881,survey end year,15,m,original moving stone row,upper value left side,https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red_displacement,1882,survey end year,120,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1882-7563/,primary
+Rhone_yellow_displacement,1882,survey end year,112,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1882-7563/,primary
+Rhone_red_displacement,1883,survey end year,118.8,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-arbeiten-am-rhonegletscher-1883-7614/,primary
+Rhone_yellow_displacement,1883,survey end year,98,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-arbeiten-am-rhonegletscher-1883-7614/,primary
+Rhone_green_displacement,1883,survey end year,9.1,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-arbeiten-am-rhonegletscher-1883-7614/,primary
+Rhone_red_displacement,1884,survey end year,116.2,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-arbeiten-am-rhonegletscher-1884-7677/,primary
+Rhone_yellow_displacement,1884,survey end year,100.7,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-arbeiten-am-rhonegletscher-1884-7677/,primary
+Rhone_green_displacement,1884,survey end year,10.6,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-arbeiten-am-rhonegletscher-1884-7677/,primary
+Rhone_red_displacement,1885,survey end year,105,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/it/le-alpi/bericht-ueber-die-vermessungsarbeiten-am-rhonegletscher-im-jahre-1885-7724/,primary
+Rhone_green_displacement,1885,survey end year,8,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/it/le-alpi/bericht-ueber-die-vermessungsarbeiten-am-rhonegletscher-im-jahre-1885-7724/,primary
+Rhone_red_displacement,1886,survey end year,103,m,original moving stone row,"maximum, no. 30",https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-vermessungsarbeiten-am-rhonegletscher-1886-7774/,primary
+Rhone_yellow_displacement,1886,survey end year,72,m,original moving stone row,no. 22 below icefall,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-vermessungsarbeiten-am-rhonegletscher-1886-7774/,primary
+Rhone_red_displacement,1887,survey end year,108,m,original moving stone row,"maximum, no. 30",https://www.sac-cas.ch/it/le-alpi/bericht-ueber-die-vermessungsarbeiten-am-rhonegletscher-im-jahre-1887-7356/,primary
+Rhone_yellow_displacement,1887,survey end year,78,m,original moving stone row,reported maximum or leading marker over survey interval,https://www.sac-cas.ch/it/le-alpi/bericht-ueber-die-vermessungsarbeiten-am-rhonegletscher-im-jahre-1887-7356/,primary
+Rhone_green_displacement_lower,1881,survey end year,4,m,left side,minimum,https://www.sac-cas.ch/fr/les-alpes/bericht-ueber-die-arbeiten-am-rhonegletscher-im-jahr-1881-7513/,primary
+Rhone_red30_cumulative,1886,survey end year,1279,m,stone 30,distance since 1874,https://www.sac-cas.ch/de/die-alpen/bericht-ueber-die-vermessungsarbeiten-am-rhonegletscher-1886-7774/,primary
+Rhone_icefall_profile,head,position,127,m/yr,1874–1915 composite,mapped velocity,https://www2.lowtem.hokudai.ac.jp/gisg/sugishin/research/paper/nishimura_others2013.pdf,primary
+Rhone_icefall_profile,middle,position,204,m/yr,1874–1915 composite,mapped velocity,https://www2.lowtem.hokudai.ac.jp/gisg/sugishin/research/paper/nishimura_others2013.pdf,primary
+Rhone_icefall_profile,foot,position,76,m/yr,1874–1915 composite,mapped velocity,https://www2.lowtem.hokudai.ac.jp/gisg/sugishin/research/paper/nishimura_others2013.pdf,primary
+Rhone_aerial_max,1970/71,survey years,124,m/yr,aerial photogrammetry,Fig. 6 mapped maximum,https://www2.lowtem.hokudai.ac.jp/gisg/sugishin/research/paper/nishimura_others2013.pdf,primary
+Rhone_aerial_max,1981/82,survey years,125,m/yr,aerial photogrammetry,Fig. 6 mapped maximum,https://www2.lowtem.hokudai.ac.jp/gisg/sugishin/research/paper/nishimura_others2013.pdf,primary
+Rhone_aerial_max,1999/2000,survey years,103,m/yr,aerial photogrammetry,Fig. 6 mapped maximum,https://www2.lowtem.hokudai.ac.jp/gisg/sugishin/research/paper/nishimura_others2013.pdf,primary
+Rhone_aerial_max,2005/06,survey years,101,m/yr,aerial photogrammetry,Fig. 6 mapped maximum,https://www2.lowtem.hokudai.ac.jp/gisg/sugishin/research/paper/nishimura_others2013.pdf,primary
+firn_Kesselwandferner_layer_mean,1.78,m,630,kg/m3,L58 summer 1963 including ice layers,"Table I layer 1, lower boundary, 1962/1963",https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE0606B44AB9C91E9CB11963DC659424/S0022143000019237a.pdf/div-class-title-analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps-a-href-fn1-ref-type-fn-a-div.pdf,primary
+firn_Kesselwandferner_layer_mean,3.06,m,644,kg/m3,L58 summer 1963 including ice layers,"Table I layer 2, lower boundary, 1961/1962",https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE0606B44AB9C91E9CB11963DC659424/S0022143000019237a.pdf/div-class-title-analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps-a-href-fn1-ref-type-fn-a-div.pdf,primary
+firn_Kesselwandferner_layer_mean,5.58,m,718,kg/m3,L58 summer 1963 including ice layers,"Table I layer 3, lower boundary, 1960/1961",https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE0606B44AB9C91E9CB11963DC659424/S0022143000019237a.pdf/div-class-title-analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps-a-href-fn1-ref-type-fn-a-div.pdf,primary
+firn_Kesselwandferner_layer_mean,7.63,m,751,kg/m3,L58 summer 1963 including ice layers,"Table I layer 4, lower boundary, 1959/1960",https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE0606B44AB9C91E9CB11963DC659424/S0022143000019237a.pdf/div-class-title-analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps-a-href-fn1-ref-type-fn-a-div.pdf,primary
+firn_Kesselwandferner_layer_mean,8.69,m,766,kg/m3,L58 summer 1963 including ice layers,"Table I layer 5, lower boundary, 1958/1959",https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE0606B44AB9C91E9CB11963DC659424/S0022143000019237a.pdf/div-class-title-analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps-a-href-fn1-ref-type-fn-a-div.pdf,primary
+firn_Kesselwandferner_layer_mean,9.83,m,716,kg/m3,L58 summer 1963 including ice layers,"Table I layer 6, lower boundary, 1957/1958",https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE0606B44AB9C91E9CB11963DC659424/S0022143000019237a.pdf/div-class-title-analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps-a-href-fn1-ref-type-fn-a-div.pdf,primary
+firn_Kesselwandferner_layer_mean,11.78,m,792,kg/m3,L58 summer 1963 including ice layers,"Table I layer 7, lower boundary, 1956/1957",https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CE0606B44AB9C91E9CB11963DC659424/S0022143000019237a.pdf/div-class-title-analysis-of-a-20-m-firn-pit-on-the-kesselwandferner-otztal-alps-a-href-fn1-ref-type-fn-a-div.pdf,primary
+pure_ice_absorption_length,400,nm,200,m,visible wavelengths,approximate lengths stated in text,https://pmc.ncbi.nlm.nih.gov/articles/PMC6501920/,opened
+pure_ice_absorption_length,700,nm,2,m,visible wavelengths,approximate lengths stated in text,https://pmc.ncbi.nlm.nih.gov/articles/PMC6501920/,opened
+Swiss_crevasse_fatalities,2021,calendar year,3,deaths,Swiss mountain sports,"Spalteneinbruch, fatal accidents by cause",https://www.sac-cas.ch/fileadmin/Ausbildung_und_Sicherheit/Sicher_unterwegs/Bergnotfallstatistik/2025/Bergnotfallstatistik_2025.pdf,primary
+Swiss_crevasse_fatalities,2022,calendar year,6,deaths,Swiss mountain sports,"Spalteneinbruch, fatal accidents by cause",https://www.sac-cas.ch/fileadmin/Ausbildung_und_Sicherheit/Sicher_unterwegs/Bergnotfallstatistik/2025/Bergnotfallstatistik_2025.pdf,primary
+Swiss_crevasse_fatalities,2023,calendar year,0,deaths,Swiss mountain sports,"Spalteneinbruch, fatal accidents by cause",https://www.sac-cas.ch/fileadmin/Ausbildung_und_Sicherheit/Sicher_unterwegs/Bergnotfallstatistik/2025/Bergnotfallstatistik_2025.pdf,primary
+Swiss_crevasse_fatalities,2024,calendar year,1,deaths,Swiss mountain sports,"Spalteneinbruch, fatal accidents by cause",https://www.sac-cas.ch/fileadmin/Ausbildung_und_Sicherheit/Sicher_unterwegs/Bergnotfallstatistik/2025/Bergnotfallstatistik_2025.pdf,primary
+Swiss_crevasse_fatalities,2025,calendar year,3,deaths,Swiss mountain sports,"Spalteneinbruch, fatal accidents by cause",https://www.sac-cas.ch/fileadmin/Ausbildung_und_Sicherheit/Sicher_unterwegs/Bergnotfallstatistik/2025/Bergnotfallstatistik_2025.pdf,primary
+Aletsch_ice_volume,1999,year,15,km3,Great Aletsch,"approximate estimate, 2011 paper",https://iacweb.ethz.ch/doc/publications/jouvet4.pdf,primary
+Aletsch_ice_volume,2016,year,11.70,km3,Great Aletsch,"Table 2, different reconstruction",https://www.cambridge.org/core/services/aop-cambridge-core/content/view/CB6685222A664FD3FCE1367E2B5245D8/S0022143021000551a.pdf/div-class-title-ice-thickness-distribution-of-all-swiss-glaciers-based-on-extended-ground-penetrating-radar-data-and-glaciological-modeling-div.pdf#page=8,primary
+largest_glacier,19M Antarctic mainland (Peninsula),GTN-G region,7018,km2,Windnagel et al. 2022,"Seller Glacier, Fig. 4 printed label, 2002",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,19I Antarctic and Subantarctic islands,GTN-G region,5261,km2,Windnagel et al. 2022,"Thurston Island Glacier No. 1, Fig. 4 printed label, 1972",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,01 Alaska,GTN-G region,3363,km2,Windnagel et al. 2022,"Malaspina–Seward Glacier, Fig. 4 printed label, 2010",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,02 Western Canada and USA,GTN-G region,470,km2,Windnagel et al. 2022,"Klinaklini Glacier, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,03 Arctic Canada North,GTN-G region,3176,km2,Windnagel et al. 2022,"Wykeham Glacier South, Fig. 4 printed label, 1999",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,04 Arctic Canada South,GTN-G region,2771,km2,Windnagel et al. 2022,"Barnes Ice Cap South Dome N Slope Glacier, Fig. 4 printed label, 2002",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,05 Greenland periphery,GTN-G region,739,km2,Windnagel et al. 2022,"Tjalfe Glacier, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,06 Iceland,GTN-G region,1561,km2,Windnagel et al. 2022,"Skeidararjökull, Fig. 4 printed label, 2000",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,07 Svalbard and Jan Mayen,GTN-G region,1226,km2,Windnagel et al. 2022,"Storstraumbreen, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,08 Scandinavia,GTN-G region,55,km2,Windnagel et al. 2022,"Austerdalsisen, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,09 Russian Arctic,GTN-G region,1257,km2,Windnagel et al. 2022,"Moshnyj Glacier, Fig. 4 printed label, 2013",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,10 North Asia,GTN-G region,37,km2,Windnagel et al. 2022,"Potanin Glacier, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,11 Central Europe,GTN-G region,78,km2,Windnagel et al. 2022,"Grosser Aletsch Glacier, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,12 Caucasus and Middle East,GTN-G region,37,km2,Windnagel et al. 2022,"Bezengi Glacier, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,13 Central Asia,GTN-G region,700,km2,Windnagel et al. 2022,"Fedchenko Glacier, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,14 South Asia West,GTN-G region,926,km2,Windnagel et al. 2022,"Siachen Glacier, Fig. 4 printed label, 2006",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,15 South Asia East,GTN-G region,180,km2,Windnagel et al. 2022,"Yanong Glacier, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,16 Low latitudes,GTN-G region,16,km2,Windnagel et al. 2022,"Jancapampa Glacier, Fig. 4 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,17 Southern Andes,GTN-G region,1345,km2,Windnagel et al. 2022,"Pio XI Glacier, Fig. 4 printed label, 2007",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_glacier,18 New Zealand,GTN-G region,88,km2,Windnagel et al. 2022,"Tasman Glacier, Fig. 4 printed label, 2009",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,19M Antarctic mainland (Peninsula),GTN-G region,80852,km2,Windnagel et al. 2022,"Antarctic Peninsula ice body, Fig. 3 printed label, 2002",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,19I Antarctic and Subantarctic islands,GTN-G region,47486,km2,Windnagel et al. 2022,"Alexander Island Glacier Complex, Fig. 3 printed label, 1979–2001",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,01 Alaska,GTN-G region,30195,km2,Windnagel et al. 2022,"Malaspina–Seward Glacier Complex, Fig. 3 printed label, 1999–2010",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,02 Western Canada and USA,GTN-G region,905,km2,Windnagel et al. 2022,"Klinaklini Glacier Complex, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,03 Arctic Canada North,GTN-G region,19521,km2,Windnagel et al. 2022,"Northern Ellesmere Icefield, Fig. 3 printed label, 1999",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,04 Arctic Canada South,GTN-G region,6508,km2,Windnagel et al. 2022,"Penny Ice Cap, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,05 Greenland periphery,GTN-G region,9025,km2,Windnagel et al. 2022,"Flade Isblink Glacier Complex, Fig. 3 printed label, 2001",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,06 Iceland,GTN-G region,8092,km2,Windnagel et al. 2022,"Vatnajökull Ice Cap, Fig. 3 printed label, 1999",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,07 Svalbard and Jan Mayen,GTN-G region,8371,km2,Windnagel et al. 2022,"Asgardfonna–Balderfonna–Olaf V Glacier Complex, Fig. 3 printed label, 1961–2008",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,08 Scandinavia,GTN-G region,500,km2,Windnagel et al. 2022,"Jostedalsbreen Icefield, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,09 Russian Arctic,GTN-G region,20667,km2,Windnagel et al. 2022,"Severny Island Northern Ice Cap, Fig. 3 printed label, 2002–2015",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,10 North Asia,GTN-G region,137,km2,Windnagel et al. 2022,"Tavan Bogd Icefield, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,11 Central Europe,GTN-G region,214,km2,Windnagel et al. 2022,"Grosser Aletsch Glacier Complex, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,12 Caucasus and Middle East,GTN-G region,153,km2,Windnagel et al. 2022,"Bezengi Glacier Complex, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,13 Central Asia,GTN-G region,2786,km2,Windnagel et al. 2022,"Western Kunlun Icefield, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,14 South Asia West,GTN-G region,7401,km2,Windnagel et al. 2022,"Siachen Glacier Complex, Fig. 3 printed label, 1998–2010",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,15 South Asia East,GTN-G region,955,km2,Windnagel et al. 2022,"Yanong Glacier Complex, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,16 Low latitudes,GTN-G region,121,km2,Windnagel et al. 2022,"Vilcanota Complex, Fig. 3 printed label, outline date unspecified in figure",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,17 Southern Andes,GTN-G region,13326,km2,Windnagel et al. 2022,"Southern Patagonian Icefield, Fig. 3 printed label, 2000–2007",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+largest_complex,18 New Zealand,GTN-G region,249,km2,Windnagel et al. 2022,"Tasman Glacier Complex, Fig. 3 printed label, 1978–2009",https://user.geo.uzh.ch/mzemp/Docs/Windnagel_etal_JoG_2022.pdf,primary
+Mer_de_Glace_gate_speed,Tacul,cross section,140,m/yr,2003,Mer de Glace glacier and tributary,https://tc.copernicus.org/articles/14/3979/2020/tc-14-3979-2020.html,primary
+Mer_de_Glace_gate_speed,Leschaux,cross section,9,m/yr,2003,Mer de Glace glacier and tributary,https://tc.copernicus.org/articles/14/3979/2020/tc-14-3979-2020.html,primary
+Mer_de_Glace_gate_maximum_thickness,Tacul,cross section,360,m,2003,Mer de Glace glacier and tributary,https://tc.copernicus.org/articles/14/3979/2020/tc-14-3979-2020.html,primary
+Mer_de_Glace_gate_maximum_thickness,Leschaux,cross section,175,m,2003,Mer de Glace glacier and tributary,https://tc.copernicus.org/articles/14/3979/2020/tc-14-3979-2020.html,primary

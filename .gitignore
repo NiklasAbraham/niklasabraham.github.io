@@ -71,6 +71,8 @@ bin/ski_article/photos/n6.txt
 bin/ski_article/anatomy/single/out/
 bin/ski_article/anatomy/single/shots/
 bin/ski_article/anatomy/*/shots/
+# raw glacier outlines, ice thickness and speeds of other institutes (175 MB); sources in bin/ski_article/notes/86b_glacier_data.md
+bin/ski_article/notes/data/geo/
 
 # hugging-face-downloads post: draft preview, figure photographs, raw renders (regenerable)
 bin/hf_article/dev/post.html

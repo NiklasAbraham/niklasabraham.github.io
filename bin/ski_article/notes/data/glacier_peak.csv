@@ -1,0 +1,5 @@
+region,warming_C,peak_year,source_url,status
+RGI11,1.5,2035,https://zenodo.org/records/17371642/files/results_csv.zip,primary
+RGI11,2,2032,https://zenodo.org/records/17371642/files/results_csv.zip,primary
+RGI11,2.7,2033,https://zenodo.org/records/17371642/files/results_csv.zip,primary
+RGI11,4,2035,https://zenodo.org/records/17371642/files/results_csv.zip,primary
