@@ -139,11 +139,10 @@ energy-market post, whose scenes, map and concept cards it reuses: check both wh
 the anatomy chart style; draw a preview with `SKI_PLOTS=/tmp/x python3 bin/ski_article/plots.py <name>` (`plots_who.py` for the part on who skis, `maps_model.py` and `maps_guns.py` for the snow maps; the ten-year forecast is the snow model in `bin/ski_article/model/`, its map `assets/js/ski-ten.js`; the parts on measured snow, speed, the body and what people do on snow each have `plots_{measured,speed,body,what}.py`, `assets/js/ski-{…}.js` and `_sass/_ski_{…}.scss`). Count up `V` in
 `assets/js/ski-figs.js` and `?v=` in `sk-fig.html` and `sk-iso.html` when pictures or machines change: browsers keep them for a week.
 
-## Cartels-and-mafias post
-`_posts/2026-12-30-cartels-and-mafias.html` is generated: edit `bin/mafia_article/prose/*.md` and run `python3 bin/mafia_article/assemble.py --publish`
-(README there). Figures are inline SVG from `bin/mafia_article/figs.py` and `maps.py` in `_includes/mafia-article/`, the atlas is `assets/js/mafia-atlas.js`
-with `assets/mafia-article/atlas.json`, sources `_data/mafia_article/refs.yml` are written by the script (tags `{% include mf-ref.html k=… %}`). **A living person is
-named only where a court, a prosecutor, a sanctions list, the police or a public office has named them**, with the legal position and a date.
+## Cartels-and-mafias post (taken off the blog)
+Removed on 31 Dec 2026 on Niklas's word; do not publish it again. It is a report in Stuff now, and its working files are in the private ConceptsPlots
+repository (`070_research/research_notes/organised_crime_2026/blog_post/`). `_sass/_mafia_article.scss` stays: the Hugging Face post wears its cards
+and tables (`mfa`, `mf-card`, `mf-table`).
 
 ## Hugging-Face-downloads post
 `_posts/2026-12-30-hugging-face-downloads.html` is generated: edit `bin/hf_article/prose/*`, `figures.yml` or `data/refs.yml` and run

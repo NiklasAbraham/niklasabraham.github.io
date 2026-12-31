@@ -72,9 +72,6 @@ bin/ski_article/anatomy/single/out/
 bin/ski_article/anatomy/single/shots/
 bin/ski_article/anatomy/*/shots/
 
-# cartels-and-mafias post: draft preview (regenerable)
-bin/mafia_article/dev/post.html
-bin/mafia_article/thumb/raw/
 # hugging-face-downloads post: draft preview, figure photographs, raw renders (regenerable)
 bin/hf_article/dev/post.html
 bin/hf_article/dev/shots/

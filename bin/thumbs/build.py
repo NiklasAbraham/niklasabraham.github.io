@@ -165,12 +165,6 @@ def paperify():
     save(fig, "paperify")
 
 
-def mafia():
-    """Cartels and mafias: a banana container cut open, rendered by bin/mafia_article/thumb/render.sh container (the raw picture is not in git)."""
-    im = Image.open(ROOT / "bin/mafia_article/thumb/raw/container.png").convert("RGB")
-    im.resize((W, H), Image.LANCZOS).save(OUT / "cartels-and-mafias-2.webp", quality=84, method=6)
-
-
 def huggingface():
     """Hugging Face downloads: a download symbol in relief with the logo as a badge, rendered by bin/hf_article/thumb/render.sh badge (the raw picture is not in git)."""
     im = Image.open(ROOT / "bin/hf_article/thumb/raw/badge.png").convert("RGB")
@@ -183,7 +177,7 @@ def skiing():
     im.crop((0, y, w, y + w * H // W)).resize((W, H), Image.LANCZOS).save(OUT / "skiing.webp", quality=84, method=6)
 
 
-ALL = {f.__name__: f for f in (energy, food, budget, ai, oil, paperify, skiing, mafia, huggingface)}
-for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify", "skiing"]):  # mafia and huggingface only by name: they need the raw picture
+ALL = {f.__name__: f for f in (energy, food, budget, ai, oil, paperify, skiing, huggingface)}
+for name in (sys.argv[1:] or ["energy", "food", "budget", "ai", "oil", "paperify", "skiing"]):  # huggingface only by name: it needs the raw picture
     ALL[name]()
 print(sorted(p.name for p in OUT.iterdir()))

@@ -24,7 +24,7 @@ The site's own look, always, **never the look of the source** (26 Oct 2026). A p
 | With drawn machines (steel, skiing) | plots and maps in the anatomy chart style (28 Dec 2026): navy-grey solids, one navy item, colour only for heat. `~/code/FigKit/SKILL.md`, "Charts beside anatomy figures" |
 | Without them | the blue, warm and teal cards above |
 | 3D models | light ground, matt materials, soft light, the palette above, true proportions, a person 1.75 m tall for scale, cut open with a clean straight cut |
-| Thumbnail | 1200 x 800, light ground, **one real object of the post, cut open or caught at work**, in the look of steel, grid and mafia (30 Dec 2026). No dark painting, no stock-photo mood, no third world map. Look at it at card size in the real index beside its neighbours |
+| Thumbnail | 1200 x 800, light ground, **one real object of the post, cut open or caught at work**, in the look of steel, grid and Hugging Face (30 Dec 2026). No dark painting, no stock-photo mood, no third world map. Look at it at card size in the real index beside its neighbours |
 
 ## 3. The text
 
@@ -86,7 +86,7 @@ What went wrong with the ski boot: it stopped halfway out of the binding, its he
 ## 7. How a post is built
 
 - Folder `bin/<post>/`: `README.md`, `prose/`, `assemble.py` (draft in `dev/`, `--publish` writes the post), data scripts, `FIGURES.md`. Edit the prose, never
-  the generated post. Styles in `_sass/_<post>.scss`. Start by copying the newest folder that is closest in kind: steel for machines, mafia for people and maps.
+  the generated post. Styles in `_sass/_<post>.scss`. Start by copying the newest folder that is closest in kind: steel for machines; for people and maps the drug-trade pipeline in ConceptsPlots (`070_research/research_notes/organised_crime_2026/blog_post/`).
 - `dev/preview.sh` shows this post alone in seconds. Count up `?v=` when a script, model or picture changes: browsers keep them for a week.
 - Generated pictures stay out of git unless the page serves them; the script that makes them goes in.
 - Set `read_time` when figures sit in the text. No `|` inside `$$…$$`. Not `pinned`, the index is newest first.
