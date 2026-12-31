@@ -87,11 +87,11 @@ read_time: 65 # the word count would include the inlined map SVGs
 
 <h2 id="machine" data-rail="One machine"><span class="num">01</span>One machine, thousands of kilometres wide</h2>
 
-A water pipe can be half full. A gas pipeline is a store that lasts for hours. An alternating-current grid stores next to nothing: the electricity that a kettle in Freiburg uses is made while the kettle runs, and if nobody makes it, every generator in the network is braked a little. Since all of these generators turn in step, a grid behaves less like a network of roads and more like a single machine with thousands of shafts, coupled by magnetic force through the wires.
+A water pipe can be half full. A gas pipeline is a store that lasts for hours. An alternating-current grid stores next to nothing: the electricity that a kettle in Freiburg uses is made while the kettle runs, and if nobody makes it, every generator in the network is braked a little. The companion article follows [that second at the kettle](/blog/2026/power-plants/#kettle) step by step. Since all of these generators turn in step, a grid behaves less like a network of roads and more like a single machine with thousands of shafts, coupled by magnetic force through the wires.
 
 That one fact explains most of this article. It is why frequency matters, why a fault in northern Germany once switched off the light in Portugal, why Spain's collapse took seconds and its repair took most of a day, and why the question "will only Germany go dark?" has a physical answer before it has a political one.
 
-Three words will come back often. **Power** (watts, or gigawatts for a country) is how much is flowing right now. **Voltage** is the electrical pressure that pushes it, and it is a local property: it can be too high in Seville and normal in Madrid. **Frequency** is how fast the voltage swings back and forth, 50 times a second in Europe, and it is a shared property: it is the same from Lisbon to Istanbul, apart from tiny swings.
+Where the power comes from, plant by plant, is the subject of [How power plants work](/blog/2026/power-plants/). This article begins where the wires leave the plant. Three words will come back often. **Power** (watts, or gigawatts for a country) is how much is flowing right now. **Voltage** is the electrical pressure that pushes it, and it is a local property: it can be too high in Seville and normal in Madrid. **Frequency** is how fast the voltage swings back and forth, 50 times a second in Europe, and it is a shared property: it is the same from Lisbon to Istanbul, apart from tiny swings.
 
 {: .da-bridge}
 Before the physics, the parts. Grids come in a few types, and they can be sorted in four ways.
@@ -100,7 +100,7 @@ Before the physics, the parts. Grids come in a few types, and they can be sorted
 
 **By task and voltage.** The **transmission grid** moves large amounts of power over long distances at 220 kV and above. The **distribution grid** hands it out to customers, in Germany at 110 kV, around 20 kV and 0.4 kV. Many countries count a layer in between as **subtransmission**. The comparison with motorways and side streets is fair for the sizes; it fails for the traffic, because nobody steers a kilowatt-hour onto a route.
 
-{% include gr-fig.html src="energy-article/media/grid_overview.webp" kind="3D" title="The chain of voltages, from plant to socket" wide=true caption="Schematic, not to scale. The four voltage levels of the German grid: extra-high (violet), high (blue), medium (green), low (orange). The article on the <a href='/blog/2026/german-energy-market/#grid'>German energy market</a> walks through each of these stations in detail." %}
+{% include gr-fig.html src="energy-article/media/grid_overview.webp" kind="3D" title="The chain of voltages, from plant to socket" wide=true caption="Schematic, not to scale. The four voltage levels of the German grid: extra-high (violet), high (blue), medium (green), low (orange). The article on the <a href='/blog/2026/german-energy-market/#grid'>German energy market</a> walks through each of these stations in detail, and <a href='/blog/2026/power-plants/#way'>How power plants work</a> follows one kettle's current along the whole way." %}
 
 **By shape.** How the wires are connected decides who loses power when one of them fails.
 
@@ -125,11 +125,11 @@ The hardware that all of these share is a short list, and most of it stands in p
 
 $$\frac{P_{\text{loss}}}{P} = \frac{R\,P}{U^2\cos^2\varphi}$$
 
-Ten times the voltage means a hundredth of the relative loss. This is the whole reason for pylons.
+Ten times the voltage means a hundredth of the relative loss. This is the whole reason for pylons. The [loss calculator in the companion article](/blog/2026/power-plants/#stepup) shows how far a gigawatt gets at 27 kV and at 380 kV.
 
 {% include gr-fig.html src="energy-article/media/grid_line.webp" kind="3D" title="A 380 kV line" wide=true caption="Two circuits of three phases, each phase a bundle of conductors, with an earth wire on top against lightning. Schematic; spans shortened." %}
 
-**Transformers** change the voltage. The large ones between 380 and 110 kV weigh hundreds of tonnes, are built to order, and are the part of the grid that is hardest to replace. If several are destroyed at once, the wait is counted in months or longer, not days. Of all the parts, they decide how bad a physical attack can get.
+**Transformers** change the voltage; [how two coils do that](/blog/2026/power-plants/#stepup) is explained in the article on power plants. The large ones between 380 and 110 kV weigh hundreds of tonnes, are built to order, and are the part of the grid that is hardest to replace. If several are destroyed at once, the wait is counted in months or longer, not days. Of all the parts, they decide how bad a physical attack can get.
 
 **Substations** are the junctions. Their **circuit breakers** can interrupt the enormous current of a short circuit within a few cycles, and their **busbars** let the operator decide which lines are connected to which.
 
@@ -158,11 +158,11 @@ These are the parts. How they manage to run in step, without anyone keeping time
 
 <h2 id="phases" data-rail="Three phases"><span class="num">05</span>Three phases and a rotating field</h2>
 
-A generator is a magnet that turns inside a ring of coils. As a pole passes a coil, the voltage rises, falls, reverses and returns: one turn, one cycle. With one coil the power would pulse with every half turn, and the shaft would shake. So the ring holds three coils, a third of a turn apart, and each feeds its own wire. That is what the three conductors on a pylon are.
+A generator is a magnet that turns inside a ring of coils. You can [turn one by hand](/blog/2026/power-plants/#induction) in the companion article. As a pole passes a coil, the voltage rises, falls, reverses and returns: one turn, one cycle. With one coil the power would pulse with every half turn, and the shaft would shake. So the ring holds three coils, a third of a turn apart, and each feeds its own wire. That is what the three conductors on a pylon are.
 
 {% include gr.html kind="phases" title="Three waves, <em>one turning field</em>" caption="Pull the slider or let it run. The three voltages add up to zero at every moment, so a balanced system needs no return wire, and the total power is constant although each phase pulses. Three coils fed with these currents make a magnetic field that turns: put a piece of metal inside and it follows. That is an electric motor." %}
 
-Three phases do three things at once. The power is smooth. The return currents cancel, so three wires do the work that would otherwise take six. And three coils fed from the grid produce a **rotating magnetic field**, which is all a simple motor needs. It also works in reverse: a generator connected to a live grid is held by that field as if by a spring. Push its shaft harder and it runs a few degrees ahead and delivers power. Brake it and it lags and draws power. In normal operation it cannot run at a speed of its own.
+Three phases do three things at once. The power is smooth. The return currents cancel, so three wires do the work that would otherwise take six. And three coils fed from the grid produce a **rotating magnetic field**, which is all a simple motor needs. It also works in reverse: a generator connected to a live grid is held by that field as if by a spring. Push its shaft harder and it runs a few degrees ahead and delivers power. Brake it and it lags and draws power. In normal operation it cannot run at a speed of its own. How a plant is [brought into step and connected](/blog/2026/power-plants/#sync) can be tried out in the article on power plants.
 
 If the push becomes too great, the spring snaps. The machine slips past the field, currents swing violently, and protection disconnects it. This is called **loss of synchronism**, and it can happen between two halves of a continent as well as between one machine and the grid. It happened to Spain at 12:33:19.
 
@@ -192,7 +192,7 @@ A line does both. With little load the electric field wins and the line produces
 
 {% include gr.html kind="line" title="A long line, <em>empty and full</em>" caption="Computed from the equations of a lossless overhead line, 380 kV at the sending end, natural load 580 MW, no compensation. Set the load to zero and lengthen the line: the voltage at the far end climbs above the permitted range. This is the Ferranti effect, first noticed on a cable in London around 1890. Then add load until the voltage collapses." %}
 
-Frequency can be repaired from anywhere. Voltage must be repaired on the spot, because reactive power does not travel well. The tools are generators, whose excitation can be turned up or down; coils and capacitors that are switched in; and power electronics. If a region has too few of them, it does not help that there are plenty elsewhere.
+Frequency can be repaired from anywhere. Voltage must be repaired on the spot, because reactive power does not travel well. The tools are generators, whose [excitation](/blog/2026/power-plants/#generator) can be turned up or down; coils and capacitors that are switched in; and power electronics. If a region has too few of them, it does not help that there are plenty elsewhere.
 
 <h2 id="flows" data-rail="Power flows"><span class="num">08</span>Power takes every path at once</h2>
 
@@ -206,7 +206,7 @@ The defence against surprises is the **(n−1) rule**: at every moment the grid 
 
 {% include gr-fig.html src="grid-article/media/grid_machine.webp" kind="3D" title="Two ways to make the same three phases" wide=true caption="Left, a synchronous machine cut open: a rotating electromagnet inside three sets of coils, and the mass on its shaft. Right, a battery and an inverter, which cuts direct current into pieces and assembles them into the same three waves. Schematic." %}
 
-Everything so far was built around heavy rotating machines. Solar panels, batteries and most modern wind turbines are connected through **inverters**, which assemble the waves electronically. They differ in three ways that matter.
+Everything so far was built around heavy rotating machines. Solar panels, batteries and most modern wind turbines are connected through **inverters**, which assemble the waves electronically. [How switches build a wave](/blog/2026/power-plants/#inverter) is shown step by step in the companion article. They differ in three ways that matter.
 
 - **No mass.** An inverter has no inertia unless it is programmed to imitate it and has energy at hand to do so.
 - **Little fault current.** A synchronous machine pushes five to six times its rated current into a short circuit, and the relays use that surge to recognise the fault. A typical inverter manages about 1.5 times before it must protect its transistors{% include gr-ref.html k="p-fault" %}.
@@ -266,7 +266,7 @@ Size buys two things. A large area barely notices the loss of one power plant, a
 
 <h2 id="last-mile" data-rail="The last mile"><span class="num">13</span>The last hundred metres</h2>
 
-The differences continue up to the socket. A **European** street is fed from one transformer of a few hundred kilowatts, with a three-phase 230/400-volt cable to which dozens or hundreds of homes are connected{% include gr-ref.html k="p-lv" %}. In **North America** 7,200 or so volts run along the street on poles, and a grey can on every few poles serves six to ten customers{% include gr-ref.html k="p-customer" %} with a single phase, split into 120 volts for lamps and 240 for the dryer{% include gr-ref.html k="p-split" %}. The low voltage cannot carry power far, so the transformer has to come close.
+The differences continue up to the socket. A **European** street is fed from one transformer of a few hundred kilowatts, with a three-phase 230/400-volt cable to which dozens or hundreds of homes are connected{% include gr-ref.html k="p-lv" %}. Why the same cable gives [both 230 and 400 volts](/blog/2026/power-plants/#socket) is explained in the article on power plants. In **North America** 7,200 or so volts run along the street on poles, and a grey can on every few poles serves six to ten customers{% include gr-ref.html k="p-customer" %} with a single phase, split into 120 volts for lamps and 240 for the dryer{% include gr-ref.html k="p-split" %}. The low voltage cannot carry power far, so the transformer has to come close.
 
 Neither is wrong. The European way needs fewer transformers and gives every house three phases, enough for a strong car charger. The American way is cheap for scattered houses. What makes the visible difference is burial. About 84 % of all German circuits are cables, counting every voltage level{% include gr-ref.html k="p-german-cables" %}; in the United States some 18 % of distribution lines were underground in 2009, the last broad count{% include gr-ref.html k="p-eia-ug" %}. Trees, ice and hurricanes do the rest.
 
@@ -323,7 +323,7 @@ The federal government bought its way in through the state bank KfW, last with T
 
 **The queue.** A new kind of customer is waiting at the door. By autumn 2025 the four operators had 545 applications from large batteries with 211 GW together{% include gr-ref.html k="e-batt" %}, almost three times Germany's peak demand of 74.8 GW{% include gr-ref.html k="e-monitor" %}. Most will never be built. Since April 2026 the operators no longer serve whoever comes first but whoever is furthest along.
 
-**The missing mass.** The last nuclear plants closed in April 2023{% include gr-ref.html k="e-exit" %} and coal is on the way out, and with them go inertia and voltage control. Three things replace them. **Synchronous condensers** are generators without a turbine. A **grid booster**, a battery of 250 MW under construction in Kupferzell, will step in for a failed line so that the lines beside it can be loaded more in normal operation{% include gr-ref.html k="e-boost" %}. And since 22 January 2026 the operators pay a fixed price for inertia, from machines or from batteries that form the grid{% include gr-ref.html k="e-inertia" %}. For high-voltage batteries above 10 MW that ability is mandatory since December 2026, with a transition period{% include gr-ref.html k="e-forming" %}. What used to come free with every power plant now has a price.
+**The missing mass.** The [last nuclear plants](/blog/2026/power-plants/#nuclear-germany) closed in April 2023{% include gr-ref.html k="e-exit" %} and [coal is on the way out](/blog/2026/power-plants/#numbers-exit), and with them go inertia and voltage control. Three things replace them. **Synchronous condensers** are generators without a turbine. A **grid booster**, a battery of 250 MW under construction in Kupferzell, will step in for a failed line so that the lines beside it can be loaded more in normal operation{% include gr-ref.html k="e-boost" %}. And since 22 January 2026 the operators pay a fixed price for inertia, from machines or from batteries that form the grid{% include gr-ref.html k="e-inertia" %}. For high-voltage batteries above 10 MW that ability is mandatory since December 2026, with a transition period{% include gr-ref.html k="e-forming" %}. What used to come free with every power plant now has a price.
 
 <h2 id="rules" data-rail="Who regulates it"><span class="num">16</span>Who writes the rules</h2>
 
@@ -522,9 +522,9 @@ The way out is a small number of plants that can start on their own, called **bl
 
 {% include gr-fig.html src="grid-article/media/grid_blackstart.webp" kind="3D" title="The chain of a restart" wide=true caption="A pumped-storage or hydro plant starts with its own batteries and stored water. It makes one line live, the line feeds the pumps of a large plant, and once that is running, districts are switched in one by one. Schematic, not to scale." %}
 
-- **Hydro and pumped storage** are the best starters. Opening the gates and exciting the generator takes only 0.5 to 1 % of rated power, which a battery or a small diesel can provide{% include gr-ref.html k="r-ornl" %}. The energy is in the water, already uphill.
+- **Hydro and [pumped storage](/blog/2026/power-plants/#pumped)** are the best starters. Opening the gates and exciting the generator takes only 0.5 to 1 % of rated power, which a battery or a small diesel can provide{% include gr-ref.html k="r-ornl" %}. The energy is in the water, already uphill.
 - **Gas turbines** need 1.5 to 2 %, usually from a diesel engine{% include gr-ref.html k="r-ornl" %}.
-- **Coal and nuclear plants** cannot do it alone. A reactor needs outside power for its safety systems first of all, and the International Atomic Energy Agency considers a restart within 24 hours of a trip unlikely{% include gr-ref.html k="r-iaea" %}. One reason is xenon, a fission product that swallows neutrons and peaks around ten hours after a shutdown{% include gr-ref.html k="r-xe" %}.
+- **Coal and nuclear plants** cannot do it alone. A reactor needs outside power for its safety systems first of all, and the International Atomic Energy Agency considers a restart within 24 hours of a trip unlikely{% include gr-ref.html k="r-iaea" %}. One reason is xenon, a fission product that swallows neutrons and peaks around ten hours after a shutdown{% include gr-ref.html k="r-xe" %}. The article on power plants explains [how a reactor is controlled](/blog/2026/power-plants/#nuclear-control) and [why it must be cooled even when it is off](/blog/2026/power-plants/#nuclear-safety).
 - **Ordinary wind and solar plants** wait for a grid they can follow. With grid-forming control they can start one: a Scottish wind farm of 69 MW did so in a trial in 2020{% include gr-ref.html k="r-ders" %}, and a battery of 8 MW in 2023{% include gr-ref.html k="r-red" %}.
 
 There are two strategies, and European law requires every transmission operator to have a plan for both{% include gr-ref.html k="r-ncer" %}. **Top-down** means that a neighbour who still has power energises a line across the border. **Bottom-up** means that islands are started inside the dark area and later joined. Neighbours are obliged to help unless they would endanger themselves.

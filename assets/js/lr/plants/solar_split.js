@@ -1,0 +1,4 @@
+export default async function (el, K) { const { c, mix } = K, box = K.h('div', {}); el.append(box);
+  const P = [['Too weak for silicon (infrared), passes through', 19, mix(c.b, '#ffffff', 0.45)], ['Surplus energy of strong photons, becomes heat', 33, c.b], ['Other losses: recombination, voltage, reflection, wiring', 25, mix(c.ink, '#ffffff', 0.55)], ['Electricity from an average module', 23, c.a]];
+  K.fit(box, (W) => { const n = W < 560, sv = K.s('svg', { viewBox: `0 0 ${W} 54`, width: '100%', role: 'img', 'aria-label': 'Shares of sunlight' }); let x = 0; P.forEach(([t, v, col]) => { const w = (v / 100) * W; sv.append(K.tip(K.s('rect', { x, y: 4, width: w - 2, height: 46, fill: col }), `${v} %\n${t}`), K.txt(x + w / 2, 27, v + ' %', { a: 'middle', w: 700, size: 15, c: col === P[0][2] ? c.ink : '#ffffff' })); x += w; }); box.replaceChildren(sv, K.key(P.map((p) => [p[0], p[2]]))); });
+}

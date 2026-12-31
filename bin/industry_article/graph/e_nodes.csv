@@ -1,0 +1,58 @@
+id,type,name,parent,state,place,lat,lon,founded,ended,employees,revenue_eur_m,year,sector,wikidata,lei,note,src
+state:BW,state,Baden-Württemberg,,BW,,,,,,,,,,,,state of Germany,ekba
+state:BY,state,Bayern,,BY,,,,,,,,,,,,state of Germany,ekba
+state:BE,state,Berlin,,BE,,,,,,,,,,,,state of Germany,ekba
+state:BB,state,Brandenburg,,BB,,,,,,,,,,,,state of Germany,ekba
+state:HB,state,Bremen,,HB,,,,,,,,,,,,state of Germany,ekba
+state:HH,state,Hamburg,,HH,,,,,,,,,,,,state of Germany,ekba
+state:HE,state,Hessen,,HE,,,,,,,,,,,,state of Germany,ekba
+state:MV,state,Mecklenburg-Vorpommern,,MV,,,,,,,,,,,,state of Germany,ekba
+state:NI,state,Niedersachsen,,NI,,,,,,,,,,,,state of Germany,ekba
+state:NW,state,Nordrhein-Westfalen,,NW,,,,,,,,,,,,state of Germany,ekba
+state:RP,state,Rheinland-Pfalz,,RP,,,,,,,,,,,,state of Germany,ekba
+state:SL,state,Saarland,,SL,,,,,,,,,,,,state of Germany,ekba
+state:SN,state,Sachsen,,SN,,,,,,,,,,,,state of Germany,ekba
+state:ST,state,Sachsen-Anhalt,,ST,,,,,,,,,,,,state of Germany,ekba
+state:SH,state,Schleswig-Holstein,,SH,,,,,,,,,,,,state of Germany,ekba
+state:TH,state,Thüringen,,TH,,,,,,,,,,,,state of Germany,ekba
+org:zeiss-smt,company,Carl Zeiss SMT,org:zeiss,BW,Oberkochen,48.785,10.105,,,,6140,2026,sector:optics,,,optics for lithography; financial year to Sept 2026,eoptics
+org:zeiss,group,Carl Zeiss,,BW,Oberkochen,48.785,10.105,,,47400,13100,2026,sector:optics,,,,ezeiss
+org:trumpf,group,Trumpf,,BW,Ditzingen,48.826,9.067,,,,,,sector:machines,,,,etrumpf
+org:asml,group,ASML,,,Veldhoven,51.41,5.42,,,,,2025,sector:machines,,,region:netherlands,easml
+org:asml-berlin,company,ASML Berlin,org:asml,BE,Berlin,52.43,13.46,,,1729,470.6,2025,sector:optics,,,,easmlb
+site:zeiss-smt-wetzlar,site,Zeiss SMT Wetzlar,org:zeiss-smt,HE,Wetzlar,50.555,8.5,,,,,,sector:optics,,,,ezeiss
+site:zeiss-smt-rossdorf,site,Zeiss SMT Roßdorf,org:zeiss-smt,HE,Roßdorf,49.86,8.76,,,,,,sector:optics,,,,ezeiss
+site:zeiss-smt-jena,site,Zeiss SMT Jena,org:zeiss-smt,TH,Jena,50.93,11.59,,,,,,sector:optics,,,,ezeiss
+site:zeiss-smt-oberkochen,site,Zeiss SMT Oberkochen,org:zeiss-smt,BW,Oberkochen,48.785,10.105,,,,,,sector:optics,,,,ezeiss
+org:catl,group,CATL,,,Ningde,26.66,119.55,,,,,,sector:batteries,,,region:china,ecatl
+site:catl-arnstadt,site,CATL Arnstadt,org:catl,TH,Arnstadt,50.86,10.98,,,1700,,2025,sector:batteries,,,,ecatl
+org:audi,company,Audi,org:volkswagen,BY,Ingolstadt,48.79,11.42,,,,,,sector:cars,,,,eaudin
+site:audi-ingolstadt,site,Audi Ingolstadt,org:audi,BY,Ingolstadt,48.79,11.42,,,,,,sector:cars,,,,eaudig
+site:audi-neckarsulm,site,Audi Neckarsulm,org:audi,BW,Neckarsulm,49.195,9.225,,,15509,,2025,sector:cars,,,181454 cars in 2025,eaudin
+org:porsche,company,Porsche,org:volkswagen,BW,Stuttgart,48.834,9.152,,,,,,sector:cars,,,,ecatl
+site:porsche-leipzig,site,Porsche Leipzig,org:porsche,SN,Leipzig,51.41,12.29,,,,,,sector:cars,,,,ecatl
+org:bmw,group,BMW,,BY,Munich,48.177,11.557,,,,,,sector:cars,,,,etek
+site:bmw-leipzig,site,BMW Leipzig,org:bmw,SN,Leipzig,51.405,12.445,,,,,,sector:cars,,,,etek
+site:bmw-dingolfing,site,BMW Dingolfing,org:bmw,BY,Dingolfing,48.63,12.48,,,,,,sector:cars,,,,etek
+site:bmw-regensburg,site,BMW Regensburg,org:bmw,BY,Regensburg,49.0,12.17,,,,,,sector:cars,,,,etek
+org:thyssenkrupp-steel,company,Thyssenkrupp Steel,org:thyssenkrupp,NW,Duisburg,51.49,6.73,,,,,,sector:steel,,,,etks
+org:surventis,company,Surventis (formerly BASF Coatings),,NW,Münster,51.89,7.64,,,,,2026,sector:chemicals,,,"BASF holds 40 %, Carlyle the majority since 30 June 2026",ebasf
+org:basf,group,BASF,,RP,Ludwigshafen,49.5,8.43,,,,,,sector:chemicals,,,,ebasf
+org:esmc,company,ESMC,org:tsmc,SN,Dresden,51.13,13.73,,,,,2026,sector:chips,,,mass production planned for the end of 2027,eesmc
+org:tsmc,group,TSMC,,,Hsinchu,24.77,121.01,,,,,,sector:chips,,,region:taiwan,eesmc
+org:infineon,group,Infineon,,BY,Neubiberg,48.08,11.64,,,,,,sector:chips,,,,eesmc
+org:nxp,group,NXP,,,Eindhoven,51.41,5.45,,,,,,sector:chips,,,region:netherlands,eesmc
+org:robert-bosch,group,Bosch,,BW,Gerlingen,48.8,9.06,,,,,,sector:car-parts,,,,ebosch
+org:zf-friedrichshafen,group,ZF,,BW,Friedrichshafen,47.66,9.49,,,,,,sector:car-parts,,,,ezf
+site:zf-friedrichshafen-schweinfurt,site,ZF Schweinfurt,org:zf-friedrichshafen,BY,Schweinfurt,50.04,10.22,,,10000,,2025,sector:car-parts,,,just under 10000,ezfs
+site:zf-friedrichshafen-friedrichshafen,site,ZF Friedrichshafen,org:zf-friedrichshafen,BW,Friedrichshafen,47.66,9.49,,,9000,,2025,sector:car-parts,,,about 9000,ezf
+site:robert-bosch-feuerbach,site,Bosch Feuerbach,org:robert-bosch,BW,Stuttgart,48.81,9.16,1909,,,,,sector:car-parts,,,,ebosch
+site:robert-bosch-bamberg,site,Bosch Bamberg,org:robert-bosch,BY,Bamberg,49.9,10.92,,,,,,sector:car-parts,,,fuel-cell stacks for Feuerbach,ebosch
+org:daimler-buses,company,Daimler Buses,org:daimler-truck,BW,Leinfelden-Echterdingen,48.69,9.16,,,,,,sector:vehicles,,,,ebus
+site:daimler-buses-mannheim,site,Daimler Buses Mannheim,org:daimler-buses,BW,Mannheim,49.52,8.49,,,3300,,2023,sector:vehicles,,,city buses,ebus
+site:daimler-buses-neu-ulm,site,Daimler Buses Neu-Ulm,org:daimler-buses,BY,Neu-Ulm,48.37,10.03,,,,,,sector:vehicles,,,coaches,ebus
+org:mercedes-benz-group,group,Mercedes-Benz,,BW,Stuttgart,48.79,9.23,,,,,,sector:cars,,,,eschuon
+site:mercedes-benz-group-sindelfingen,site,Mercedes-Benz Sindelfingen,org:mercedes-benz-group,BW,Sindelfingen,48.7,9.0,,,,,,sector:cars,,,,eschuon
+org:knds,group,KNDS,,,Amsterdam,52.37,4.9,,,,,2026,sector:defence,,,"region:netherlands; tank maker, works in Munich and France",eknds
+own:germany,owner_state,Federal Republic of Germany (through KfW),,,,,,,,,,,,,,,eknds
+own:france,owner_state,French Republic,,,,,,,,,,,,,,,eknds

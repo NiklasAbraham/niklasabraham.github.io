@@ -1,0 +1,13 @@
+const CL = [['5', 'over 230 km/h'], ['4', '161 to 230'], ['3', '121 to 160'], ['2', '81 to 120'], ['1', 'up to 80'], ['0', 'not recorded']];
+export default async function (el, K) {
+  const { h, s, c, mix } = K, D = await K.json('10_net.json'), col = { 5: c.a, 4: mix(c.a, c.d, 0.6), 3: c.b, 2: mix(c.b, '#ffffff', 0.38), 1: mix(c.ink, '#ffffff', 0.5), 0: '#c5bfc0' }, wd = { 5: 2.6, 4: 2.1, 3: 1.5, 2: 1.1, 1: 0.9, 0: 0.7 }; let mode = 'v', on = new Set(CL.map((x) => x[0])), wire = new Set(['1', '0']);
+  const top = K.row(K.seg([['v', 'Speed'], ['e', 'Overhead wire']], (k) => { mode = k; chips(); paint(); })), cb = h('div', {}), mb = h('div', {}), out = K.readout(); el.append(top, cb, mb, out);
+  const m = await K.map(mb, { fit: 'de' }), P = {};
+  D.l.forEach(([v, e, o]) => { let x = 0, y = 0, d = ''; for (let i = 0; i < o.length; i += 2) { x += o[i]; y += o[i + 1]; const p = m.project([x / 1000, y / 1000]); d += (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1); } const k = v + '' + e; P[k] = (P[k] || '') + d; });
+  const E = {}; Object.keys(P).sort().forEach((k) => { E[k] = s('path', { d: P[k], fill: 'none', 'vector-effect': 'non-scaling-stroke', 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }); m.g.append(E[k]); });
+  const cities = [['Berlin', 13.4, 52.52], ['Hamburg', 10, 53.55], ['Munich', 11.56, 48.14], ['Cologne', 6.96, 50.94], ['Frankfurt', 8.66, 50.11], ['Stuttgart', 9.18, 48.78], ['Leipzig', 12.38, 51.34], ['Hanover', 9.74, 52.38], ['Nuremberg', 11.08, 49.45]], T = cities.map(([n, a, b]) => { const p = m.project([a, b]), g = s('g', {}, s('circle', { r: 3, fill: c.ink, stroke: '#fff' }), K.txt(6, -8, n, { size: 12.5, w: 600, halo: true })); g.p = p; m.g.append(g); return g; });
+  m.onzoom((k) => T.forEach((g) => g.setAttribute('transform', `translate(${g.p[0]} ${g.p[1]}) scale(${1 / k})`)));
+  function chips() { cb.replaceChildren(mode === 'v' ? K.chips(CL.map(([k, l]) => [k, l, col[k]]), (S) => { on = S; paint(); }, { value: [...on] }) : K.chips([['1', 'with a wire', c.a], ['0', 'without, diesel or battery', c.b]], (S) => { wire = S; paint(); }, { value: [...wire] })); }
+  function paint() { for (const k in E) { const [v, e] = k, show = mode === 'v' ? on.has(v) : wire.has(e); E[k].setAttribute('stroke', mode === 'v' ? col[v] : e === '1' ? c.a : c.b); E[k].setAttribute('stroke-width', mode === 'v' ? wd[v] : e === '1' ? 1.5 : 1.2); E[k].style.display = show ? '' : 'none'; } out.set(mode === 'v' ? 'The fastest lines run between a few big cities. The rest is a web of older lines, most of them for 160 km/h or less.' : 'DB group, end of 2024: <b>20,872 of 33,478 km</b> of route had a wire, 62 %. The gaps lie mostly on branch lines.'); }
+  chips(); paint();
+}

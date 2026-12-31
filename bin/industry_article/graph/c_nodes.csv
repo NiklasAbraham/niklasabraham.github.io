@@ -1,0 +1,708 @@
+id,type,name,parent,state,place,lat,lon,founded,ended,employees,revenue_eur_m,year,sector,wikidata,lei,note,src
+org:mercedes-benz-ag,company,Mercedes-Benz AG,org:mercedes-benz-group,,,,,,,,,,sector:automotive,,,,Cmbsin
+org:accumotive,company,Accumotive,org:mercedes-benz-ag,,,,,,,,,,sector:automotive,,,,Cmbkam
+org:mdc-power,company,MDC Power,org:mercedes-benz-ag,,,,,,,,,,sector:automotive,,,,Cmbkoe
+org:mercedes-amg,company,Mercedes-AMG,org:mercedes-benz-ag,,,,,,,,,,sector:automotive,,,,Cmbaff
+org:daimler-truck-ag,company,Daimler Truck AG,org:daimler-truck,,,,,,,,,,sector:automotive,,,,Cprtr
+org:daimler-buses,company,Daimler Buses,org:daimler-truck,,,,,,,,,,sector:automotive,,,,Cprtr
+org:bmw-ag,company,BMW AG,org:bmw-group,,,,,,,,,,sector:automotive,,,,Cprtr
+org:rolls-royce-motor-cars,company,Rolls-Royce Motor Cars,org:bmw-group,,,,,,,,,,sector:automotive,,,,Cwiki_bmw
+org:volkswagen-ag,company,Volkswagen AG,org:volkswagen,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:volkswagen-sachsen,company,Volkswagen Sachsen,org:volkswagen-ag,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:volkswagen-osnabrueck,company,Volkswagen Osnabrück,org:volkswagen-ag,,,,,,,,,,sector:automotive,,,,Cosna
+org:powerco,company,PowerCo,org:volkswagen-ag,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:sitech,company,Sitech,org:volkswagen-ag,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:audi,company,Audi,org:volkswagen,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:lamborghini,company,Lamborghini,org:audi,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:ducati,company,Ducati,org:audi,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:bentley,company,Bentley,org:audi,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:porsche-ag,company,Porsche AG,org:volkswagen,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:skoda-auto,company,Škoda Auto,org:volkswagen,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:seat,company,Seat and Cupra,org:volkswagen,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:man-truck-bus,company,MAN Truck & Bus,org:traton,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:scania,company,Scania,org:traton,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:everllence,company,Everllence (formerly MAN Energy Solutions),org:volkswagen,,,,,,,,,,sector:machinery,,,,Cwiki_volkswagen-ag
+org:opel,company,Opel,org:stellantis,,,,,,,,,,sector:automotive,,,,Cprtr
+org:ford-werke,company,Ford-Werke,org:ford,,,,,,,,,,sector:automotive,,,,Cprtr
+org:tesla-manufacturing-brandenburg,company,Tesla Manufacturing Brandenburg,org:tesla,,,,,,,,,,sector:automotive,,,,Cprtr
+org:robert-bosch-gmbh,company,Robert Bosch GmbH,org:robert-bosch,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:bosch-rexroth,company,Bosch Rexroth,org:robert-bosch,,,,,,,,,,sector:machinery,,,,Cprtr
+org:bsh,company,BSH Hausgeräte,org:robert-bosch,,,,,,,,,,sector:appliances,,,,Cwiki_bsh-hausgeraete
+org:zf,company,ZF Friedrichshafen,org:zf-friedrichshafen,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:continental-ag,company,Continental,org:continental,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:aumovio,company,Aumovio,org:aumovio-se,,,,,,,,,,sector:automotive-supplier,,,,Cwiki_aumovio
+org:schaeffler-ag,company,Schaeffler,org:schaeffler,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:mahle-gmbh,company,Mahle,org:mahle,,,,,,,,,,sector:automotive-supplier,,,,Cwiki_mahle
+org:siemens-ag,company,Siemens AG,org:siemens,,,,,,,,,,sector:electrical,,,,Csiam
+org:siemens-mobility,company,Siemens Mobility,org:siemens,,,,,,,,,,sector:rail,,,,Csiloc
+org:siemens-energy-de,company,Siemens Energy,org:siemens-energy,,,,,,,,,,sector:electrical,,,,Cprtr
+org:siemens-gamesa,company,Siemens Gamesa,org:siemens-energy,,,,,,,,,,sector:electrical,,,,Cwtown
+org:siemens-healthineers-ag,company,Siemens Healthineers,org:siemens-healthineers,,,,,,,,,,sector:medical,,,,Cwiki_siemens-healthineers
+org:trumpf,company,Trumpf,,,,,,,,,,,sector:machinery,,,,Cwiki_trumpf
+org:dmg-mori-ag,company,DMG Mori,org:dmg-mori,,,,,,,,,,sector:machinery,,,,Cwiki_dmg-mori-aktiengesellschaft
+org:kuka-ag,company,Kuka,org:kuka,,,,,,,,,,sector:machinery,,,,Cwiki_kuka
+org:festo-ag,company,Festo,org:festo,,,,,,,,,,sector:machinery,,,,Cwiki_festo
+org:liebherr-group,company,Liebherr,org:liebherr,,,,,,,,,,sector:machinery,,,,Cwiki_liebherr
+org:voith-group,company,Voith,org:voith,,,,,,,,,,sector:machinery,,,,Cprtr
+org:krones-ag,company,Krones,org:krones,,,,,,,,,,sector:machinery,,,,Cprtr
+org:claas-group,company,Claas,org:claas,,,,,,,,,,sector:machinery,,,,Cwiki_claas
+org:stihl-group,company,Stihl,org:stihl,,,,,,,,,,sector:machinery,,,,Cwiki_stihl
+org:kaercher,company,Kärcher,,,,,,,,,,,sector:machinery,,,,Cwiki_kaercher
+org:sew-eurodrive,company,SEW-Eurodrive,,,,,,,,,,,sector:machinery,,,,Cwiki_sew-eurodrive
+org:phoenix-contact,company,Phoenix Contact,,,,,,,,,,,sector:electrical,,,,Cwiki_phoenix-contact
+org:harting,company,Harting,,,,,,,,,,,sector:electrical,,,,Cprtr
+org:weidmueller,company,Weidmüller,,,,,,,,,,,sector:electrical,,,,Cprtr
+org:beckhoff,company,Beckhoff Automation,,,,,,,,,,,sector:electrical,,,,Cwiki_beckhoff-automation
+org:wago,company,Wago,,,,,,,,,,,sector:electrical,,,,Cwiki_wago
+org:miele-cie,company,Miele,org:miele,,,,,,,,,,sector:appliances,,,,Cprtr
+org:basf-se,company,BASF SE,org:basf,,,,,,,,,,sector:chemicals,,,,Cbasf
+org:bayer-ag,company,Bayer,org:bayer,,,,,,,,,,sector:pharmaceuticals,,,,Cwiki_bayer-ag
+org:evonik,company,Evonik,org:evonik-industries,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:covestro-ag,company,Covestro,org:covestro,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:merck-kgaa,company,Merck KGaA,org:merck,,,,,,,,,,sector:pharmaceuticals,,,,Cprtr
+org:wacker-chemie,company,Wacker Chemie,,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:lanxess-ag,company,Lanxess,org:lanxess,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:boehringer,company,Boehringer Ingelheim,org:boehringer-ingelheim,,,,,,,,,,sector:pharmaceuticals,,,,Cprtr
+org:henkel-kgaa,company,Henkel,org:henkel,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:beiersdorf-ag,company,Beiersdorf,org:beiersdorf,,,,,,,,,,sector:consumer,,,,Cprtr
+org:thyssenkrupp-steel,company,thyssenkrupp Steel Europe,org:thyssenkrupp,,,,,,,,,,sector:steel,,,,Cprtr
+org:tkms,company,TKMS,org:tkms-group,,,,,,,,,,sector:defence,,,,Cprtr
+org:salzgitter-ag,company,Salzgitter,org:salzgitter,,,,,,,,,,sector:steel,,,,Cprtr
+org:arcelormittal-de,company,ArcelorMittal Germany,org:arcelormittal,,,,,,,,,,sector:steel,,,,Cprtr
+org:saarstahl-group,company,Saarstahl and Dillinger,org:shs-stahl-holding-saar,,,,,,,,,,sector:steel,,,,Cprtr
+org:aurubis-ag,company,Aurubis,org:aurubis,,,,,,,,,,sector:metals,,,,Cprtr
+org:infineon-ag,company,Infineon,org:infineon,,,,,,,,,,sector:semiconductors,,,,Cprtr
+org:globalfoundries-dresden,company,GlobalFoundries Dresden,org:globalfoundries,,,,,,,,,,sector:semiconductors,,,,Cprtr
+org:esmc,company,ESMC,org:tsmc,,,,,,,,,,sector:semiconductors,,,,Cesmc
+org:x-fab-group,company,X-Fab,org:x-fab,,,,,,,,,,sector:semiconductors,,,,Cwiki_x-fab
+org:zeiss,company,Carl Zeiss,org:carl-zeiss,,,,,,,,,,sector:optics,,,,Cprtr
+org:airbus-de,company,Airbus,org:airbus,,,,,,,,,,sector:aerospace,,,,Cairbus
+org:mtu-aero,company,MTU Aero Engines,org:mtu-aero-engines,,,,,,,,,,sector:aerospace,,,,Cprtr
+org:rolls-royce-power-systems,company,Rolls-Royce Power Systems (mtu),org:rolls-royce,,,,,,,,,,sector:machinery,,,,Cwiki_rolls-royce-power-systems
+org:rolls-royce-deutschland,company,Rolls-Royce Deutschland,org:rolls-royce,,,,,,,,,,sector:aerospace,,,,Cwiki_rolls-royce-deutschland
+org:rheinmetall-ag,company,Rheinmetall,org:rheinmetall,,,,,,,,,,sector:defence,,,,Cwiki_rheinmetall
+org:knds-deutschland,company,KNDS Deutschland,org:knds,,,,,,,,,,sector:defence,,,,Cwiki_knds-deutschland
+org:hensoldt-ag,company,Hensoldt,org:hensoldt,,,,,,,,,,sector:defence,,,,Cwiki_hensoldt
+org:thales-de,company,Thales Deutschland,org:thales,,,,,,,,,,sector:defence,,,,Cwiki_thales-group
+org:diehl-group,company,Diehl,org:diehl,,,,,,,,,,sector:defence,,,,Cwiki_diehl
+org:bbraun,company,B. Braun,org:b-braun,,,,,,,,,,sector:medical,,,,Cwiki_b-braun-melsungen
+org:aesculap,company,Aesculap,org:b-braun,,,,,,,,,,sector:medical,,,,Cwiki_aesculap-ag
+org:karl-storz,company,Karl Storz,,,,,,,,,,,sector:medical,,,,Cwiki_karl-storz
+org:knorr-bremse-systeme,company,Knorr-Bremse,org:knorr-bremse,,,,,,,,,,sector:automotive-supplier,,,,Cwiki_knorr-bremse
+org:heidelberger-druck,company,Heidelberger Druckmaschinen,org:heidelberger-druckmaschinen,,,,,,,,,,sector:machinery,,,,Cwiki_heidelberger-druckmaschinen
+org:hella,company,Forvia Hella,org:forvia,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:brose,company,Brose,,,,,,,,,,,sector:automotive-supplier,,,,Cwiki_brose-fahrzeugteile
+org:meyer-werft,company,Meyer Werft,,,,,,,,,,,sector:shipbuilding,,,,Cprtr
+org:sma,company,SMA Solar,org:sma-solar-technology,,,,,,,,,,sector:electrical,,,,Cwiki_sma-solar-technology
+org:enercon,company,Enercon,,,,,,,,,,,sector:electrical,,,,Cwiki_enercon
+org:wieland,company,Wieland-Werke,,,,,,,,,,,sector:metals,,,,Cprtr
+org:heidelberg-materials-de,company,Heidelberg Materials,org:heidelberg-materials,,,,,,,,,,sector:building-materials,,,,Cprtr
+org:mercedes-benz-group,group,Mercedes-Benz Group,,,,,,,,,,,sector:automotive,,,,Cmbsin
+org:daimler-truck,group,Daimler Truck,,,,,,,,,,,sector:automotive,,,,Cprtr
+org:bmw-group,group,BMW Group,,,,,,,,,,,sector:automotive,,,,Cprtr
+org:volkswagen,group,Volkswagen,,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:traton,group,Traton,,,,,,,,,,,sector:automotive,,,,Cwiki_volkswagen-ag
+org:stellantis,group,Stellantis,,,,,,,,,,,sector:automotive,,,,Cprtr
+org:ford,group,Ford,,,,,,,,,,,sector:automotive,,,,Cprtr
+org:tesla,group,Tesla,,,,,,,,,,,sector:automotive,,,,Cprtr
+org:robert-bosch,group,Bosch,,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:zf-friedrichshafen,group,ZF Friedrichshafen,,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:continental,group,Continental,,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:aumovio-se,group,Aumovio,,,,,,,,,,,sector:automotive-supplier,,,,Cwiki_aumovio
+org:schaeffler,group,Schaeffler,,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:mahle,group,Mahle,,,,,,,,,,,sector:automotive-supplier,,,,Cwiki_mahle
+org:siemens,group,Siemens,,,,,,,,,,,sector:electrical,,,,Csiam
+org:siemens-energy,group,Siemens Energy (Omterra),,,,,,,,,,,sector:electrical,,,,Cprtr
+org:siemens-healthineers,group,Siemens Healthineers,,,,,,,,,,,sector:medical,,,,Cwiki_siemens-healthineers
+org:dmg-mori,group,DMG Mori,,,,,,,,,,,sector:machinery,,,,Cwiki_dmg-mori-aktiengesellschaft
+org:kuka,group,Kuka,,,,,,,,,,,sector:machinery,,,,Cwiki_kuka
+org:festo,group,Festo,,,,,,,,,,,sector:machinery,,,,Cwiki_festo
+org:liebherr,group,Liebherr,,,,,,,,,,,sector:machinery,,,,Cwiki_liebherr
+org:voith,group,Voith,,,,,,,,,,,sector:machinery,,,,Cprtr
+org:krones,group,Krones,,,,,,,,,,,sector:machinery,,,,Cprtr
+org:claas,group,Claas,,,,,,,,,,,sector:machinery,,,,Cwiki_claas
+org:stihl,group,Stihl,,,,,,,,,,,sector:machinery,,,,Cwiki_stihl
+org:miele,group,Miele,,,,,,,,,,,sector:appliances,,,,Cprtr
+org:basf,group,BASF SE,,,,,,,,,,,sector:chemicals,,,,Cbasf
+org:bayer,group,Bayer,,,,,,,,,,,sector:pharmaceuticals,,,,Cwiki_bayer-ag
+org:evonik-industries,group,Evonik,,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:covestro,group,Covestro,,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:merck,group,Merck KGaA,,,,,,,,,,,sector:pharmaceuticals,,,,Cprtr
+org:lanxess,group,Lanxess,,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:boehringer-ingelheim,group,Boehringer Ingelheim,,,,,,,,,,,sector:pharmaceuticals,,,,Cprtr
+org:henkel,group,Henkel,,,,,,,,,,,sector:chemicals,,,,Cprtr
+org:beiersdorf,group,Beiersdorf,,,,,,,,,,,sector:consumer,,,,Cprtr
+org:thyssenkrupp,group,thyssenkrupp,,,,,,,,,,,sector:steel,,,,Cprtr
+org:tkms-group,group,TKMS,,,,,,,,,,,sector:defence,,,,Cprtr
+org:salzgitter,group,Salzgitter,,,,,,,,,,,sector:steel,,,,Cprtr
+org:arcelormittal,group,ArcelorMittal Germany,,,,,,,,,,,sector:steel,,,,Cprtr
+org:shs-stahl-holding-saar,group,SHS Stahl-Holding-Saar,,,,,,,,,,,sector:steel,,,,Cprtr
+org:aurubis,group,Aurubis,,,,,,,,,,,sector:metals,,,,Cprtr
+org:infineon,group,Infineon,,,,,,,,,,,sector:semiconductors,,,,Cprtr
+org:globalfoundries,group,GlobalFoundries Dresden,,,,,,,,,,,sector:semiconductors,,,,Cprtr
+org:tsmc,group,TSMC,,,,,,,,,,,sector:semiconductors,,,,Cesmc
+org:x-fab,group,X-Fab,,,,,,,,,,,sector:semiconductors,,,,Cwiki_x-fab
+org:carl-zeiss,group,Carl Zeiss,,,,,,,,,,,sector:optics,,,,Cprtr
+org:airbus,group,Airbus,,,,,,,,,,,sector:aerospace,,,,Cairbus
+org:mtu-aero-engines,group,MTU Aero Engines,,,,,,,,,,,sector:aerospace,,,,Cprtr
+org:rolls-royce,group,Rolls-Royce plc,,,,,,,,,,,sector:machinery,,,,Cwiki_rolls-royce-power-systems
+org:rheinmetall,group,Rheinmetall,,,,,,,,,,,sector:defence,,,,Cwiki_rheinmetall
+org:knds,group,KNDS Deutschland,,,,,,,,,,,sector:defence,,,,Cwiki_knds-deutschland
+org:hensoldt,group,Hensoldt,,,,,,,,,,,sector:defence,,,,Cwiki_hensoldt
+org:thales,group,Thales Deutschland,,,,,,,,,,,sector:defence,,,,Cwiki_thales-group
+org:diehl,group,Diehl,,,,,,,,,,,sector:defence,,,,Cwiki_diehl
+org:b-braun,group,B. Braun,,,,,,,,,,,sector:medical,,,,Cwiki_b-braun-melsungen
+org:knorr-bremse,group,Knorr-Bremse,,,,,,,,,,,sector:automotive-supplier,,,,Cwiki_knorr-bremse
+org:heidelberger-druckmaschinen,group,Heidelberger Druckmaschinen,,,,,,,,,,,sector:machinery,,,,Cwiki_heidelberger-druckmaschinen
+org:forvia,group,Forvia,,,,,,,,,,,sector:automotive-supplier,,,,Cprtr
+org:sma-solar-technology,group,SMA Solar,,,,,,,,,,,sector:electrical,,,,Cwiki_sma-solar-technology
+org:heidelberg-materials,group,Heidelberg Materials,,,,,,,,,,,sector:building-materials,,,,Cprtr
+sector:automotive,sector,Cars and lorries,,,,,,,,,,,,,,,
+sector:automotive-supplier,sector,Car suppliers,,,,,,,,,,,,,,,
+sector:electrical,sector,Electrical and energy technology,,,,,,,,,,,,,,,
+sector:rail,sector,Trains,,,,,,,,,,,,,,,
+sector:medical,sector,Medical technology,,,,,,,,,,,,,,,
+sector:machinery,sector,Machinery,,,,,,,,,,,,,,,
+sector:appliances,sector,Household appliances,,,,,,,,,,,,,,,
+sector:chemicals,sector,Chemicals,,,,,,,,,,,,,,,
+sector:pharmaceuticals,sector,Medicines,,,,,,,,,,,,,,,
+sector:consumer,sector,Consumer goods,,,,,,,,,,,,,,,
+sector:steel,sector,Steel,,,,,,,,,,,,,,,
+sector:metals,sector,Other metals,,,,,,,,,,,,,,,
+sector:semiconductors,sector,Chips,,,,,,,,,,,,,,,
+sector:optics,sector,Optics,,,,,,,,,,,,,,,
+sector:aerospace,sector,Aircraft and engines,,,,,,,,,,,,,,,
+sector:defence,sector,Defence,,,,,,,,,,,,,,,
+sector:shipbuilding,sector,Ships,,,,,,,,,,,,,,,
+sector:building-materials,sector,Building materials,,,,,,,,,,,,,,,
+site:mercedes-benz-ag-sindelfingen,site,"Mercedes-Benz AG, Sindelfingen",org:mercedes-benz-ag,BW,Sindelfingen,48.6999,8.9961,,,31500,,2025,sector:automotive,,,"S-Class, EQS, E-Class, Maybach, AMG GT; development centre; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-1574906-00000000",Cmbsin
+site:mercedes-benz-ag-stuttgart-untertuerkheim,site,"Mercedes-Benz AG, Stuttgart-Untertürkheim",org:mercedes-benz-ag,BW,Stuttgart-Untertürkheim,48.7823,9.177,,,,,,sector:automotive,,,"electric drive units, engines, forging; with Mettingen, Hedelfingen, Brühl, Bad Cannstatt",Cmbut
+site:mercedes-benz-ag-esslingen-mettingen,site,"Mercedes-Benz AG, Esslingen-Mettingen",org:mercedes-benz-ag,BW,Esslingen-Mettingen,48.7497,9.2697,,,,,,sector:automotive,,,"axles, castings, parts of electric axles; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-1666274-00000000",Cmbut
+site:mercedes-benz-ag-bremen,site,"Mercedes-Benz AG, Bremen",org:mercedes-benz-ag,HB,Bremen,53.064,8.9078,,,11000,,2026,sector:automotive,,,"C-Class, GLC (electric too), SL; PRTR https://registry.gdi-de.org/id/de.hb/de.hb.pf.bube-eureg.06-04-11/2047493/0/0",Cmbbre
+site:mercedes-benz-ag-rastatt,site,"Mercedes-Benz AG, Rastatt",org:mercedes-benz-ag,BW,Rastatt,48.8593,8.1832,,,7000,,2026,sector:automotive,,,"CLA, GLA; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-9058966-00000000",Cmbras
+site:mercedes-benz-ag-kuppenheim,site,"Mercedes-Benz AG, Kuppenheim",org:mercedes-benz-ag,BW,Kuppenheim,48.8279,8.2542,,,,,,sector:automotive,,,body panels and body shells for compact cars,Cmbras
+site:mercedes-benz-ag-hamburg-harburg,site,"Mercedes-Benz AG, Hamburg-Harburg",org:mercedes-benz-ag,HH,Hamburg-Harburg,53.4606,9.9839,,,,,,sector:automotive,,,"axles, electric axles, steering columns, exhaust parts",Cmbham
+site:mercedes-benz-ag-berlin-marienfelde,site,"Mercedes-Benz AG, Berlin-Marienfelde",org:mercedes-benz-ag,BE,Berlin-Marienfelde,52.5244,13.4105,,,,,,sector:automotive,,,"engine parts, high-performance electric motors",Cmbber
+site:mercedes-benz-ag-duesseldorf,site,"Mercedes-Benz AG, Düsseldorf",org:mercedes-benz-ag,NW,Düsseldorf,51.2545,6.7864,,,5200,,2026,sector:automotive,,,"Sprinter and eSprinter, closed vans; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-111000-100-0154540",Cmbdus
+site:mercedes-benz-ag-ludwigsfelde,site,"Mercedes-Benz AG, Ludwigsfelde",org:mercedes-benz-ag,BB,Ludwigsfelde,52.325,13.2706,,,,,,sector:automotive,,,"Sprinter with open body, Marco Polo camper; PRTR https://registry.gdi-de.org/id/de.bb.inspire.pf.eureg/45028410",Cmblud
+site:mercedes-benz-ag-kecskemet,site,"Mercedes-Benz AG, Kecskemét",org:mercedes-benz-ag,,Kecskemét,46.9062,19.6913,,,5000,,2026,sector:automotive,,,"region:HU; compact cars, electric C-Class",Cmbkec
+site:mercedes-benz-ag-vitoria-gasteiz,site,"Mercedes-Benz AG, Vitoria-Gasteiz",org:mercedes-benz-ag,,Vitoria-Gasteiz,42.85,-2.6727,,,,,,sector:automotive,,,"region:ES; V-Class, Vito",Cmbvit
+site:mercedes-benz-ag-sebes,site,"Mercedes-Benz AG, Sebeș",org:mercedes-benz-ag,,Sebeș,45.9565,23.571,,,,,,sector:automotive,,,"region:RO; automatic gearboxes, electric drive units",Cmbseb
+site:mercedes-benz-ag-cugir,site,"Mercedes-Benz AG, Cugir",org:mercedes-benz-ag,,Cugir,45.8365,23.37,,,,,,sector:automotive,,,"region:RO; parts for engines, gearboxes and steering",Cmbseb
+site:mercedes-benz-ag-jawor,site,"Mercedes-Benz AG, Jawor",org:mercedes-benz-ag,,Jawor,51.0513,16.1935,,,,,,sector:automotive,,,region:PL; large vans (plant being extended for them),Cmbjaw
+site:accumotive-kamenz,site,"Accumotive, Kamenz",org:accumotive,SN,Kamenz,51.268,14.0937,,,,,,sector:automotive,,,"battery systems, battery reconditioning",Cmbkam
+site:mdc-power-koelleda,site,"MDC Power, Kölleda",org:mdc-power,TH,Kölleda,51.1874,11.2449,,,,,,sector:automotive,,,four- and six-cylinder engines,Cmbkoe
+site:mdc-power-arnstadt,site,"MDC Power, Arnstadt",org:mdc-power,TH,Arnstadt,50.8405,10.952,,,,,,sector:automotive,,,engine components,Cmbkoe
+site:mercedes-amg-affalterbach,site,"Mercedes-AMG, Affalterbach",org:mercedes-amg,BW,Affalterbach,48.9227,9.3236,,,,,,sector:automotive,,,hand-built V8 and four-cylinder engines,Cmbaff
+site:daimler-truck-ag-woerth-am-rhein,site,"Daimler Truck AG, Wörth am Rhein",org:daimler-truck-ag,RP,Wörth am Rhein,49.0473,8.293,,,10326,,,sector:automotive,,,"heavy lorries: Actros, Arocs, eActros, Unimog, Zetros; PRTR https://registry.gdi-de.org/id/de.rp.inspire.pf.bube-eureg/5000194",Cprtr
+site:daimler-truck-ag-mannheim,site,"Daimler Truck AG, Mannheim",org:daimler-truck-ag,BW,Mannheim,49.5198,8.4854,,,,,,sector:automotive,,,"diesel engines for lorries, foundry; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-9000003-00000000",Cprtr
+site:daimler-truck-ag-gaggenau,site,"Daimler Truck AG, Gaggenau",org:daimler-truck-ag,BW,Gaggenau,48.8,8.3333,,,6000,,2019,sector:automotive,,,"gearboxes, axles, torque converters",Cwiki_daimler-truck
+site:daimler-truck-ag-kassel,site,"Daimler Truck AG, Kassel",org:daimler-truck-ag,HE,Kassel,51.3358,9.4744,,,,,,sector:automotive,,,"lorry axles, propeller shafts, electric axles; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/50000134",Cprtr
+site:daimler-buses-neu-ulm,site,"Daimler Buses, Neu-Ulm",org:daimler-buses,BY,Neu-Ulm,48.3931,10.0399,,,,,,sector:automotive,,,"touring coaches, bus assembly; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S01103",Cprtr
+site:daimler-buses-mannheim,site,"Daimler Buses, Mannheim",org:daimler-buses,BW,Mannheim,49.5162,8.4814,,,,,,sector:automotive,,,"city buses, bus body shells; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-9553088-00000000",Cprtr
+site:daimler-buses-ligny-en-barrois,site,"Daimler Buses, Ligny-en-Barrois",org:daimler-buses,,Ligny-en-Barrois,48.6886,5.3254,,,,,,sector:automotive,,,region:FR; city buses,Cwiki_daimler-truck
+site:daimler-buses-hosdere,site,"Daimler Buses, Hoşdere",org:daimler-buses,,Hoşdere,41.027,28.6773,,,,,,sector:automotive,,,region:TR; coaches and city buses,Cwtown
+site:bmw-ag-muenchen,site,"BMW AG, München",org:bmw-ag,BY,München,48.1792,11.5615,,,,,,sector:automotive,,,"BMW i3 (Neue Klasse), 3 Series, engines; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00064",Cprtr
+site:bmw-ag-dingolfing,site,"BMW AG, Dingolfing",org:bmw-ag,BY,Dingolfing,48.6467,12.4712,,,18000,,2026,sector:automotive,,,"5, 6, 7 and 8 Series, iX, electric drive units, batteries; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00471",Cbmwdgf
+site:bmw-ag-regensburg,site,"BMW AG, Regensburg",org:bmw-ag,BY,Regensburg,48.9763,12.1662,,,,,,sector:automotive,,,"X1, X2, battery assembly; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00505",Cprtr
+site:bmw-ag-leipzig,site,"BMW AG, Leipzig",org:bmw-ag,SN,Leipzig,51.3396,12.3713,,,,,,sector:automotive,,,"1 Series, 2 Series, Mini Countryman, batteries",Cwiki_bmw
+site:bmw-ag-landshut,site,"BMW AG, Landshut",org:bmw-ag,BY,Landshut,48.5601,12.15,,,,,,sector:automotive,,,"light-metal castings, plastics, carbon parts, drive shafts; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00291",Cprtr
+site:bmw-ag-wackersdorf,site,"BMW AG, Wackersdorf",org:bmw-ag,BY,Wackersdorf,49.3167,12.1833,,,,,,sector:automotive,,,"cockpits, supply centre",Cwiki_bmw
+site:bmw-ag-berlin-spandau,site,"BMW AG, Berlin-Spandau",org:bmw-ag,BE,Berlin-Spandau,52.5244,13.4105,,,,,,sector:automotive,,,"motorcycles, brake discs",Cwiki_bmw
+site:bmw-ag-eisenach,site,"BMW AG, Eisenach",org:bmw-ag,TH,Eisenach,50.9807,10.3152,,,,,,sector:automotive,,,press tools,Cwiki_bmw
+site:bmw-ag-irlbach-strasskirchen,site,"BMW AG, Irlbach-Straßkirchen",org:bmw-ag,BY,Irlbach-Straßkirchen,48.8307,12.721,,,,,,sector:automotive,,,high-voltage batteries (since October 2026),Cwiki_bmw
+site:bmw-ag-steyr,site,"BMW AG, Steyr",org:bmw-ag,,Steyr,48.0427,14.4213,,,,,,sector:automotive,,,"region:AT; engines, electric drive units",Cwiki_bmw
+site:bmw-ag-debrecen,site,"BMW AG, Debrecen",org:bmw-ag,,Debrecen,47.5317,21.6244,,,,,,sector:automotive,,,"region:HU; iX3 (Neue Klasse), batteries",Cwiki_bmw
+site:bmw-ag-oxford,site,"BMW AG, Oxford",org:bmw-ag,,Oxford,51.7522,-1.256,,,,,,sector:automotive,,,region:GB; Mini,Cwiki_bmw
+site:bmw-ag-swindon,site,"BMW AG, Swindon",org:bmw-ag,,Swindon,51.558,-1.7812,,,,,,sector:automotive,,,region:GB; pressed body parts for Mini,Cwiki_bmw
+site:bmw-ag-hams-hall,site,"BMW AG, Hams Hall",org:bmw-ag,,Hams Hall,52.52,-1.71,,,,,,sector:automotive,,,region:GB; three- and four-cylinder engines,Cwiki_bmw
+site:rolls-royce-motor-cars-goodwood,site,"Rolls-Royce Motor Cars, Goodwood",org:rolls-royce-motor-cars,,Goodwood,50.8367,-0.78,,,,,,sector:automotive,,,region:GB; Rolls-Royce cars,Cwiki_bmw
+site:volkswagen-ag-wolfsburg,site,"Volkswagen AG, Wolfsburg",org:volkswagen-ag,NI,Wolfsburg,52.4295,10.7683,,,51712,,2022,sector:automotive,,,"Golf, Tiguan, Tayron; press shop, chassis, plastics; PRTR https://registry.gdi-de.org/id/de.ni.mu/01241117210",Cwiki_volkswagen-ag
+site:volkswagen-ag-emden,site,"Volkswagen AG, Emden",org:volkswagen-ag,NI,Emden,53.3494,7.1593,,,8834,,2022,sector:automotive,,,"ID.4, ID.7; PRTR https://registry.gdi-de.org/id/de.ni.mu/04224103530",Cwiki_volkswagen-ag
+site:volkswagen-ag-hannover,site,"Volkswagen AG, Hannover",org:volkswagen-ag,NI,Hannover,52.4179,9.6651,,,13132,,2022,sector:automotive,,,"ID. Buzz, Multivan; foundry, heat exchangers; PRTR https://registry.gdi-de.org/id/de.ni.mu/06290089530",Cwiki_volkswagen-ag
+site:volkswagen-ag-kassel-baunatal,site,"Volkswagen AG, Kassel-Baunatal",org:volkswagen-ag,HE,Kassel-Baunatal,51.2544,9.4387,,,13253,,2022,sector:automotive,,,"gearboxes, electric drives, exhaust systems, castings; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/50000214",Cwiki_volkswagen-ag
+site:volkswagen-ag-braunschweig,site,"Volkswagen AG, Braunschweig",org:volkswagen-ag,NI,Braunschweig,52.2937,10.5234,,,6372,,2022,sector:automotive,,,"battery systems, axles, steering; PRTR https://registry.gdi-de.org/id/de.ni.mu/01211100180",Cwiki_volkswagen-ag
+site:volkswagen-ag-salzgitter,site,"Volkswagen AG, Salzgitter",org:volkswagen-ag,NI,Salzgitter,52.157,10.4154,,,6356,,2022,sector:automotive,,,"engines, rotors and stators",Cwiki_volkswagen-ag
+site:volkswagen-ag-palmela,site,"Volkswagen AG, Palmela",org:volkswagen-ag,,Palmela,38.569,-8.9013,,,4842,,2022,sector:automotive,,,region:PT; T-Roc,Cwiki_volkswagen-ag
+site:volkswagen-ag-pamplona,site,"Volkswagen AG, Pamplona",org:volkswagen-ag,,Pamplona,42.8169,-1.6432,,,4951,,2022,sector:automotive,,,"region:ES; small cars, ID. Cross, Škoda Epiq",Cwiki_volkswagen-ag
+site:volkswagen-ag-bratislava,site,"Volkswagen AG, Bratislava",org:volkswagen-ag,,Bratislava,48.1482,17.1067,,,10884,,2022,sector:automotive,,,"region:SK; Touareg, Cayenne, Audi Q7 and Q8, Karoq",Cwiki_volkswagen-ag
+site:volkswagen-ag-martin,site,"Volkswagen AG, Martin",org:volkswagen-ag,,Martin,49.0665,18.924,,,859,,2022,sector:automotive,,,region:SK; chassis and gearbox parts,Cwiki_volkswagen-ag
+site:volkswagen-ag-poznan,site,"Volkswagen AG, Poznań",org:volkswagen-ag,,Poznań,52.4069,16.9299,,,5531,,2022,sector:automotive,,,"region:PL; Caddy, Transporter; foundry",Cwiki_volkswagen-ag
+site:volkswagen-ag-wrzesnia,site,"Volkswagen AG, Września",org:volkswagen-ag,,Września,52.3251,17.5652,,,3371,,2022,sector:automotive,,,"region:PL; Crafter, MAN TGE",Cwiki_volkswagen-ag
+site:volkswagen-ag-polkowice,site,"Volkswagen AG, Polkowice",org:volkswagen-ag,,Polkowice,51.5039,16.0726,,,1205,,2022,sector:automotive,,,region:PL; engines,Cwiki_volkswagen-ag
+site:volkswagen-sachsen-zwickau,site,"Volkswagen Sachsen, Zwickau",org:volkswagen-sachsen,SN,Zwickau,50.7272,12.4884,,,9200,,2022,sector:automotive,,,"ID.3, ID.4, Cupra Born, Audi Q4 e-tron",Cwiki_volkswagen-ag
+site:volkswagen-sachsen-chemnitz,site,"Volkswagen Sachsen, Chemnitz",org:volkswagen-sachsen,SN,Chemnitz,50.8357,12.9292,,,1800,,2022,sector:automotive,,,engines,Cwiki_volkswagen-ag
+site:volkswagen-sachsen-dresden,site,"Volkswagen Sachsen, Dresden",org:volkswagen-sachsen,SN,Dresden,51.0509,13.7383,,,230,,2025,sector:automotive,,,car production ended in December 2025; delivery centre and research campus,Cvwdd
+site:volkswagen-osnabrueck-osnabrueck,site,"Volkswagen Osnabrück, Osnabrück",org:volkswagen-osnabrueck,NI,Osnabrück,52.2649,8.0761,,,1800,,2026,sector:automotive,,,T-Roc Cabriolet; car production ends in 2027; PRTR https://registry.gdi-de.org/id/de.ni.mu/10285303730,Cosna
+site:powerco-salzgitter,site,"PowerCo, Salzgitter",org:powerco,NI,Salzgitter,52.157,10.4154,,,1000,,2022,sector:automotive,,,battery cells,Cwiki_volkswagen-ag
+site:powerco-sagunt,site,"PowerCo, Sagunt",org:powerco,,Sagunt,39.6833,-0.2667,,,,,,sector:automotive,,,region:ES; battery cells (being built),Cwiki_volkswagen-ag
+site:sitech-wolfsburg,site,"Sitech, Wolfsburg",org:sitech,NI,Wolfsburg,52.4236,10.776,,,1841,,2022,sector:automotive,,,car seats,Cwiki_volkswagen-ag
+site:sitech-emden,site,"Sitech, Emden",org:sitech,NI,Emden,53.3659,7.2085,,,455,,2022,sector:automotive,,,car seats,Cwiki_volkswagen-ag
+site:sitech-glogow,site,"Sitech, Głogów",org:sitech,,Głogów,51.6636,16.0845,,,179,,2022,sector:automotive,,,region:PL; seat parts,Cwiki_volkswagen-ag
+site:audi-ingolstadt,site,"Audi, Ingolstadt",org:audi,BY,Ingolstadt,48.7842,11.4198,,,41719,,2022,sector:automotive,,,"A3, Q3, Q6 e-tron, A6 e-tron; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00056",Cwiki_volkswagen-ag
+site:audi-neckarsulm,site,"Audi, Neckarsulm",org:audi,BW,Neckarsulm,49.202,9.2247,,,15710,,2022,sector:automotive,,,"A5, A6, A8; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-1950894-00000000",Cwiki_volkswagen-ag
+site:audi-heilbronn,site,"Audi, Heilbronn",org:audi,BW,Heilbronn,49.1399,9.2205,,,1131,,2022,sector:automotive,,,e-tron GT (Böllinger Höfe),Cwiki_volkswagen-ag
+site:audi-muenchsmuenster,site,"Audi, Münchsmünster",org:audi,BY,Münchsmünster,48.7579,11.6984,,,900,,2022,sector:automotive,,,chassis and structural parts; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00221,Cwiki_volkswagen-ag
+site:audi-gyor,site,"Audi, Győr",org:audi,,Győr,47.6833,17.6351,,,12226,,2022,sector:automotive,,,"region:HU; Q3, Cupra Terramar; engines, electric drives",Cwiki_volkswagen-ag
+site:lamborghini-sant-agata-bolognese,site,"Lamborghini, Sant'Agata Bolognese",org:lamborghini,,Sant'Agata Bolognese,44.6602,11.1329,,,1779,,2022,sector:automotive,,,region:IT; sports cars,Cwiki_volkswagen-ag
+site:ducati-bologna,site,"Ducati, Bologna",org:ducati,,Bologna,44.4938,11.3387,,,1454,,2022,sector:automotive,,,region:IT; motorcycles,Cwiki_volkswagen-ag
+site:bentley-crewe,site,"Bentley, Crewe",org:bentley,,Crewe,53.0979,-2.4416,,,3893,,2022,sector:automotive,,,region:GB; luxury cars,Cwiki_volkswagen-ag
+site:porsche-ag-stuttgart-zuffenhausen,site,"Porsche AG, Stuttgart-Zuffenhausen",org:porsche-ag,BW,Stuttgart-Zuffenhausen,48.8355,9.1519,,,22290,,2022,sector:automotive,,,"911, 718, Taycan; engines, electric drives; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-6705731-00000000",Cwiki_volkswagen-ag
+site:porsche-ag-leipzig,site,"Porsche AG, Leipzig",org:porsche-ag,SN,Leipzig,51.4063,12.2944,,,4194,,2022,sector:automotive,,,"Macan, Panamera; PRTR https://registry.gdi-de.org/id/de.sn.sax4inspire.pf/81012008",Cwiki_volkswagen-ag
+site:skoda-auto-mlada-boleslav,site,"Škoda Auto, Mladá Boleslav",org:skoda-auto,,Mladá Boleslav,50.4113,14.9032,,,27723,,2022,sector:automotive,,,"region:CZ; Enyaq, Fabia, Octavia, Scala, Kamiq; batteries, castings",Cwiki_volkswagen-ag
+site:skoda-auto-kvasiny,site,"Škoda Auto, Kvasiny",org:skoda-auto,,Kvasiny,50.2125,16.2632,,,6890,,2022,sector:automotive,,,"region:CZ; Karoq, Kodiaq, Superb",Cwiki_volkswagen-ag
+site:skoda-auto-vrchlabi,site,"Škoda Auto, Vrchlabí",org:skoda-auto,,Vrchlabí,50.627,15.6094,,,824,,2022,sector:automotive,,,"region:CZ; gearboxes, electric drives",Cwiki_volkswagen-ag
+site:seat-martorell,site,"Seat and Cupra, Martorell",org:seat,,Martorell,41.474,1.9306,,,12607,,2022,sector:automotive,,,"region:ES; Ibiza, Arona, Leon, Formentor, Cupra Raval, ID. Polo",Cwiki_volkswagen-ag
+site:seat-barcelona,site,"Seat and Cupra, Barcelona",org:seat,,Barcelona,41.3888,2.159,,,1516,,2022,sector:automotive,,,region:ES; pressed body parts,Cwiki_volkswagen-ag
+site:seat-el-prat-de-llobregat,site,"Seat and Cupra, El Prat de Llobregat",org:seat,,El Prat de Llobregat,41.3278,2.0947,,,1022,,2022,sector:automotive,,,region:ES; gearboxes,Cwiki_volkswagen-ag
+site:man-truck-bus-muenchen,site,"MAN Truck & Bus, München",org:man-truck-bus,BY,München,48.2186,11.4751,,,9121,,2022,sector:automotive,,,"heavy lorries, cabs, axles; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00073",Cwiki_volkswagen-ag
+site:man-truck-bus-nuernberg,site,"MAN Truck & Bus, Nürnberg",org:man-truck-bus,BY,Nürnberg,49.4287,11.0744,,,3662,,2022,sector:automotive,,,"diesel and gas engines, lorry batteries; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00755",Cwiki_volkswagen-ag
+site:man-truck-bus-salzgitter,site,"MAN Truck & Bus, Salzgitter",org:man-truck-bus,NI,Salzgitter,52.157,10.4154,,,2453,,2022,sector:automotive,,,"axles, crankshafts, parts store",Cwiki_volkswagen-ag
+site:man-truck-bus-starachowice,site,"MAN Truck & Bus, Starachowice",org:man-truck-bus,,Starachowice,51.0374,21.0713,,,2868,,2022,sector:automotive,,,region:PL; city buses,Cwiki_volkswagen-ag
+site:man-truck-bus-krakow,site,"MAN Truck & Bus, Kraków",org:man-truck-bus,,Kraków,50.0614,19.9366,,,619,,2022,sector:automotive,,,region:PL; heavy lorries,Cwiki_volkswagen-ag
+site:man-truck-bus-ankara,site,"MAN Truck & Bus, Ankara",org:man-truck-bus,,Ankara,39.9199,32.8543,,,3337,,2022,sector:automotive,,,region:TR; city buses and coaches,Cwiki_volkswagen-ag
+site:scania-soedertaelje,site,"Scania, Södertälje",org:scania,,Södertälje,59.1955,17.6253,,,16466,,2022,sector:automotive,,,"region:SE; lorries, engines, gearboxes, axles",Cwiki_volkswagen-ag
+site:scania-zwolle,site,"Scania, Zwolle",org:scania,,Zwolle,52.5125,6.0944,,,1445,,2022,sector:automotive,,,region:NL; lorries,Cwiki_volkswagen-ag
+site:scania-angers,site,"Scania, Angers",org:scania,,Angers,47.4716,-0.552,,,944,,2022,sector:automotive,,,region:FR; lorries,Cwiki_volkswagen-ag
+site:scania-lulea,site,"Scania, Luleå",org:scania,,Luleå,65.5841,22.1547,,,499,,2022,sector:automotive,,,"region:SE; frames, axle housings",Cwiki_volkswagen-ag
+site:scania-oskarshamn,site,"Scania, Oskarshamn",org:scania,,Oskarshamn,57.2645,16.4484,,,928,,2022,sector:automotive,,,region:SE; cabs,Cwiki_volkswagen-ag
+site:scania-meppel,site,"Scania, Meppel",org:scania,,Meppel,52.6958,6.1944,,,401,,2022,sector:automotive,,,region:NL; painting of cabs,Cwiki_volkswagen-ag
+site:scania-slupsk,site,"Scania, Słupsk",org:scania,,Słupsk,54.4641,17.0287,,,697,,2022,sector:automotive,,,region:PL; bus bodies,Cwiki_volkswagen-ag
+site:everllence-augsburg,site,"Everllence (formerly MAN Energy Solutions), Augsburg",org:everllence,BY,Augsburg,48.3816,10.8983,,,4269,,2022,sector:machinery,,,"large four-stroke engines, turbochargers; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00995",Cwiki_volkswagen-ag
+site:everllence-oberhausen,site,"Everllence (formerly MAN Energy Solutions), Oberhausen",org:everllence,NW,Oberhausen,51.4781,6.8625,,,1848,,2022,sector:machinery,,,"compressors, steam and gas turbines",Cwiki_volkswagen-ag
+site:everllence-berlin,site,"Everllence (formerly MAN Energy Solutions), Berlin",org:everllence,BE,Berlin,52.5244,13.4105,,,421,,2022,sector:machinery,,,compressors,Cwiki_volkswagen-ag
+site:everllence-deggendorf,site,"Everllence (formerly MAN Energy Solutions), Deggendorf",org:everllence,BY,Deggendorf,48.8409,12.9607,,,512,,2022,sector:machinery,,,reactors for the chemical industry,Cwiki_volkswagen-ag
+site:everllence-hamburg,site,"Everllence (formerly MAN Energy Solutions), Hamburg",org:everllence,HH,Hamburg,53.5507,9.993,,,466,,2022,sector:machinery,,,small steam turbines,Cwiki_volkswagen-ag
+site:everllence-zuerich,site,"Everllence (formerly MAN Energy Solutions), Zürich",org:everllence,,Zürich,47.3667,8.55,,,780,,2022,sector:machinery,,,region:CH; motor compressors,Cwiki_volkswagen-ag
+site:everllence-frederikshavn,site,"Everllence (formerly MAN Energy Solutions), Frederikshavn",org:everllence,,Frederikshavn,57.4407,10.5366,,,438,,2022,sector:machinery,,,region:DK; ship engines,Cwiki_volkswagen-ag
+site:everllence-saint-nazaire,site,"Everllence (formerly MAN Energy Solutions), Saint-Nazaire",org:everllence,,Saint-Nazaire,47.2751,-2.2179,,,645,,2022,sector:machinery,,,"region:FR; four-stroke engines, spare parts",Cwiki_volkswagen-ag
+site:everllence-velka-bites,site,"Everllence (formerly MAN Energy Solutions), Velká Bíteš",org:everllence,,Velká Bíteš,49.2884,16.2274,,,210,,2022,sector:machinery,,,region:CZ; turbochargers,Cwiki_volkswagen-ag
+site:opel-ruesselsheim,site,"Opel, Rüsselsheim",org:opel,HE,Rüsselsheim,49.9948,8.3975,,,,,,sector:automotive,,,"Astra, DS 4; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/20000004",Cprtr
+site:opel-eisenach,site,"Opel, Eisenach",org:opel,TH,Eisenach,50.9829,10.2759,,,,,,sector:automotive,,,Grandland; PRTR https://registry.gdi-de.org/id/de.th/5bf25e39-19d5-4254-adac-63f1b1cec499/7501284791,Cprtr
+site:opel-kaiserslautern,site,"Opel, Kaiserslautern",org:opel,RP,Kaiserslautern,49.443,7.7716,,,,,,sector:automotive,,,parts of bodies and chassis,Cwiki_opel
+site:opel-gliwice,site,"Opel, Gliwice",org:opel,,Gliwice,50.2976,18.6766,,,,,,sector:automotive,,,region:PL; vans,Cwiki_opel
+site:opel-tychy,site,"Opel, Tychy",org:opel,,Tychy,50.1372,18.9664,,,,,,sector:automotive,,,region:PL; small cars,Cwiki_opel
+site:ford-werke-koeln,site,"Ford-Werke, Köln",org:ford-werke,NW,Köln,51.0046,6.9582,,,,,,sector:automotive,,,"Explorer and Capri electric, gearboxes; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-315000-300-0128149",Cprtr
+site:ford-werke-saarlouis,site,"Ford-Werke, Saarlouis",org:ford-werke,SL,Saarlouis,49.3474,6.7652,,,840,,2026,sector:automotive,,,parts and components; car production ended in November 2025; PRTR https://registry.gdi-de.org/id/de.sl.inspire.pf/0055068-G,Cford
+site:ford-werke-valencia,site,"Ford-Werke, Valencia",org:ford-werke,,Valencia,39.2833,-0.4167,,,,,,sector:automotive,,,region:ES; Kuga,Cwiki_ford-werke
+site:ford-werke-craiova,site,"Ford-Werke, Craiova",org:ford-werke,,Craiova,44.3167,23.8,,,,,,sector:automotive,,,"region:RO; Puma, Transit Courier",Cwtown
+site:tesla-manufacturing-brandenburg-gruenheide,site,"Tesla Manufacturing Brandenburg, Grünheide",org:tesla-manufacturing-brandenburg,BB,Grünheide,52.3994,13.7964,,,,,,sector:automotive,,,"Model Y, drive units, battery packs; PRTR https://registry.gdi-de.org/id/de.bb.inspire.pf.eureg/1291045754",Cprtr
+site:robert-bosch-gmbh-stuttgart-feuerbach,site,"Robert Bosch GmbH, Stuttgart-Feuerbach",org:robert-bosch-gmbh,BW,Stuttgart-Feuerbach,48.8205,9.161,,,,,,sector:automotive-supplier,,,"diesel pumps, fuel cells; plant and offices; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-1374648-00000000",Cprtr
+site:robert-bosch-gmbh-reutlingen,site,"Robert Bosch GmbH, Reutlingen",org:robert-bosch-gmbh,BW,Reutlingen,48.4914,9.2043,,,,,,sector:automotive-supplier,,,"chips on 150 and 200 mm wafers, sensors",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-dresden,site,"Robert Bosch GmbH, Dresden",org:robert-bosch-gmbh,SN,Dresden,51.129,13.7422,,,,,,sector:automotive-supplier,,,chips on 300 mm wafers; PRTR https://registry.gdi-de.org/id/de.sn.sax4inspire.pf/1483068481,Cprtr
+site:robert-bosch-gmbh-schwieberdingen,site,"Robert Bosch GmbH, Schwieberdingen",org:robert-bosch-gmbh,BW,Schwieberdingen,48.8764,9.0744,,,,,,sector:automotive-supplier,,,"control units, development",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-waiblingen,site,"Robert Bosch GmbH, Waiblingen",org:robert-bosch-gmbh,BW,Waiblingen,48.8324,9.3164,,,,,,sector:automotive-supplier,,,"connectors, plastics (closing by 2028)",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-bamberg,site,"Robert Bosch GmbH, Bamberg",org:robert-bosch-gmbh,BY,Bamberg,49.8915,10.9193,,,,,,sector:automotive-supplier,,,"spark plugs, injection, fuel cells; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S01284",Cprtr
+site:robert-bosch-gmbh-nuernberg,site,"Robert Bosch GmbH, Nürnberg",org:robert-bosch-gmbh,BY,Nürnberg,49.4542,11.0775,,,1800,,2026,sector:automotive-supplier,,,"electric motors, control units, injection",Cbonue
+site:robert-bosch-gmbh-homburg,site,"Robert Bosch GmbH, Homburg",org:robert-bosch-gmbh,SL,Homburg,49.3264,7.3387,,,,,,sector:automotive-supplier,,,"diesel injection, hydrogen parts",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-blaichach,site,"Robert Bosch GmbH, Blaichach",org:robert-bosch-gmbh,BY,Blaichach,47.5421,10.2585,,,,,,sector:automotive-supplier,,,"brake control, sensors",Cwtown
+site:robert-bosch-gmbh-hildesheim,site,"Robert Bosch GmbH, Hildesheim",org:robert-bosch-gmbh,NI,Hildesheim,52.1508,9.9511,,,,,,sector:automotive-supplier,,,electric motors for cars,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-eisenach,site,"Robert Bosch GmbH, Eisenach",org:robert-bosch-gmbh,TH,Eisenach,50.9807,10.3152,,,,,,sector:automotive-supplier,,,sensors,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-buehl,site,"Robert Bosch GmbH, Bühl",org:robert-bosch-gmbh,BW,Bühl,48.6968,8.1352,,,,,,sector:automotive-supplier,,,small electric motors,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-schwaebisch-gmuend,site,"Robert Bosch GmbH, Schwäbisch Gmünd",org:robert-bosch-gmbh,BW,Schwäbisch Gmünd,48.7995,9.7981,,,,,,sector:automotive-supplier,,,steering systems,Cwtown
+site:robert-bosch-gmbh-leinfelden-echterdingen,site,"Robert Bosch GmbH, Leinfelden-Echterdingen",org:robert-bosch-gmbh,BW,Leinfelden-Echterdingen,48.6941,9.1681,,,,,,sector:automotive-supplier,,,power tools (production ends),Cwtown
+site:robert-bosch-gmbh-murrhardt,site,"Robert Bosch GmbH, Murrhardt",org:robert-bosch-gmbh,BW,Murrhardt,48.9819,9.5705,,,,,,sector:automotive-supplier,,,industrial tools,Cwtown
+site:robert-bosch-gmbh-salzgitter,site,"Robert Bosch GmbH, Salzgitter",org:robert-bosch-gmbh,NI,Salzgitter,52.157,10.4154,,,,,,sector:automotive-supplier,,,control units,Cwtown
+site:robert-bosch-gmbh-abstatt,site,"Robert Bosch GmbH, Abstatt",org:robert-bosch-gmbh,BW,Abstatt,49.0682,9.2907,,,,,,sector:automotive-supplier,,,"vehicle control, development",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-renningen,site,"Robert Bosch GmbH, Renningen",org:robert-bosch-gmbh,BW,Renningen,48.7697,8.9387,,,,,,sector:automotive-supplier,,,research centre,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-ansbach,site,"Robert Bosch GmbH, Ansbach",org:robert-bosch-gmbh,BY,Ansbach,49.3048,10.5931,,,,,,sector:automotive-supplier,,,electronic control units,Cwtown
+site:robert-bosch-gmbh-hatvan,site,"Robert Bosch GmbH, Hatvan",org:robert-bosch-gmbh,,Hatvan,47.6667,19.6833,,,,,,sector:automotive-supplier,,,region:HU; automotive electronics,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-miskolc,site,"Robert Bosch GmbH, Miskolc",org:robert-bosch-gmbh,,Miskolc,48.1033,20.7781,,,,,,sector:automotive-supplier,,,"region:HU; power tools, starters and electric drives",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-jihlava,site,"Robert Bosch GmbH, Jihlava",org:robert-bosch-gmbh,,Jihlava,49.3961,15.5912,,,,,,sector:automotive-supplier,,,region:CZ; diesel pumps,Cwtown
+site:bosch-rexroth-lohr-am-main,site,"Bosch Rexroth, Lohr am Main",org:bosch-rexroth,BY,Lohr am Main,49.9972,9.5767,,,,,,sector:machinery,,,"hydraulic valves, drives, controls; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00931",Cprtr
+site:bosch-rexroth-elchingen,site,"Bosch Rexroth, Elchingen",org:bosch-rexroth,BY,Elchingen,48.45,10.1,,,,,,sector:machinery,,,hydraulic pumps and motors,Cwiki_bosch-rexroth
+site:bosch-rexroth-horb-am-neckar,site,"Bosch Rexroth, Horb am Neckar",org:bosch-rexroth,BW,Horb am Neckar,48.4442,8.6913,,,,,,sector:machinery,,,mobile hydraulics,Cwiki_bosch-rexroth
+site:bosch-rexroth-homburg,site,"Bosch Rexroth, Homburg",org:bosch-rexroth,SL,Homburg,49.3264,7.3387,,,,,,sector:machinery,,,valves for mobile machines,Cwiki_bosch-rexroth
+site:bosch-rexroth-schweinfurt,site,"Bosch Rexroth, Schweinfurt",org:bosch-rexroth,BY,Schweinfurt,50.0494,10.2218,,,,,,sector:machinery,,,linear motion,Cwiki_bosch-rexroth
+site:bosch-rexroth-ulm,site,"Bosch Rexroth, Ulm",org:bosch-rexroth,BW,Ulm,48.3984,9.9916,,,,,,sector:machinery,,,hydraulics,Cwiki_bosch-rexroth
+site:bosch-rexroth-erbach,site,"Bosch Rexroth, Erbach",org:bosch-rexroth,HE,Erbach,49.6615,8.994,,,,,,sector:machinery,,,electric drives and controls,Cwiki_bosch-rexroth
+site:bsh-giengen-an-der-brenz,site,"BSH Hausgeräte, Giengen an der Brenz",org:bsh,BW,Giengen an der Brenz,48.6222,10.2431,,,,,,sector:appliances,,,refrigerators,Cwiki_bsh-hausgeraete
+site:bsh-dillingen-an-der-donau,site,"BSH Hausgeräte, Dillingen an der Donau",org:bsh,BY,Dillingen an der Donau,48.5815,10.4953,,,,,,sector:appliances,,,dishwashers,Cwiki_bsh-hausgeraete
+site:bsh-traunreut,site,"BSH Hausgeräte, Traunreut",org:bsh,BY,Traunreut,47.9561,12.6069,,,,,,sector:appliances,,,"ovens, hobs; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00036",Cprtr
+site:bsh-bretten,site,"BSH Hausgeräte, Bretten",org:bsh,BW,Bretten,49.0369,8.7074,,,980,,2025,sector:appliances,,,"cooker hoods and cookers, to close in early 2028",Cbsh
+site:bsh-nauen,site,"BSH Hausgeräte, Nauen",org:bsh,BB,Nauen,52.607,12.8737,,,440,,2025,sector:appliances,,,"washing machines, closing on 30 June 2027",Cbsh
+site:bsh-bad-neustadt-an-der-saale,site,"BSH Hausgeräte, Bad Neustadt an der Saale",org:bsh,BY,Bad Neustadt an der Saale,50.3217,10.2067,,,,,,sector:appliances,,,vacuum cleaners,Cwiki_bsh-hausgeraete
+site:bsh-regensburg,site,"BSH Hausgeräte, Regensburg",org:bsh,BY,Regensburg,49.0151,12.1016,,,,,,sector:appliances,,,electronics,Cwiki_bsh-hausgeraete
+site:bsh-lodz,site,"BSH Hausgeräte, Łódź",org:bsh,,Łódź,51.7706,19.4739,,,,,,sector:appliances,,,"region:PL; washing machines, dryers, dishwashers",Cwiki_bsh-hausgeraete
+site:bsh-nazarje,site,"BSH Hausgeräte, Nazarje",org:bsh,,Nazarje,46.319,14.9501,,,,,,sector:appliances,,,region:SI; small kitchen appliances,Cwiki_bsh-hausgeraete
+site:bsh-michalovce,site,"BSH Hausgeräte, Michalovce",org:bsh,,Michalovce,48.7543,21.9195,,,,,,sector:appliances,,,region:SK; motors and pumps,Cwiki_bsh-hausgeraete
+site:zf-friedrichshafen,site,"ZF Friedrichshafen, Friedrichshafen",org:zf,BW,Friedrichshafen,47.6603,9.4902,,,,,,sector:automotive-supplier,,,"gearboxes for lorries, axles; head office; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-5115418-00000000",Cprtr
+site:zf-saarbruecken,site,"ZF Friedrichshafen, Saarbrücken",org:zf,SL,Saarbrücken,49.2137,6.9782,,,,,,sector:automotive-supplier,,,automatic gearboxes for cars; PRTR https://registry.gdi-de.org/id/de.sl.inspire.pf/0105354-G,Cprtr
+site:zf-schweinfurt,site,"ZF Friedrichshafen, Schweinfurt",org:zf,BY,Schweinfurt,50.0312,10.2069,,,,,,sector:automotive-supplier,,,"electric motors, clutches, dampers; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00873",Cprtr
+site:zf-passau,site,"ZF Friedrichshafen, Passau",org:zf,BY,Passau,48.581,13.4974,,,,,,sector:automotive-supplier,,,"axles for buses, tractors and construction machines; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S01220",Cprtr
+site:zf-brandenburg-an-der-havel,site,"ZF Friedrichshafen, Brandenburg an der Havel",org:zf,BB,Brandenburg an der Havel,52.4167,12.55,,,,,,sector:automotive-supplier,,,gearboxes for cars,Cwtown
+site:zf-diepholz,site,"ZF Friedrichshafen, Diepholz",org:zf,NI,Diepholz,52.6069,8.3703,,,,,,sector:automotive-supplier,,,chassis parts,Cwtown
+site:zf-dielingen,site,"ZF Friedrichshafen, Dielingen",org:zf,NW,Dielingen,52.43,8.35,,,,,,sector:automotive-supplier,,,chassis parts,Cwtown
+site:zf-koblenz,site,"ZF Friedrichshafen, Koblenz",org:zf,RP,Koblenz,50.3884,7.5832,,,,,,sector:automotive-supplier,,,brakes; PRTR https://registry.gdi-de.org/id/de.rp.inspire.pf.bube-eureg/1000006,Cprtr
+site:zf-alfdorf,site,"ZF Friedrichshafen, Alfdorf",org:zf,BW,Alfdorf,48.8454,9.7361,,,,,,sector:automotive-supplier,,,seat belts; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-6692001-00000000,Cprtr
+site:zf-schwaebisch-gmuend,site,"ZF Friedrichshafen, Schwäbisch Gmünd",org:zf,BW,Schwäbisch Gmünd,48.7995,9.7981,,,,,,sector:automotive-supplier,,,steering,Cwiki_zf-friedrichshafen
+site:zf-eitorf,site,"ZF Friedrichshafen, Eitorf",org:zf,NW,Eitorf,50.7667,7.45,,,,,,sector:automotive-supplier,,,dampers,Cwiki_zf-friedrichshafen
+site:zf-auerbach-in-der-oberpfalz,site,"ZF Friedrichshafen, Auerbach in der Oberpfalz",org:zf,BY,Auerbach in der Oberpfalz,49.69,11.63,,,,,,sector:automotive-supplier,,,electronics,Cwiki_zf-friedrichshafen
+site:zf-thyrnau,site,"ZF Friedrichshafen, Thyrnau",org:zf,BY,Thyrnau,48.6167,13.5333,,,,,,sector:automotive-supplier,,,axles,Cwtown
+site:zf-ahlen,site,"ZF Friedrichshafen, Ahlen",org:zf,NW,Ahlen,51.7634,7.8887,,,,,,sector:automotive-supplier,,,dampers,Cwiki_zf-friedrichshafen
+site:zf-steyr,site,"ZF Friedrichshafen, Steyr",org:zf,,Steyr,48.0427,14.4213,,,,,,sector:automotive-supplier,,,region:AT; commercial vehicle axles and gearboxes,Cwtown
+site:zf-eger,site,"ZF Friedrichshafen, Eger",org:zf,,Eger,47.9027,20.3733,,,,,,sector:automotive-supplier,,,region:HU; gearboxes,Cwiki_zf-friedrichshafen
+site:continental-ag-hannover,site,"Continental, Hannover",org:continental-ag,NI,Hannover,52.3886,9.7324,,,,,,sector:automotive-supplier,,,"head office, rubber technology (ContiTech); PRTR https://registry.gdi-de.org/id/de.ni.mu/06600056020",Cprtr
+site:continental-ag-korbach,site,"Continental, Korbach",org:continental-ag,HE,Korbach,51.2756,8.873,,,,,,sector:automotive-supplier,,,"car, motorcycle and industrial tyres, hoses",Cwiki_continental-ag
+site:continental-ag-aachen,site,"Continental, Aachen",org:continental-ag,NW,Aachen,50.7766,6.0834,,,,,,sector:automotive-supplier,,,car tyres (closed at the end of 2022),Cwiki_continental-ag
+site:continental-ag-northeim,site,"Continental, Northeim",org:continental-ag,NI,Northeim,51.6952,9.9853,,,,,,sector:automotive-supplier,,,"conveyor belts, rubber sheets; PRTR https://registry.gdi-de.org/id/de.ni.mu/05050671250",Cprtr
+site:continental-ag-otrokovice,site,"Continental, Otrokovice",org:continental-ag,,Otrokovice,49.2093,17.5394,,,,,,sector:automotive-supplier,,,region:CZ; tyres,Cwiki_continental-ag
+site:continental-ag-puchov,site,"Continental, Púchov",org:continental-ag,,Púchov,49.1249,18.326,,,,,,sector:automotive-supplier,,,region:SK; lorry and car tyres,Cwiki_continental-ag
+site:continental-ag-timisoara,site,"Continental, Timișoara",org:continental-ag,,Timișoara,45.7537,21.2257,,,,,,sector:automotive-supplier,,,region:RO; car tyres,Cwiki_continental-ag
+site:continental-ag-lousado,site,"Continental, Lousado",org:continental-ag,,Lousado,41.408,-8.5198,,,,,,sector:automotive-supplier,,,region:PT; car tyres,Cwiki_continental-ag
+site:aumovio-frankfurt-am-main,site,"Aumovio, Frankfurt am Main",org:aumovio,HE,Frankfurt am Main,50.1155,8.6842,,,,,,sector:automotive-supplier,,,brake systems,Cwiki_aumovio
+site:aumovio-regensburg,site,"Aumovio, Regensburg",org:aumovio,BY,Regensburg,49.0151,12.1016,,,,,,sector:automotive-supplier,,,"electronics, displays",Cwtown
+site:aumovio-ingolstadt,site,"Aumovio, Ingolstadt",org:aumovio,BY,Ingolstadt,48.7651,11.4237,,,,,,sector:automotive-supplier,,,"control units, driver assistance",Cwiki_aumovio
+site:aumovio-villingen-schwenningen,site,"Aumovio, Villingen-Schwenningen",org:aumovio,BW,Villingen-Schwenningen,48.0623,8.4936,,,,,,sector:automotive-supplier,,,tachographs,Cwtown
+site:aumovio-karben,site,"Aumovio, Karben",org:aumovio,HE,Karben,50.2302,8.7715,,,,,,sector:automotive-supplier,,,electronics (production ended 2025),Cwtown
+site:aumovio-wetzlar,site,"Aumovio, Wetzlar",org:aumovio,HE,Wetzlar,50.5611,8.5049,,,,,,sector:automotive-supplier,,,development (closed 2025),Cwtown
+site:aumovio-schwalbach-am-taunus,site,"Aumovio, Schwalbach am Taunus",org:aumovio,HE,Schwalbach am Taunus,50.15,8.5333,,,,,,sector:automotive-supplier,,,development (moved to Frankfurt),Cwtown
+site:aumovio-gifhorn,site,"Aumovio, Gifhorn",org:aumovio,NI,Gifhorn,52.4664,10.5357,,,,,,sector:automotive-supplier,,,brakes (production ends by 2027); PRTR https://registry.gdi-de.org/id/de.ni.mu/01241163050,Cprtr
+site:aumovio-rheinboellen,site,"Aumovio, Rheinböllen",org:aumovio,RP,Rheinböllen,50.0112,7.6736,,,,,,sector:automotive-supplier,,,brake calipers; PRTR https://registry.gdi-de.org/id/de.rp.inspire.pf.bube-eureg/2000093,Cprtr
+site:schaeffler-ag-herzogenaurach,site,"Schaeffler, Herzogenaurach",org:schaeffler-ag,BY,Herzogenaurach,49.5633,10.8855,,,,,,sector:automotive-supplier,,,"bearings, camshaft drives; head office; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00792",Cprtr
+site:schaeffler-ag-schweinfurt,site,"Schaeffler, Schweinfurt",org:schaeffler-ag,BY,Schweinfurt,50.041,10.2132,,,,,,sector:automotive-supplier,,,rolling bearings for industry; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00871,Cprtr
+site:schaeffler-ag-buehl,site,"Schaeffler, Bühl",org:schaeffler-ag,BW,Bühl,48.6968,8.1352,,,,,,sector:automotive-supplier,,,"clutches, electric drives",Cwiki_schaeffler-gruppe
+site:schaeffler-ag-hoechstadt-an-der-aisch,site,"Schaeffler, Höchstadt an der Aisch",org:schaeffler-ag,BY,Höchstadt an der Aisch,49.7062,10.8133,,,,,,sector:automotive-supplier,,,"bearings, special machines",Cwiki_schaeffler-gruppe
+site:schaeffler-ag-homburg,site,"Schaeffler, Homburg",org:schaeffler-ag,SL,Homburg,49.3264,7.3387,,,,,,sector:automotive-supplier,,,"linear guides, roller bearings",Cwiki_schaeffler-gruppe
+site:schaeffler-ag-hirschaid,site,"Schaeffler, Hirschaid",org:schaeffler-ag,BY,Hirschaid,49.8179,10.9892,,,,,,sector:automotive-supplier,,,bearings,Cwtown
+site:schaeffler-ag-eltmann,site,"Schaeffler, Eltmann",org:schaeffler-ag,BY,Eltmann,49.9715,10.6671,,,,,,sector:automotive-supplier,,,large bearings,Cwtown
+site:schaeffler-ag-nuernberg,site,"Schaeffler, Nürnberg",org:schaeffler-ag,BY,Nürnberg,49.4542,11.0775,,,,,,sector:automotive-supplier,,,power electronics,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-regensburg,site,"Schaeffler, Regensburg",org:schaeffler-ag,BY,Regensburg,49.0151,12.1016,,,,,,sector:automotive-supplier,,,control units and drives (Vitesco),Cwiki_schaeffler-gruppe
+site:schaeffler-ag-morbach,site,"Schaeffler, Morbach",org:schaeffler-ag,RP,Morbach,49.8077,7.1271,,,,,,sector:automotive-supplier,,,engine parts (closing),Cwtown
+site:schaeffler-ag-brasov,site,"Schaeffler, Brașov",org:schaeffler-ag,,Brașov,45.6486,25.6061,,,,,,sector:automotive-supplier,,,region:RO; large bearings,Cwtown
+site:schaeffler-ag-szombathely,site,"Schaeffler, Szombathely",org:schaeffler-ag,,Szombathely,47.2309,16.6215,,,,,,sector:automotive-supplier,,,"region:HU; clutches, electric drives",Cwiki_schaeffler-gruppe
+site:schaeffler-ag-debrecen,site,"Schaeffler, Debrecen",org:schaeffler-ag,,Debrecen,47.5317,21.6244,,,,,,sector:automotive-supplier,,,region:HU; bearings,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-skalica,site,"Schaeffler, Skalica",org:schaeffler-ag,,Skalica,48.8449,17.2264,,,,,,sector:automotive-supplier,,,region:SK; bearings,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-kysucke-nove-mesto,site,"Schaeffler, Kysucké Nové Mesto",org:schaeffler-ag,,Kysucké Nové Mesto,49.3,18.7833,,,,,,sector:automotive-supplier,,,region:SK; bearings,Cwiki_schaeffler-gruppe
+site:mahle-gmbh-stuttgart,site,"Mahle, Stuttgart",org:mahle-gmbh,BW,Stuttgart,48.7823,9.177,,,,,,sector:automotive-supplier,,,"pistons, thermal management; head office",Cwiki_mahle
+site:mahle-gmbh-rottweil,site,"Mahle, Rottweil",org:mahle-gmbh,BW,Rottweil,48.1525,8.6437,,,,,,sector:automotive-supplier,,,piston rings and pistons; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-5034922-00000000,Cprtr
+site:mahle-gmbh-muehlacker,site,"Mahle, Mühlacker",org:mahle-gmbh,BW,Mühlacker,48.9475,8.8368,,,,,,sector:automotive-supplier,,,radiators and coolers,Cwtown
+site:mahle-gmbh-oehringen,site,"Mahle, Öhringen",org:mahle-gmbh,BW,Öhringen,49.1988,9.5072,,,,,,sector:automotive-supplier,,,air filters,Cwiki_mahle
+site:mahle-gmbh-neustadt-an-der-donau,site,"Mahle, Neustadt an der Donau",org:mahle-gmbh,BY,Neustadt an der Donau,48.807,11.7695,,,,,,sector:automotive-supplier,,,air conditioning units,Cwiki_mahle
+site:mahle-gmbh-sankt-michael-ob-bleiburg,site,"Mahle, Sankt Michael ob Bleiburg",org:mahle-gmbh,,Sankt Michael ob Bleiburg,46.59,14.7989,,,,,,sector:automotive-supplier,,,region:AT; filters,Cwiki_mahle
+site:siemens-ag-amberg,site,"Siemens AG, Amberg",org:siemens-ag,BY,Amberg,49.4429,11.8627,,,4500,,2026,sector:electrical,,,"Simatic controllers, switching and protection devices",Csiam
+site:siemens-ag-erlangen,site,"Siemens AG, Erlangen",org:siemens-ag,BY,Erlangen,49.591,11.0078,,,,,,sector:electrical,,,converters and drive electronics,Cwiki_siemens
+site:siemens-ag-fuerth,site,"Siemens AG, Fürth",org:siemens-ag,BY,Fürth,49.4759,10.9886,,,,,,sector:electrical,,,"electronic boards, control panels",Csiloc
+site:siemens-ag-karlsruhe,site,"Siemens AG, Karlsruhe",org:siemens-ag,BW,Karlsruhe,49.0094,8.4044,,,,,,sector:electrical,,,"process controls, industrial computers and networks",Csiloc
+site:siemens-ag-chemnitz,site,"Siemens AG, Chemnitz",org:siemens-ag,SN,Chemnitz,50.8357,12.9292,,,,,,sector:electrical,,,control cabinets for machines (WKC),Csiloc
+site:siemens-ag-cham,site,"Siemens AG, Cham",org:siemens-ag,BY,Cham,49.2257,12.655,,,,,,sector:electrical,,,switchgear for motors,Csiloc
+site:siemens-ag-regensburg,site,"Siemens AG, Regensburg",org:siemens-ag,BY,Regensburg,49.0081,12.1444,,,,,,sector:electrical,,,"fuses, sockets, circuit breakers; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00520",Csiloc
+site:siemens-ag-berlin,site,"Siemens AG, Berlin",org:siemens-ag,BE,Berlin,52.5348,13.2585,,,,,,sector:electrical,,,medium-voltage switchgear and components; PRTR https://registry.gdi-de.org/id/de.be.pf.lisa/1191054580,Csiloc
+site:siemens-ag-frankfurt-am-main,site,"Siemens AG, Frankfurt am Main",org:siemens-ag,HE,Frankfurt am Main,50.1155,8.6842,,,2800,,2026,sector:electrical,,,medium-voltage switchgear,Csiffm
+site:siemens-ag-offenbach-am-main,site,"Siemens AG, Offenbach am Main",org:siemens-ag,HE,Offenbach am Main,50.1006,8.7665,,,,,,sector:electrical,,,pre-assembly for switchgear (from spring 2027),Csiffm
+site:siemens-ag-leipzig,site,"Siemens AG, Leipzig",org:siemens-ag,SN,Leipzig,51.3396,12.3713,,,,,,sector:electrical,,,low-voltage switchboards,Csiloc
+site:siemens-ag-bad-neustadt-an-der-saale,site,"Siemens AG, Bad Neustadt an der Saale",org:siemens-ag,BY,Bad Neustadt an der Saale,50.3217,10.2067,,,,,,sector:electrical,,,servo motors,Csiloc
+site:siemens-ag-veitsbronn,site,"Siemens AG, Veitsbronn",org:siemens-ag,BY,Veitsbronn,49.5124,10.888,,,,,,sector:electrical,,,production site,Csiloc
+site:siemens-ag-zug,site,"Siemens AG, Zug",org:siemens-ag,,Zug,47.1724,8.5175,,,,,,sector:electrical,,,region:CH; building automation,Cwiki_siemens
+site:siemens-mobility-krefeld,site,"Siemens Mobility, Krefeld",org:siemens-mobility,NW,Krefeld,51.3364,6.5538,,,,,,sector:rail,,,"high-speed and regional trains, ICE 3neo",Csiloc
+site:siemens-mobility-muenchen-allach,site,"Siemens Mobility, München-Allach",org:siemens-mobility,BY,München-Allach,48.1374,11.5755,,,,,,sector:rail,,,"locomotives (Vectron), service",Csiloc
+site:siemens-mobility-braunschweig,site,"Siemens Mobility, Braunschweig",org:siemens-mobility,NI,Braunschweig,52.2659,10.5267,,,,,,sector:rail,,,signalling and signal boxes,Csiloc
+site:siemens-mobility-berlin,site,"Siemens Mobility, Berlin",org:siemens-mobility,BE,Berlin,52.5244,13.4105,,,,,,sector:rail,,,"signal technology, components",Cwiki_siemens-mobility
+site:siemens-mobility-penig,site,"Siemens Mobility, Penig",org:siemens-mobility,SN,Penig,50.9334,12.7042,,,,,,sector:rail,,,gears for trains (Siemens Traction Gears),Csiloc
+site:siemens-mobility-wegberg-wildenrath,site,"Siemens Mobility, Wegberg-Wildenrath",org:siemens-mobility,NW,Wegberg-Wildenrath,51.1422,6.2844,,,,,,sector:rail,,,test centre for trains,Csiloc
+site:siemens-mobility-wien,site,"Siemens Mobility, Wien",org:siemens-mobility,,Wien,48.2085,16.3721,,,,,,sector:rail,,,"region:AT; metro cars, passenger coaches",Cwiki_siemens-mobility
+site:siemens-mobility-graz,site,"Siemens Mobility, Graz",org:siemens-mobility,,Graz,47.0673,15.442,,,,,,sector:rail,,,region:AT; bogies,Cwiki_siemens-mobility
+site:siemens-mobility-goole,site,"Siemens Mobility, Goole",org:siemens-mobility,,Goole,53.7032,-0.8773,,,,,,sector:rail,,,region:GB; metro trains,Cwiki_siemens-mobility
+site:siemens-energy-de-berlin,site,"Siemens Energy, Berlin",org:siemens-energy-de,BE,Berlin,52.5348,13.2585,,,,,,sector:electrical,,,"gas turbines (Huttenstraße), high-voltage switchgear, electrolysers; PRTR https://registry.gdi-de.org/id/de.be.pf.lisa/1191054580",Cprtr
+site:siemens-energy-de-muelheim-an-der-ruhr,site,"Siemens Energy, Mülheim an der Ruhr",org:siemens-energy-de,NW,Mülheim an der Ruhr,51.4322,6.8797,,,,,,sector:electrical,,,"large steam turbines, generators",Cwiki_siemens-energy
+site:siemens-energy-de-erfurt,site,"Siemens Energy, Erfurt",org:siemens-energy-de,TH,Erfurt,50.9773,11.0354,,,,,,sector:electrical,,,generators,Csecio
+site:siemens-energy-de-goerlitz,site,"Siemens Energy, Görlitz",org:siemens-energy-de,SN,Görlitz,51.1552,14.9885,,,,,,sector:electrical,,,industrial steam turbines,Csecio
+site:siemens-energy-de-duisburg,site,"Siemens Energy, Duisburg",org:siemens-energy-de,NW,Duisburg,51.4325,6.7652,,,,,,sector:electrical,,,compressors,Csecio
+site:siemens-energy-de-nuernberg,site,"Siemens Energy, Nürnberg",org:siemens-energy-de,BY,Nürnberg,49.4542,11.0775,,,,,,sector:electrical,,,transformers,Cwiki_siemens-energy
+site:siemens-energy-de-dresden,site,"Siemens Energy, Dresden",org:siemens-energy-de,SN,Dresden,51.0509,13.7383,,,,,,sector:electrical,,,transformers,Cwtown
+site:siemens-energy-de-weiz,site,"Siemens Energy, Weiz",org:siemens-energy-de,,Weiz,47.2167,15.6167,,,,,,sector:electrical,,,region:AT; transformers,Cwtown
+site:siemens-gamesa-cuxhaven,site,"Siemens Gamesa, Cuxhaven",org:siemens-gamesa,NI,Cuxhaven,53.8683,8.699,,,,,,sector:electrical,,,nacelles for offshore wind turbines,Cwtown
+site:siemens-healthineers-ag-erlangen,site,"Siemens Healthineers, Erlangen",org:siemens-healthineers-ag,BY,Erlangen,49.591,11.0078,,,,,,sector:medical,,,"magnetic resonance magnets and electronics, X-ray tubes",Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-forchheim,site,"Siemens Healthineers, Forchheim",org:siemens-healthineers-ag,BY,Forchheim,49.7026,11.0569,,,,,,sector:medical,,,"computed tomography, X-ray systems, crystals for detectors; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00668",Cprtr
+site:siemens-healthineers-ag-kemnath,site,"Siemens Healthineers, Kemnath",org:siemens-healthineers-ag,BY,Kemnath,49.8701,11.8908,,,,,,sector:medical,,,components for imaging systems,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-rudolstadt,site,"Siemens Healthineers, Rudolstadt",org:siemens-healthineers-ag,TH,Rudolstadt,50.7204,11.3405,,,,,,sector:medical,,,X-ray tubes and parts,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-marburg,site,"Siemens Healthineers, Marburg",org:siemens-healthineers-ag,HE,Marburg,50.809,8.7707,,,,,,sector:medical,,,laboratory reagents,Cwiki_siemens-healthineers
+site:trumpf-ditzingen,site,"Trumpf, Ditzingen",org:trumpf,BW,Ditzingen,48.8267,9.067,,,,,,sector:machinery,,,"laser cutting machines, laser amplifiers for chip making; head office",Cwiki_trumpf
+site:trumpf-gerlingen,site,"Trumpf, Gerlingen",org:trumpf,BW,Gerlingen,48.7995,9.0632,,,,,,sector:machinery,,,"punching machines, tools",Cwtown
+site:trumpf-schramberg,site,"Trumpf, Schramberg",org:trumpf,BW,Schramberg,48.224,8.3858,,,,,,sector:machinery,,,solid-state lasers,Cwtown
+site:trumpf-hettingen,site,"Trumpf, Hettingen",org:trumpf,BW,Hettingen,48.216,9.2317,,,,,,sector:machinery,,,parts and tools,Cwiki_trumpf
+site:trumpf-freiburg-im-breisgau,site,"Trumpf, Freiburg im Breisgau",org:trumpf,BW,Freiburg im Breisgau,47.9959,7.8522,,,,,,sector:machinery,,,radio-frequency generators,Cwiki_trumpf
+site:trumpf-gruesch,site,"Trumpf, Grüsch",org:trumpf,,Grüsch,46.9796,9.6464,,,,,,sector:machinery,,,"region:CH; laser machines, power tools",Cwiki_trumpf
+site:dmg-mori-ag-bielefeld,site,"DMG Mori, Bielefeld",org:dmg-mori-ag,NW,Bielefeld,52.0333,8.5333,,,,,,sector:machinery,,,lathes; head office,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-pfronten,site,"DMG Mori, Pfronten",org:dmg-mori-ag,BY,Pfronten,47.5822,10.5496,,,,,,sector:machinery,,,milling machines,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-seebach,site,"DMG Mori, Seebach",org:dmg-mori-ag,TH,Seebach,50.92,10.44,,,,,,sector:machinery,,,milling machines,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-pleszew,site,"DMG Mori, Pleszew",org:dmg-mori-ag,,Pleszew,51.8964,17.7855,,,,,,sector:machinery,,,region:PL; machine parts and lathes,Cwiki_dmg-mori-aktiengesellschaft
+site:kuka-ag-augsburg,site,"Kuka, Augsburg",org:kuka-ag,BY,Augsburg,48.3715,10.8985,,,,,,sector:machinery,,,industrial robots; head office,Cwiki_kuka
+site:kuka-ag-obernburg-am-main,site,"Kuka, Obernburg am Main",org:kuka-ag,BY,Obernburg am Main,49.8358,9.131,,,,,,sector:machinery,,,automation systems,Cwiki_kuka
+site:kuka-ag-bremen,site,"Kuka, Bremen",org:kuka-ag,HB,Bremen,53.0758,8.8072,,,,,,sector:machinery,,,production lines,Cwiki_kuka
+site:festo-ag-esslingen-am-neckar,site,"Festo, Esslingen am Neckar",org:festo-ag,BW,Esslingen am Neckar,48.7396,9.3047,,,,,,sector:machinery,,,pneumatics; head office,Cwiki_festo
+site:festo-ag-ostfildern,site,"Festo, Ostfildern",org:festo-ag,BW,Ostfildern,48.727,9.2495,,,,,,sector:machinery,,,"valves, electronics",Cwiki_festo
+site:festo-ag-sankt-ingbert,site,"Festo, Sankt Ingbert",org:festo-ag,SL,Sankt Ingbert,49.277,7.1167,,,,,,sector:machinery,,,"cylinders, valves, global production centre",Cwtown
+site:liebherr-group-biberach-an-der-riss,site,"Liebherr, Biberach an der Riß",org:liebherr-group,BW,Biberach an der Riß,48.0934,9.7905,,,,,,sector:machinery,,,"tower cranes, gearboxes, components",Cwiki_liebherr
+site:liebherr-group-ehingen,site,"Liebherr, Ehingen",org:liebherr-group,BW,Ehingen,48.2826,9.7275,,,,,,sector:machinery,,,mobile cranes,Cwiki_liebherr
+site:liebherr-group-kirchdorf-an-der-iller,site,"Liebherr, Kirchdorf an der Iller",org:liebherr-group,BW,Kirchdorf an der Iller,48.0767,10.1263,,,,,,sector:machinery,,,excavators,Cwiki_liebherr
+site:liebherr-group-ochsenhausen,site,"Liebherr, Ochsenhausen",org:liebherr-group,BW,Ochsenhausen,48.0703,9.9503,,,,,,sector:machinery,,,refrigerators,Cwiki_liebherr
+site:liebherr-group-bad-schussenried,site,"Liebherr, Bad Schussenried",org:liebherr-group,BW,Bad Schussenried,48.0047,9.6574,,,,,,sector:machinery,,,concrete mixers,Cwiki_liebherr
+site:liebherr-group-kempten,site,"Liebherr, Kempten",org:liebherr-group,BY,Kempten,47.7267,10.3139,,,,,,sector:machinery,,,gear-cutting machines and automation,Cwiki_liebherr
+site:liebherr-group-lindenberg-im-allgaeu,site,"Liebherr, Lindenberg im Allgäu",org:liebherr-group,BY,Lindenberg im Allgäu,47.5958,9.8662,,,,,,sector:machinery,,,aircraft landing gear and flight controls; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S01126,Cprtr
+site:liebherr-group-rostock,site,"Liebherr, Rostock",org:liebherr-group,MV,Rostock,54.0887,12.1405,,,,,,sector:machinery,,,ship and harbour cranes,Cwiki_liebherr
+site:liebherr-group-ettlingen,site,"Liebherr, Ettlingen",org:liebherr-group,BW,Ettlingen,48.9409,8.4076,,,,,,sector:machinery,,,machine tools,Cwiki_liebherr
+site:liebherr-group-bischofshofen,site,"Liebherr, Bischofshofen",org:liebherr-group,,Bischofshofen,47.4167,13.2167,,,,,,sector:machinery,,,region:AT; wheel loaders,Cwiki_liebherr
+site:liebherr-group-telfs,site,"Liebherr, Telfs",org:liebherr-group,,Telfs,47.3071,11.0682,,,,,,sector:machinery,,,region:AT; crawler tractors,Cwiki_liebherr
+site:liebherr-group-nenzing,site,"Liebherr, Nenzing",org:liebherr-group,,Nenzing,47.1844,9.7054,,,,,,sector:machinery,,,region:AT; crawler cranes,Cwiki_liebherr
+site:liebherr-group-lienz,site,"Liebherr, Lienz",org:liebherr-group,,Lienz,46.8289,12.769,,,,,,sector:machinery,,,region:AT; refrigerators,Cwiki_liebherr
+site:liebherr-group-bulle,site,"Liebherr, Bulle",org:liebherr-group,,Bulle,46.618,7.0569,,,,,,sector:machinery,,,"region:CH; diesel engines, hydraulics",Cwiki_liebherr
+site:liebherr-group-colmar,site,"Liebherr, Colmar",org:liebherr-group,,Colmar,48.0808,7.3558,,,,,,sector:machinery,,,region:FR; mining excavators,Cwiki_liebherr
+site:liebherr-group-toulouse,site,"Liebherr, Toulouse",org:liebherr-group,,Toulouse,43.6043,1.4437,,,,,,sector:machinery,,,region:FR; aircraft air systems,Cwiki_liebherr
+site:liebherr-group-killarney,site,"Liebherr, Killarney",org:liebherr-group,,Killarney,52.0598,-9.5086,,,,,,sector:machinery,,,region:IE; container cranes,Cwiki_liebherr
+site:voith-group-heidenheim-an-der-brenz,site,"Voith, Heidenheim an der Brenz",org:voith-group,BW,Heidenheim an der Brenz,48.6741,10.1568,,,,,,sector:machinery,,,"paper machines, water turbines, drives; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-16024593-00000000",Cprtr
+site:voith-group-crailsheim,site,"Voith, Crailsheim",org:voith-group,BW,Crailsheim,49.1344,10.0719,,,,,,sector:machinery,,,"couplings, fluid drives",Cwiki_voith
+site:voith-group-salzgitter,site,"Voith, Salzgitter",org:voith-group,NI,Salzgitter,52.157,10.4154,,,,,,sector:machinery,,,train couplings,Cwtown
+site:voith-group-garching,site,"Voith, Garching",org:voith-group,BY,Garching,48.249,11.651,,,,,,sector:machinery,,,drives,Cwiki_voith
+site:voith-group-sankt-poelten,site,"Voith, Sankt Pölten",org:voith-group,,Sankt Pölten,48.2076,15.6372,,,,,,sector:machinery,,,"region:AT; water turbines, parts for paper machines",Cwiki_voith
+site:krones-ag-neutraubling,site,"Krones, Neutraubling",org:krones-ag,BY,Neutraubling,48.9845,12.1919,,,,,,sector:machinery,,,bottling and labelling machines; head office; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00578,Cprtr
+site:krones-ag-nittenau,site,"Krones, Nittenau",org:krones-ag,BY,Nittenau,49.1942,12.2674,,,,,,sector:machinery,,,"stainless-steel units, parts",Cwiki_krones
+site:krones-ag-rosenheim,site,"Krones, Rosenheim",org:krones-ag,BY,Rosenheim,47.8564,12.1225,,,,,,sector:machinery,,,blow-moulding and packing machines,Cwiki_krones
+site:krones-ag-freising,site,"Krones, Freising",org:krones-ag,BY,Freising,48.4035,11.7488,,,,,,sector:machinery,,,brewing technology,Cwiki_krones
+site:krones-ag-flensburg,site,"Krones, Flensburg",org:krones-ag,SH,Flensburg,54.788,9.4372,,,,,,sector:machinery,,,bottle washers and pasteurisers,Cwiki_krones
+site:krones-ag-debrecen,site,"Krones, Debrecen",org:krones-ag,,Debrecen,47.5317,21.6244,,,,,,sector:machinery,,,region:HU; machine parts,Cwtown
+site:claas-group-harsewinkel,site,"Claas, Harsewinkel",org:claas-group,NW,Harsewinkel,51.9622,8.2277,,,,,,sector:machinery,,,"combine harvesters, forage harvesters; head office",Cwiki_claas
+site:claas-group-bad-saulgau,site,"Claas, Bad Saulgau",org:claas-group,BW,Bad Saulgau,48.0107,9.5032,,,,,,sector:machinery,,,hay machines; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-5047935-00000000,Cprtr
+site:claas-group-paderborn,site,"Claas, Paderborn",org:claas-group,NW,Paderborn,51.7191,8.7544,,,,,,sector:machinery,,,drives and hydraulics,Cwiki_claas
+site:claas-group-le-mans,site,"Claas, Le Mans",org:claas-group,,Le Mans,48.0021,0.2025,,,,,,sector:machinery,,,region:FR; tractors,Cwiki_claas
+site:claas-group-metz,site,"Claas, Metz",org:claas-group,,Metz,49.1191,6.1727,,,,,,sector:machinery,,,region:FR; balers,Cwiki_claas
+site:claas-group-toeroekszentmiklos,site,"Claas, Törökszentmiklós",org:claas-group,,Törökszentmiklós,47.1833,20.4167,,,,,,sector:machinery,,,region:HU; cutting headers,Cwiki_claas
+site:stihl-group-waiblingen,site,"Stihl, Waiblingen",org:stihl-group,BW,Waiblingen,48.8324,9.3164,,,,,,sector:machinery,,,chainsaws; head office,Cwiki_stihl
+site:stihl-group-pruem,site,"Stihl, Prüm",org:stihl-group,RP,Prüm,50.2079,6.4202,,,,,,sector:machinery,,,"cutting tools, magnesium castings",Cwtown
+site:stihl-group-weinsheim,site,"Stihl, Weinsheim",org:stihl-group,RP,Weinsheim,50.2284,6.4905,,,,,,sector:machinery,,,magnesium castings; PRTR https://registry.gdi-de.org/id/de.rp.inspire.pf.bube-eureg/3000110,Cprtr
+site:stihl-group-wil,site,"Stihl, Wil",org:stihl-group,,Wil,47.4615,9.0455,,,,,,sector:machinery,,,region:CH; saw chains,Cwiki_stihl
+site:stihl-group-langkampfen,site,"Stihl, Langkampfen",org:stihl-group,,Langkampfen,47.5488,12.1013,,,,,,sector:machinery,,,region:AT; garden machines,Cwtown
+site:stihl-group-oradea,site,"Stihl, Oradea",org:stihl-group,,Oradea,47.0458,21.9183,,,,,,sector:machinery,,,region:RO; battery tools,Cwiki_stihl
+site:kaercher-winnenden,site,"Kärcher, Winnenden",org:kaercher,BW,Winnenden,48.8756,9.3982,,,,,,sector:machinery,,,pressure washers; head office,Cwiki_kaercher
+site:kaercher-obersontheim,site,"Kärcher, Obersontheim",org:kaercher,BW,Obersontheim,49.0567,9.8992,,,,,,sector:machinery,,,"pressure washers, vacuum cleaners",Cwtown
+site:sew-eurodrive-bruchsal,site,"SEW-Eurodrive, Bruchsal",org:sew-eurodrive,BW,Bruchsal,49.1243,8.598,,,,,,sector:machinery,,,"gearmotors, drive electronics; head office",Cwiki_sew-eurodrive
+site:sew-eurodrive-graben-neudorf,site,"SEW-Eurodrive, Graben-Neudorf",org:sew-eurodrive,BW,Graben-Neudorf,49.1669,8.4924,,,,,,sector:machinery,,,gearmotors,Cwiki_sew-eurodrive
+site:phoenix-contact-blomberg,site,"Phoenix Contact, Blomberg",org:phoenix-contact,NW,Blomberg,51.9433,9.0907,,,,,,sector:electrical,,,"terminal blocks, connectors; head office",Cwiki_phoenix-contact
+site:phoenix-contact-bad-pyrmont,site,"Phoenix Contact, Bad Pyrmont",org:phoenix-contact,NI,Bad Pyrmont,51.9859,9.2525,,,,,,sector:electrical,,,"electronics, power supplies",Cwtown
+site:harting-espelkamp,site,"Harting, Espelkamp",org:harting,NW,Espelkamp,52.3909,8.6196,,,,,,sector:electrical,,,industrial connectors; head office; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2018-770008-700-0011988,Cprtr
+site:harting-rahden,site,"Harting, Rahden",org:harting,NW,Rahden,52.4342,8.6127,,,,,,sector:electrical,,,connector parts,Cwtown
+site:weidmueller-detmold,site,"Weidmüller, Detmold",org:weidmueller,NW,Detmold,51.9482,8.8546,,,,,,sector:electrical,,,connection technology; head office; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-766020-700-0071872,Cprtr
+site:weidmueller-wutha-farnroda,site,"Weidmüller, Wutha-Farnroda",org:weidmueller,TH,Wutha-Farnroda,50.95,10.4,,,,,,sector:electrical,,,logistics and parts,Cwtown
+site:beckhoff-verl,site,"Beckhoff Automation, Verl",org:beckhoff,NW,Verl,51.8833,8.5167,,,,,,sector:electrical,,,PC-based machine controls; head office,Cwiki_beckhoff-automation
+site:wago-minden,site,"Wago, Minden",org:wago,NW,Minden,52.2895,8.9146,,,,,,sector:electrical,,,"spring terminals, controllers; head office",Cwiki_wago
+site:wago-sondershausen,site,"Wago, Sondershausen",org:wago,TH,Sondershausen,51.3697,10.8701,,,,,,sector:electrical,,,terminals and connectors,Cwiki_wago
+site:miele-cie-guetersloh,site,"Miele, Gütersloh",org:miele-cie,NW,Gütersloh,51.9119,8.4019,,,,,,sector:appliances,,,"washing machines, dryers; head office; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-754008-700-0252388",Cprtr
+site:miele-cie-bielefeld,site,"Miele, Bielefeld",org:miele-cie,NW,Bielefeld,52.0333,8.5333,,,,,,sector:appliances,,,"dishwashers, vacuum cleaners",Cwiki_miele
+site:miele-cie-buende,site,"Miele, Bünde",org:miele-cie,NW,Bünde,52.1984,8.5864,,,,,,sector:appliances,,,"hobs, steam ovens",Cwiki_miele
+site:miele-cie-lehrte,site,"Miele, Lehrte",org:miele-cie,NI,Lehrte,52.3719,9.9792,,,,,,sector:appliances,,,laundry and professional machines,Cwiki_miele
+site:miele-cie-oelde,site,"Miele, Oelde",org:miele-cie,NW,Oelde,51.8289,8.1472,,,,,,sector:appliances,,,ovens,Cwiki_miele
+site:miele-cie-arnsberg,site,"Miele, Arnsberg",org:miele-cie,NW,Arnsberg,51.3833,8.0833,,,,,,sector:appliances,,,cooker hoods,Cwiki_miele
+site:miele-cie-warendorf,site,"Miele, Warendorf",org:miele-cie,NW,Warendorf,51.9511,7.9876,,,,,,sector:appliances,,,plastic parts,Cwiki_miele
+site:miele-cie-euskirchen,site,"Miele, Euskirchen",org:miele-cie,NW,Euskirchen,50.6606,6.7872,,,,,,sector:appliances,,,electric motors,Cwiki_miele
+site:miele-cie-buermoos,site,"Miele, Bürmoos",org:miele-cie,,Bürmoos,47.9834,12.9179,,,,,,sector:appliances,,,region:AT; professional disinfection machines,Cwiki_miele
+site:miele-cie-unicov,site,"Miele, Uničov",org:miele-cie,,Uničov,49.7709,17.1214,,,,,,sector:appliances,,,"region:CZ; washing machines, dishwashers",Cwiki_miele
+site:miele-cie-brasov,site,"Miele, Brașov",org:miele-cie,,Brașov,45.6486,25.6061,,,,,,sector:appliances,,,region:RO; electronics,Cwiki_miele
+site:miele-cie-ksawerow,site,"Miele, Ksawerów",org:miele-cie,,Ksawerów,51.6829,19.4028,,,,,,sector:appliances,,,region:PL; washing machines,Cwiki_miele
+site:basf-se-ludwigshafen-am-rhein,site,"BASF SE, Ludwigshafen am Rhein",org:basf-se,RP,Ludwigshafen am Rhein,49.5174,8.4235,,,33000,,2025,sector:chemicals,,,"about 200 linked plants: basic chemicals, plastics, vitamins; PRTR https://registry.gdi-de.org/id/de.rp.inspire.pf.bube-eureg/5000671",Cbasf
+site:basf-se-schwarzheide,site,"BASF SE, Schwarzheide",org:basf-se,BB,Schwarzheide,51.4803,13.887,,,,,,sector:chemicals,,,"plastics, battery materials; PRTR https://registry.gdi-de.org/id/de.bb.inspire.pf.eureg/45026224",Cprtr
+site:basf-se-muenster,site,"BASF SE, Münster",org:basf-se,NW,Münster,51.9012,7.651,,,,,,sector:chemicals,,,coatings; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-515000-500-0135924,Cprtr
+site:basf-se-lemfoerde,site,"BASF SE, Lemförde",org:basf-se,NI,Lemförde,52.4594,8.384,,,,,,sector:chemicals,,,polyurethanes; PRTR https://registry.gdi-de.org/id/de.ni.mu/06254281670,Cprtr
+site:basf-se-nienburg-weser,site,"BASF SE, Nienburg/Weser",org:basf-se,NI,Nienburg/Weser,52.6562,9.2055,,,,,,sector:chemicals,,,catalysts; PRTR https://registry.gdi-de.org/id/de.ni.mu/06060404540,Cprtr
+site:basf-se-duesseldorf,site,"BASF SE, Düsseldorf",org:basf-se,NW,Düsseldorf,51.1756,6.8394,,,,,,sector:chemicals,,,ingredients for care products; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-111000-100-9350370,Cprtr
+site:basf-se-trostberg,site,"BASF SE, Trostberg",org:basf-se,BY,Trostberg,48.0196,12.554,,,,,,sector:chemicals,,,additives; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00253,Cprtr
+site:basf-se-lampertheim,site,"BASF SE, Lampertheim",org:basf-se,HE,Lampertheim,49.6183,8.4401,,,,,,sector:chemicals,,,plastic additives; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/20000036,Cprtr
+site:basf-se-antwerpen,site,"BASF SE, Antwerpen",org:basf-se,,Antwerpen,51.2205,4.4003,,,,,,sector:chemicals,,,region:BE; second linked chemical site,Cwiki_basf
+site:basf-se-tarragona,site,"BASF SE, Tarragona",org:basf-se,,Tarragona,41.1191,1.2454,,,,,,sector:chemicals,,,"region:ES; propylene, plastics",Cwiki_basf
+site:bayer-ag-leverkusen,site,"Bayer, Leverkusen",org:bayer-ag,NW,Leverkusen,51.0303,6.9843,,,,,,sector:pharmaceuticals,,,medicines; head office,Cwiki_bayer-ag
+site:bayer-ag-wuppertal,site,"Bayer, Wuppertal",org:bayer-ag,NW,Wuppertal,51.2493,7.1168,,,,,,sector:pharmaceuticals,,,active ingredients for medicines; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-124000-100-0054662,Cprtr
+site:bayer-ag-berlin,site,"Bayer, Berlin",org:bayer-ag,BE,Berlin,52.5244,13.4105,,,,,,sector:pharmaceuticals,,,"medicines, contrast agents, research",Cwiki_bayer-ag
+site:bayer-ag-bergkamen,site,"Bayer, Bergkamen",org:bayer-ag,NW,Bergkamen,51.6267,7.6335,,,,,,sector:pharmaceuticals,,,"active ingredients: hormones, contrast agents; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-978004-900-0058251",Cprtr
+site:bayer-ag-bitterfeld-wolfen,site,"Bayer, Bitterfeld-Wolfen",org:bayer-ag,ST,Bitterfeld-Wolfen,51.6236,12.3239,,,,,,sector:pharmaceuticals,,,aspirin and other tablets,Cwiki_bayer-ag
+site:bayer-ag-weimar,site,"Bayer, Weimar",org:bayer-ag,TH,Weimar,50.9803,11.329,,,,,,sector:pharmaceuticals,,,hormone tablets,Cwiki_bayer-ag
+site:bayer-ag-grenzach-wyhlen,site,"Bayer, Grenzach-Wyhlen",org:bayer-ag,BW,Grenzach-Wyhlen,47.55,7.6833,,,,,,sector:pharmaceuticals,,,creams and ointments,Cwiki_bayer-ag
+site:bayer-ag-dormagen,site,"Bayer, Dormagen",org:bayer-ag,NW,Dormagen,51.0703,6.834,,,,,,sector:pharmaceuticals,,,crop protection; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-162004-300-9046091,Cprtr
+site:bayer-ag-frankfurt-am-main,site,"Bayer, Frankfurt am Main",org:bayer-ag,HE,Frankfurt am Main,50.0886,8.5451,,,,,,sector:pharmaceuticals,,,crop protection (to close by 2028); PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/30000010,Cprtr
+site:bayer-ag-huerth,site,"Bayer, Hürth",org:bayer-ag,NW,Hürth,50.8599,6.8655,,,,,,sector:pharmaceuticals,,,glufosinate precursors (Knapsack); PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-362028-300-4044362,Cprtr
+site:evonik-marl,site,"Evonik, Marl",org:evonik,NW,Marl,51.6784,7.103,,,,,,sector:chemicals,,,"largest Evonik site: about 100 plants, polyamide 12; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-562024-500-0875785",Cprtr
+site:evonik-wesseling,site,"Evonik, Wesseling",org:evonik,NW,Wesseling,50.8317,6.9751,,,,,,sector:chemicals,,,"silica, feed additives; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-362040-300-0420058",Cprtr
+site:evonik-hanau,site,"Evonik, Hanau",org:evonik,HE,Hanau,50.1178,8.9693,,,,,,sector:chemicals,,,"catalysts, silica; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/30001089",Cprtr
+site:evonik-rheinfelden,site,"Evonik, Rheinfelden",org:evonik,BW,Rheinfelden,47.568,7.805,,,,,,sector:chemicals,,,"silica, silanes; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-4243978-00000000",Cprtr
+site:evonik-essen,site,"Evonik, Essen",org:evonik,NW,Essen,51.4626,7.0192,,,,,,sector:chemicals,,,"surfactants, silicones; head office; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-113000-100-0249998",Cprtr
+site:evonik-krefeld,site,"Evonik, Krefeld",org:evonik,NW,Krefeld,51.32,6.5799,,,,,,sector:chemicals,,,superabsorbers; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-114000-100-0038361,Cprtr
+site:evonik-darmstadt,site,"Evonik, Darmstadt",org:evonik,HE,Darmstadt,49.8762,8.6371,,,,,,sector:chemicals,,,"Plexiglas-related polymers, pharma coatings; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/20000107",Cprtr
+site:evonik-steinau-an-der-strasse,site,"Evonik, Steinau an der Straße",org:evonik,HE,Steinau an der Straße,50.3171,9.4417,,,,,,sector:chemicals,,,specialty additives; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/30001093,Cprtr
+site:evonik-herne,site,"Evonik, Herne",org:evonik,NW,Herne,51.5139,7.1833,,,,,,sector:chemicals,,,isophorone chemistry; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-916000-900-0911928,Cprtr
+site:evonik-luelsdorf,site,"Evonik, Lülsdorf",org:evonik,NW,Lülsdorf,50.824,7.0296,,,,,,sector:chemicals,,,"alcoholates, chlorine; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-382044-300-0114222",Cprtr
+site:covestro-ag-leverkusen,site,"Covestro, Leverkusen",org:covestro-ag,NW,Leverkusen,51.0144,6.9874,,,,,,sector:chemicals,,,"polycarbonate, coating materials; head office; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-316000-300-9046796",Cprtr
+site:covestro-ag-dormagen,site,"Covestro, Dormagen",org:covestro-ag,NW,Dormagen,51.077,6.8477,,,,,,sector:chemicals,,,"foam precursors, films; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-162004-300-9046924",Cprtr
+site:covestro-ag-krefeld-uerdingen,site,"Covestro, Krefeld-Uerdingen",org:covestro-ag,NW,Krefeld-Uerdingen,51.3682,6.6624,,,,,,sector:chemicals,,,"polycarbonate, MDI; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-114000-100-9021121",Cprtr
+site:covestro-ag-brunsbuettel,site,"Covestro, Brunsbüttel",org:covestro-ag,SH,Brunsbüttel,53.902,9.1866,,,,,,sector:chemicals,,,MDI for insulating foams; PRTR https://registry.gdi-de.org/id/de.sh/10000385,Cprtr
+site:covestro-ag-antwerpen,site,"Covestro, Antwerpen",org:covestro-ag,,Antwerpen,51.2205,4.4003,,,,,,sector:chemicals,,,"region:BE; polycarbonate, aniline",Cwiki_covestro
+site:covestro-ag-tarragona,site,"Covestro, Tarragona",org:covestro-ag,,Tarragona,41.1191,1.2454,,,,,,sector:chemicals,,,"region:ES; MDI, chlorine",Cwtown
+site:merck-kgaa-darmstadt,site,"Merck KGaA, Darmstadt",org:merck-kgaa,HE,Darmstadt,49.8947,8.6506,,,,,,sector:pharmaceuticals,,,"medicines, liquid crystals, laboratory products; head office; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/20000102",Cprtr
+site:merck-kgaa-gernsheim,site,"Merck KGaA, Gernsheim",org:merck-kgaa,HE,Gernsheim,49.7684,8.4815,,,,,,sector:pharmaceuticals,,,pigments; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/680029800,Cprtr
+site:wacker-chemie-burghausen,site,"Wacker Chemie, Burghausen",org:wacker-chemie,BY,Burghausen,48.1852,12.8442,,,,,,sector:chemicals,,,"polysilicon, silicones, polymers; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00114",Cprtr
+site:wacker-chemie-nuenchritz,site,"Wacker Chemie, Nünchritz",org:wacker-chemie,SN,Nünchritz,51.2942,13.4001,,,,,,sector:chemicals,,,"silicones, polysilicon; PRTR https://registry.gdi-de.org/id/de.sn.sax4inspire.pf/70015911",Cprtr
+site:wacker-chemie-freiberg,site,"Wacker Chemie, Freiberg",org:wacker-chemie,SN,Freiberg,50.9109,13.3388,,,,,,sector:chemicals,,,silicon wafers (Siltronic),Cwiki_wacker-chemie
+site:wacker-chemie-koeln,site,"Wacker Chemie, Köln",org:wacker-chemie,NW,Köln,51.0215,6.9516,,,,,,sector:chemicals,,,dispersions; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-315000-300-9023974,Cprtr
+site:wacker-chemie-halle-saale,site,"Wacker Chemie, Halle (Saale)",org:wacker-chemie,ST,Halle (Saale),51.4816,11.9795,,,,,,sector:chemicals,,,"biotech products, vaccines",Cwiki_wacker-chemie
+site:wacker-chemie-jena,site,"Wacker Chemie, Jena",org:wacker-chemie,TH,Jena,50.9288,11.5899,,,,,,sector:chemicals,,,proteins for medicines,Cwiki_wacker-chemie
+site:wacker-chemie-stetten,site,"Wacker Chemie, Stetten",org:wacker-chemie,BW,Stetten,48.36,8.8,,,,,,sector:chemicals,,,rock salt,Cwiki_wacker-chemie
+site:wacker-chemie-amsterdam,site,"Wacker Chemie, Amsterdam",org:wacker-chemie,,Amsterdam,52.374,4.8897,,,,,,sector:chemicals,,,region:NL; proteins for medicines,Cwiki_wacker-chemie
+site:lanxess-ag-leverkusen,site,"Lanxess, Leverkusen",org:lanxess-ag,NW,Leverkusen,51.015,6.9826,,,,,,sector:chemicals,,,"intermediates, additives; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-316000-300-9047369",Cprtr
+site:lanxess-ag-krefeld-uerdingen,site,"Lanxess, Krefeld-Uerdingen",org:lanxess-ag,NW,Krefeld-Uerdingen,51.3682,6.6624,,,,,,sector:chemicals,,,"iron oxide pigments, chromium chemicals; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-114000-100-9021122",Cprtr
+site:lanxess-ag-dormagen,site,"Lanxess, Dormagen",org:lanxess-ag,NW,Dormagen,51.0723,6.8374,,,,,,sector:chemicals,,,rubber and plant-protection precursors; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-162004-300-9047368,Cprtr
+site:lanxess-ag-mannheim,site,"Lanxess, Mannheim",org:lanxess-ag,BW,Mannheim,49.4251,8.5255,,,,,,sector:chemicals,,,lubricant additives; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-2846705-00000000,Cprtr
+site:lanxess-ag-bitterfeld,site,"Lanxess, Bitterfeld",org:lanxess-ag,ST,Bitterfeld,51.6236,12.3239,,,,,,sector:chemicals,,,ion exchange resins,Cwtown
+site:lanxess-ag-brunsbuettel,site,"Lanxess, Brunsbüttel",org:lanxess-ag,SH,Brunsbüttel,53.9001,9.1896,,,,,,sector:chemicals,,,additives; PRTR https://registry.gdi-de.org/id/de.sh/10043442,Cprtr
+site:lanxess-ag-koeln,site,"Lanxess, Köln",org:lanxess-ag,NW,Köln,50.9333,6.95,,,,,,sector:chemicals,,,head office,Cwiki_lanxess
+site:boehringer-ingelheim-am-rhein,site,"Boehringer Ingelheim, Ingelheim am Rhein",org:boehringer,RP,Ingelheim am Rhein,49.9749,8.0469,,,,,,sector:pharmaceuticals,,,"medicines, active ingredients; head office; PRTR https://registry.gdi-de.org/id/de.rp.inspire.pf.bube-eureg/4000095",Cprtr
+site:boehringer-biberach-an-der-riss,site,"Boehringer Ingelheim, Biberach an der Riß",org:boehringer,BW,Biberach an der Riß,48.1166,9.7962,,,,,,sector:pharmaceuticals,,,"biotech medicines, research; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-4549201-00000000",Cprtr
+site:boehringer-dortmund,site,"Boehringer Ingelheim, Dortmund",org:boehringer,NW,Dortmund,51.5149,7.466,,,,,,sector:pharmaceuticals,,,inhalers,Cwiki_boehringer-ingelheim
+site:boehringer-wien,site,"Boehringer Ingelheim, Wien",org:boehringer,,Wien,48.2085,16.3721,,,,,,sector:pharmaceuticals,,,"region:AT; biotech medicines, cancer research",Cwiki_boehringer-ingelheim
+site:henkel-kgaa-duesseldorf,site,"Henkel, Düsseldorf",org:henkel-kgaa,NW,Düsseldorf,51.1756,6.8394,,,,,,sector:chemicals,,,"detergents, adhesives; head office; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-111000-100-0036701",Cprtr
+site:henkel-kgaa-heidelberg,site,"Henkel, Heidelberg",org:henkel-kgaa,BW,Heidelberg,49.4077,8.6908,,,,,,sector:chemicals,,,adhesives,Cwtown
+site:henkel-kgaa-hannover,site,"Henkel, Hannover",org:henkel-kgaa,NI,Hannover,52.3739,9.6829,,,,,,sector:chemicals,,,sealants; PRTR https://registry.gdi-de.org/id/de.ni.mu/06061785050,Cprtr
+site:beiersdorf-ag-hamburg,site,"Beiersdorf, Hamburg",org:beiersdorf-ag,HH,Hamburg,53.4749,9.909,,,,,,sector:consumer,,,"creams, tesa tapes; head office; PRTR https://registry.gdi-de.org/id/de.hh/pf.bube-eureg_/3075",Cprtr
+site:beiersdorf-ag-leipzig,site,"Beiersdorf, Leipzig",org:beiersdorf-ag,SN,Leipzig,51.3396,12.3713,,,,,,sector:consumer,,,"deodorants, hair and body care (Seehausen)",Cwiki_beiersdorf-ag
+site:beiersdorf-ag-waldheim,site,"Beiersdorf, Waldheim",org:beiersdorf-ag,SN,Waldheim,51.0728,13.02,,,,,,sector:consumer,,,creams,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-offenburg,site,"Beiersdorf, Offenburg",org:beiersdorf-ag,BW,Offenburg,48.4738,7.945,,,,,,sector:consumer,,,tesa adhesive tapes,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-norderstedt,site,"Beiersdorf, Norderstedt",org:beiersdorf-ag,SH,Norderstedt,53.6555,9.984,,,,,,sector:consumer,,,tesa head office; PRTR https://registry.gdi-de.org/id/de.sh/30086263,Cprtr
+site:thyssenkrupp-steel-duisburg,site,"thyssenkrupp Steel Europe, Duisburg",org:thyssenkrupp-steel,NW,Duisburg,51.4913,6.7265,,,,,,sector:steel,,,"blast furnaces, steel works, hot rolling; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-112000-100-0008504",Cprtr
+site:thyssenkrupp-steel-bochum,site,"thyssenkrupp Steel Europe, Bochum",org:thyssenkrupp-steel,NW,Bochum,51.4708,7.166,,,,,,sector:steel,,,"cold rolling, electrical steel; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-911000-900-9000294",Cprtr
+site:thyssenkrupp-steel-dortmund,site,"thyssenkrupp Steel Europe, Dortmund",org:thyssenkrupp-steel,NW,Dortmund,51.5293,7.4843,,,,,,sector:steel,,,"cold rolling, galvanising; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-913000-900-0231356",Cprtr
+site:thyssenkrupp-steel-andernach,site,"thyssenkrupp Steel Europe, Andernach",org:thyssenkrupp-steel,RP,Andernach,50.4331,7.4294,,,,,,sector:steel,,,tinplate (Rasselstein); PRTR https://registry.gdi-de.org/id/de.rp.inspire.pf.bube-eureg/1000117,Cprtr
+site:thyssenkrupp-steel-finnentrop,site,"thyssenkrupp Steel Europe, Finnentrop",org:thyssenkrupp-steel,NW,Finnentrop,51.1701,7.9658,,,,,,sector:steel,,,galvanising; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-966012-900-0800943,Cprtr
+site:thyssenkrupp-steel-hagen,site,"thyssenkrupp Steel Europe, Hagen",org:thyssenkrupp-steel,NW,Hagen,51.3608,7.4717,,,,,,sector:steel,,,medium-wide strip (Hohenlimburg),Cwiki_thyssenkrupp-steel-europe
+site:thyssenkrupp-steel-gelsenkirchen,site,"thyssenkrupp Steel Europe, Gelsenkirchen",org:thyssenkrupp-steel,NW,Gelsenkirchen,51.5051,7.0965,,,,,,sector:steel,,,electrical steel,Cwiki_thyssenkrupp-steel-europe
+site:tkms-kiel,site,"TKMS, Kiel",org:tkms,SH,Kiel,54.3209,10.1526,,,,,,sector:defence,,,submarines; PRTR https://registry.gdi-de.org/id/de.sh/50080591,Cprtr
+site:tkms-wismar,site,"TKMS, Wismar",org:tkms,MV,Wismar,53.8922,11.4556,,,,,,sector:defence,,,submarines and surface ships (from the former MV yards),Cwiki_tkms
+site:tkms-hamburg,site,"TKMS, Hamburg",org:tkms,HH,Hamburg,53.5507,9.993,,,,,,sector:defence,,,ship design,Cwiki_tkms
+site:salzgitter-ag-salzgitter,site,"Salzgitter, Salzgitter",org:salzgitter-ag,NI,Salzgitter,52.1548,10.4031,,,,,,sector:steel,,,"blast furnaces, flat steel, hydrogen direct reduction (Salcos); PRTR https://registry.gdi-de.org/id/de.ni.mu/01211092310",Cprtr
+site:salzgitter-ag-peine,site,"Salzgitter, Peine",org:salzgitter-ag,NI,Peine,52.3164,10.2382,,,,,,sector:steel,,,beams from scrap; PRTR https://registry.gdi-de.org/id/de.ni.mu/01244136460,Cprtr
+site:salzgitter-ag-ilsenburg,site,"Salzgitter, Ilsenburg",org:salzgitter-ag,ST,Ilsenburg,51.8726,10.6971,,,,,,sector:steel,,,heavy plate; PRTR https://registry.gdi-de.org/id/de.st.lau.pf.anlagen-ied-euregistry/100205,Cprtr
+site:salzgitter-ag-muelheim-an-der-ruhr,site,"Salzgitter, Mülheim an der Ruhr",org:salzgitter-ag,NW,Mülheim an der Ruhr,51.4384,6.8752,,,,,,sector:steel,,,large pipes; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-117000-100-0145427,Cprtr
+site:salzgitter-ag-zeithain,site,"Salzgitter, Zeithain",org:salzgitter-ag,SN,Zeithain,51.3332,13.3544,,,,,,sector:steel,,,seamless tubes; PRTR https://registry.gdi-de.org/id/de.sn.sax4inspire.pf/72016925,Cprtr
+site:salzgitter-ag-hamm,site,"Salzgitter, Hamm",org:salzgitter-ag,NW,Hamm,51.6803,7.8209,,,,,,sector:steel,,,precision tubes,Cwtown
+site:arcelormittal-de-bremen,site,"ArcelorMittal Germany, Bremen",org:arcelormittal-de,HB,Bremen,53.1249,8.6867,,,,,,sector:steel,,,flat steel; PRTR https://registry.gdi-de.org/id/de.hb/de.hb.pf.bube-eureg.06-04-11/2005382/5/0,Cprtr
+site:arcelormittal-de-eisenhuettenstadt,site,"ArcelorMittal Germany, Eisenhüttenstadt",org:arcelormittal-de,BB,Eisenhüttenstadt,52.1661,14.6177,,,,,,sector:steel,,,flat steel; PRTR https://registry.gdi-de.org/id/de.bb.inspire.pf.eureg/23024102,Cprtr
+site:arcelormittal-de-duisburg,site,"ArcelorMittal Germany, Duisburg",org:arcelormittal-de,NW,Duisburg,51.4639,6.7452,,,,,,sector:steel,,,wire rod; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-112000-100-9973329,Cprtr
+site:arcelormittal-de-hamburg,site,"ArcelorMittal Germany, Hamburg",org:arcelormittal-de,HH,Hamburg,53.523,9.8984,,,,,,sector:steel,,,"wire rod, direct reduced iron; PRTR https://registry.gdi-de.org/id/de.hh/pf.bube-eureg_/4448",Cprtr
+site:saarstahl-group-voelklingen,site,"Saarstahl and Dillinger, Völklingen",org:saarstahl-group,SL,Völklingen,49.2508,6.8471,,,,,,sector:steel,,,"long products, converters; PRTR https://registry.gdi-de.org/id/de.sl.inspire.pf/0033945-G",Cprtr
+site:saarstahl-group-dillingen-saar,site,"Saarstahl and Dillinger, Dillingen/Saar",org:saarstahl-group,SL,Dillingen/Saar,49.3572,6.7541,,,,,,sector:steel,,,heavy plate; PRTR https://registry.gdi-de.org/id/de.sl.inspire.pf/0050559-G,Cprtr
+site:saarstahl-group-neunkirchen,site,"Saarstahl and Dillinger, Neunkirchen",org:saarstahl-group,SL,Neunkirchen,49.358,7.1721,,,,,,sector:steel,,,wire rod; PRTR https://registry.gdi-de.org/id/de.sl.inspire.pf/0046489-G,Cprtr
+site:aurubis-ag-hamburg,site,"Aurubis, Hamburg",org:aurubis-ag,HH,Hamburg,53.518,10.035,,,,,,sector:metals,,,copper; PRTR https://registry.gdi-de.org/id/de.hh/pf.bube-eureg_/13200,Cprtr
+site:aurubis-ag-luenen,site,"Aurubis, Lünen",org:aurubis-ag,NW,Lünen,51.6066,7.508,,,,,,sector:metals,,,copper recycling; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-978024-900-0877505,Cprtr
+site:aurubis-ag-stolberg,site,"Aurubis, Stolberg",org:aurubis-ag,NW,Stolberg,50.759,6.235,,,,,,sector:metals,,,copper strip; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-354032-300-0875281,Cprtr
+site:aurubis-ag-emmerich-am-rhein,site,"Aurubis, Emmerich am Rhein",org:aurubis-ag,NW,Emmerich am Rhein,51.8393,6.2479,,,,,,sector:metals,,,copper wire rod,Cwiki_aurubis
+site:infineon-ag-dresden,site,"Infineon, Dresden",org:infineon-ag,SN,Dresden,51.1038,13.777,,,,,,sector:semiconductors,,,power and automotive chips on 200 and 300 mm wafers; PRTR https://registry.gdi-de.org/id/de.sn.sax4inspire.pf/70015932,Cprtr
+site:infineon-ag-regensburg,site,"Infineon, Regensburg",org:infineon-ag,BY,Regensburg,49.0212,12.056,,,,,,sector:semiconductors,,,"chip front end, assembly and test; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00514",Cprtr
+site:infineon-ag-warstein,site,"Infineon, Warstein",org:infineon-ag,NW,Warstein,51.4449,8.3485,,,,,,sector:semiconductors,,,power modules,Cwiki_infineon-technologies
+site:infineon-ag-neubiberg,site,"Infineon, Neubiberg",org:infineon-ag,BY,Neubiberg,48.0771,11.6581,,,,,,sector:semiconductors,,,"head office, development",Cwiki_infineon-technologies
+site:infineon-ag-villach,site,"Infineon, Villach",org:infineon-ag,,Villach,46.6103,13.8558,,,,,,sector:semiconductors,,,region:AT; power chips,Cwiki_infineon-technologies
+site:infineon-ag-cegled,site,"Infineon, Cegléd",org:infineon-ag,,Cegléd,47.1727,19.7995,,,,,,sector:semiconductors,,,region:HU; power modules,Cwiki_infineon-technologies
+site:globalfoundries-dresden-dresden,site,"GlobalFoundries Dresden, Dresden",org:globalfoundries-dresden,SN,Dresden,51.127,13.7167,,,,,,sector:semiconductors,,,chips from 22 to 55 nm on 300 mm wafers; PRTR https://registry.gdi-de.org/id/de.sn.sax4inspire.pf/70019039,Cprtr
+site:esmc-dresden,site,"ESMC, Dresden",org:esmc,SN,Dresden,51.0509,13.7383,,,,,,sector:semiconductors,,,"chips for cars and industry; being built, production planned from autumn 2027, 2,000 jobs planned",Cesmc
+site:x-fab-group-erfurt,site,"X-Fab, Erfurt",org:x-fab-group,TH,Erfurt,50.9773,11.0354,,,,,,sector:semiconductors,,,analogue chips,Cwiki_x-fab
+site:x-fab-group-dresden,site,"X-Fab, Dresden",org:x-fab-group,SN,Dresden,51.0509,13.7383,,,,,,sector:semiconductors,,,analogue chips,Cwiki_x-fab
+site:x-fab-group-itzehoe,site,"X-Fab, Itzehoe",org:x-fab-group,SH,Itzehoe,53.921,9.5153,,,,,,sector:semiconductors,,,micro-mechanical sensors,Cwiki_x-fab
+site:x-fab-group-corbeil-essonnes,site,"X-Fab, Corbeil-Essonnes",org:x-fab-group,,Corbeil-Essonnes,48.606,2.4876,,,,,,sector:semiconductors,,,region:FR; automotive chips,Cwiki_x-fab
+site:zeiss-oberkochen,site,"Carl Zeiss, Oberkochen",org:zeiss,BW,Oberkochen,48.783,10.1007,,,,,,sector:optics,,,"EUV optics for chip machines (Zeiss SMT), measuring machines; head office; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-1475207-00000000",Cprtr
+site:zeiss-wetzlar,site,"Carl Zeiss, Wetzlar",org:zeiss,HE,Wetzlar,50.5611,8.5049,,,,,,sector:optics,,,"optics for chip machines, binoculars",Cwiki_carl-zeiss-ag
+site:zeiss-jena,site,"Carl Zeiss, Jena",org:zeiss,TH,Jena,50.9288,11.5899,,,,,,sector:optics,,,"microscopes, eye surgery devices",Cwiki_carl-zeiss-ag
+site:zeiss-goettingen,site,"Carl Zeiss, Göttingen",org:zeiss,NI,Göttingen,51.5344,9.9323,,,,,,sector:optics,,,microscopes,Cwiki_carl-zeiss-ag
+site:zeiss-aalen,site,"Carl Zeiss, Aalen",org:zeiss,BW,Aalen,48.8378,10.0933,,,,,,sector:optics,,,spectacle lenses,Cwiki_carl-zeiss-ag
+site:zeiss-rossdorf,site,"Carl Zeiss, Rossdorf",org:zeiss,HE,Rossdorf,49.8597,8.7617,,,,,,sector:optics,,,mask repair systems,Cwiki_carl-zeiss-ag
+site:airbus-de-hamburg-finkenwerder,site,"Airbus, Hamburg-Finkenwerder",org:airbus-de,HH,Hamburg-Finkenwerder,53.5416,9.8371,,,18000,,,sector:aerospace,,,"final assembly of the A320 family, fuselages; PRTR https://registry.gdi-de.org/id/de.hh/pf.bube-eureg_/12275",Cairbus
+site:airbus-de-bremen,site,"Airbus, Bremen",org:airbus-de,HB,Bremen,53.0534,8.7963,,,4500,,,sector:aerospace,,,"wings: fitting out, high-lift systems; PRTR https://registry.gdi-de.org/id/de.hb/de.hb.pf.bube-eureg.06-04-11/2000110/0/0",Cairbus
+site:airbus-de-stade,site,"Airbus, Stade",org:airbus-de,NI,Stade,53.5941,9.473,,,1700,,,sector:aerospace,,,"vertical tails, carbon parts",Cairbus
+site:airbus-de-buxtehude,site,"Airbus, Buxtehude",org:airbus-de,NI,Buxtehude,53.4699,9.6897,,,,,,sector:aerospace,,,cabin electronics,Cwiki_airbus
+site:airbus-de-augsburg,site,"Airbus, Augsburg",org:airbus-de,BY,Augsburg,48.3211,10.9113,,,,,,sector:aerospace,,,fuselage sections; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00996,Cprtr
+site:airbus-de-varel,site,"Airbus, Varel",org:airbus-de,NI,Varel,53.3569,8.1192,,,,,,sector:aerospace,,,milled parts; PRTR https://registry.gdi-de.org/id/de.ni.mu/09281445360,Cprtr
+site:airbus-de-nordenham,site,"Airbus, Nordenham",org:airbus-de,NI,Nordenham,53.5118,8.5178,,,,,,sector:aerospace,,,fuselage shells; PRTR https://registry.gdi-de.org/id/de.ni.mu/09261004150,Cprtr
+site:airbus-de-laupheim,site,"Airbus, Laupheim",org:airbus-de,BW,Laupheim,48.2279,9.8787,,,,,,sector:aerospace,,,cabin linings (Aerotec/Diehl),Cwiki_airbus
+site:airbus-de-donauwoerth,site,"Airbus, Donauwörth",org:airbus-de,BY,Donauwörth,48.711,10.7711,,,,,,sector:aerospace,,,helicopters; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S01158,Cprtr
+site:airbus-de-manching,site,"Airbus, Manching",org:airbus-de,BY,Manching,48.7166,11.4939,,,,,,sector:aerospace,,,"Eurofighter final assembly, drones",Cwiki_airbus
+site:airbus-de-friedrichshafen,site,"Airbus, Friedrichshafen",org:airbus-de,BW,Friedrichshafen,47.6569,9.4755,,,,,,sector:aerospace,,,satellites,Cwiki_airbus
+site:airbus-de-ottobrunn,site,"Airbus, Ottobrunn",org:airbus-de,BY,Ottobrunn,48.0649,11.6633,,,,,,sector:aerospace,,,"space, solar arrays",Cwiki_airbus
+site:airbus-de-kassel,site,"Airbus, Kassel",org:airbus-de,HE,Kassel,51.3167,9.5,,,,,,sector:aerospace,,,helicopter service,Cwiki_airbus
+site:airbus-de-toulouse,site,"Airbus, Toulouse",org:airbus-de,,Toulouse,43.6043,1.4437,,,,,,sector:aerospace,,,"region:FR; final assembly of A320, A330, A350",Cwiki_airbus
+site:airbus-de-saint-nazaire,site,"Airbus, Saint-Nazaire",org:airbus-de,,Saint-Nazaire,47.2751,-2.2179,,,,,,sector:aerospace,,,region:FR; fuselage sections,Cwiki_airbus
+site:airbus-de-nantes,site,"Airbus, Nantes",org:airbus-de,,Nantes,47.2172,-1.5534,,,,,,sector:aerospace,,,region:FR; centre wing boxes,Cwiki_airbus
+site:airbus-de-marignane,site,"Airbus, Marignane",org:airbus-de,,Marignane,43.4173,5.2146,,,,,,sector:aerospace,,,region:FR; helicopters,Cwiki_airbus
+site:airbus-de-getafe,site,"Airbus, Getafe",org:airbus-de,,Getafe,40.3057,-3.733,,,,,,sector:aerospace,,,"region:ES; tail parts, military aircraft",Cwiki_airbus
+site:airbus-de-sevilla,site,"Airbus, Sevilla",org:airbus-de,,Sevilla,37.3828,-5.9732,,,,,,sector:aerospace,,,region:ES; A400M final assembly,Cwiki_airbus
+site:airbus-de-filton,site,"Airbus, Filton",org:airbus-de,,Filton,51.51,-2.57,,,,,,sector:aerospace,,,region:GB; wing design,Cwtown
+site:mtu-aero-muenchen,site,"MTU Aero Engines, München",org:mtu-aero,BY,München,48.2154,11.4774,,,,,,sector:aerospace,,,"engine modules, turbine blades; head office; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00074",Cprtr
+site:mtu-aero-hannover-langenhagen,site,"MTU Aero Engines, Hannover-Langenhagen",org:mtu-aero,NI,Hannover-Langenhagen,52.4458,9.71,,,,,,sector:aerospace,,,engine repair; PRTR https://registry.gdi-de.org/id/de.ni.mu/06293538610,Cprtr
+site:mtu-aero-ludwigsfelde,site,"MTU Aero Engines, Ludwigsfelde",org:mtu-aero,BB,Ludwigsfelde,52.3195,13.2523,,,,,,sector:aerospace,,,repair of small engines and gas turbines; PRTR https://registry.gdi-de.org/id/de.bb.inspire.pf.eureg/45027828,Cprtr
+site:rolls-royce-power-systems-friedrichshafen,site,"Rolls-Royce Power Systems (mtu), Friedrichshafen",org:rolls-royce-power-systems,BW,Friedrichshafen,47.6569,9.4755,,,,,,sector:machinery,,,"large diesel engines for ships, tanks, power sets",Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-augsburg,site,"Rolls-Royce Power Systems (mtu), Augsburg",org:rolls-royce-power-systems,BY,Augsburg,48.3715,10.8985,,,,,,sector:machinery,,,"gas engines, power sets",Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-ruhstorf-an-der-rott,site,"Rolls-Royce Power Systems (mtu), Ruhstorf an der Rott",org:rolls-royce-power-systems,BY,Ruhstorf an der Rott,48.5398,12.683,,,,,,sector:machinery,,,power electronics,Cwiki_rolls-royce-power-systems
+site:rolls-royce-deutschland-dahlewitz,site,"Rolls-Royce Deutschland, Dahlewitz",org:rolls-royce-deutschland,BB,Dahlewitz,52.3364,13.4132,,,,,,sector:aerospace,,,aircraft engines for business jets,Cwiki_rolls-royce-deutschland
+site:rolls-royce-deutschland-oberursel,site,"Rolls-Royce Deutschland, Oberursel",org:rolls-royce-deutschland,HE,Oberursel,50.2109,8.5665,,,,,,sector:aerospace,,,rotating engine parts; PRTR https://registry.gdi-de.org/id/de.he.0945.de7.pf.eu_industrie/80000161,Cprtr
+site:rheinmetall-ag-duesseldorf,site,"Rheinmetall, Düsseldorf",org:rheinmetall-ag,NW,Düsseldorf,51.2232,6.7793,,,,,,sector:defence,,,head office; armoured vehicle development,Cwiki_rheinmetall
+site:rheinmetall-ag-unterluess,site,"Rheinmetall, Unterlüß",org:rheinmetall-ag,NI,Unterlüß,52.8347,10.2968,,,3200,,2025,sector:defence,,,"155 mm shells, tank guns, Lynx and Puma parts, test range",Crhunt
+site:rheinmetall-ag-kassel,site,"Rheinmetall, Kassel",org:rheinmetall-ag,HE,Kassel,51.3167,9.5,,,,,,sector:defence,,,wheeled armoured vehicles,Cwtown
+site:rheinmetall-ag-kiel,site,"Rheinmetall, Kiel",org:rheinmetall-ag,SH,Kiel,54.3213,10.1349,,,,,,sector:defence,,,vehicle upgrades,Cwiki_rheinmetall
+site:rheinmetall-ag-bremen,site,"Rheinmetall, Bremen",org:rheinmetall-ag,HB,Bremen,53.0758,8.8072,,,,,,sector:defence,,,"electronics, simulators",Cwiki_rheinmetall
+site:rheinmetall-ag-neuenburg-am-rhein,site,"Rheinmetall, Neuenburg am Rhein",org:rheinmetall-ag,BW,Neuenburg am Rhein,47.8143,7.5601,,,,,,sector:defence,,,medium-calibre ammunition fuzes,Cwtown
+site:rheinmetall-ag-oberndorf-am-neckar,site,"Rheinmetall, Oberndorf am Neckar",org:rheinmetall-ag,BW,Oberndorf am Neckar,48.2905,8.5722,,,,,,sector:defence,,,automatic cannon,Cwiki_rheinmetall
+site:rheinmetall-ag-trittau,site,"Rheinmetall, Trittau",org:rheinmetall-ag,SH,Trittau,53.5944,10.4027,,,,,,sector:defence,,,pyrotechnics; PRTR https://registry.gdi-de.org/id/de.sh/30030167,Cprtr
+site:rheinmetall-ag-aschau-am-inn,site,"Rheinmetall, Aschau am Inn",org:rheinmetall-ag,BY,Aschau am Inn,48.1985,12.35,,,,,,sector:defence,,,propellant powder,Cwiki_rheinmetall
+site:rheinmetall-ag-neuss,site,"Rheinmetall, Neuss",org:rheinmetall-ag,NW,Neuss,51.2039,6.6931,,,,,,sector:defence,,,car parts plant being turned to defence; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2018-162024-100-9995319,Cprtr
+site:rheinmetall-ag-neckarsulm,site,"Rheinmetall, Neckarsulm",org:rheinmetall-ag,BW,Neckarsulm,49.1951,9.2195,,,,,,sector:defence,,,pistons and engine blocks; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-9345086-00000000,Cprtr
+site:rheinmetall-ag-weeze,site,"Rheinmetall, Weeze",org:rheinmetall-ag,NW,Weeze,51.6268,6.1979,,,,,,sector:defence,,,centre fuselages for the F-35,Cwiki_rheinmetall
+site:rheinmetall-ag-wien,site,"Rheinmetall, Wien",org:rheinmetall-ag,,Wien,48.2085,16.3721,,,,,,sector:defence,,,region:AT; military lorries,Cwiki_rheinmetall
+site:rheinmetall-ag-varpalota,site,"Rheinmetall, Várpalota",org:rheinmetall-ag,,Várpalota,47.1994,18.1395,,,,,,sector:defence,,,region:HU; ammunition,Cwiki_rheinmetall
+site:rheinmetall-ag-zalaegerszeg,site,"Rheinmetall, Zalaegerszeg",org:rheinmetall-ag,,Zalaegerszeg,46.837,16.844,,,,,,sector:defence,,,region:HU; Lynx infantry fighting vehicle,Cwiki_rheinmetall
+site:knds-deutschland-muenchen,site,"KNDS Deutschland, München",org:knds-deutschland,BY,München,48.1374,11.5755,,,,,,sector:defence,,,"Leopard 2, Boxer, howitzers; head office",Cwiki_knds-deutschland
+site:knds-deutschland-kassel,site,"KNDS Deutschland, Kassel",org:knds-deutschland,HE,Kassel,51.3167,9.5,,,,,,sector:defence,,,"turrets, howitzers, vehicle hulls",Cwiki_knds-deutschland
+site:knds-deutschland-goerlitz,site,"KNDS Deutschland, Görlitz",org:knds-deutschland,SN,Görlitz,51.1552,14.9885,,,,,,sector:defence,,,"modules for Leopard 2, Puma and Boxer (from a train factory)",Cwiki_knds-deutschland
+site:knds-deutschland-roanne,site,"KNDS Deutschland, Roanne",org:knds-deutschland,,Roanne,46.0362,4.068,,,,,,sector:defence,,,"region:FR; Caesar howitzer, Leclerc",Cwiki_knds-deutschland
+site:knds-deutschland-bourges,site,"KNDS Deutschland, Bourges",org:knds-deutschland,,Bourges,47.0833,2.4,,,,,,sector:defence,,,"region:FR; gun barrels, ammunition",Cwiki_knds-deutschland
+site:hensoldt-ag-taufkirchen,site,"Hensoldt, Taufkirchen",org:hensoldt-ag,BY,Taufkirchen,48.0486,11.617,,,,,,sector:defence,,,sensors; head office,Cwiki_hensoldt
+site:hensoldt-ag-ulm,site,"Hensoldt, Ulm",org:hensoldt-ag,BW,Ulm,48.3984,9.9916,,,,,,sector:defence,,,radars,Cwiki_hensoldt
+site:hensoldt-ag-oberkochen,site,"Hensoldt, Oberkochen",org:hensoldt-ag,BW,Oberkochen,48.7838,10.1052,,,,,,sector:defence,,,"periscopes, optics",Cwiki_hensoldt
+site:hensoldt-ag-immenstaad-am-bodensee,site,"Hensoldt, Immenstaad am Bodensee",org:hensoldt-ag,BW,Immenstaad am Bodensee,47.6667,9.3667,,,,,,sector:defence,,,"avionics, self-protection",Cwiki_hensoldt
+site:hensoldt-ag-wetzlar,site,"Hensoldt, Wetzlar",org:hensoldt-ag,HE,Wetzlar,50.5611,8.5049,,,,,,sector:defence,,,sights,Cwiki_hensoldt
+site:hensoldt-ag-pforzheim,site,"Hensoldt, Pforzheim",org:hensoldt-ag,BW,Pforzheim,48.8844,8.6989,,,,,,sector:defence,,,electronics,Cwiki_hensoldt
+site:hensoldt-ag-kiel,site,"Hensoldt, Kiel",org:hensoldt-ag,SH,Kiel,54.3213,10.1349,,,,,,sector:defence,,,naval optronics,Cwiki_hensoldt
+site:thales-de-ditzingen,site,"Thales Deutschland, Ditzingen",org:thales-de,BW,Ditzingen,48.8267,9.067,,,,,,sector:defence,,,"radio, air traffic control, encryption; head office",Cwiki_thales-group
+site:thales-de-ulm,site,"Thales Deutschland, Ulm",org:thales-de,BW,Ulm,48.3984,9.9916,,,,,,sector:defence,,,travelling-wave tubes for satellites,Cwtown
+site:thales-de-wilhelmshaven,site,"Thales Deutschland, Wilhelmshaven",org:thales-de,NI,Wilhelmshaven,53.5476,8.1039,,,,,,sector:defence,,,naval systems,Cwiki_thales-group
+site:diehl-group-ueberlingen,site,"Diehl, Überlingen",org:diehl-group,BW,Überlingen,47.7698,9.1714,,,,,,sector:defence,,,"guided missiles, IRIS-T",Cwiki_diehl
+site:diehl-group-roethenbach-an-der-pegnitz,site,"Diehl, Röthenbach an der Pegnitz",org:diehl-group,BY,Röthenbach an der Pegnitz,49.4741,11.2242,,,,,,sector:defence,,,"brass, ammunition, missile systems; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00802",Cprtr
+site:diehl-group-nonnweiler,site,"Diehl, Nonnweiler",org:diehl-group,SL,Nonnweiler,49.6112,6.9369,,,,,,sector:defence,,,"ammunition, rocket motors; PRTR https://registry.gdi-de.org/id/de.sl.inspire.pf/0099288-G",Cprtr
+site:diehl-group-laupheim,site,"Diehl, Laupheim",org:diehl-group,BW,Laupheim,48.2279,9.8787,,,,,,sector:defence,,,aircraft cabins,Cwiki_diehl
+site:diehl-group-frankfurt-am-main,site,"Diehl, Frankfurt am Main",org:diehl-group,HE,Frankfurt am Main,50.1155,8.6842,,,,,,sector:defence,,,avionics,Cwiki_diehl
+site:diehl-group-nuernberg,site,"Diehl, Nürnberg",org:diehl-group,BY,Nürnberg,49.4542,11.0775,,,,,,sector:defence,,,"head office, controls, meters",Cwiki_diehl
+site:bbraun-melsungen,site,"B. Braun, Melsungen",org:bbraun,HE,Melsungen,51.1303,9.5524,,,,,,sector:medical,,,"infusion solutions, pumps, syringes; head office",Cwiki_b-braun-melsungen
+site:bbraun-berlin,site,"B. Braun, Berlin",org:bbraun,BE,Berlin,52.5244,13.4105,,,,,,sector:medical,,,medicines,Cwiki_b-braun-melsungen
+site:bbraun-glandorf,site,"B. Braun, Glandorf",org:bbraun,NI,Glandorf,52.0847,7.9994,,,,,,sector:medical,,,infusion containers,Cwtown
+site:aesculap-tuttlingen,site,"Aesculap, Tuttlingen",org:aesculap,BW,Tuttlingen,47.9846,8.8177,,,,,,sector:medical,,,"surgical instruments, implants",Cwiki_aesculap-ag
+site:karl-storz-tuttlingen,site,"Karl Storz, Tuttlingen",org:karl-storz,BW,Tuttlingen,47.9846,8.8177,,,,,,sector:medical,,,endoscopes,Cwiki_karl-storz
+site:knorr-bremse-systeme-muenchen,site,"Knorr-Bremse, München",org:knorr-bremse-systeme,BY,München,48.1374,11.5755,,,,,,sector:automotive-supplier,,,brakes for trains; head office,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-aldersbach,site,"Knorr-Bremse, Aldersbach",org:knorr-bremse-systeme,BY,Aldersbach,48.5921,13.0919,,,,,,sector:automotive-supplier,,,disc brakes for lorries; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00396,Cprtr
+site:knorr-bremse-systeme-berlin,site,"Knorr-Bremse, Berlin",org:knorr-bremse-systeme,BE,Berlin,52.5244,13.4105,,,,,,sector:automotive-supplier,,,compressors and parts for train brakes,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-schwieberdingen,site,"Knorr-Bremse, Schwieberdingen",org:knorr-bremse-systeme,BW,Schwieberdingen,48.8764,9.0744,,,,,,sector:automotive-supplier,,,electronics for lorry brakes,Cwiki_knorr-bremse
+site:heidelberger-druck-wiesloch,site,"Heidelberger Druckmaschinen, Wiesloch",org:heidelberger-druck,BW,Wiesloch,49.295,8.6985,,,,,,sector:machinery,,,printing presses; head office,Cwiki_heidelberger-druckmaschinen
+site:heidelberger-druck-brandenburg-an-der-havel,site,"Heidelberger Druckmaschinen, Brandenburg an der Havel",org:heidelberger-druck,BB,Brandenburg an der Havel,52.4417,12.5301,,,,,,sector:machinery,,,parts for printing presses; PRTR https://registry.gdi-de.org/id/de.bb.inspire.pf.eureg/16019082,Cprtr
+site:heidelberger-druck-amstetten,site,"Heidelberger Druckmaschinen, Amstetten",org:heidelberger-druck,BW,Amstetten,48.5788,9.8739,,,,,,sector:machinery,,,castings,Cwiki_heidelberger-druckmaschinen
+site:hella-lippstadt,site,"Forvia Hella, Lippstadt",org:hella,NW,Lippstadt,51.6823,8.3179,,,,,,sector:automotive-supplier,,,"headlamps, electronics; head office; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-974028-900-0087550",Cprtr
+site:hella-recklinghausen,site,"Forvia Hella, Recklinghausen",org:hella,NW,Recklinghausen,51.6138,7.1974,,,,,,sector:automotive-supplier,,,electronics,Cwiki_hella
+site:hella-hamm,site,"Forvia Hella, Hamm",org:hella,NW,Hamm,51.6803,7.8209,,,,,,sector:automotive-supplier,,,"electronics, sensors",Cwiki_hella
+site:hella-bremen,site,"Forvia Hella, Bremen",org:hella,HB,Bremen,53.0758,8.8072,,,,,,sector:automotive-supplier,,,sensors,Cwiki_hella
+site:hella-wembach,site,"Forvia Hella, Wembach",org:hella,BW,Wembach,47.7725,7.8869,,,,,,sector:automotive-supplier,,,special lamps,Cwiki_hella
+site:brose-coburg,site,"Brose, Coburg",org:brose,BY,Coburg,50.2594,10.9638,,,,,,sector:automotive-supplier,,,"window lifters, seat adjusters; head office",Cwiki_brose-fahrzeugteile
+site:brose-bamberg,site,"Brose, Bamberg",org:brose,BY,Bamberg,49.8987,10.9007,,,,,,sector:automotive-supplier,,,"development, electronics",Cwiki_brose-fahrzeugteile
+site:brose-wuerzburg,site,"Brose, Würzburg",org:brose,BY,Würzburg,49.7939,9.9512,,,,,,sector:automotive-supplier,,,electric motors,Cwiki_brose-fahrzeugteile
+site:brose-hallstadt,site,"Brose, Hallstadt",org:brose,BY,Hallstadt,49.929,10.8754,,,,,,sector:automotive-supplier,,,door systems,Cwiki_brose-fahrzeugteile
+site:meyer-werft-papenburg,site,"Meyer Werft, Papenburg",org:meyer-werft,NI,Papenburg,53.0975,7.3617,,,,,,sector:shipbuilding,,,"cruise ships, converter platforms; PRTR https://registry.gdi-de.org/id/de.ni.mu/04247360320",Cprtr
+site:sma-niestetal,site,"SMA Solar, Niestetal",org:sma,HE,Niestetal,51.31,9.57,,,,,,sector:electrical,,,solar inverters; head office,Cwiki_sma-solar-technology
+site:enercon-aurich,site,"Enercon, Aurich",org:enercon,NI,Aurich,53.4696,7.4824,,,,,,sector:electrical,,,wind turbines; head office,Cwiki_enercon
+site:enercon-magdeburg,site,"Enercon, Magdeburg",org:enercon,ST,Magdeburg,52.1313,11.6319,,,,,,sector:electrical,,,wind turbine parts,Cwiki_enercon
+site:enercon-emden,site,"Enercon, Emden",org:enercon,NI,Emden,53.3659,7.2085,,,,,,sector:electrical,,,towers (former),Cwiki_enercon
+site:wieland-ulm,site,"Wieland-Werke, Ulm",org:wieland,BW,Ulm,48.3553,9.9453,,,,,,sector:metals,,,copper alloys; head office; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-1383566-00000000,Cprtr
+site:wieland-voehringen,site,"Wieland-Werke, Vöhringen",org:wieland,BY,Vöhringen,48.2812,10.0678,,,,,,sector:metals,,,"copper alloys: strip, rods, tubes; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S01123",Cprtr
+site:heidelberg-materials-de-lengfurt,site,"Heidelberg Materials, Lengfurt",org:heidelberg-materials-de,BY,Lengfurt,49.8085,9.6179,,,,,,sector:building-materials,,,cement; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00935,Cprtr
+site:heidelberg-materials-de-geseke,site,"Heidelberg Materials, Geseke",org:heidelberg-materials-de,NW,Geseke,51.6409,8.5109,,,,,,sector:building-materials,,,cement,Cwtown
+site:heidelberg-materials-de-ennigerloh,site,"Heidelberg Materials, Ennigerloh",org:heidelberg-materials-de,NW,Ennigerloh,51.8562,8.0288,,,,,,sector:building-materials,,,cement; PRTR https://registry.gdi-de.org/id/de.nw.inspire.pf.bube-eureg/arb-2017-570020-500-0055819,Cprtr
+site:heidelberg-materials-de-burglengenfeld,site,"Heidelberg Materials, Burglengenfeld",org:heidelberg-materials-de,BY,Burglengenfeld,49.2128,12.0283,,,,,,sector:building-materials,,,cement; PRTR https://registry.gdi-de.org/id/de.by.inspire.pf.ied/S00600,Cprtr
+site:heidelberg-materials-de-leimen,site,"Heidelberg Materials, Leimen",org:heidelberg-materials-de,BW,Leimen,49.3577,8.6858,,,,,,sector:building-materials,,,cement; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-3192067-00000000,Cprtr
+site:heidelberg-materials-de-schelklingen,site,"Heidelberg Materials, Schelklingen",org:heidelberg-materials-de,BW,Schelklingen,48.3522,9.7626,,,,,,sector:building-materials,,,cement; PRTR https://registry.gdi-de.org/id/de.bw.lubw.inspire.pf/pf-450-4654145-00000000,Cprtr

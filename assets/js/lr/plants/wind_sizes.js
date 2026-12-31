@@ -1,0 +1,14 @@
+export default async function (el, K) {
+  const { c, s, txt, mix } = K, box = K.h('div', {}); el.append(box);
+  const D = [{ n: '2009', m: 'reference 5 MW', hub: 90, R: 63, P: '5 MW' }, { n: 'Land 2025', m: 'average, 5.5 MW', hub: 146, R: 75.5, P: '5.46 MW' }, { n: 'Sea 2026', m: 'He Dreiht, 15 MW', hub: 142, R: 118, P: '15 MW', sea: true }];
+  let rots = [];
+  K.fit(box, (W) => { const n = W < 560, H = n ? 330 : 400, B = H - 48, k = Math.min((B - 14) / 262, (W - 24) / (n ? 610 : 680)), sv = s('svg', { viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': 'Turbine sizes to scale' }), y = (m) => B - m * k; rots = [];
+    [0, 50, 100, 150, 200, 250].forEach((m) => sv.append(s('line', { x1: n ? 0 : 38, x2: W, y1: y(m), y2: y(m), stroke: m ? c.line : c.mut }), txt(n ? 0 : 32, y(m) - (n ? 7 : 0), m + (n && m === 250 ? ' m' : n ? '' : ' m'), { a: n ? 'start' : 'end', size: 11.5, c: c.mut })));
+    const w = [63, 75.5, 118], tot = 2 * (63 + 75.5 + 118) + 62, gap = (W - (n ? 20 : 44) - tot * k) / 4; let x = (n ? 20 : 44) + gap * 0.4;
+    // Cologne Cathedral, two spires, 157 m
+    const kx = (m) => x + m * k; sv.append(s('path', { d: `M${kx(0)} ${B}V${y(62)}L${kx(4)} ${y(100)}L${kx(11)} ${y(157)}L${kx(18)} ${y(100)}L${kx(23)} ${y(60)}H${kx(37)}L${kx(42)} ${y(100)}L${kx(49)} ${y(157)}L${kx(56)} ${y(100)}L${kx(60)} ${y(62)}V${B}Z`, fill: mix(c.ink, c.paper, 0.72) }), txt(kx(30), B + 15, n ? 'Cathedral' : 'Cologne Cathedral', { a: 'middle', size: 12, w: 600 }), txt(kx(30), B + 32, '157 m', { a: 'middle', size: 12, c: c.mut })); x += 62 * k + gap;
+    D.forEach((d, i) => { const cx = x + w[i] * k, col = d.sea ? c.b : c.a, g = s('g', {}, s('circle', { cx, cy: y(d.hub), r: d.R * k, fill: mix(col, c.paper, 0.9), stroke: mix(col, c.paper, 0.5), 'stroke-dasharray': '3 4' }), s('path', { d: `M${cx - 1.6} ${y(d.hub)}L${cx - 4 * k - 1} ${B}H${cx + 4 * k + 1}L${cx + 1.6} ${y(d.hub)}Z`, fill: mix(c.ink, c.paper, 0.6) })), r = s('g', {}); const R = d.R * k; for (let j = 0; j < 3; j++) r.append(s('path', { d: `M${-R * 0.03} 0C${-R * 0.08} ${-R * 0.25} ${-R * 0.04} ${-R * 0.6} 0 ${-R}C${R * 0.03} ${-R * 0.6} ${R * 0.04} ${-R * 0.3} ${R * 0.03} 0Z`, fill: col, transform: `rotate(${j * 120})` })); g.append(s('g', { transform: `translate(${cx} ${y(d.hub)})` }, r), s('circle', { cx, cy: y(d.hub), r: 2.5, fill: c.ink })); rots.push([r, 80 / d.R]);
+      K.tip(g, `${d.n}: ${d.P}\nHub ${d.hub} m, rotor ${d.R * 2} m\nTip at ${Math.round(d.hub + d.R)} m\nSwept area ${K.fmt(Math.PI * d.R ** 2, 0)} m²`); sv.append(g, txt(cx, B + 15, d.n, { a: 'middle', size: 12.5, w: 700, c: mix(col, c.ink, 0.15) }), txt(cx, B + 32, n ? d.P : `${d.m}, rotor ${d.R * 2} m`, { a: 'middle', size: 12, c: c.mut })); x += 2 * w[i] * k + gap; });
+    box.replaceChildren(sv); });
+  K.loop(box, (t) => rots.forEach(([r, w], i) => r.setAttribute('transform', `rotate(${(t * w * 57.3) % 360 + i * 25})`)));
+}

@@ -1,0 +1,3 @@
+// Colours of the kinds of plant, one set for all figures of part 70 (how many, how big, where).
+export const KC = (K) => { const c = K.c; return { coal: '#3a4650', lignite: '#7a5a43', gas: '#8fa0ab', other: '#c6ced2', nuclear: '#8a5a94', hydro: '#2f6fa3', wind: c.b, offshore: '#0f4f5a', solar: c.d, bio: '#6f9157', geo: '#b0705c', pumped: '#7fb0d6', battery: c.a, trade: '#d8a59a' }; };
+export const KINDS = [['coal', 'Coal'], ['gas', 'Gas'], ['other', 'Oil and other'], ['nuclear', 'Nuclear'], ['hydro', 'Hydro'], ['wind', 'Wind'], ['solar', 'Solar'], ['bio', 'Biomass, waste'], ['geo', 'Geothermal, other']];

@@ -1,0 +1,44 @@
+import { block } from './wave_util.js';
+const STEPS = [
+  { t: 'A metal rod at rest', d: 'Two short rods in a line, with a wire to each. Inside the metal, electrons (dots) can move freely. Nothing pushes them in step, so nothing leaves the rod.' },
+  { t: 'The sender pushes the electrons up and down', d: 'The electronics pull the electrons to one end, then to the other. In a real phone this happens about a billion times a second. Here it is slowed down so that you can watch.' },
+  { t: 'The news spreads at the speed of light', d: 'The field around the rod has to follow the electrons, but it learns of each change only after a delay. The first ring runs outwards. Beyond its edge, nothing has happened yet.' },
+  { t: 'The rings let go', d: 'Close to the rod the field swings in and out. Further away closed loops break off and travel on by themselves. From one dark ring to the next is one <b>wavelength</b>.' },
+  { t: 'Strong to the sides, nothing off the ends', d: 'Seen from the side the electrons move a long way. Seen from the end of the rod they only come towards you and go away, and no wave leaves in that direction. That is why the antenna of a radio is held upright and not pointed at the station.' },
+  { t: 'Spreading thins the wave out', d: 'Twice as far away, the same power covers four times the area. Each square metre receives a quarter. Ten times as far, it is a hundredth.' },
+  { t: 'A second rod is pushed by the passing wave', d: 'Now the field pushes the electrons in another rod, first up, then down. A small current flows in the same rhythm, a little later. This is reception. The receiver has only to amplify the current.' },
+  { t: 'The right length makes the most of it', d: 'In a rod half a wave long, each push arrives in time with the electrons that come back from the end, as with a child on a swing. In a much shorter rod they are out of step and the current stays small.' },
+];
+export default async function (el, K) {
+  const { s, c, txt, h } = K;
+  K.stepper(el, { steps: STEPS, h: 400, draw(stage) {
+    stage.style.position = 'relative'; const cv = h('canvas', { style: { position: 'absolute', inset: 0, width: '100%' } }), box = h('div', { style: { position: 'relative' } }); stage.append(cv, box);
+    let W = 0, H = 400, A, B, R, q = 2, step = 0, t0 = 0, T = 0, sx, cy, lam, img, cw, ch, sv, dyn, over, small; const ctx = cv.getContext('2d'), rgb = (x) => [1, 3, 5].map((i) => parseInt(x.slice(i, i + 2), 16)), pa = rgb(c.paper), ca = rgb(c.a), om = 6.283185 * 0.45;
+    const rod = (x, L, o = {}) => s('g', {}, s('rect', { x: x - 5, y: cy - L / 2, width: 10, height: L / 2 - 4, rx: 4, fill: c.paper, stroke: c.ink, 'stroke-width': 1.6 }), s('rect', { x: x - 5, y: cy + 4, width: 10, height: L / 2 - 4, rx: 4, fill: c.paper, stroke: c.ink, 'stroke-width': 1.6 }), o.wire ? s('path', { d: `M${x} ${cy - 3}H${x + o.wire}M${x} ${cy + 3}H${x + o.wire}`, stroke: c.ink, 'stroke-width': 1.4 }) : null);
+    const build = (w) => { W = w; small = w < 560; H = small ? 370 : 390; cv.height = 0; sx = small ? W * 0.3 : W * 0.33; cy = H / 2 + 6; lam = small ? 92 : 128; cw = Math.ceil(W / q); ch = Math.ceil(H / q); cv.width = cw; cv.height = ch; cv.style.setProperty('height', H + 'px', 'important'); img = ctx.createImageData(cw, ch); A = new Float32Array(cw * ch); B = new Float32Array(cw * ch); R = new Float32Array(cw * ch);
+      for (let j = 0, n = 0; j < ch; j++) for (let i = 0; i < cw; i++, n++) { const x = i * q - sx, y = j * q - cy, r = Math.hypot(x, y) || 1, kr = Math.max(0.55, (r / lam) * 6.283185), sn = (x * x) / (r * r), C = Math.cos(kr), S = Math.sin(kr); A[n] = sn * (C / kr + S); B[n] = sn * (S / kr - C); R[n] = r; }
+      over = s('g', {}); dyn = s('g', {}); sv = s('svg', { viewBox: `0 0 ${W} ${H}`, width: '100%', role: 'img', 'aria-label': 'Sending and receiving antenna with the field between them' }, over, dyn); box.replaceChildren(sv); scene(); paint(); };
+    const rx = () => (small ? W * 0.84 : W * 0.84);
+    const scene = () => { const g = [rod(sx, lam * 0.5, { wire: -26 })], lab = (x, y, t, o) => txt(x, y, t, { size: 13, w: 600, halo: true, ...o });
+      g.push(s('rect', { x: sx - 62, y: cy - 15, width: 36, height: 30, rx: 5, fill: c.paper, stroke: c.ink, 'stroke-width': 1.4 }), s('path', { d: `M${sx - 56} ${cy}q6 -12 12 0t12 0`, fill: 'none', stroke: step ? c.a : c.line, 'stroke-width': 2 }), lab(sx, H - 14, 'sender', { a: 'middle' }));
+      if (step === 3) { const y = cy + lam * 0.5 + 24; g.push(s('g', { id: 'lamdim' })); }
+      if (step === 4) { const L = small ? 128 : 165; g.push(s('path', { d: `M${sx} ${cy - lam * 0.25 - 6}V${cy - L}M${sx} ${cy + lam * 0.25 + 6}V${cy + L - 14}`, stroke: c.b, 'stroke-width': 1.6, 'stroke-dasharray': '4 4' }), lab(sx + 10, cy - L + 8, 'nothing this way', { c: c.b }), lab(Math.min(W - 6, sx + lam * 2.1), cy, 'strongest this way →', { a: small ? 'end' : 'middle' })); }
+      if (step === 5) { [1, 2].forEach((m) => { const r = lam * 0.95 * m, a = 0.3; g.push(s('path', { d: `M${sx + r * Math.cos(a)} ${cy - r * Math.sin(a)}A${r} ${r} 0 0 1 ${sx + r * Math.cos(a)} ${cy + r * Math.sin(a)}`, fill: 'none', stroke: c.b, 'stroke-width': 4 }), lab(sx + r + 9, cy, m === 1 ? '1' : '¼', { size: 19, w: 700, c: c.b })); }); const e = 0.3; g.push(s('path', { d: `M${sx} ${cy}L${sx + 2.05 * lam * Math.cos(e)} ${cy - 2.05 * lam * Math.sin(e)}M${sx} ${cy}L${sx + 2.05 * lam * Math.cos(e)} ${cy + 2.05 * lam * Math.sin(e)}`, stroke: c.b, 'stroke-width': 1, 'stroke-dasharray': '3 4' }), lab(W - 8, 20, 'power on each square metre', { a: 'end', c: c.b })); }
+      if (step === 6) g.push(rod(rx(), lam * 0.5, { wire: 24 }), lab(Math.min(rx(), W - 40), H - 14, 'receiver', { a: 'middle' }));
+      if (step === 7) { const xs = [0.62, 0.85].map((v) => v * W); g.push(rod(xs[0], lam * 0.5), rod(xs[1], lam * 0.15), lab(xs[0], cy + lam * 0.25 + 18, 'half a wave', { a: 'middle' }), lab(xs[0], cy + lam * 0.25 + 35, small ? 'large' : 'large current', { a: 'middle', w: 400 }), lab(Math.min(xs[1], W - 48), cy + lam * 0.25 + 18, 'too short', { a: 'middle' }), lab(Math.min(xs[1], W - 48), cy + lam * 0.25 + 35, small ? 'small' : 'small current', { a: 'middle', w: 400 })); }
+      over.replaceChildren(...g.filter(Boolean)); };
+    // electrons: displacement along the rod, largest in the middle
+    const electrons = (x, L, amp, ph) => { const o = []; for (const sg of [-1, 1]) for (let i = 0; i < Math.max(2, Math.round(L / 13)); i++) { const n = Math.max(2, Math.round(L / 13)), u = (i + 0.6) / (n + 0.2), y0 = u * (L / 2 - 8) + 6, d = amp * Math.cos((u * Math.PI) / 2) * Math.sin(ph); o.push(s('circle', { cx: x, cy: cy + sg * y0 + d, r: 2.7, fill: c.d })); } return o; };
+    const paint = () => { if (!W) return; const w = om * T, cs = Math.cos(w), sn = Math.sin(w), dt = T - t0, front = step === 0 ? 0 : step === 1 ? lam * 0.42 : step === 2 ? ((dt * om) / 6.283185) % 3.6 * lam + 4 : 1e9, dim = step >= 4 && step !== 6 ? 0.55 : 0.85, D = img.data;
+      for (let n = 0, m = 0; n < A.length; n++, m += 4) { let v = A[n] * cs + B[n] * sn, a = 0; if (R[n] < front) { const lim = Math.max(-1, Math.min(1, v)); a = dim * (0.06 + 0.42 * (lim + 1)) * Math.min(1, Math.abs(A[n]) + Math.abs(B[n])); if (step === 1) a *= Math.max(0, 1 - R[n] / front) * 1.6; } a = Math.min(1, a); D[m] = pa[0] + (ca[0] - pa[0]) * a; D[m + 1] = pa[1] + (ca[1] - pa[1]) * a; D[m + 2] = pa[2] + (ca[2] - pa[2]) * a; D[m + 3] = 255; }
+      ctx.putImageData(img, 0, 0);
+      const k = electrons(sx, lam * 0.5, step ? 7 : 0, w); const lag = (x) => w - ((x - sx) / lam) * 6.283185;
+      if (step === 6) k.push(...electrons(rx(), lam * 0.5, 6, lag(rx())), s('path', { d: `M${rx() + 28} ${cy}` + Array.from({ length: 21 }, (_, i) => `L${rx() + 28 + i * Math.min(2, (W - rx() - 32) / 20)} ${(cy - 9 * Math.sin(lag(rx()) - i * 0.5)).toFixed(1)}`).join(''), fill: 'none', stroke: c.d, 'stroke-width': 2 }));
+      if (step === 7) k.push(...electrons(0.62 * W, lam * 0.5, 7, lag(0.62 * W)), ...electrons(0.85 * W, lam * 0.15, 1.1, lag(0.85 * W)));
+      if (step === 2 && front < W) k.push(s('circle', { cx: sx, cy, r: front, fill: 'none', stroke: c.b, 'stroke-width': 1.6, 'stroke-dasharray': '5 4' }));
+      if (step === 3) { const y = cy + (small ? 78 : 92), e = Math.hypot(y - cy, 0), base = ((w / 6.283185 + 0.25) % 1) * lam, r1 = base + lam * (small ? 0.9 : 1.1), px = (r) => sx + Math.sqrt(Math.max(0, r * r - 0)); k.push(s('path', { d: `M${px(r1)} ${cy - 8}v16M${px(r1 + lam)} ${cy - 8}v16M${px(r1)} ${cy}H${px(r1 + lam)}`, stroke: c.ink, 'stroke-width': 1.5, fill: 'none' }), txt(px(r1 + lam / 2), cy - 16, 'one wavelength', { a: 'middle', size: 13, w: 600, halo: true })); }
+      dyn.replaceChildren(...k); };
+    K.fit(stage, build); K.loop(stage, (t) => { T = t || 1.35; paint(); });
+    return (i) => { step = i; t0 = T; if (K.still()) t0 = T - 4; if (W) { scene(); paint(); } };
+  } });
+}

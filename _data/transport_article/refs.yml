@@ -1,0 +1,1849 @@
+# written by bin/longread/assemble.py
+- key: Lgb
+  short: DB InfraGO 2025
+  pub: DB InfraGO AG
+  title: Geschäftsbericht 2025, with the gross report on fixed assets (unaudited)
+  date: 2026-03
+  url: https://ir.deutschebahn.com/fileadmin/Deutsch/2026/Toechter_2025/DB25_InfraGO_web.pdf
+  status: primary
+- key: Lduf
+  short: DB facts 2024
+  pub: Deutsche Bahn AG
+  title: Daten & Fakten 2024
+  date: 2025-03
+  url: https://ir.deutschebahn.com/fileadmin/Deutsch/2025/DB_DuF_d_2024.pdf
+  status: primary
+- key: Luba
+  short: UBA 2026
+  pub: Umweltbundesamt
+  title: Länge der Verkehrswege, table from Verkehr in Zahlen
+  date: '2026-04-28'
+  url: https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/2_Tab_Verkehrswegearten-Laenge_2026-04-28.pdf
+  status: primary
+- key: Ljb
+  short: Statistical yearbook 1952
+  pub: Statistisches Bundesamt
+  title: Statistisches Jahrbuch 1952, Deutsche Bundesbahn, network 1949 and 1950
+  date: '1952'
+  url: https://digi.bib.uni-mannheim.de/fileadmin/statjahrb/514402342_1952/pdf/514402342_0306.pdf
+  status: primary
+- key: Lfb
+  short: InfraGO fact sheet 2025
+  pub: Deutsche Bahn AG
+  title: Faktenblatt InfraGO-Zustandsbericht 2025
+  date: 2026-04
+  url: https://www.deutschebahn.com/resource/blob/13865562/f8e4e47d334c377ea4a1d4d25ac71322/Faktenblatt_InfraGO-Zustandsbericht-2025-data.pdf
+  status: primary
+- key: Lob
+  short: 'Wikipedia: track'
+  pub: Wikipedia
+  title: Oberbau (Eisenbahn)
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Oberbau_(Eisenbahn)
+  status: opened
+- key: Lsw
+  short: 'Wikipedia: sleepers'
+  pub: Wikipedia
+  title: Schwelle (Bahn)
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Schwelle_(Bahn)
+  status: opened
+- key: Lebo
+  short: EBO
+  pub: Federal law
+  title: Eisenbahn-Bau- und Betriebsordnung, §§ 5 and 6
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/ebo/BJNR215630967.html
+  status: primary
+- key: Lff
+  short: 'Wikipedia: slab track'
+  pub: Wikipedia
+  title: Feste Fahrbahn
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Feste_Fahrbahn
+  status: opened
+- key: Lbil
+  short: DB InfraGO, Dec 2026
+  pub: Deutsche Bahn AG
+  title: 'Bilanz 2026: DB InfraGO verbaut mehr als 20 Milliarden Euro'
+  date: 2026-12
+  url: https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Bilanz-2026-DB-InfraGO-verbaut-mehr-als-20-Milliarden-Euro-fuer-bessere-Infrastruktur-14121072
+  status: primary
+- key: Lsch
+  short: 'Wikipedia: rail'
+  pub: Wikipedia
+  title: Schiene (Bahn)
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Schiene_(Bahn)
+  status: opened
+- key: Lva
+  short: voestalpine rail production
+  pub: voestalpine
+  title: 'Rail production: weld-free rails up to 120 metres'
+  date: '2026'
+  url: https://www.voestalpine.com/railway-systems/en/products/rails/rail-production/
+  status: primary
+- key: Lvab
+  short: voestalpine blog
+  pub: voestalpine
+  title: Transport of 120 metre rails
+  date: '2016'
+  url: https://www.voestalpine.com/blog/?p=4771
+  status: primary
+- key: Lgs
+  short: Goldschmidt
+  pub: Goldschmidt
+  title: Original Thermit brochure
+  date: '2025'
+  url: https://www.goldschmidt.com/fileadmin/user_upload/company/general_brochures/original-thermit-brochure-de.pdf
+  status: primary
+- key: Lir
+  short: IRFCA welding
+  pub: Indian Railways Fan Club
+  title: Thermit (aluminothermic) welding method for rail joints, with times
+  date: '2010'
+  url: https://irfca.org/docs/thermit-welding.html
+  status: opened
+- key: Lhz
+  short: DB on heat 2020
+  pub: Deutsche Bahn AG
+  title: 'Themendienst: Hitze'
+  date: '2020'
+  url: https://dbzeitarbeit-mitarbeiterportal.extranet.deutschebahn.com/resource/blob/4362004/3661ed7acdf7a0b0cc18675ae0621063/themendienst_hitze-data.pdf
+  status: snippet
+- key: Ling
+  short: ingenieur.de, June 2026
+  pub: ingenieur.de
+  title: 'Bahn im Hitzestress: was alles passieren könnte'
+  date: '2026-06-25'
+  url: https://www.ingenieur.de/technik/fachbereiche/verkehr/bahn-im-hitzestress-was-alles-passieren-koennte/
+  status: snippet
+- key: Lzb
+  short: InfraGO condition report 2025
+  pub: DB InfraGO AG
+  title: InfraGO-Zustandsbericht Netz und Personenbahnhöfe 2025
+  date: 2026-04
+  url: https://www.deutschebahn.com/resource/blob/13865548/20add12224f2c4eb00394670fc5f8be8/InfraGO-Zustandsbericht_2025_Final-data.pdf
+  status: primary
+- key: Lwe
+  short: 'Wikipedia: points'
+  pub: Wikipedia
+  title: Weiche (Schienenverkehr)
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Weiche_(Schienenverkehr)
+  status: opened
+- key: Llz
+  short: 'Wikipedia: LZB'
+  pub: Wikipedia
+  title: Linienförmige Zugbeeinflussung
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Linienf%C3%B6rmige_Zugbeeinflussung
+  status: opened
+- key: Lst
+  short: 'Wikipedia: signal box'
+  pub: Wikipedia
+  title: Stellwerk
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Stellwerk
+  status: opened
+- key: Lpz
+  short: 'Wikipedia: PZB'
+  pub: Wikipedia
+  title: Punktförmige Zugbeeinflussung
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Punktf%C3%B6rmige_Zugbeeinflussung
+  status: opened
+- key: Lb64
+  short: Bundestag 21/6477
+  pub: Federal government
+  title: Answer on ETCS, state of June 2026
+  date: 2026-06
+  url: https://dserver.bundestag.de/btd/21/064/2106477.pdf
+  status: primary
+- key: Letc
+  short: 'Wikipedia: ETCS'
+  pub: Wikipedia
+  title: European Train Control System
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/European_Train_Control_System
+  status: opened
+- key: Lpv
+  short: Fraunhofer ISE
+  pub: Fraunhofer ISE
+  title: PV4Rail, short report
+  date: '2023'
+  url: https://www.ise.fraunhofer.de/content/dam/ise/de/downloads/pdf/PV4Rail-Kurzbericht.pdf
+  status: opened
+- key: Ltd
+  short: DB Energie
+  pub: Deutsche Bahn AG
+  title: Themendienst DB Energie
+  date: '2025'
+  url: https://www.deutschebahn.com/resource/blob/6859958/c922d30e94a4a8e115c67564446b8d54/TD_DB-Energie-data.pdf
+  status: primary
+- key: Lb63
+  short: Bundestag 21/6367
+  pub: Federal government
+  title: Answer on digital signal boxes, spring 2026
+  date: '2026-06-08'
+  url: https://dserver.bundestag.de/btd/21/063/2106367.pdf
+  status: primary
+- key: Lb19
+  short: Bundestag 19/31816
+  pub: Federal government
+  title: Answer on the age of signal boxes
+  date: '2021'
+  url: https://dserver.bundestag.de/btd/19/318/1931816.pdf
+  status: primary
+- key: Lbsa
+  short: Bundestag 19/26116
+  pub: Federal government
+  title: Answer on signal boxes in Saxony-Anhalt
+  date: '2021'
+  url: https://dserver.bundestag.de/btd/19/261/1926116.pdf
+  status: primary
+- key: Lpk
+  short: DB Netz, age of bridges
+  pub: DB InfraGO / TU Dresden
+  title: 'Pelka: Gewölbebrücken, age structure of railway bridges, October 2020'
+  date: 2024-01
+  url: https://grundsaetze-infrastrukturprojekte.dbinfrago.com/resource/blob/12698188/470a1721c877cbd489b2c53284e7ee55/Pelka-data.pdf
+  status: primary
+- key: Lmb
+  short: DB on bridges 2019
+  pub: Deutsche Bahn AG
+  title: Faktenblatt Brücken
+  date: 2019-12
+  url: https://www.deutschebahn.com/resource/blob/4715886/452fa9432001be62ac986886a2e60dd2/MP-Bruecken-2020-Fakten-data.pdf
+  status: primary
+- key: Lwd
+  short: Bundestag research 2026
+  pub: Deutscher Bundestag, WD 5
+  title: Zustand der Eisenbahnbrücken in Deutschland (WD 5 - 3000 - 105/26)
+  date: 2026-09
+  url: https://www.bundestag.de/resource/blob/1225208/WD-5-105-26_eisenbahnbruecken.pdf
+  status: primary
+- key: Lri
+  short: DB on the Riedbahn, Dec 2024
+  pub: Deutsche Bahn AG
+  title: 'Nach fünf Monaten Generalsanierung: Riedbahn wieder in Betrieb'
+  date: 2024-12
+  url: https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Nach-fuenf-Monaten-Generalsanierung-DB-nimmt-Riedbahn-zwischen-Frankfurt-Main-und-Mannheim-wieder-in-Betrieb--13195996
+  status: snippet
+- key: Lts
+  short: Tagesspiegel 2025
+  pub: Der Tagesspiegel
+  title: Riedbahn-Sanierung viel weniger erfolgreich als versprochen
+  date: '2025'
+  url: https://www.tagesspiegel.de/politik/pilotprojekt-der-deutschen-bahn-riedbahn-sanierung-viel-weniger-erfolgreich-als-versprochen-15238048.html
+  status: snippet
+- key: Lin
+  short: ingenieur.de, Aug 2026
+  pub: ingenieur.de
+  title: Bahn ändert Strategie für 40 Strecken
+  date: '2026-08-12'
+  url: https://www.ingenieur.de/technik/fachbereiche/verkehr/vollsperrung-verzoegerung-restarbeiten-bahn-aendert-strategie-fuer-40-strecken/
+  status: opened
+- key: Lpl
+  short: DB, corridor plan
+  pub: Deutsche Bahn AG
+  title: 'Generalsanierung: Bund bestätigt neuen Zeitplan'
+  date: '2025'
+  url: https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Generalsanierung-Bund-bestaetigt-mit-der-Branche-abgestimmten-neuen-Zeitplan-13507196
+  status: primary
+- key: Lb82
+  short: Bundestag 21/8263
+  pub: Federal government
+  title: Answer on rail infrastructure in eastern Germany
+  date: '2026'
+  url: https://dserver.bundestag.de/btd/21/082/2108263.pdf
+  status: primary
+- key: Lsta
+  short: Statista / Allianz pro Schiene
+  pub: Statista
+  title: Länge der reaktivierten Eisenbahnstrecken, 1994 to 2020
+  date: '2021'
+  url: https://de.statista.com/infografik/25162/laenge-der-reaktivierten-eisenbahnstrecken-im-personenverkehr-in-deutschland
+  status: opened
+- key: brr
+  short: 'Wikipedia: rolling resistance'
+  pub: Wikipedia
+  title: Rolling resistance (table of coefficients)
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Rolling_resistance
+  status: opened
+- key: badh
+  short: arXiv 2303.00549
+  pub: arXiv
+  title: Optimal application of trajectory optimization for electric trains (adhesion about 0.35 dry, 0.25 wet at standstill)
+  date: '2023'
+  url: https://arxiv.org/pdf/2303.00549
+  status: snippet
+- key: bleaf
+  short: Leaves on the line 2025
+  pub: Taylor & Francis
+  title: 'Study of leaf contamination: adhesion as low as 0.05'
+  date: '2025'
+  url: https://econpapers.repec.org/RePEc:taf:tjrtxx:v:13:y:2025:i:5:p:908-927
+  status: snippet
+- key: bwvec
+  short: 'Wikipedia: Vectron'
+  pub: Wikipedia
+  title: Siemens Vectron
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Siemens_Vectron
+  status: opened
+- key: bown
+  short: Own calculation
+  pub: This post
+  title: Calculated from the numbers named in the text
+  date: '2026-12-31'
+  url: '#trains'
+  status: own
+- key: bszanto
+  short: Szanto, Rolling Resistance Revisited
+  pub: CORE 2016 / ROSA P
+  title: 'Rolling Resistance Revisited: resistance of a freight wagon after AAR RP-548'
+  date: 2016-05
+  url: https://rosap.ntl.bts.gov/view/dot/79083
+  status: snippet
+- key: buba
+  short: UBA energy per tonne-km
+  pub: Umweltbundesamt, TREMOD
+  title: Entwicklung des spezifischen Energieverbrauchs im Güterverkehr
+  date: '2026-05-04'
+  url: https://www.umweltbundesamt.de/system/files/medien/384/bilder/dateien/6_Abb_Spezif-Energieverbrauch-GV_2026-05-04.pdf
+  status: primary
+- key: bubaco2
+  short: UBA emissions 2024
+  pub: Umweltbundesamt, TREMOD 6.71B
+  title: Vergleich der durchschnittlichen Emissionen einzelner Verkehrsmittel im Güterverkehr 2024
+  date: 2025-10
+  url: https://www.umweltbundesamt.de/themen/verkehr-laerm/emissionsdaten
+  status: snippet
+- key: bneo
+  short: Siemens 2023
+  pub: Siemens Mobility / Eisenbahn-Revue 7/2023
+  title: 'Velaro MS für Europa: ICE 3neo für die DB'
+  date: 2023-07
+  url: https://assets.new.siemens.com/siemens/assets/api/uuid:fde4c169-496e-4353-ac37-d1ba98282f8a/22307-ICE3neo9netge.pdf
+  status: primary
+- key: bbrh
+  short: 'Wikipedia: brake percentage'
+  pub: Wikipedia
+  title: Bremshundertstel
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Bremshundertstel
+  status: opened
+- key: bw1
+  short: 'Wikipedia: ICE 1'
+  pub: Wikipedia
+  title: ICE 1
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/ICE_1
+  status: opened
+- key: bw2
+  short: 'Wikipedia: ICE 2'
+  pub: Wikipedia
+  title: ICE 2
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/ICE_2
+  status: opened
+- key: bw3
+  short: 'Wikipedia: ICE 3'
+  pub: Wikipedia
+  title: ICE 3
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/ICE_3
+  status: opened
+- key: bwt
+  short: 'Wikipedia: ICE T'
+  pub: Wikipedia
+  title: ICE T
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/ICE_T
+  status: opened
+- key: bw4
+  short: 'Wikipedia: ICE 4'
+  pub: Wikipedia
+  title: ICE 4
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/ICE_4
+  status: opened
+- key: bicegraf
+  short: DB ICE overview
+  pub: Deutsche Bahn AG
+  title: 'Infografik: Übersicht ICE-Baureihen'
+  date: 2021-05
+  url: https://www.deutschebahn.com/resource/blob/7033126/29ebcd7e67e8de5a842d1247aa72c199/Infografik-Uebersicht-ICE-Baureihen-data.pdf
+  status: primary
+- key: bneodb
+  short: DB on the ICE 3neo
+  pub: Deutsche Bahn AG
+  title: 'ICE 3neo: train data (8 cars, 201 m, 460 t empty, 439 seats)'
+  date: '2025'
+  url: https://www.bahn.de/service/ueber-uns/zugtypen/ice_3neo
+  status: snippet
+- key: bfleet
+  short: DB report 2025, fleet
+  pub: Deutsche Bahn AG
+  title: 'Integrated Report 2025: fleet development of DB Long-Distance'
+  date: 2026-03
+  url: https://ibir.deutschebahn.com/2025/en/combined-management-report/development-of-business-units/db-long-distance-business-unit/fleet-development/
+  status: primary
+- key: bic1
+  short: DB on the Intercity 1
+  pub: Deutsche Bahn AG
+  title: Deutsche Bahn verabschiedet Intercity 1
+  date: '2026'
+  url: https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Deutsche-Bahn-verabschiedet-Intercity-1-moderne-ICE-und-Intercity-2-uebernehmen-14065050
+  status: primary
+- key: bneoprice
+  short: ICE 3neo order 2023
+  pub: Railway Technology
+  title: ICE 3neo high-speed trains, Germany (17 trains, 600 million euros)
+  date: '2023'
+  url: https://www.railway-technology.com/projects/ice-3neo-high-speed-trains-germany/
+  status: snippet
+- key: bwl
+  short: 'Wikipedia: ICE L'
+  pub: Wikipedia
+  title: ICE L
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/ICE_L
+  status: opened
+- key: bicl
+  short: DB on the ICE L
+  pub: Deutsche Bahn AG
+  title: ICE L (9 trains, 30 June 2026)
+  date: '2026-06-30'
+  url: https://www.bahn.de/service/ueber-uns/zugtypen/ice-l
+  status: snippet
+- key: bwic2
+  short: 'Wikipedia: Intercity 2'
+  pub: Wikipedia
+  title: Intercity 2 (Deutsche Bahn)
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Intercity_2_(Deutsche_Bahn)
+  status: opened
+- key: bw423
+  short: 'Wikipedia: class 423'
+  pub: Wikipedia
+  title: DB-Baureihe 423
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/DB-Baureihe_423
+  status: opened
+- key: bwmireo
+  short: 'Wikipedia: Mireo'
+  pub: Wikipedia
+  title: Siemens Mireo
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Siemens_Mireo
+  status: opened
+- key: bwflirt
+  short: 'Wikipedia: Flirt'
+  pub: Wikipedia
+  title: Stadler Flirt
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Stadler_Flirt
+  status: opened
+- key: bcologne
+  short: Railway Gazette 2024
+  pub: Railway Gazette
+  title: Alstom wins €4bn contract to supply Köln S-Bahn trains
+  date: '2024-07-24'
+  url: https://www.railwaygazette.com/emu/2024/07/24/alstom-wins-e4bn-contract-to-supply-tailor-made-koln-s-bahn-trains/
+  status: snippet
+- key: bcormax
+  short: Alstom January 2026
+  pub: Alstom
+  title: Zusätzliche 26 Coradia-Max-Züge für Baden-Württemberg
+  date: 2026-01
+  url: https://www.alstom.com/de/press-releases-news/2026/1/zusaetzliche-26-coradia-max-zuege-fuer-baden-wuerttemberg
+  status: snippet
+- key: b740
+  short: Freight railways on 740 m
+  pub: transport-online / Güterbahnen
+  title: '740 m trains: about one train in ten'
+  date: undated
+  url: https://transport-online.de/news/schienengueterverkehr-laengere-zuege-gefordert-10423.html
+  status: snippet
+- key: bwcoupl
+  short: 'Wikipedia: screw coupling'
+  pub: Wikipedia
+  title: Schraubenkupplung
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Schraubenkupplung
+  status: opened
+- key: bcoupl
+  short: DB InfraGO load limits
+  pub: DB InfraGO AG
+  title: 'Grenzlasten: Hinweise zur Ermittlung der Regelgrenzlast'
+  date: 2021-11
+  url: https://www.dbinfrago.com/resource/blob/11089158/42570cf948fe1fea5c978b2dc64d8b94/rueckfall_rechenweg-data.pdf
+  status: primary
+- key: bmu
+  short: BNetzA 2026
+  pub: Bundesnetzagentur
+  title: Marktuntersuchung Eisenbahnen 2026 (reporting year 2025)
+  date: '2026-12-21'
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Berichte/2026/MU_Bericht_2026_fin.pdf
+  status: primary
+- key: bdakcost
+  short: Shift2Rail factsheet 2021
+  pub: Europe's Rail
+  title: 'DAC Factsheet: 8.5 billion euros for about 500,000 wagons'
+  date: 2021-04
+  url: https://rail-research.europa.eu/wp-content/uploads/2021/04/DAC-Factsheet_DE.pdf
+  status: snippet
+- key: bdak
+  short: Transport ministry 2026
+  pub: Bundesministerium für Verkehr
+  title: Neue Förderung für Pionierzüge mit der Digitalen Automatischen Kupplung
+  date: '2026'
+  url: https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/082-bilger-foerderung-pionierzuege-dak.html
+  status: primary
+- key: bvec3000
+  short: Siemens July 2026
+  pub: Siemens Mobility
+  title: Vectron X Dual Mode light for ELL; nearly 3,000 Vectrons sold
+  date: '2026-07-22'
+  url: https://assets.new.siemens.com/siemens/assets/api/uuid:2318b269-4032-4dd6-82ab-ef1f59b358f4/HQMOPR202607227429EN.pdf
+  status: snippet
+- key: bvecx
+  short: Siemens, Railpool order
+  pub: Siemens Mobility
+  title: Siemens receives first major order for 100 Vectron X locomotives from Railpool
+  date: 2026-09
+  url: https://press.siemens.com/global/en/pressrelease/siemens-receives-first-major-order-100-vectron-x-locomotives-railpool
+  status: snippet
+- key: bwtraxx
+  short: 'Wikipedia: Traxx'
+  pub: Wikipedia
+  title: Bombardier Traxx
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Bombardier_Traxx
+  status: opened
+- key: bage19
+  short: Bundestag 19/18383
+  pub: Deutscher Bundestag
+  title: Average age of DB trains in 2019
+  date: '2020'
+  url: https://dserver.bundestag.de/btd/19/183/1918383.pdf
+  status: snippet
+- key: bcargopr
+  short: DB Cargo in figures
+  pub: DB Cargo AG
+  title: Unternehmenspräsentation, figures for 2025
+  date: 2026-11
+  url: https://www.dbcargo.com/resource/blob/13883634/e893ceb9b5f09d484d525121d776ab93/260513_DBCargo_Unternehmenspraesentation-data.pdf
+  status: primary
+- key: bwagon30
+  short: VerkehrsRundschau 2020
+  pub: VerkehrsRundschau
+  title: Güterwagen der Deutschen Bahn werden immer älter (forecast of 32.2 years for 2024)
+  date: '2020-05-11'
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/gueterwagen-der-deutschen-bahn-werden-immer-aelter-2973263
+  status: opened
+- key: bcottbus
+  short: DB on Cottbus, July 2026
+  pub: Deutsche Bahn AG
+  title: Endspurt beim größten ICE-Instandhaltungswerk der DB
+  date: '2026-07-06'
+  url: https://www.deutschebahn.com/de/presse/presse-regional/pr-berlin-de/aktuell/presseinformationen/Endspurt-beim-groessten-ICE-Instandhaltungswerk-der-DB-Halle-1-nimmt-Anfang-2027-Betrieb-auf-Task-Force-sieht-weitere-Staerkung-der-Lausitz--13963390
+  status: snippet
+- key: bcottbus24
+  short: DB fact sheet Cottbus
+  pub: Deutsche Bahn AG
+  title: Faktenblatt DB Cottbus
+  date: '2024-01-09'
+  url: https://www.deutschebahn.com/resource/blob/12629642/16c7e0d8dfd91d7d5c5b27a5d06ba70d/240109-Faktenblatt-DB-Cottbus-final-data.pdf
+  status: snippet
+- key: bflix
+  short: FlixTrain orders
+  pub: ZDFheute
+  title: Flixtrain will Netz ausbauen (up to 65 Talgo trains, up to 2.4 billion euros)
+  date: '2025'
+  url: https://www.zdfheute.de/wirtschaft/unternehmen/flixtrain-deutsche-bahn-db-zuege-100.html
+  status: snippet
+- key: bcargo
+  short: DB Cargo 2025
+  pub: DB Cargo AG
+  title: Geschäftsbericht 2025
+  date: 2026-03
+  url: https://ir.deutschebahn.com/fileadmin/Deutsch/2026/Toechter_2025/DB25_Cargo_web.pdf
+  status: primary
+- key: bcargo26
+  short: VerkehrsRundschau Sept 2026
+  pub: VerkehrsRundschau
+  title: DB Cargo wird auch 2026 Verluste schreiben
+  date: 2026-09
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/db-cargo-wird-auch-2026-verluste-schreiben-3904907
+  status: opened
+- key: bfv
+  short: DB Fernverkehr 2025
+  pub: DB Fernverkehr AG
+  title: Geschäftsbericht 2025
+  date: 2026-03
+  url: https://ir.deutschebahn.com/fileadmin/Deutsch/2026/Toechter_2025/DB25_Fernverkehr_web.pdf
+  status: primary
+- key: bir
+  short: DB results 2025
+  pub: Deutsche Bahn AG
+  title: 'IR-News: Deutsche Bahn 2025 mit Verbesserungen bei Umsatz und operativem Ergebnis'
+  date: '2026-03-27'
+  url: https://ir.deutschebahn.com/fileadmin/Deutsch/2026/20260327_IR-News_d_BPK.pdf
+  status: primary
+- key: bregmit
+  short: Finance ministry table
+  pub: Bundesministerium der Finanzen
+  title: Entlastungen der Kommunen durch den Bund (regionalisation funds)
+  date: '2026'
+  url: https://www.bundesfinanzministerium.de/Content/DE/Standardartikel/Themen/Oeffentliche_Finanzen/Foederale_Finanzbeziehungen/Kommunalfinanzen/entlastungen-der-kommunen-durch-den-bund-tabelle.html
+  status: snippet
+- key: bdt
+  short: Federal government FAQ
+  pub: Bundesregierung
+  title: Fragen und Antworten zum Deutschlandticket
+  date: 2026-12
+  url: https://www.bundesregierung.de/breg-de/aktuell/deutschlandticket-2134074
+  status: primary
+- key: btps
+  short: BNetzA track prices 2026
+  pub: Bundesnetzagentur
+  title: Bundesnetzagentur genehmigt Trassenentgelte 2026 nach Urteil des EuGH neu
+  date: '2026-07-22'
+  url: https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260722_Trassenengelte.html
+  status: primary
+- key: btps27
+  short: VerkehrsRundschau Nov 2026
+  pub: VerkehrsRundschau
+  title: Höhere Trassenpreise genehmigt
+  date: '2026-11-18'
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/hoehere-trassenpreise-genehmigt-3937343
+  status: opened
+- key: bregio
+  short: DB Regio 2025
+  pub: DB Regio AG
+  title: Geschäftsbericht 2025
+  date: 2026-03
+  url: https://ir.deutschebahn.com/fileadmin/Deutsch/2026/Toechter_2025/DB25_Regio_web.pdf
+  status: primary
+- key: bstrat
+  short: DB Strategy 2035
+  pub: Deutsche Bahn AG
+  title: Evelyn Palla stellt Aufsichtsrat neue DB-Strategie vor
+  date: '2026'
+  url: https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Evelyn-Palla-stellt-Aufsichtsrat-neue-DB-Strategie-vor--13964078
+  status: primary
+- key: bowner
+  short: Transport ministry, InfraGO
+  pub: Bundesministerium für Verkehr
+  title: Infrastrukturgesellschaft der Bahn
+  date: '2026'
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/E/infrastrukturgesellschaft-bahn.html
+  status: snippet
+- key: bpunct
+  short: DB punctuality Nov 2026
+  pub: Deutsche Bahn AG
+  title: Erläuterung Pünktlichkeitswerte für den November 2026
+  date: 2026-12
+  url: https://www.deutschebahn.com/de/presse/presse-start_zentrales_uebersicht/Puenktlichkeitswerte-6878476
+  status: primary
+- key: bsbb
+  short: SBB 2025
+  pub: SBB / cash.ch
+  title: 'Rekordjahr 2025: SBB in 94.1 Prozent der Fälle pünktlich'
+  date: 2026-01
+  url: https://www.cash.ch/news/top-news/rekordjahr-2025-die-sbb-ist-in-941-prozent-der-fallen-punktlich-902642
+  status: snippet
+- key: bsbbdef
+  short: SRF on SBB punctuality
+  pub: SRF
+  title: SBB steigert im Jahr 2024 Pünktlichkeit weiter (three-minute threshold)
+  date: '2025'
+  url: https://www.srf.ch/news/schweiz/rekordzahlen-bei-der-sbb-sbb-steigert-im-jahr-2024-puenktlichkeit-weiter
+  status: snippet
+- key: boebb
+  short: ÖBB 2025
+  pub: ÖBB
+  title: Zahlentabelle Bilanz 2025
+  date: '2026'
+  url: https://presse.oebb.at/de/dam/jcr:232f71a7-56a4-436f-b6f9-41a31fc2c5e4/%C3%96BB_Zahlentabelle_Bilanz%202025.pdf
+  status: snippet
+- key: bsncf
+  short: SNCF 2025
+  pub: voyages-d-affaires.com
+  title: L'activité voyageurs, locomotive de la SNCF en 2025
+  date: '2026'
+  url: https://www.voyages-d-affaires.com/?p=217945
+  status: snippet
+- key: blitra23
+  short: LITRA 2023
+  pub: bluewin
+  title: Swiss people travel more by train (2023 comparison)
+  date: '2024'
+  url: https://www.bluewin.ch/en/news/swiss-people-will-travel-more-by-train-in-li.2455419
+  status: snippet
+- key: baps
+  short: Allianz pro Schiene 2026
+  pub: Advantage Austria / Allianz pro Schiene
+  title: State investment in rail per head, 2025 (Germany 222, Switzerland 594, Austria 359 euros)
+  date: '2026'
+  url: https://www.advantageaustria.org/ch/news/investitionen-bahn-infrastruktur.de.html
+  status: opened
+- key: bbfs
+  short: Swiss statistics 2025
+  pub: Bundesamt für Statistik
+  title: 'Güterverkehr 2025: rail share 35 per cent'
+  date: '2026'
+  url: https://www.bfs.admin.ch/de/newnsb/Du6Jes6gQfon
+  status: snippet
+- key: bwko
+  short: WKO freight share
+  pub: Wirtschaftskammer Österreich
+  title: 'Schienengüterverkehr: about 26 per cent in 2025'
+  date: '2026'
+  url: https://www.wko.at/transport-verkehr/schienenbahnen/schienengueterverkehr
+  status: opened
+- key: clen
+  short: BMV length 2026
+  pub: Bundesministerium für Verkehr
+  title: Längenstatistik der Straßen des überörtlichen Verkehrs, 1 January 2026
+  date: '2026'
+  url: https://www.bmv.de/SharedDocs/DE/Anlage/StB/laengenstatistik-2026.html
+  status: primary
+- key: cbast
+  short: BASt 2026
+  pub: BASt
+  title: Verkehrsentwicklung auf Bundesfernstraßen 1975 to 2026 (network, traffic per day, vehicle-km; 2022 to 2026 provisional)
+  date: '2026-12-02'
+  url: https://files.bast.de/index.php/s/SZDCxoagNFYSXn5/download/Verkehrsentwicklung_CSV.csv
+  status: data
+- key: cgmbh
+  short: Wikipedia Autobahn GmbH
+  pub: Wikipedia (de)
+  title: Autobahn GmbH des Bundes
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Autobahn_GmbH_des_Bundes
+  status: opened
+- key: cring
+  short: BMV Ringbahnbrücke
+  pub: Bundesministerium für Verkehr
+  title: Neue Ringbahnbrücke (and press on the site, 2025/26)
+  date: '2026'
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/K/neue-ringbahnbruecke.html
+  status: snippet
+- key: c555
+  short: Wikipedia A 555
+  pub: Wikipedia (de)
+  title: Bundesautobahn 555
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Bundesautobahn_555
+  status: opened
+- key: crab
+  short: Wikipedia Reichsautobahn
+  pub: Wikipedia (de)
+  title: 'Reichsautobahn: open length by year'
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Reichsautobahn
+  status: opened
+- key: ca92
+  short: A 92 design file
+  pub: Regierung von Niederbayern
+  title: 'A 92, Unterlage 14.1: Ermittlung der Belastungsklassen'
+  date: '2024'
+  url: https://regierung.niederbayern.bayern.de/mam/service/planfeststellungsverfahren/beschluesse/20240430_a92/u_14_01__14.1_ermittlungen_der_belastungsklassen__gesch%C3%BCtzt_.pdf
+  status: primary
+- key: csma
+  short: Wikipedia asphalt
+  pub: Wikipedia (de)
+  title: 'Splittmastixasphalt / Asphalt: composition'
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Splittmastixasphalt
+  status: opened
+- key: csite
+  short: autobahn-baustellen.de
+  pub: autobahn-baustellen.de
+  title: How a motorway carriageway is built
+  date: '2026'
+  url: https://www.autobahn-baustellen.de/?p=1069
+  status: opened
+- key: cpave
+  short: Wikipedia paver
+  pub: Wikipedia (de)
+  title: Straßenfertiger
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Stra%C3%9Fenfertiger
+  status: opened
+- key: c81
+  short: Stuttgarter Zeitung
+  pub: Stuttgarter Zeitung
+  title: 'A 81 bei Böblingen: warum die Deges auf Beton setzt'
+  date: '2025'
+  url: https://www.stuttgarter-zeitung.de/lokales/boeblingen/a-81-bei-boeblingen-warum-die-deges-beim-autobahnausbau-auf-beton-setzt-78945785.html
+  status: opened
+- key: cdeck
+  short: Bundestag 19/21596
+  pub: Deutscher Bundestag
+  title: 'Answer of the Federal Government on surface courses: service lives and axle passes, printed paper 19/21596'
+  date: '2020'
+  url: https://dserver.bundestag.de/btd/19/215/1921596.pdf
+  status: primary
+- key: ccost
+  short: Bundestag research 2023
+  pub: Wissenschaftliche Dienste des Bundestages
+  title: WD 5 - 3000 - 060/23, cost of roads
+  date: '2023'
+  url: https://bundestag.de/resource/blob/962394/a808f949f7969102a1bf4efcc6b109b1/WD-5-060-23-pdf-data.pdf
+  status: snippet
+- key: c100
+  short: auto motor und sport A100
+  pub: auto motor und sport
+  title: '220.000 Euro pro Meter: Das ist Deutschlands teuerste Autobahn'
+  date: '2025'
+  url: https://www.auto-motor-und-sport.de/verkehr/220-000-euro-pro-meter-das-ist-deutschland-teuerste-autobahn/
+  status: snippet
+- key: c4p
+  short: Wikipedia fourth power
+  pub: Wikipedia (de)
+  title: Vierte-Potenz-Gesetz (AASHO road test)
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Vierte-Potenz-Gesetz
+  status: opened
+- key: czeb
+  short: BMV condition
+  pub: Bundesministerium für Verkehr
+  title: Zustand (Netzqualität) der Fahrbahnen, survey 2013/2014
+  date: '2015'
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/StB/zustand-netzqualitaet-der-fahrbahnen.html
+  status: primary
+- key: ceu
+  short: EU motorways 2021
+  pub: European Commission
+  title: 'Facts and Figures: Motorways (data 2019)'
+  date: 2021-12
+  url: https://road-safety.transport.ec.europa.eu/system/files/2022-01/F%26F_motorways_20211220.pdf
+  status: primary
+- key: cspeed
+  short: ADAC speed limit
+  pub: ADAC, on BASt data for 2025
+  title: 'Tempolimit auf Autobahnen: Die Fakten'
+  date: '2026'
+  url: https://www.adac.de/verkehr/standpunkte-studien/positionen/tempolimit-autobahn-deutschland/
+  status: opened
+- key: cstvo
+  short: StVO § 18
+  pub: Federal law
+  title: 'Straßenverkehrs-Ordnung, § 18: Autobahnen und Kraftfahrstraßen'
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/stvo_2013/__18.html
+  status: primary
+- key: cwd
+  short: Bundestag research 2026
+  pub: Wissenschaftliche Dienste des Bundestages
+  title: Zustand der Straßenbrücken, WD 5 - 3000 - 092/26
+  date: '2026'
+  url: https://www.bundestag.de/resource/blob/1217450/WD-5-092-26_zustand_strassenbruecken.pdf
+  status: primary
+- key: cbmvb
+  short: BMV bridges
+  pub: Bundesministerium für Verkehr
+  title: Brückenmodernisierung
+  date: '2026'
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/StB/brueckenmodernisierung.html
+  status: primary
+- key: crahm
+  short: Wikipedia Rahmede
+  pub: Wikipedia (de)
+  title: Talbrücke Rahmede
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Talbr%C3%BCcke_Rahmede
+  status: opened
+- key: cadac45
+  short: ADAC A45
+  pub: ADAC Nordrhein-Westfalen
+  title: A45-Sperrung aufgehoben
+  date: 2025-12
+  url: https://www.adac.de/der-adac/regionalclubs/nrw/verkehr-sicherheit/a45-sperrung-gesperrt/
+  status: snippet
+- key: crahb
+  short: BMV Rahmede
+  pub: Bundesministerium für Verkehr
+  title: Talbrücke Rahmede kann am 22.12.2025 eröffnet werden
+  date: '2025-12-11'
+  url: https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2025/086-schnieder-eroeffnung-talbruecke-rahmede.html
+  status: primary
+- key: clev
+  short: Wikipedia Leverkusen
+  pub: Wikipedia (de)
+  title: Rheinbrücke Leverkusen
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Rheinbr%C3%BCcke_Leverkusen
+  status: opened
+- key: ccaro
+  short: Dresden 2025
+  pub: Landeshauptstadt Dresden
+  title: 'Carolabrücke: summary of the expert report'
+  date: '2025-05-27'
+  url: https://www.dresden.de/media/pdf/Strassenbau/20250527_05485_01_Carolabruecke_Kurzfassung-1.pdf
+  status: primary
+- key: cring2
+  short: Entwicklungsstadt 2025
+  pub: Entwicklungsstadt Berlin
+  title: 'Neubau der Ringbahnbrücke: Fertigstellung bis Sommer 2027 geplant'
+  date: '2025'
+  url: https://www.entwicklungsstadt.de/neubau-der-ringbahnbruecke-fertigstellung-bis-sommer-2027-geplant/
+  status: opened
+- key: cbt
+  short: Bundestag 21/6277
+  pub: Deutscher Bundestag
+  title: Answer of the Federal Government on federal bridges, printed paper 21/6277
+  date: '2026-06-03'
+  url: https://dserver.bundestag.de/btd/21/062/2106277.pdf
+  status: primary
+- key: cbrh
+  short: Bundesrechnungshof 2025
+  pub: Bundesrechnungshof
+  title: Brückenmodernisierung
+  date: '2025'
+  url: https://www.bundesrechnungshof.de/SharedDocs/Kurzmeldungen/DE/2025/brueckenmodernisierung/kurzmeldung.html
+  status: primary
+- key: cjawe
+  short: BASt counters
+  pub: BASt, copy by Bausteine der Datenanalyse (CC BY 4.0)
+  title: Annual results of the permanent traffic counters, 2003 to 2023
+  date: '2023'
+  url: https://github.com/bausteine-der-datenanalyse/a-verkehrsmengen
+  status: data
+- key: cbalms
+  short: BALM Nov 2026
+  pub: Bundesamt für Logistik und Mobilität
+  title: 'Mautdaten Bund, November 2026: toll and kilometres for every toll section'
+  date: '2026-12-15'
+  url: https://www.balm.bund.de/SharedDocs/Downloads/DE/Lkw-Maut/Mautdaten_Bund_202611.html
+  status: data
+- key: cadac
+  short: ADAC 2025
+  pub: ADAC
+  title: Staubilanz 2025
+  date: '2026'
+  url: https://www.adac.de/news/staubilanz-2025/
+  status: opened
+- key: csugi
+  short: Wikipedia traffic wave
+  pub: Wikipedia (en)
+  title: Traffic wave, with Sugiyama et al. 2008
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Traffic_wave
+  status: opened
+- key: csat
+  short: Wikipedia Sattelzug
+  pub: Wikipedia (de)
+  title: 'Sattelzug: length and weight'
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Sattelzug
+  status: opened
+- key: cmb
+  short: Mercedes-Benz Trucks
+  pub: Mercedes-Benz Trucks
+  title: eActros 600, product page (maker's figures)
+  date: '2026'
+  url: https://www.mercedes-benz-trucks.com/de/de/trucks/eactros-600.html
+  status: opened
+- key: cdies
+  short: BGL diesel 2026
+  pub: transport-online
+  title: BGL on diesel price, consumption and toll of a standard lorry
+  date: 2026-09
+  url: https://transport-online.de/news/bgl-existenz-im-deutschen-transportgewerbe-bedroht-188010.html
+  status: snippet
+- key: cdes
+  short: Designwerk 2025
+  pub: vision mobility
+  title: Schwere E-Lkw verbrauchen nur 131 kWh pro 100 km
+  date: '2025'
+  url: https://vision-mobility.de/news/schwere-e-lkw-verbrauchen-nur-131-kwh-pro-100-km-313221.html
+  status: opened
+- key: cev
+  short: VerkehrsRundschau 2026
+  pub: VerkehrsRundschau, dpa
+  title: 'E-Lkw: Deutschland hat die meisten Neuzulassungen in der EU'
+  date: '2026'
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/e-lkw-deutschland-hat-die-meisten-neuzulassungen-in-der-eu-3937009
+  status: opened
+- key: ctoll
+  short: BMV toll
+  pub: Bundesministerium für Verkehr
+  title: Lkw-Maut
+  date: '2026'
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/StV/Strassenverkehr/lkw-maut.html
+  status: primary
+- key: crate
+  short: BFStrMG annex 1
+  pub: Federal law
+  title: 'Bundesfernstraßenmautgesetz, Anlage 1: toll rates'
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/bfstrmg/anlage_1.html
+  status: primary
+- key: cuse
+  short: BFStrMG § 11
+  pub: Federal law
+  title: 'Bundesfernstraßenmautgesetz, § 11: use of the toll'
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/bfstrmg/__11.html
+  status: primary
+- key: cdrive
+  short: Wikipedia Lenkzeit
+  pub: Wikipedia (de)
+  title: 'Lenkzeit: the EU rules on driving and rest'
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Lenkzeit
+  status: opened
+- key: cpark
+  short: Truck parking 2023
+  pub: VerkehrsRundschau, on the federal count
+  title: 'Lkw-Stellplatz-Erhebung: BMDV gibt neue Zahlen bekannt'
+  date: '2024'
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/lkw-stellplatz-erhebung-bdmv-gibt-neue-zahlen-bekannt-3596600
+  status: opened
+- key: cpark2
+  short: Truck parking gap
+  pub: auto motor und sport
+  title: 20.000 fehlende Lkw-Parkplätze
+  date: '2026'
+  url: https://www.auto-motor-und-sport.de/verkehr/20-000-fehlende-lkw-parkplaetze-verkehrsministerium-will-aber-kann-nicht/
+  status: snippet
+- key: cdgb
+  short: Faire Mobilität 2026
+  pub: DGB Faire Mobilität
+  title: Dossier Internationaler Straßentransport, quoting BALM for the end of 2023
+  date: 2026-06
+  url: https://www.faire-mobilitaet.de/dgb-fm-fileadmin/dateien/Dokumente/Internationaler-Stra%C3%9Fentransport/Fachinformationen/Dossier_IStrT_06_2026.pdf
+  status: opened
+- key: cbgl1
+  short: Hauliers Jan 2026
+  pub: BGL and other associations
+  title: Verbändeinitiative Fahrermangel
+  date: 2026-01
+  url: https://www.bgl-ev.de/wp-content/uploads/simple-file-list/BGL-Verbandspositionen/2026-01_Verbaendeinitiative-Fahrermangel_final.pdf
+  status: snippet
+- key: cbgl2
+  short: eurotransport 2026
+  pub: eurotransport
+  title: 'BGL: Bald fehlen 120.000 Berufskraftfahrer'
+  date: '2026'
+  url: https://www.eurotransport.de/logistik/spedition-und-logistik/fachkraeftemangel-haelt-an-bald-fehlen-120-000-berufskraftfahrer/
+  status: snippet
+- key: cbalmj
+  short: BALM 2025
+  pub: Bundesamt für Logistik und Mobilität
+  title: Mautdaten Tabellenwerk, annual tables 2025 (J1, J1b, J2, J11)
+  date: '2026'
+  url: https://www.balm.bund.de/SharedDocs/Downloads/DE/Statistik/Lkw-Maut/Jahrestab_24_25.html
+  status: data
+- key: ccab
+  short: trans.info 2026
+  pub: trans.info, on Eurostat
+  title: 'EU-Kabotage: Deutschland bleibt größter Markt'
+  date: '2026'
+  url: https://trans.info/de/eu-kabotage-deutschland-bleibt-groesster-markt-polen-dominiert-litauen-holt-auf-514109
+  status: opened
+- key: dmodes
+  short: Destatis 2026a
+  pub: Destatis
+  title: Beförderungsmenge und Beförderungsleistung nach Verkehrsträgern (table, 2000 to 2025)
+  date: '2026-04-20'
+  url: https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Transport-Verkehr/Gueterverkehr/Tabellen/gueterbefoerderung-lr.html
+  status: data
+- key: down
+  short: Own calculation
+  pub: This article
+  title: Own calculation or estimate, with the assumptions named in the text
+  date: '2026-12-31'
+  url: /blog/2026/german-transport/#choice
+  status: own
+- key: dbnetza
+  short: BNetzA 2026
+  pub: Bundesnetzagentur
+  title: Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen
+  date: '2026-12-21'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_Eisenbahn.html
+  status: primary
+- key: dtons
+  short: Destatis 2026b
+  pub: Destatis
+  title: Beförderungsmengen nach Güterabteilungen und Verkehrsträgern 2025 (table)
+  date: '2026-11-09'
+  url: https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Transport-Verkehr/Gueterverkehr/Tabellen/verkehrstraeger-gueterabteilung-a.html
+  status: data
+- key: dtkm
+  short: Destatis 2026c
+  pub: Destatis
+  title: Beförderungsleistung nach Güterabteilungen und Verkehrsträgern 2025 (table)
+  date: '2026-11-09'
+  url: https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Transport-Verkehr/Gueterverkehr/Tabellen/verkehrstraeger-gueterabteilung-b.html
+  status: data
+- key: droute
+  short: OSRM
+  pub: OpenStreetMap contributors, Project OSRM
+  title: Road distances and routes (own query)
+  date: '2026-12-31'
+  url: https://project-osrm.org/
+  status: data
+- key: dkep
+  short: BPEX 2026
+  pub: LOGISTIK HEUTE
+  title: 'KEP: Anzahl der Sendungen stieg 2025 auf 4,37 Milliarden'
+  date: 2026-06
+  url: https://logistik-heute.de/news/kep-anzahl-der-sendungen-stieg-2025-auf-4-37-milliarden-270354.html
+  status: opened
+- key: ddhl
+  short: DHL Group 2026
+  pub: DHL Group
+  title: 'Annual Report 2025: Post & Parcel Germany division'
+  date: 2026-03
+  url: https://reporting-hub.group.dhl.com/2025-fy/en/combined-management-report/report-on-economic-position/post-parcel-germany-division-1/
+  status: primary
+- key: drekord
+  short: VerkehrsRundschau 2026a
+  pub: VerkehrsRundschau
+  title: DHL hat so viele Pakete wie noch nie befördert
+  date: 2026-12
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/dhl-hat-so-viele-pakete-wie-noch-nie-befoerdert-3944454
+  status: opened
+- key: dpaketda
+  short: paketda a
+  pub: paketda.de
+  title: 'Vom Paketshop bis zur Haustür: Sortierung und Transport'
+  date: read 2026-12-31
+  url: https://www.paketda.de/empfangen/brief-paket-sortierung-transport.html
+  status: opened
+- key: ddhlnet
+  short: DHL network
+  pub: DHL Group
+  title: Datenblatt Eröffnung Erweiterung Köln-Eifeltor
+  date: '2026-09-09'
+  url: https://group.dhl.com/content/dam/deutschepostdhl/de/media-center/media-relations/documents/2026/datenblatt-eroeffnung-erweiterung-koeln-eifeltor.pdf
+  status: snippet
+- key: daschheim
+  short: Transport 2023
+  pub: transport-online.de
+  title: 'Aschheim: Deutsche Post DHL eröffnet Paketzentrum im XXL-Format'
+  date: '2023-03-20'
+  url: https://transport-online.de/news/aschheim-deutsche-post-dhl-eroeffnet-paketzentrum-im-xxl-format-81370.html
+  status: opened
+- key: ddrive
+  short: Driving time
+  pub: Wikipedia
+  title: Drivers' working hours (Regulation (EC) 561/2006)
+  date: read 2026-12-31
+  url: https://en.wikipedia.org/wiki/Drivers%27_working_hours
+  status: opened
+- key: dpicde
+  short: DHL Freight
+  pub: DHL
+  title: 'European Rail Freight: Parcel InterCity connections'
+  date: read 2026-12-31
+  url: https://www.dhl.com/de-en/home/global-forwarding/products-and-solutions/rail-freight/european-rail.html
+  status: snippet
+- key: dpic
+  short: DB Cargo 2026a
+  pub: DB Cargo
+  title: DHL and DB Cargo expand the Parcel Intercity network
+  date: 2026-05
+  url: https://www.dbcargo.com/rail-de-en/logistics-news/dhl-db-cargo-pic-network-expansion-2026-13866164
+  status: primary
+- key: dxmas
+  short: DB Cargo 2026b
+  pub: DB Cargo
+  title: 'DB Cargo Kontimodal: Christmas heavy traffic'
+  date: 2026-01
+  url: https://www.dbcargo.com/rail-de-en/logistics-news/db-cargo-kontimodal-christmas-joy-heavy-traffic-13722734
+  status: primary
+- key: dhamburg
+  short: DHL 2023
+  pub: DHL Group
+  title: DHL nimmt Erweiterung des Paketzentrums Hamburg offiziell in Betrieb
+  date: '2023'
+  url: https://group.dhl.com/de/presse/pressemitteilungen/2023/dhl-nimmt-erweiterung-des-paketzentrums-hamburg-offiziell-in-betrieb.html
+  status: snippet
+- key: dzusteller
+  short: paketda b
+  pub: paketda.de
+  title: Tagesablauf eines Paketzustellers
+  date: read 2026-12-31
+  url: https://www.paketda.de/dhl/paketzusteller-tagesablauf.php
+  status: opened
+- key: dbote
+  short: dpa 2025
+  pub: LOGISTIK HEUTE, dpa
+  title: 'KEP: Zusteller im Weihnachtsstress'
+  date: 2025-12
+  url: https://logistik-heute.de/news/kep-zusteller-im-weihnachtsstress-man-ist-fix-und-fertig-240432.html
+  status: opened
+- key: dprice
+  short: Händlerbund 2026
+  pub: OHN, Händlerbund
+  title: DHL erhöht Paketpreise im Januar 2027
+  date: 2026-11
+  url: https://ohn.haendlerbund.de/logistik/paketdienste/dhl-erhoeht-paketpreise-januar-2027
+  status: opened
+- key: dgls
+  short: Stuttgarter Zeitung
+  pub: Stuttgarter Zeitung
+  title: Paketdienst GLS schließt sich mit Wettbewerber DPD zusammen
+  date: '2026'
+  url: https://www.stuttgarter-zeitung.de/wirtschaft/konkurrenten-in-der-logistik-paketdienst-gls-schliesst-sich-mit-wettbewerber-dpd-zusammen-79718401.html
+  status: opened
+- key: dretour
+  short: ZDF 2025
+  pub: ZDFheute
+  title: 'Onlinehandel: Zahl der Paket-Rücksendungen steigt auf Rekordwert'
+  date: '2025'
+  url: https://www.zdfheute.de/wirtschaft/ruecksendungen-retoure-onlinehandel-100.html
+  status: opened
+- key: dretkost
+  short: Bamberg 2022
+  pub: Universität Bamberg
+  title: Erste europäische Händlerbefragung zum Retourenmanagement (figures for 2021)
+  date: '2022'
+  url: https://www.uni-bamberg.de/presse/pm/artikel/erste-europaeische-haendlerbefragung-retourenmanagement/
+  status: snippet
+- key: ddslv
+  short: DSLV 2026
+  pub: DSLV
+  title: Kostenindex Stückgut, 1. Halbjahr 2026
+  date: '2026'
+  url: https://www.verkehrsrundschau.de/downloadfile/3901269/dslv-kostenindex-1-halbjahr-2026.pdf
+  status: primary
+- key: dhub
+  short: CargoLine 2026
+  pub: CargoLine
+  title: 'CargoTime 1/2026: the central and European hub in Niederaula'
+  date: 2026-06
+  url: https://www.cargoline.de/wp-content/uploads/sites/41/2026/06/CT1_2026_V6-final-3.pdf
+  status: primary
+- key: dlorel
+  short: WFB Bremen 2018
+  pub: Wirtschaftsförderung Bremen
+  title: 'LOREL: logistics for the Mercedes-Benz plant in Bremen'
+  date: '2018-03-06'
+  url: https://www.wfb-bremen.de/en/page/bremen-invest/automotive-supplier-lorel-germany
+  status: opened
+- key: dakkm
+  short: DB Cargo batteries
+  pub: VerkehrsRundschau
+  title: DB Cargo transportiert Batterien von Mercedes-Benz per grüne Schiene (650 km, Stuttgart to Bremen)
+  date: 2022-02
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/db-cargo-transportiert-batterien-von-mercedes-benz-per-gruene-schiene-3127287
+  status: snippet
+- key: dakku
+  short: LOGISTIK HEUTE 2022
+  pub: LOGISTIK HEUTE
+  title: Mercedes-Benz und DB Cargo arbeiten beim Batterie-Transport zusammen
+  date: 2022-02
+  url: https://logistik-heute.de/news/schienengueterverkehr-mercedes-benz-und-db-cargo-arbeiten-beim-batterie-transport-zusammen-35870.html
+  status: opened
+- key: dgyor
+  short: Audi
+  pub: Audi
+  title: 'The train won''t wait: an efficient railway control system at Audi Hungaria'
+  date: '2021'
+  url: https://www.audi.com/en/media-releases/the-train-wont-wait-an-efficient-railway-control-system-at-audi-hungaria-13983
+  status: primary
+- key: demden
+  short: VerkehrsRundschau Emden
+  pub: VerkehrsRundschau
+  title: Fahrzeugteile für das VW-Werk Emden wechseln auf die Schiene
+  date: '2018'
+  url: https://www.verkehrsrundschau.de/nachrichten/lager-umschlag/fahrzeugteile-fuer-das-vw-werk-emden-wechseln-auf-die-schiene-2985773
+  status: opened
+- key: dduss
+  short: DUSS 2017
+  pub: DUSS
+  title: Duisburg KV-Hub Rhein-Ruhr (data sheet)
+  date: 2017-03
+  url: https://duss-terminal.deutschebahn.com/resource/blob/8727798/31af2ab232324f91c86c7ae0c363b084/Duisburg_KV-Hub_Rhein-Ruhr_flyer-data.pdf
+  status: primary
+- key: driem
+  short: München-Riem
+  pub: VerkehrsRundschau
+  title: Umschlagterminal München-Riem bekommt drittes Modul
+  date: '2012'
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/umschlagterminal-muenchen-riem-bekommt-drittes-modul-3006465
+  status: snippet
+- key: deifel
+  short: Köln-Eifeltor
+  pub: railmarket.com
+  title: New portal crane expands capacity at DUSS terminal in Cologne
+  date: '2025'
+  url: https://railmarket.com/news/infrastructure/29087-poland-plans-4-700-km-of-new-railways
+  status: snippet
+- key: diml
+  short: Fraunhofer IML
+  pub: Fraunhofer IML
+  title: Potenzialanalyse Kombinierter Verkehr
+  date: '2021'
+  url: https://www.iml.fraunhofer.de/content/dam/iml/de/documents/OE%20320/Potenzialanalyse_Kombinierter_Verkehr.pdf
+  status: opened
+- key: dkombi
+  short: Kombiverkehr 2026
+  pub: Kombiverkehr
+  title: About us (figures for 2025)
+  date: '2026'
+  url: https://www.kombiverkehr.de/en/company/about-us
+  status: primary
+- key: dkombi3
+  short: VerkehrsRundschau 2026b
+  pub: VerkehrsRundschau
+  title: Kombiverkehr rutscht 2025 ab
+  date: 2026-06
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/kombiverkehr-rutscht-2025-ab-kritik-an-bahnpolitik-3819274
+  status: opened
+- key: dkombi2
+  short: Kombiverkehr June 2026
+  pub: Kombiverkehr
+  title: 'General overhaul: vital need for constructive dialogue and compensation payments'
+  date: '2026-06-24'
+  url: https://media.kombiverkehr.de/en/service/press-releases/2026-1/general-overhaul-vital-need-for-constructive-dialogue-and-compensation-payments
+  status: primary
+- key: dkvnetz
+  short: BNetzA terminals
+  pub: Bundesnetzagentur
+  title: Bericht Güterterminals des Kombinierten Verkehrs
+  date: '2022'
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Eisenbahnen/Veroeffentlichungen/Berichte/_DL/BerichtGueterterminalsKombiniertenVerkehr.pdf
+  status: opened
+- key: dzba
+  short: DB InfraGO 2026
+  pub: DB InfraGO, TU Dresden
+  title: 'Rangiertechnik: Zugbildungsanlagen (lecture, M. Scheuch)'
+  date: '2026-11-05'
+  url: https://tu-dresden.de/bu/verkehr/ibv/ressourcen/dateien/bsk/2026_ZBA.pdf
+  status: primary
+- key: dmaschen
+  short: leinetal24
+  pub: leinetal24
+  title: Der größte Rangierbahnhof Europas befindet sich in Niedersachsen
+  date: '2025'
+  url: https://www.leinetal24.de/niedersachsen/in-niedersachsen-der-groesste-rangierbahnhof-europas-befindet-sich-93829802.html
+  status: opened
+- key: dyard
+  short: DB Cargo 2026c
+  pub: DB Cargo
+  title: 'M for marshalling yard: how new freight trains are formed'
+  date: '2026-07-15'
+  url: https://www.dbcargo.com/rail-de-en/logistics-news/m-like-marshalling-yard-single-wagon-traffic-db-cargo-13973534
+  status: primary
+- key: dlkw150
+  short: ingenieur.de 2026
+  pub: ingenieur.de
+  title: 'Niedrigwasser am Rhein: warum zusätzliche Lkw-Sonntage nur begrenzt helfen'
+  date: '2026-08-10'
+  url: https://www.ingenieur.de/technik/fachbereiche/verkehr/niedrigwasser-am-rhein-warum-zusaetzliche-lkw-sonntage-nur-begrenzt-helfen/
+  status: opened
+- key: dship
+  short: Destatis 2026d
+  pub: Destatis
+  title: 'Binnenschifffahrt 2025: Transportaufkommen sinkt auf neuen Tiefststand'
+  date: 2026-03
+  url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_102_463.html
+  status: primary
+- key: dpegel
+  short: Pegelonline
+  pub: WSV
+  title: 'Pegelonline: gauge Kaub, characteristic values and measurements'
+  date: read 2026-12-31, 10:45
+  url: https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/KAUB.json?includeTimeseries=true&includeCurrentMeasurement=true&includeCharacteristicValues=true
+  status: data
+- key: dkaub
+  short: LOGISTIK HEUTE 2026
+  pub: LOGISTIK HEUTE
+  title: 'Pegel, Kaub, Fahrverbot: was zum Niedrigwasser wichtig ist'
+  date: 2026-08
+  url: https://logistik-heute.de/news/binnenschifffahrt-pegel-kaub-fahrverbot-was-zum-niedrigwasser-wichtig-ist-278329.html
+  status: opened
+- key: dkw
+  short: Contargo 2017
+  pub: Contargo
+  title: Kleinwasser (brochure on loading ships at low water)
+  date: '2017'
+  url: https://www.contargo.net/fileadmin/Ueber_Uns/Downloads_DE/1_Rund_um_unsere_Verkehrstraeger/3_Binnenschiff/Kleinwasserbroschuere.pdf
+  status: primary
+- key: dminus
+  short: dpa October 2026
+  pub: transport-online.de
+  title: 'Rhein auf Rekordtief: Binnenschifffahrt verteilt Ladung auf mehr Schiffe'
+  date: 2026-10
+  url: https://transport-online.de/news/rhein-auf-rekordtief-binnenschifffahrt-verteilt-ladung-auf-mehr-schiffe-193878.html
+  status: opened
+- key: drate
+  short: VerkehrsRundschau 2026c
+  pub: VerkehrsRundschau
+  title: Historisches Niedrigwasser und seine Folgen für die Lieferketten
+  date: 2026-08
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/historisches-niedrigwasser-und-seine-folgen-fuer-die-lieferketten-3890475
+  status: opened
+- key: dspot
+  short: trans.info 2026
+  pub: trans.info
+  title: Lkw-Frachtraten steigen in Deutschland stärker als im europäischen Schnitt
+  date: 2026-11
+  url: https://trans.info/de/lkw-frachtraten-deutschland-europa-q3-2026-518947
+  status: opened
+- key: dbaw
+  short: Transport July 2026
+  pub: transport-online.de
+  title: 'Rhein auf Rekordtief: Industrie und Schifffahrt unter Druck'
+  date: '2026'
+  url: https://transport-online.de/news/rhein-auf-rekordtief-industrie-und-schifffahrt-unter-druck-191545.html
+  status: opened
+- key: dsino
+  short: Sino Shipping 2026
+  pub: Sino Shipping
+  title: China to Europe maritime corridor explained
+  date: '2026'
+  url: https://www.sino-shipping.com/sea-freight-from-china/routes-ports/china-to-europe-maritime-corridor-explained/
+  status: opened
+- key: dsuez
+  short: gCaptain 2026
+  pub: gCaptain
+  title: Maersk, Hapag-Lloyd expand Suez Canal return with three more Gemini services
+  date: 2026-11
+  url: https://gcaptain.com/maersk-hapag-lloyd-expand-suez-canal-return-with-three-more-gemini-services/
+  status: opened
+- key: dwci
+  short: Drewry, 10 Dec 2026
+  pub: Ship Universe, after Drewry
+  title: World Container Index rises to $4,358
+  date: '2026-12-10'
+  url: https://shipuniverse.com/news/drewry-world-container-index-rises-to-4358-as-december-freight-rate-recovery-continues
+  status: opened
+- key: dhhm
+  short: Hafen Hamburg 2026
+  pub: Hafen Hamburg Marketing
+  title: 'Significant growth in container throughput: 8.3 million TEU in 2025'
+  date: 2026-02
+  url: https://www.hafen-hamburg.de/en/press1/news/hamburger-hafen-umschlagszahlen-2025-auf-einen-blick/
+  status: primary
+- key: dmega
+  short: Hafen Hamburg 2025
+  pub: Hafen Hamburg Marketing
+  title: Growth in container throughput and rail transport (year 2024)
+  date: 2025-02
+  url: https://www.hafen-hamburg.de/en/press/news/port-of-hamburg-growth-in-container-throughput-and-rail-transport/
+  status: primary
+- key: dhbahn
+  short: Port railway 2026
+  pub: Hafen Hamburg Marketing
+  title: Port railway transport volume
+  date: '2026'
+  url: https://www.hafen-hamburg.de/en/current/statistics/port-railway-transport-volume/
+  status: primary
+- key: dhhla
+  short: HHLA rail
+  pub: HHLA
+  title: Rail port Hamburg
+  date: read 2026-12-31
+  url: https://hhla.de/en/rail-port-hamburg
+  status: primary
+- key: dmetrans
+  short: Metrans 2024
+  pub: Hafen Hamburg Marketing
+  title: Metrans improves connection between south-west German industrial region and Hamburg
+  date: 2024-01
+  url: https://www.hafen-hamburg.de/en/press/news/metrans-improves-connection-between-south-west-german-industrial-region-and-hamburg/
+  status: primary
+- key: dtal
+  short: SIOT 2026
+  pub: Adriaports
+  title: 'Transalpine Pipeline: 41.6 million tonnes in 2025'
+  date: '2026'
+  url: https://www.adriaports.com/en/?p=39720
+  status: opened
+- key: dluft
+  short: ADV 2026
+  pub: LOGISTIK HEUTE, after ADV
+  title: Die zehn deutschen Airports mit dem größten Luftfrachtaufkommen im Jahr 2025
+  date: '2026'
+  url: https://logistik-heute.de/galerien/flughaefen-das-sind-die-zehn-deutschen-airports-mit-dem-groessten-luftfrachtaufkommen-im-jahr-2025-275132.html?galerie=8
+  status: opened
+- key: dbmv
+  short: BMV 2026
+  pub: Bundesministerium für Verkehr
+  title: Amtliche Güterkraftverkehrsstatistik, Eckwerte 2025
+  date: '2026-03-30'
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/G/amtliche-gueterkraftverkehrsstatistik.html
+  status: primary
+- key: decmr
+  short: e-CMR
+  pub: LOGISTIK HEUTE
+  title: 'Digitale Transportdokumente: eFTI und eCMR'
+  date: '2026'
+  url: https://logistik-heute.de/fachmagazin/fachartikel/digitale-transportdokumente-warum-unternehmen-jetzt-auf-efti-und-den-ecmr-setzen-sollten-219577.html
+  status: snippet
+- key: defti
+  short: BMV eFTI
+  pub: Bundesministerium für Verkehr
+  title: Elektronische Frachtbeförderungsinformationen (eFTI)
+  date: '2026'
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/G/elektronische-frachtbefoerderungsinformationen-efti.html
+  status: primary
+- key: dmaut
+  short: auto motor und sport 2026
+  pub: auto motor und sport
+  title: Der Elektro-Lkw schlägt den Diesel um 0,8 Cent
+  date: '2026'
+  url: https://www.auto-motor-und-sport.de/tech-zukunft/alternative-antriebe/der-elektro-lkw-schlaegt-den-diesel-um-0-8-cent/
+  status: opened
+- key: duba
+  short: UBA 2025
+  pub: Umweltbundesamt
+  title: Vergleich der durchschnittlichen Emissionen einzelner Verkehrsmittel im Güterverkehr in Deutschland 2024 (TREMOD 6.71B)
+  date: 2025-10
+  url: https://www.umweltbundesamt.de/system/files/medien/366/bilder/dateien/vtv_2024_gv_tab_pdf_0.pdf
+  status: primary
+- key: eest
+  short: Eurostat 2026
+  pub: Eurostat, tran_hv_frmod
+  title: Modal split of inland freight transport, 2024
+  date: '2026-03-17'
+  url: https://ec.europa.eu/eurostat/databrowser/view/tran_hv_frmod/default/table
+  status: data
+- key: esea
+  short: Destatis, seaports 2025
+  pub: Statistisches Bundesamt
+  title: 'Seeverkehr 2025: Güterumschlag steigt um 3,8 %'
+  date: 2026-03
+  url: https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/03/PD26_077_463.html
+  status: primary
+- key: eair
+  short: Air freight 2025
+  pub: Logistik Heute / ADV
+  title: Die zehn deutschen Airports mit dem größten Luftfrachtaufkommen 2025
+  date: '2026'
+  url: https://logistik-heute.de/galerien/flughaefen-das-sind-die-zehn-deutschen-airports-mit-dem-groessten-luftfrachtaufkommen-im-jahr-2025-275132.html
+  status: snippet
+- key: emas
+  short: Maschen yard
+  pub: Wikipedia
+  title: Maschen Marshalling Yard
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Maschen_Marshalling_Yard
+  status: snippet
+- key: ebswag
+  short: Rail expansion act
+  pub: gesetze-im-internet.de
+  title: Bundesschienenwegeausbaugesetz, section 1
+  date: '2026-07-29'
+  url: https://www.gesetze-im-internet.de/bswag/__1.html
+  status: primary
+- key: ebt27
+  short: Bundestag, November 2026
+  pub: German Bundestag
+  title: 'Verkehrsetat 2027: second reading, with the draft of September'
+  date: '2026-11-27'
+  url: https://www.bundestag.de/dokumente/textarchiv/2026/kw48-de-verkehr-1232486
+  status: primary
+- key: einfr
+  short: Infrastructure company act
+  pub: gesetze-im-internet.de
+  title: Infrastrukturgesellschaftserrichtungsgesetz, section 5
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/infrgg/__5.html
+  status: primary
+- key: eab
+  short: dbb magazin 2026
+  pub: dbb
+  title: 'Autobahn GmbH: staff and network'
+  date: 2026-11
+  url: https://www.dbb.de/fileadmin/user_upload/dbb/epaper/2026/dbb_magazin_26_11/28/
+  status: snippet
+- key: egg90
+  short: Basic Law, article 90
+  pub: gesetze-im-internet.de
+  title: Grundgesetz, article 90
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/gg/art_90.html
+  status: primary
+- key: ewsv
+  short: ver.di on the waterways 2026
+  pub: Schifffahrt und Technik / ver.di
+  title: Investitionsoffensive Wasserstraße
+  date: '2026'
+  url: https://www.schifffahrtundtechnik.de/downloadfile/3804501/44225_2026_45_04_I_010-011_PK_Verdi_Investitionsoffensive_WasserstraBe_176873_print.pdf
+  status: snippet
+- key: eeba
+  short: Law on the rail authority
+  pub: gesetze-im-internet.de
+  title: Bundeseisenbahnverkehrsverwaltungsgesetz, section 3
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/bevvg/__3.html
+  status: primary
+- key: ebns
+  short: Bundesnetzagentur, summer 2026
+  pub: Bundesnetzagentur
+  title: Marktuntersuchung Eisenbahnen, special edition summer 2026
+  date: 2026-07
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Berichte/2026/MUEisenbahnenSonderausgabeSommer2026.pdf
+  status: primary
+- key: etrass
+  short: Logistik Heute 2026
+  pub: Logistik Heute / dpa
+  title: Trassenpreise steigen 2027 um 12,9 Prozent
+  date: '2026-11-17'
+  url: https://logistik-heute.de/news/schienengueterverkehr-trassenpreise-steigen-2027-um-12-9-prozent-293956.html
+  status: opened
+- key: egst
+  short: Schifffahrt und Technik 2026
+  pub: Schifffahrt und Technik
+  title: Großraum- und Schwertransporte
+  date: '2026'
+  url: https://www.schifffahrtundtechnik.de/downloadfile/3770739/44225_2026_45_02_I_054-055_GST_Andreas_Kahl_155491_print.pdf
+  status: opened
+- key: esvik
+  short: Finance ministry FAQ
+  pub: BMF
+  title: Sondervermögen Infrastruktur und Klimaneutralität
+  date: '2025'
+  url: https://www.bundesfinanzministerium.de/Content/DE/FAQ/sondervermoegen-infrastruktur-klimaneutralitaet.html
+  status: snippet
+- key: ebmv
+  short: Transport ministry, July 2026
+  pub: BMV
+  title: Rund 33,7 Milliarden Euro investieren wir in unsere Infrastruktur
+  date: '2026-07-06'
+  url: https://www.bmv.de/SharedDocs/DE/Pressemitteilungen/2026/061-schnieder-haushalt.html
+  status: primary
+- key: ehib
+  short: Budget committee 2026
+  pub: German Bundestag (hib 943/2026)
+  title: 'Haushalt 2027: Verkehrsetat sinkt deutlich'
+  date: '2026-11-16'
+  url: https://www.bundestag.de/1233332
+  status: primary
+- key: ereform
+  short: VerkehrsRundschau 2026
+  pub: VerkehrsRundschau
+  title: 'Autobahn GmbH: Koalition einigt sich auf Finanzreform'
+  date: 2026-11
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/autobahn-gmbh-koalition-einigt-sich-auf-finanzreform-3956523
+  status: opened
+- key: eaps
+  short: Allianz pro Schiene 2026
+  pub: Volksstimme / dpa
+  title: Bund investierte 2025 mehr als 220 Euro pro Kopf in Schiene
+  date: '2026'
+  url: https://www.volksstimme.de/deutschland-und-welt/wirtschaft/bund-investierte-2025-mehr-als-220-euro-pro-kopf-in-schiene-4285821
+  status: opened
+- key: eaaps
+  short: Advantage Austria 2026
+  pub: Advantage Austria
+  title: Investitionen Bahn-Infrastruktur (per-head comparison by Allianz pro Schiene)
+  date: '2026'
+  url: https://www.advantageaustria.org/si/news/investitionen-bahn-infrastruktur.de.html
+  status: opened
+- key: euic
+  short: UIC leaflet 406
+  pub: TU Delft
+  title: Paper citing the occupation limits of UIC leaflet 406 for mixed lines
+  date: '2013'
+  url: https://repository.tudelft.nl/file/File_43053242-de0a-4278-b515-504ff02d5ed2
+  status: snippet
+- key: eeregg
+  short: Railway regulation act
+  pub: gesetze-im-internet.de
+  title: Eisenbahnregulierungsgesetz, section 55
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/eregg/__55.html
+  status: primary
+- key: euels
+  short: Federal government 2025
+  pub: German Bundestag, printed paper 21/3468
+  title: 'Überlastete Schienenwege: answer to a parliamentary question'
+  date: '2025-12-22'
+  url: https://dserver.bundestag.de/btd/21/034/2103468.pdf
+  status: primary
+- key: erast
+  short: VDI nachrichten 2026
+  pub: ingenieur.de
+  title: '28 Jahre für 4,3 km: Die Bahn eröffnet den Rastatter Tunnel'
+  date: '2026-12-07'
+  url: https://www.ingenieur.de/28-jahre-fur-43-km-die-bahn-eroffnet-den-rastatter-tunnel-1d5cc761-5a70-4774-9cde-c4cc4a734876/
+  status: opened
+- key: ehtc
+  short: HTC study 2018
+  pub: VerkehrsRundschau
+  title: Rastatter Bahnsperrung verursacht zwei Milliarden Euro Schaden
+  date: 2018-04
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/rastatter-bahnsperrung-verursacht-zwei-milliarden-euro-schaden-2986117
+  status: opened
+- key: eklen
+  short: DB InfraGO 2024
+  pub: DB InfraGO
+  title: Bahnprojekt Karlsruhe–Basel, presentation in Strasbourg
+  date: '2024-11-15'
+  url: https://www.grand-est.developpement-durable.gouv.fr/IMG/pdf/20241115_db_infrago_christoph_klenert_de.pdf
+  status: primary
+- key: ewd
+  short: Wirtschaftsdienst 2026
+  pub: Wirtschaftsdienst 106 (9)
+  title: Wie stark belastet Niedrigwasser die Wirtschaft?
+  date: 2026-09
+  url: https://www.wirtschaftsdienst.eu/inhalt/jahr/2026/heft/9/beitrag/wie-stark-belastet-niedrigwasser-die-wirtschaft.html
+  status: primary
+- key: ekaub
+  short: ingenieur.de, August 2026
+  pub: ingenieur.de
+  title: Pegel Kaub fällt auf historischen Tiefstand, der Rheinausbau zieht sich seit 1992
+  date: '2026-08-14'
+  url: https://www.ingenieur.de/pegel-kaub-faellt-auf-historischen-tiefstand-der-rheinausbau-zieht-sich-seit-1992-4574e95b-0c06-478e-a6a0-7e9296895326/
+  status: opened
+- key: eiw
+  short: IW Köln 2025
+  pub: Institut der deutschen Wirtschaft
+  title: 'A45: Sperrung kostete Wirtschaft 1,5 Milliarden Euro'
+  date: 2025-12
+  url: https://www.iwkoeln.de/presse/iw-nachrichten/sperrung-kostete-wirtschaft-15-milliarden-euro.html
+  status: snippet
+- key: ebrue
+  short: Tagesspiegel Background 2026
+  pub: Tagesspiegel Background
+  title: 'Bridge programme: 157 modernised in 2025'
+  date: '2026'
+  url: https://background.tagesspiegel.de/verkehr-und-smart-mobility/briefing/eine-frage-der-perspektive
+  status: snippet
+- key: estol
+  short: stol.it 2026
+  pub: stol.it / VCÖ
+  title: 'Hotspot Brenner: drei Mal mehr Lkw als in der gesamten Schweiz'
+  date: '2026'
+  url: https://www.stol.it/artikel/wirtschaft/hotspot-brenner-drei-mal-mehr-lkw-als-in-der-gesamten-schweiz
+  status: opened
+- key: ebav
+  short: Swiss transport office 2026
+  pub: Bundesamt für Verkehr
+  title: Alpenquerender Güterverkehr 2025
+  date: 2026-03
+  url: https://www.admin.ch/de/newnsb/pAzo0IO4kxRefXD7Hdnrf
+  status: snippet
+- key: ebvwp
+  short: Federal transport plan 2030
+  pub: German Bundestag (hib)
+  title: 269,6 Milliarden Euro für die Infrastruktur
+  date: 2016-08
+  url: https://www.bundestag.de/webarchiv/presse/hib/201608/443400-443400
+  status: primary
+- key: ekb
+  short: Wikipedia, Karlsruhe–Basel
+  pub: Wikipedia
+  title: Karlsruhe–Basel high-speed railway (planning history)
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Karlsruhe%E2%80%93Basel_high-speed_railway
+  status: opened
+- key: ekbc
+  short: Bundestag, February 2024
+  pub: German Bundestag (hib 84/2024)
+  title: 'Karlsruhe–Basel: total investment'
+  date: '2024-02-19'
+  url: https://www.bundestag.de/presse/hib/kurzmeldungen-990414
+  status: snippet
+- key: ebren
+  short: VerkehrsRundschau, July 2026
+  pub: VerkehrsRundschau
+  title: Brenner-Nordzulauf kostet wohl über 8 Milliarden Euro
+  date: 2026-07
+  url: https://www.verkehrsrundschau.de/nachrichten/recht-geld/brenner-nordzulauf-kostet-wohl-ueber-8-milliarden-euro-3823832
+  status: opened
+- key: ebren2
+  short: Transport, July 2026
+  pub: Transport / dpa
+  title: 'Brenner-Nordzulauf: Endlich ist der Bundestag am Zug'
+  date: '2026-07-10'
+  url: https://transport-online.de/news/brenner-nordzulauf-endlich-ist-der-bundestag-am-zug-190960.html
+  status: opened
+- key: ebren3
+  short: ingenieur.de 2026
+  pub: ingenieur.de
+  title: 'Brenner-Nordzulauf: der Milliardenstreit geht in die nächste Runde'
+  date: '2026'
+  url: https://www.ingenieur.de/brenner-nordzulauf-der-milliardenstreit-geht-in-die-naechste-runde-80b2c68d-14e5-4b40-80e4-01d15a3c645b/
+  status: snippet
+- key: efby
+  short: Fehmarnbelt tunnel 2026
+  pub: Yahoo News
+  title: Major tunnel between German and Danish islands delayed until 2031
+  date: '2026'
+  url: https://www.yahoo.com/news/articles/major-tunnel-between-german-danish-151344342.html
+  status: opened
+- key: efbs
+  short: dpa, October 2026
+  pub: t-online / dpa
+  title: Bund rechnet bis 2035 mit Fehmarnsundtunnel
+  date: '2026-10-08'
+  url: https://www.t-online.de/region/kiel/id_101472132/bund-rechnet-bis-2035-mit-fehmarnsundtunnel.html
+  status: opened
+- key: es21
+  short: Deutsche Bahn 2026
+  pub: Deutsche Bahn
+  title: 'Stuttgart 21: Deutsche Bahn stellt Inbetriebnahmeplan neu auf'
+  date: 2026-06
+  url: https://www.deutschebahn.com/de/presse/pressestart_zentrales_uebersicht/Stuttgart-21-Deutsche-Bahn-stellt-Inbetriebnahmeplan-neu-auf--13956556
+  status: primary
+- key: einfra
+  short: Infraplan 2026
+  pub: VerkehrsRundschau
+  title: Infraplan für die Schiene
+  date: 2026-10
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/infraplan-fuer-die-schiene-bund-setzt-auf-transparenz-und-planungssicherheit-3913596
+  status: opened
+- key: evp
+  short: Transport forecast 2040
+  pub: BMV
+  title: Verkehrsprognose 2040
+  date: '2024-10-24'
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/G/verkehrsprognose-2040.html
+  status: primary
+- key: evpr
+  short: VerkehrsRundschau 2024
+  pub: VerkehrsRundschau
+  title: 'Verkehrsprognose 2040: Güterverkehr soll um ein Drittel wachsen'
+  date: 2024-10
+  url: https://www.verkehrsrundschau.de/nachrichten/transport-logistik/verkehrsprognose-2040-verkehrsprognose-2040-3568240
+  status: opened
+- key: edbp
+  short: Deutsche Bahn report 2025
+  pub: Deutsche Bahn
+  title: Integrated Report 2025, punctuality
+  date: 2026-03
+  url: https://ibir.deutschebahn.com/2025/en/punctuality/
+  status: primary
+- key: esbb
+  short: Swissinfo 2026
+  pub: Swissinfo
+  title: Swiss Federal Railways reports record punctuality in 2025
+  date: 2026-01
+  url: https://www.swissinfo.ch/eng/swiss-politics/swiss-federal-railways-reports-record-punctuality-in-2025/90842888
+  status: opened
+- key: eoebb
+  short: ÖBB report 2025
+  pub: ÖBB
+  title: Annual Report 2025, punctuality
+  date: '2026'
+  url: https://static.web.oebb.at/bericht/2025/annual-report/181/
+  status: snippet
+- key: elpi
+  short: World Bank 2023
+  pub: World Bank
+  title: Logistics Performance Index 2023 (listed under 2022)
+  date: '2023'
+  url: https://data.worldbank.org/indicator/LP.LPI.OVRL.XQ
+  status: data
+- key: echn
+  short: China railways 2025
+  pub: People's Daily
+  title: China extends railway network to record of 165,000km in 2025
+  date: '2026-01-05'
+  url: https://en.people.cn/n3/2026/0105/c90000-20410146.html
+  status: opened

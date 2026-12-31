@@ -1,0 +1,687 @@
+# company-slug | display name | parent org | sector | wiki files (;) | PRTR regex ; then lines: Place[@geo][,CC] | product | employees | year | status
+= mercedes-benz-ag|Mercedes-Benz AG|mercedes-benz-group|automotive|Mercedes-Benz_Group|(?i)mercedes
+Sindelfingen|S-Class, EQS, E-Class, Maybach, AMG GT; development centre|31500|2025
+Stuttgart-Untertürkheim@Stuttgart|electric drive units, engines, forging; with Mettingen, Hedelfingen, Brühl, Bad Cannstatt||
+Esslingen-Mettingen@Esslingen|axles, castings, parts of electric axles||
+Bremen|C-Class, GLC (electric too), SL|11000|2026
+Rastatt|CLA, GLA|7000|2026
+Kuppenheim|body panels and body shells for compact cars||
+Hamburg-Harburg@Harburg|axles, electric axles, steering columns, exhaust parts||
+Berlin-Marienfelde@Berlin|engine parts, high-performance electric motors||
+Düsseldorf|Sprinter and eSprinter, closed vans|5200|2026
+Ludwigsfelde|Sprinter with open body, Marco Polo camper||
+Kecskemét,HU|compact cars, electric C-Class|5000|2026
+Vitoria-Gasteiz@Gasteiz / Vitoria,ES|V-Class, Vito||
+Sebeș@Sebeş,RO|automatic gearboxes, electric drive units||
+Cugir,RO|parts for engines, gearboxes and steering||
+Jawor,PL|large vans (plant being extended for them)||
+= accumotive|Accumotive|mercedes-benz-ag|automotive|Mercedes-Benz_Group|zzz
+Kamenz|battery systems, battery reconditioning||
+= mdc-power|MDC Power|mercedes-benz-ag|automotive|Mercedes-Benz_Group|(?i)mdc.?power
+Kölleda|four- and six-cylinder engines||
+Arnstadt|engine components||
+= mercedes-amg|Mercedes-AMG|mercedes-benz-ag|automotive|Mercedes-Benz_Group|zzz
+Affalterbach|hand-built V8 and four-cylinder engines||
+= daimler-truck-ag|Daimler Truck AG|daimler-truck|automotive|Daimler_Truck|(?i)daimler.?truck|mercedes.*w(ö|oe)rth
+Wörth am Rhein|heavy lorries: Actros, Arocs, eActros, Unimog, Zetros|10326|
+Mannheim|diesel engines for lorries, foundry||
+Gaggenau|gearboxes, axles, torque converters|6000|2019
+Kassel|lorry axles, propeller shafts, electric axles||
+= daimler-buses|Daimler Buses|daimler-truck|automotive|Daimler_Truck|(?i)daimler.?buses|evobus
+Neu-Ulm|touring coaches, bus assembly||
+Mannheim|city buses, bus body shells||
+Ligny-en-Barrois,FR|city buses||
+Hoşdere@Esenyurt,TR|coaches and city buses||
+= bmw-ag|BMW AG|bmw-group|automotive|BMW;BMW-Werke|(?i)\bbmw
+München|BMW i3 (Neue Klasse), 3 Series, engines||
+Dingolfing|5, 6, 7 and 8 Series, iX, electric drive units, batteries|18000|2026
+Regensburg|X1, X2, battery assembly||
+Leipzig|1 Series, 2 Series, Mini Countryman, batteries||
+Landshut|light-metal castings, plastics, carbon parts, drive shafts||
+Wackersdorf|cockpits, supply centre||
+Berlin-Spandau@Berlin|motorcycles, brake discs||
+Eisenach|press tools||
+Irlbach-Straßkirchen@Straßkirchen|high-voltage batteries (since October 2026)||
+Steyr,AT|engines, electric drive units||
+Debrecen,HU|iX3 (Neue Klasse), batteries||
+Oxford,GB|Mini||
+Swindon,GB|pressed body parts for Mini||
+Hams Hall@Coleshill,GB|three- and four-cylinder engines||
+= rolls-royce-motor-cars|Rolls-Royce Motor Cars|bmw-group|automotive|BMW|zzz
+Goodwood@Chichester,GB|Rolls-Royce cars||
+= volkswagen-ag|Volkswagen AG|volkswagen|automotive|Volkswagen_AG|(?i)volkswagen
+Wolfsburg|Golf, Tiguan, Tayron; press shop, chassis, plastics|51712|2022
+Emden|ID.4, ID.7|8834|2022
+Hannover|ID. Buzz, Multivan; foundry, heat exchangers|13132|2022
+Kassel-Baunatal@Baunatal|gearboxes, electric drives, exhaust systems, castings|13253|2022
+Braunschweig|battery systems, axles, steering|6372|2022
+Salzgitter|engines, rotors and stators|6356|2022
+Palmela,PT|T-Roc|4842|2022
+Pamplona,ES|small cars, ID. Cross, Škoda Epiq|4951|2022
+Bratislava,SK|Touareg, Cayenne, Audi Q7 and Q8, Karoq|10884|2022
+Martin,SK|chassis and gearbox parts|859|2022
+Poznań,PL|Caddy, Transporter; foundry|5531|2022
+Września,PL|Crafter, MAN TGE|3371|2022
+Polkowice,PL|engines|1205|2022
+= volkswagen-sachsen|Volkswagen Sachsen|volkswagen-ag|automotive|Volkswagen_AG|zzz
+Zwickau|ID.3, ID.4, Cupra Born, Audi Q4 e-tron|9200|2022
+Chemnitz|engines|1800|2022
+Dresden|ID.3 until December 2025; now delivery and research|320|2022
+= volkswagen-osnabrueck|Volkswagen Osnabrück|volkswagen-ag|automotive|Volkswagen_AG|(?i)volkswagen osna
+Osnabrück|T-Roc Cabriolet; car production ends in 2027|1800|2026
+= powerco|PowerCo|volkswagen-ag|automotive|Volkswagen_AG|zzz
+Salzgitter|battery cells|1000|2022
+Sagunt@Sagunto,ES|battery cells (being built)||
+= sitech|Sitech|volkswagen-ag|automotive|Volkswagen_AG|zzz
+Wolfsburg|car seats|1841|2022
+Emden|car seats|455|2022
+Głogów,PL|seat parts|179|2022
+= audi|Audi|volkswagen|automotive|Volkswagen_AG;Audi|(?i)audi
+Ingolstadt|A3, Q3, Q6 e-tron, A6 e-tron|41719|2022
+Neckarsulm|A5, A6, A8|15710|2022
+Heilbronn|e-tron GT (Böllinger Höfe)|1131|2022
+Münchsmünster|chassis and structural parts|900|2022
+Győr,HU|Q3, Cupra Terramar; engines, electric drives|12226|2022
+= lamborghini|Lamborghini|audi|automotive|Volkswagen_AG|zzz
+Sant'Agata Bolognese@Sant'Agata Bolognese,IT|sports cars|1779|2022
+= ducati|Ducati|audi|automotive|Volkswagen_AG|zzz
+Bologna,IT|motorcycles|1454|2022
+= bentley|Bentley|audi|automotive|Volkswagen_AG|zzz
+Crewe,GB|luxury cars|3893|2022
+= porsche-ag|Porsche AG|volkswagen|automotive|Volkswagen_AG;Porsche|(?i)porsche
+Stuttgart-Zuffenhausen@Stuttgart|911, 718, Taycan; engines, electric drives|22290|2022
+Leipzig|Macan, Panamera|4194|2022
+= skoda-auto|Škoda Auto|volkswagen|automotive|Volkswagen_AG|zzz
+Mladá Boleslav,CZ|Enyaq, Fabia, Octavia, Scala, Kamiq; batteries, castings|27723|2022
+Kvasiny,CZ|Karoq, Kodiaq, Superb|6890|2022
+Vrchlabí,CZ|gearboxes, electric drives|824|2022
+= seat|Seat and Cupra|volkswagen|automotive|Volkswagen_AG|zzz
+Martorell,ES|Ibiza, Arona, Leon, Formentor, Cupra Raval, ID. Polo|12607|2022
+Barcelona,ES|pressed body parts|1516|2022
+El Prat de Llobregat,ES|gearboxes|1022|2022
+= man-truck-bus|MAN Truck & Bus|traton|automotive|Volkswagen_AG;MAN_Truck_&_Bus|(?i)man truck
+München|heavy lorries, cabs, axles|9121|2022
+Nürnberg|diesel and gas engines, lorry batteries|3662|2022
+Salzgitter|axles, crankshafts, parts store|2453|2022
+Starachowice,PL|city buses|2868|2022
+Kraków,PL|heavy lorries|619|2022
+Ankara,TR|city buses and coaches|3337|2022
+= scania|Scania|traton|automotive|Volkswagen_AG|zzz
+Södertälje,SE|lorries, engines, gearboxes, axles|16466|2022
+Zwolle,NL|lorries|1445|2022
+Angers,FR|lorries|944|2022
+Luleå,SE|frames, axle housings|499|2022
+Oskarshamn,SE|cabs|928|2022
+Meppel,NL|painting of cabs|401|2022
+Słupsk,PL|bus bodies|697|2022
+= everllence|Everllence (formerly MAN Energy Solutions)|volkswagen|machinery|Volkswagen_AG;Everllence|(?i)everllence|man energy
+Augsburg|large four-stroke engines, turbochargers|4269|2022
+Oberhausen|compressors, steam and gas turbines|1848|2022
+Berlin|compressors|421|2022
+Deggendorf|reactors for the chemical industry|512|2022
+Hamburg|small steam turbines|466|2022
+Zürich,CH|motor compressors|780|2022
+Frederikshavn,DK|ship engines|438|2022
+Saint-Nazaire,FR|four-stroke engines, spare parts|645|2022
+Velká Bíteš,CZ|turbochargers|210|2022
+= opel|Opel|stellantis|automotive|Opel;Stellantis|(?i)\bopel|stellantis
+Rüsselsheim|Astra, DS 4||
+Eisenach|Grandland||
+Kaiserslautern|parts of bodies and chassis||
+Gliwice,PL|vans||
+Tychy,PL|small cars||
+Zaragoza,ES|Corsa||
+= ford-werke|Ford-Werke|ford|automotive|Ford-Werke|(?i)\bford
+Köln|Explorer and Capri electric, gearboxes||
+Saarlouis|Focus until November 2025; closed as a car plant||
+Valencia@Almussafes,ES|Kuga||
+Craiova,RO|Puma, Transit Courier||
+= tesla-manufacturing-brandenburg|Tesla Manufacturing Brandenburg|tesla|automotive|Tesla_Gigafactory_Berlin-Brandenburg|(?i)tesla
+Grünheide|Model Y, drive units, battery packs||
+= robert-bosch-gmbh|Robert Bosch GmbH|robert-bosch|automotive-supplier|Robert_Bosch_GmbH;Bosch-Gruppe|(?i)\bbosch(?!.*(rexroth|siemens|hausg))
+Stuttgart-Feuerbach@Stuttgart|diesel pumps, fuel cells; plant and offices||
+Reutlingen|chips on 150 and 200 mm wafers, sensors||
+Dresden|chips on 300 mm wafers||
+Schwieberdingen|control units, development||
+Waiblingen|connectors, plastics (closing by 2028)||
+Bamberg|spark plugs, injection, fuel cells||
+Nürnberg|electric motors, control units, injection|1800|2026
+Homburg|diesel injection, hydrogen parts||
+Blaichach|brake control, sensors||
+Hildesheim|electric motors for cars||
+Eisenach|sensors||
+Bühl|small electric motors||
+Schwäbisch Gmünd@Schwäbisch Gmünd|steering systems||
+Leinfelden-Echterdingen|power tools (production ends)||
+Murrhardt|industrial tools||
+Salzgitter|control units||
+Abstatt|vehicle control, development||
+Renningen|research centre||
+Ansbach|electronic control units||
+Hatvan,HU|automotive electronics||
+Miskolc,HU|power tools, starters and electric drives||
+Jihlava,CZ|diesel pumps||
+České Budějovice,CZ|fuel supply modules||
+= bosch-rexroth|Bosch Rexroth|robert-bosch|machinery|Bosch_Rexroth;Robert_Bosch_GmbH|(?i)rexroth
+Lohr am Main|hydraulic valves, drives, controls||
+Elchingen|hydraulic pumps and motors||
+Horb am Neckar|mobile hydraulics||
+Homburg|valves for mobile machines||
+Schweinfurt|linear motion||
+Ulm|hydraulics||
+Erbach|electric drives and controls||
+= bsh|BSH Hausgeräte|robert-bosch|appliances|BSH_Hausgeräte|(?i)\bbsh
+Giengen an der Brenz|refrigerators||
+Dillingen an der Donau@Dillingen an der Donau|dishwashers||
+Traunreut|ovens, hobs||
+Bretten|cooker hoods, hobs||
+Nauen|washing machines (production to end)||
+Bad Neustadt an der Saale|vacuum cleaners||
+Regensburg|electronics||
+Łódź,PL|washing machines, dryers, dishwashers||
+Wrocław,PL|refrigerators, ovens||
+Nazarje,SI|small kitchen appliances||
+Michalovce,SK|motors and pumps||
+= zf|ZF Friedrichshafen|zf-friedrichshafen|automotive-supplier|ZF_Friedrichshafen|(?i)\bzf\b
+Friedrichshafen|gearboxes for lorries, axles; head office||
+Saarbrücken|automatic gearboxes for cars||
+Schweinfurt|electric motors, clutches, dampers||
+Passau|axles for buses, tractors and construction machines||
+Brandenburg an der Havel|gearboxes for cars||
+Diepholz|chassis parts||
+Dielingen@Stemwede|chassis parts||
+Damme|chassis parts||
+Koblenz|brakes||
+Alfdorf|seat belts||
+Schwäbisch Gmünd|steering||
+Düsseldorf|steering||
+Eitorf|dampers||
+Auerbach in der Oberpfalz@Auerbach|electronics||
+Bielefeld|spare parts||
+Thyrnau|axles||
+Hannover|commercial vehicle control (formerly Wabco)||
+Ahlen|dampers||
+Steyr,AT|commercial vehicle axles and gearboxes||
+Eger,HU|gearboxes||
+= continental-ag|Continental|continental|automotive-supplier|Continental_AG|(?i)\bcontinental|contitech
+Hannover|head office, rubber technology (ContiTech)||
+Korbach|car, motorcycle and industrial tyres, hoses||
+Aachen|car tyres (closed at the end of 2022)||
+Northeim|conveyor belts, rubber sheets||
+Hannoversch Münden|hoses||
+Otrokovice,CZ|tyres||
+Púchov,SK|lorry and car tyres||
+Timișoara,RO|car tyres||
+Lousado@Vila Nova de Famalicão,PT|car tyres||
+= aumovio|Aumovio|aumovio-se|automotive-supplier|Aumovio;Continental_AG|(?i)aumovio|continental auto|continental teves
+Frankfurt am Main|brake systems||
+Regensburg|electronics, displays||
+Ingolstadt|control units, driver assistance||
+Babenhausen|displays (production ends by 2028)||
+Villingen-Schwenningen|tachographs||
+Karben|electronics (production ended 2025)||
+Wetzlar|development (closed 2025)||
+Schwalbach am Taunus|development (moved to Frankfurt)||
+Gifhorn|brakes (production ends by 2027)||
+Rheinböllen|brake calipers||
+= schaeffler-ag|Schaeffler|schaeffler|automotive-supplier|Schaeffler-Gruppe;Vitesco_Technologies|(?i)schaeffler|vitesco
+Herzogenaurach|bearings, camshaft drives; head office||
+Schweinfurt|rolling bearings for industry||
+Bühl|clutches, electric drives||
+Höchstadt an der Aisch|bearings, special machines||
+Homburg|linear guides, roller bearings||
+Schwalbach|bearings, valve train||
+Ingolstadt|small parts||
+Hirschaid|bearings||
+Eltmann|large bearings||
+Nürnberg|power electronics||
+Regensburg|control units and drives (Vitesco)||
+Morbach|engine parts (closing)||
+Brașov,RO|large bearings||
+Szombathely,HU|clutches, electric drives||
+Debrecen,HU|bearings||
+Skalica,SK|bearings||
+Kysucké Nové Mesto,SK|bearings||
+= mahle-gmbh|Mahle|mahle|automotive-supplier|Mahle_(Unternehmen)|(?i)\bmahle
+Stuttgart|pistons, thermal management; head office||
+Rottweil|piston rings and pistons||
+Mühlacker|radiators and coolers||
+Öhringen|air filters||
+Neustadt an der Donau|air conditioning units||
+Vaihingen an der Enz|cooling systems||
+Sankt Michael ob Bleiburg@Bleiburg,AT|filters||
+= siemens-ag|Siemens AG|siemens|electrical|Siemens;Siemens_Elektronikwerk_Amberg|(?i)\bsiemens(?!.*(mobility|energy|health))
+Amberg|Simatic controllers, switching and protection devices|4500|2026
+Erlangen|converters and drive electronics||
+Fürth|electronic boards, control panels||
+Karlsruhe|process controls, industrial computers and networks||
+Chemnitz|control cabinets for machines (WKC)||
+Cham|switchgear for motors||
+Regensburg|fuses, sockets, circuit breakers||
+Berlin|medium-voltage switchgear and components||
+Frankfurt am Main|medium-voltage switchgear|2800|2026
+Offenbach am Main|pre-assembly for switchgear (from spring 2027)||
+Leipzig|low-voltage switchboards||
+Bad Neustadt an der Saale|servo motors||
+Congleton,GB|converters||
+Veitsbronn|production site||
+Zug,CH|building automation||
+= siemens-mobility|Siemens Mobility|siemens|rail|Siemens_Mobility|(?i)siemens.*mobility
+Krefeld|high-speed and regional trains, ICE 3neo||
+München-Allach@München|locomotives (Vectron), service||
+Braunschweig|signalling and signal boxes||
+Berlin|signal technology, components||
+Penig|gears for trains (Siemens Traction Gears)||
+Wegberg-Wildenrath@Wegberg|test centre for trains||
+Wien,AT|metro cars, passenger coaches||
+Graz,AT|bogies||
+Goole,GB|metro trains||
+= siemens-energy-de|Siemens Energy|siemens-energy|electrical|Siemens_Energy|(?i)siemens.*energy
+Berlin|gas turbines (Huttenstraße), high-voltage switchgear, electrolysers||
+Mülheim an der Ruhr|large steam turbines, generators||
+Erfurt|generators||
+Görlitz|industrial steam turbines||
+Duisburg|compressors||
+Leipzig|compressors||
+Nürnberg|transformers||
+Dresden|transformers||
+Finspång,SE|industrial gas turbines||
+Linz,AT|transformers||
+Weiz,AT|transformers||
+Zagreb,HR|transformers||
+= siemens-gamesa|Siemens Gamesa|siemens-energy|electrical|Siemens_Gamesa|(?i)gamesa
+Cuxhaven|nacelles for offshore wind turbines||
+Hull,GB|rotor blades||
+Brande,DK|wind turbine nacelles||
+Aalborg,DK|rotor blades||
+Le Havre,FR|blades and nacelles||
+= siemens-healthineers-ag|Siemens Healthineers|siemens-healthineers|medical|Siemens_Healthineers|(?i)healthineers|siemens healthcare
+Erlangen|magnetic resonance magnets and electronics, X-ray tubes||
+Forchheim|computed tomography, X-ray systems, crystals for detectors||
+Kemnath|components for imaging systems||
+Rudolstadt|X-ray tubes and parts||
+Marburg|laboratory reagents||
+Oxford@Eynsham,GB|superconducting magnets||
+= trumpf|Trumpf|trumpf|machinery|Trumpf;Trumpf_(Unternehmen)|(?i)trumpf
+Ditzingen|laser cutting machines, laser amplifiers for chip making; head office||
+Gerlingen|punching machines, tools||
+Schramberg|solid-state lasers||
+Hettingen|parts and tools||
+Neukirch|bending machines||
+Freiburg im Breisgau|radio-frequency generators||
+Teningen|bending cells||
+Aachen|laser diodes, additive manufacturing||
+Ulm|laser diodes (photonic components)||
+Grüsch,CH|laser machines, power tools||
+Pasching,AT|bending machines||
+= dmg-mori-ag|DMG Mori|dmg-mori|machinery|DMG_Mori_Aktiengesellschaft;Gildemeister_AG|(?i)dmg|deckel maho|gildemeister
+Bielefeld|lathes; head office||
+Pfronten|milling machines||
+Seebach|milling machines||
+Idar-Oberstein|ultrasonic and laser machines||
+Pleszew,PL|machine parts and lathes||
+= kuka-ag|Kuka|kuka|machinery|Kuka|(?i)\bkuka
+Augsburg|industrial robots; head office||
+Obernburg am Main|automation systems||
+Bremen|production lines||
+= festo-ag|Festo|festo|machinery|Festo|(?i)\bfesto
+Esslingen am Neckar@Esslingen|pneumatics; head office||
+Ostfildern@Ostfildern|valves, electronics||
+Sankt Ingbert@Sankt Ingbert|cylinders, valves, global production centre||
+= liebherr-group|Liebherr|liebherr|machinery|Liebherr|(?i)liebherr
+Biberach an der Riß|tower cranes, gearboxes, components||
+Ehingen|mobile cranes||
+Kirchdorf an der Iller|excavators||
+Ochsenhausen|refrigerators||
+Bad Schussenried|concrete mixers||
+Kempten|gear-cutting machines and automation||
+Lindenberg im Allgäu@Lindenberg|aircraft landing gear and flight controls||
+Rostock|ship and harbour cranes||
+Ettlingen|machine tools||
+Bischofshofen,AT|wheel loaders||
+Telfs,AT|crawler tractors||
+Nenzing,AT|crawler cranes||
+Lienz,AT|refrigerators||
+Bulle,CH|diesel engines, hydraulics||
+Colmar,FR|mining excavators||
+Toulouse,FR|aircraft air systems||
+Killarney,IE|container cranes||
+= voith-group|Voith|voith|machinery|Voith|(?i)\bvoith
+Heidenheim an der Brenz|paper machines, water turbines, drives||
+Crailsheim|couplings, fluid drives||
+Salzgitter|train couplings||
+Garching@Garching bei München|drives||
+Sankt Pölten,AT|water turbines, parts for paper machines||
+= krones-ag|Krones|krones|machinery|Krones|(?i)\bkrones
+Neutraubling|bottling and labelling machines; head office||
+Nittenau|stainless-steel units, parts||
+Rosenheim|blow-moulding and packing machines||
+Freising|brewing technology||
+Flensburg|bottle washers and pasteurisers||
+Debrecen,HU|machine parts||
+= claas-group|Claas|claas|machinery|Claas|(?i)\bclaas
+Harsewinkel|combine harvesters, forage harvesters; head office||
+Bad Saulgau|hay machines||
+Paderborn|drives and hydraulics||
+Le Mans,FR|tractors||
+Metz,FR|balers||
+Törökszentmiklós,HU|cutting headers||
+= stihl-group|Stihl|stihl|machinery|Stihl|(?i)\bstihl
+Waiblingen|chainsaws; head office||
+Prüm|cutting tools, magnesium castings||
+Weinsheim|magnesium castings||
+Wil,CH|saw chains||
+Langkampfen,AT|garden machines||
+Oradea,RO|battery tools||
+= kaercher|Kärcher|kaercher|machinery|Kärcher|(?i)k(ä|ae)rcher
+Winnenden|pressure washers; head office||
+Bühlertal|cleaning machines||
+Obersontheim|pressure washers, vacuum cleaners||
+= sew-eurodrive|SEW-Eurodrive|sew-eurodrive|machinery|SEW-Eurodrive|(?i)sew.?eurodrive
+Bruchsal|gearmotors, drive electronics; head office||
+Graben-Neudorf|gearmotors||
+Haguenau,FR|gearmotors||
+Forbach,FR|gearmotors||
+= phoenix-contact|Phoenix Contact|phoenix-contact|electrical|Phoenix_Contact|(?i)phoenix contact
+Blomberg|terminal blocks, connectors; head office||
+Bad Pyrmont|electronics, power supplies||
+Lüdenscheid|metal parts||
+Schieder-Schwalenberg|charging technology||
+= harting|Harting|harting|electrical|Harting|(?i)\bharting
+Espelkamp|industrial connectors; head office||
+Rahden|connector parts||
+Sibiu,RO|cable assemblies||
+= weidmueller|Weidmüller|weidmueller|electrical|Weidmüller|(?i)weidm(ü|ue)ller
+Detmold|connection technology; head office||
+Wutha-Farnroda|logistics and parts||
+= beckhoff|Beckhoff Automation|beckhoff|electrical|Beckhoff_Automation|(?i)beckhoff
+Verl|PC-based machine controls; head office||
+= wago|Wago|wago|electrical|Wago|(?i)\bwago
+Minden|spring terminals, controllers; head office||
+Sondershausen|terminals and connectors||
+Päwesin|electronics||
+= miele-cie|Miele|miele|appliances|Miele|(?i)\bmiele
+Gütersloh|washing machines, dryers; head office||
+Bielefeld|dishwashers, vacuum cleaners||
+Bünde|hobs, steam ovens||
+Lehrte|laundry and professional machines||
+Oelde|ovens||
+Arnsberg|cooker hoods||
+Warendorf|plastic parts||
+Euskirchen|electric motors||
+Bürmoos,AT|professional disinfection machines||
+Uničov,CZ|washing machines, dishwashers||
+Brașov,RO|electronics||
+Ksawerów,PL|washing machines||
+= basf-se|BASF SE|basf|chemicals|BASF|(?i)\bbasf
+Ludwigshafen am Rhein|about 200 linked plants: basic chemicals, plastics, vitamins|33000|2025
+Schwarzheide|plastics, battery materials||
+Münster|coatings||
+Lemförde|polyurethanes||
+Nienburg/Weser@Nienburg|catalysts||
+Düsseldorf|ingredients for care products||
+Trostberg|additives||
+Lampertheim|plastic additives||
+Antwerpen,BE|second linked chemical site||
+Tarragona,ES|propylene, plastics||
+= bayer-ag|Bayer|bayer|pharmaceuticals|Bayer_AG|(?i)\bbayer (ag|bitt|vital|crop|animal|pharma|weimar)
+Leverkusen|medicines; head office||
+Wuppertal|active ingredients for medicines||
+Berlin|medicines, contrast agents, research||
+Bergkamen|active ingredients: hormones, contrast agents||
+Bitterfeld-Wolfen@Bitterfeld-Wolfen|aspirin and other tablets||
+Weimar|hormone tablets||
+Grenzach-Wyhlen|creams and ointments||
+Dormagen|crop protection||
+Frankfurt am Main|crop protection (to close by 2028)||
+Hürth|glufosinate precursors (Knapsack)||
+= evonik|Evonik|evonik-industries|chemicals|Evonik_Industries|(?i)evonik
+Marl|largest Evonik site: about 100 plants, polyamide 12||
+Wesseling|silica, feed additives||
+Hanau|catalysts, silica||
+Rheinfelden|silica, silanes||
+Essen|surfactants, silicones; head office||
+Krefeld|superabsorbers||
+Darmstadt|Plexiglas-related polymers, pharma coatings||
+Steinau an der Straße|specialty additives||
+Herne|isophorone chemistry||
+Lülsdorf@Niederkassel|alcoholates, chlorine||
+Antwerpen,BE|methionine, silica||
+= covestro-ag|Covestro|covestro|chemicals|Covestro|(?i)covestro
+Leverkusen|polycarbonate, coating materials; head office||
+Dormagen|foam precursors, films||
+Krefeld-Uerdingen@Krefeld|polycarbonate, MDI||
+Brunsbüttel|MDI for insulating foams||
+Bomlitz|films||
+Markt Bibart|plastics compounding||
+Antwerpen,BE|polycarbonate, aniline||
+Tarragona,ES|MDI, chlorine||
+= merck-kgaa|Merck KGaA|merck|pharmaceuticals|Merck_KGaA|(?i)\bmerck
+Darmstadt|medicines, liquid crystals, laboratory products; head office||
+Gernsheim|pigments||
+Schnelldorf|laboratory chemicals||
+Buchs@Buchs,CH|reagents||
+Aubonne,CH|biotech medicines||
+Bari,IT|fertility medicines||
+= wacker-chemie|Wacker Chemie|wacker-chemie|chemicals|Wacker_Chemie|(?i)wacker[ -]chemie|siltronic
+Burghausen|polysilicon, silicones, polymers||
+Nünchritz|silicones, polysilicon||
+Freiberg|silicon wafers (Siltronic)||
+Köln|dispersions||
+Halle (Saale)@Halle (Saale)|biotech products, vaccines||
+Jena|proteins for medicines||
+Stetten|rock salt||
+Holla,NO|silicon metal||
+Amsterdam,NL|proteins for medicines||
+= lanxess-ag|Lanxess|lanxess|chemicals|Lanxess|(?i)lanxess
+Leverkusen|intermediates, additives||
+Krefeld-Uerdingen@Krefeld|iron oxide pigments, chromium chemicals||
+Dormagen|rubber and plant-protection precursors||
+Mannheim|lubricant additives||
+Bitterfeld|ion exchange resins||
+Brunsbüttel|additives||
+Köln|head office||
+Antwerpen,BE|rubber chemicals, glass fibre||
+= boehringer|Boehringer Ingelheim|boehringer-ingelheim|pharmaceuticals|Boehringer_Ingelheim|(?i)boehringer
+Ingelheim am Rhein|medicines, active ingredients; head office||
+Biberach an der Riß|biotech medicines, research||
+Dortmund|inhalers||
+Wien,AT|biotech medicines, cancer research||
+= henkel-kgaa|Henkel|henkel|chemicals|Henkel_(Unternehmen)|(?i)\bhenkel
+Düsseldorf|detergents, adhesives; head office||
+Wassertrüdingen|cosmetics, shampoo||
+Bopfingen|adhesives||
+Heidelberg|adhesives||
+Hannover|sealants||
+= beiersdorf-ag|Beiersdorf|beiersdorf|consumer|Beiersdorf_AG|(?i)beiersdorf|\btesa
+Hamburg|creams, tesa tapes; head office||
+Leipzig|deodorants, hair and body care (Seehausen)||
+Waldheim|creams||
+Offenburg|tesa adhesive tapes||
+Norderstedt|tesa head office||
+= thyssenkrupp-steel|thyssenkrupp Steel Europe|thyssenkrupp|steel|Thyssenkrupp_Steel_Europe|(?i)thyssen.?krupp steel|thyssenkrupp ras|rasselstein
+Duisburg|blast furnaces, steel works, hot rolling||
+Bochum|cold rolling, electrical steel||
+Dortmund|cold rolling, galvanising||
+Andernach|tinplate (Rasselstein)||
+Siegen|galvanising (Kreuztal-Eichen, Ferndorf)||
+Finnentrop|galvanising||
+Hagen|medium-wide strip (Hohenlimburg)||
+Gelsenkirchen|electrical steel||
+= tkms|TKMS|tkms-group|defence|TKMS|(?i)thyssenkrupp marine|\btkms
+Kiel|submarines||
+Wismar|submarines and surface ships (from the former MV yards)||
+Hamburg|ship design||
+= salzgitter-ag|Salzgitter|salzgitter|steel|Salzgitter_AG|(?i)salzgitter (flach|ag|mann)|peiner tr|ilsenburger|mannesmann
+Salzgitter|blast furnaces, flat steel, hydrogen direct reduction (Salcos)||
+Peine|beams from scrap||
+Ilsenburg|heavy plate||
+Mülheim an der Ruhr|large pipes||
+Zeithain|seamless tubes||
+Hamm|precision tubes||
+= arcelormittal-de|ArcelorMittal Germany|arcelormittal|steel|zzz|(?i)arcelor
+Bremen|flat steel||
+Eisenhüttenstadt|flat steel||
+Duisburg|wire rod||
+Hamburg|wire rod, direct reduced iron||
+= saarstahl-group|Saarstahl and Dillinger|shs-stahl-holding-saar|steel|Saarstahl|(?i)saarstahl|dillinger h
+Völklingen|long products, converters||
+Dillingen/Saar|heavy plate||
+Neunkirchen|wire rod||
+= aurubis-ag|Aurubis|aurubis|metals|Aurubis|(?i)aurubis
+Hamburg|copper||
+Lünen|copper recycling||
+Stolberg|copper strip||
+Emmerich am Rhein|copper wire rod||
+= infineon-ag|Infineon|infineon|semiconductors|Infineon_Technologies|(?i)infineon
+Dresden|power and automotive chips on 200 and 300 mm wafers||
+Regensburg|chip front end, assembly and test||
+Warstein|power modules||
+Neubiberg|head office, development||
+Villach,AT|power chips||
+Cegléd,HU|power modules||
+= globalfoundries-dresden|GlobalFoundries Dresden|globalfoundries|semiconductors|zzz|(?i)global ?foundries
+Dresden|chips from 22 to 55 nm on 300 mm wafers||
+= esmc|ESMC|tsmc|semiconductors|European_Semiconductor_Manufacturing_Company;ESMC|zzz
+Dresden|chips for cars and industry (being built, production from 2027)||
+= x-fab-group|X-Fab|x-fab|semiconductors|X-Fab|(?i)x-?fab
+Erfurt|analogue chips||
+Dresden|analogue chips||
+Itzehoe|micro-mechanical sensors||
+Corbeil-Essonnes,FR|automotive chips||
+= zeiss|Carl Zeiss|carl-zeiss|optics|Carl_Zeiss_AG;Carl_Zeiss_SMT|(?i)carl zeiss|\bzeiss
+Oberkochen|EUV optics for chip machines (Zeiss SMT), measuring machines; head office||
+Wetzlar|optics for chip machines, binoculars||
+Jena|microscopes, eye surgery devices||
+Göttingen|microscopes||
+Aalen|spectacle lenses||
+Rossdorf@Roßdorf|mask repair systems||
+= airbus-de|Airbus|airbus|aerospace|Airbus;Airbus_Defence_and_Space;Airbus_Helicopters|(?i)\bairbus|premium aerotec
+Hamburg-Finkenwerder@Hamburg|final assembly of the A320 family, fuselages||
+Bremen|wings: fitting out, high-lift systems||
+Stade|vertical tails, carbon parts||
+Buxtehude|cabin electronics||
+Augsburg|fuselage sections||
+Varel|milled parts||
+Nordenham|fuselage shells||
+Donauwörth|helicopters||
+Manching|Eurofighter final assembly, drones||
+Friedrichshafen|satellites||
+Ottobrunn|space, solar arrays||
+Kassel|helicopter service||
+Toulouse,FR|final assembly of A320, A330, A350||
+Saint-Nazaire,FR|fuselage sections||
+Nantes,FR|centre wing boxes||
+Marignane,FR|helicopters||
+Getafe,ES|tail parts, military aircraft||
+Sevilla,ES|A400M final assembly||
+Broughton,GB|wings||
+Filton,GB|wing design||
+= mtu-aero|MTU Aero Engines|mtu-aero-engines|aerospace|MTU_Aero_Engines|(?i)mtu aero|mtu maint
+München|engine modules, turbine blades; head office||
+Hannover-Langenhagen@Langenhagen|engine repair||
+Ludwigsfelde|repair of small engines and gas turbines||
+Rzeszów,PL|low-pressure turbines, blades||
+= rolls-royce-power-systems|Rolls-Royce Power Systems (mtu)|rolls-royce|machinery|Rolls-Royce_Power_Systems|(?i)rolls.royce (solutions|power)|mtu fried
+Friedrichshafen|large diesel engines for ships, tanks, power sets||
+Überlingen|engine parts||
+Augsburg|gas engines, power sets||
+Ruhstorf an der Rott|power electronics||
+= rolls-royce-deutschland|Rolls-Royce Deutschland|rolls-royce|aerospace|Rolls-Royce_Deutschland|(?i)rolls.royce deutschland
+Dahlewitz@Blankenfelde-Mahlow|aircraft engines for business jets||
+Oberursel|rotating engine parts||
+= rheinmetall-ag|Rheinmetall|rheinmetall|defence|Rheinmetall|(?i)rheinmetall|pierburg|kolbenschmidt|\bks (gleit|huayu)
+Düsseldorf|head office; armoured vehicle development||
+Unterlüß|155 mm shells, tank guns, Lynx and Puma parts, test range|3200|2025
+Kassel|wheeled armoured vehicles||
+Kiel|vehicle upgrades||
+Bremen|electronics, simulators||
+Neuenburg am Rhein|medium-calibre ammunition fuzes||
+Oberndorf am Neckar|automatic cannon||
+Trittau|pyrotechnics||
+Aschau am Inn|propellant powder||
+Neuss|car parts plant being turned to defence||
+Neckarsulm|pistons and engine blocks||
+Weeze|centre fuselages for the F-35||
+Flensburg|vehicle repair||
+Wien,AT|military lorries||
+Várpalota,HU|ammunition||
+Zalaegerszeg,HU|Lynx infantry fighting vehicle||
+= knds-deutschland|KNDS Deutschland|knds|defence|KNDS_Deutschland;KNDS;Krauss-Maffei_Wegmann|(?i)krauss-maffei wegm|\bknds
+München|Leopard 2, Boxer, howitzers; head office||
+Kassel|turrets, howitzers, vehicle hulls||
+Görlitz|modules for Leopard 2, Puma and Boxer (from a train factory)||
+Nordhorn|training simulators, vehicle parts||
+Roanne,FR|Caesar howitzer, Leclerc||
+Bourges,FR|gun barrels, ammunition||
+= hensoldt-ag|Hensoldt|hensoldt|defence|Hensoldt|(?i)hensoldt
+Taufkirchen@Taufkirchen|sensors; head office||
+Ulm|radars||
+Oberkochen|periscopes, optics||
+Immenstaad am Bodensee|avionics, self-protection||
+Wetzlar|sights||
+Pforzheim|electronics||
+Kiel|naval optronics||
+= thales-de|Thales Deutschland|thales|defence|Thales_Group|(?i)\bthales
+Ditzingen|radio, air traffic control, encryption; head office||
+Ulm|travelling-wave tubes for satellites||
+Kiel|naval systems||
+Koblenz|optronics, vehicle systems||
+Wilhelmshaven|naval systems||
+= diehl-group|Diehl|diehl|defence|Diehl_(Unternehmen);Diehl_Defence|(?i)\bdiehl
+Überlingen|guided missiles, IRIS-T||
+Röthenbach an der Pegnitz|brass, ammunition, missile systems||
+Nonnweiler|ammunition, rocket motors||
+Laupheim|aircraft cabins||
+Frankfurt am Main|avionics||
+Nürnberg|head office, controls, meters||
+= bbraun|B. Braun|b-braun|medical|B._Braun_Melsungen|(?i)b\.? ?braun
+Melsungen|infusion solutions, pumps, syringes; head office||
+Berlin|medicines||
+Glandorf|infusion containers||
+= aesculap|Aesculap|b-braun|medical|Aesculap_AG;B._Braun_Melsungen|(?i)aesculap
+Tuttlingen|surgical instruments, implants||
+= karl-storz|Karl Storz|karl-storz|medical|Karl_Storz|(?i)karl storz
+Tuttlingen|endoscopes||
+= knorr-bremse-systeme|Knorr-Bremse|knorr-bremse|automotive-supplier|Knorr-Bremse|(?i)knorr
+München|brakes for trains; head office||
+Aldersbach|disc brakes for lorries||
+Berlin|compressors and parts for train brakes||
+Schwieberdingen|electronics for lorry brakes||
+Budapest,HU|train brakes||
+Kecskemét,HU|lorry brakes||
+= heidelberger-druck|Heidelberger Druckmaschinen|heidelberger-druckmaschinen|machinery|Heidelberger_Druckmaschinen|(?i)heidelberger druck
+Wiesloch|printing presses; head office||
+Brandenburg an der Havel|parts for printing presses||
+Amstetten|castings||
+= hella|Forvia Hella|forvia|automotive-supplier|Hella_(Unternehmen);Forvia_Hella|(?i)\bhella
+Lippstadt|headlamps, electronics; head office||
+Recklinghausen|electronics||
+Hamm|electronics, sensors||
+Bremen|sensors||
+Wembach|special lamps||
+= brose|Brose|brose|automotive-supplier|Brose_Fahrzeugteile|(?i)\bbrose
+Coburg|window lifters, seat adjusters; head office||
+Bamberg|development, electronics||
+Würzburg|electric motors||
+Hallstadt|door systems||
+= meyer-werft|Meyer Werft|meyer-werft|shipbuilding|Meyer_Werft|(?i)meyer werft
+Papenburg|cruise ships, converter platforms||
+= sma|SMA Solar|sma-solar-technology|electrical|SMA_Solar_Technology|(?i)sma solar
+Niestetal|solar inverters; head office||
+= enercon|Enercon|enercon|electrical|Enercon|(?i)enercon
+Aurich|wind turbines; head office||
+Magdeburg|wind turbine parts||
+Emden|towers (former)||
+= wieland|Wieland-Werke|wieland|metals|Wieland-Werke|(?i)wieland.?werk
+Ulm|copper alloys; head office||
+Vöhringen|copper alloys: strip, rods, tubes||
+Villingen-Schwenningen|copper alloy rods||
+= heidelberg-materials-de|Heidelberg Materials|heidelberg-materials|building-materials|Heidelberg_Materials|(?i)heidelberg ?(cement|materials)
+Lengfurt@Triefenstein|cement||
+Geseke|cement||
+Ennigerloh|cement||
+Burglengenfeld|cement||
+Leimen|cement||
+Schelklingen|cement||
+Brevik,NO|cement with carbon capture||

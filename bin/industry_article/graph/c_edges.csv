@@ -1,0 +1,1562 @@
+source,target,type,value,unit,year,note,src
+org:mercedes-benz-ag,org:mercedes-benz-group,subsidiary_of,,,,,Cmbsin
+org:accumotive,org:mercedes-benz-ag,subsidiary_of,,,,,Cmbkam
+org:mdc-power,org:mercedes-benz-ag,subsidiary_of,,,,,Cmbkoe
+org:mercedes-amg,org:mercedes-benz-ag,subsidiary_of,,,,,Cmbaff
+org:daimler-truck-ag,org:daimler-truck,subsidiary_of,,,,,Cprtr
+org:daimler-buses,org:daimler-truck,subsidiary_of,,,,,Cprtr
+org:bmw-ag,org:bmw-group,subsidiary_of,,,,,Cprtr
+org:rolls-royce-motor-cars,org:bmw-group,subsidiary_of,,,,,Cwiki_bmw
+org:volkswagen-ag,org:volkswagen,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:volkswagen-sachsen,org:volkswagen-ag,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:volkswagen-osnabrueck,org:volkswagen-ag,subsidiary_of,,,,,Cosna
+org:powerco,org:volkswagen-ag,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:sitech,org:volkswagen-ag,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:audi,org:volkswagen,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:lamborghini,org:audi,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:ducati,org:audi,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:bentley,org:audi,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:porsche-ag,org:volkswagen,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:skoda-auto,org:volkswagen,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:seat,org:volkswagen,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:man-truck-bus,org:traton,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:scania,org:traton,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:everllence,org:volkswagen,subsidiary_of,,,,,Cwiki_volkswagen-ag
+org:opel,org:stellantis,subsidiary_of,,,,,Cprtr
+org:ford-werke,org:ford,subsidiary_of,,,,,Cprtr
+org:tesla-manufacturing-brandenburg,org:tesla,subsidiary_of,,,,,Cprtr
+org:robert-bosch-gmbh,org:robert-bosch,subsidiary_of,,,,,Cprtr
+org:bosch-rexroth,org:robert-bosch,subsidiary_of,,,,,Cprtr
+org:bsh,org:robert-bosch,subsidiary_of,,,,,Cwiki_bsh-hausgeraete
+org:zf,org:zf-friedrichshafen,subsidiary_of,,,,,Cprtr
+org:continental-ag,org:continental,subsidiary_of,,,,,Cprtr
+org:aumovio,org:aumovio-se,subsidiary_of,,,,,Cwiki_aumovio
+org:schaeffler-ag,org:schaeffler,subsidiary_of,,,,,Cprtr
+org:mahle-gmbh,org:mahle,subsidiary_of,,,,,Cwiki_mahle
+org:siemens-ag,org:siemens,subsidiary_of,,,,,Csiam
+org:siemens-mobility,org:siemens,subsidiary_of,,,,,Csiloc
+org:siemens-energy-de,org:siemens-energy,subsidiary_of,,,,,Cprtr
+org:siemens-gamesa,org:siemens-energy,subsidiary_of,,,,,Cwtown
+org:siemens-healthineers-ag,org:siemens-healthineers,subsidiary_of,,,,,Cwiki_siemens-healthineers
+org:dmg-mori-ag,org:dmg-mori,subsidiary_of,,,,,Cwiki_dmg-mori-aktiengesellschaft
+org:kuka-ag,org:kuka,subsidiary_of,,,,,Cwiki_kuka
+org:festo-ag,org:festo,subsidiary_of,,,,,Cwiki_festo
+org:liebherr-group,org:liebherr,subsidiary_of,,,,,Cwiki_liebherr
+org:voith-group,org:voith,subsidiary_of,,,,,Cprtr
+org:krones-ag,org:krones,subsidiary_of,,,,,Cprtr
+org:claas-group,org:claas,subsidiary_of,,,,,Cwiki_claas
+org:stihl-group,org:stihl,subsidiary_of,,,,,Cwiki_stihl
+org:miele-cie,org:miele,subsidiary_of,,,,,Cprtr
+org:basf-se,org:basf,subsidiary_of,,,,,Cbasf
+org:bayer-ag,org:bayer,subsidiary_of,,,,,Cwiki_bayer-ag
+org:evonik,org:evonik-industries,subsidiary_of,,,,,Cprtr
+org:covestro-ag,org:covestro,subsidiary_of,,,,,Cprtr
+org:merck-kgaa,org:merck,subsidiary_of,,,,,Cprtr
+org:lanxess-ag,org:lanxess,subsidiary_of,,,,,Cprtr
+org:boehringer,org:boehringer-ingelheim,subsidiary_of,,,,,Cprtr
+org:henkel-kgaa,org:henkel,subsidiary_of,,,,,Cprtr
+org:beiersdorf-ag,org:beiersdorf,subsidiary_of,,,,,Cprtr
+org:thyssenkrupp-steel,org:thyssenkrupp,subsidiary_of,,,,,Cprtr
+org:tkms,org:tkms-group,subsidiary_of,,,,,Cprtr
+org:salzgitter-ag,org:salzgitter,subsidiary_of,,,,,Cprtr
+org:arcelormittal-de,org:arcelormittal,subsidiary_of,,,,,Cprtr
+org:saarstahl-group,org:shs-stahl-holding-saar,subsidiary_of,,,,,Cprtr
+org:aurubis-ag,org:aurubis,subsidiary_of,,,,,Cprtr
+org:infineon-ag,org:infineon,subsidiary_of,,,,,Cprtr
+org:globalfoundries-dresden,org:globalfoundries,subsidiary_of,,,,,Cprtr
+org:esmc,org:tsmc,subsidiary_of,,,,,Cesmc
+org:x-fab-group,org:x-fab,subsidiary_of,,,,,Cwiki_x-fab
+org:zeiss,org:carl-zeiss,subsidiary_of,,,,,Cprtr
+org:airbus-de,org:airbus,subsidiary_of,,,,,Cairbus
+org:mtu-aero,org:mtu-aero-engines,subsidiary_of,,,,,Cprtr
+org:rolls-royce-power-systems,org:rolls-royce,subsidiary_of,,,,,Cwiki_rolls-royce-power-systems
+org:rolls-royce-deutschland,org:rolls-royce,subsidiary_of,,,,,Cwiki_rolls-royce-deutschland
+org:rheinmetall-ag,org:rheinmetall,subsidiary_of,,,,,Cwiki_rheinmetall
+org:knds-deutschland,org:knds,subsidiary_of,,,,,Cwiki_knds-deutschland
+org:hensoldt-ag,org:hensoldt,subsidiary_of,,,,,Cwiki_hensoldt
+org:thales-de,org:thales,subsidiary_of,,,,,Cwiki_thales-group
+org:diehl-group,org:diehl,subsidiary_of,,,,,Cwiki_diehl
+org:bbraun,org:b-braun,subsidiary_of,,,,,Cwiki_b-braun-melsungen
+org:aesculap,org:b-braun,subsidiary_of,,,,,Cwiki_aesculap-ag
+org:knorr-bremse-systeme,org:knorr-bremse,subsidiary_of,,,,,Cwiki_knorr-bremse
+org:heidelberger-druck,org:heidelberger-druckmaschinen,subsidiary_of,,,,,Cwiki_heidelberger-druckmaschinen
+org:hella,org:forvia,subsidiary_of,,,,,Cprtr
+org:sma,org:sma-solar-technology,subsidiary_of,,,,,Cwiki_sma-solar-technology
+org:heidelberg-materials-de,org:heidelberg-materials,subsidiary_of,,,,,Cprtr
+site:mercedes-benz-ag-sindelfingen,org:mercedes-benz-ag,site_of,,,,,Cmbsin
+site:mercedes-benz-ag-sindelfingen,sector:automotive,makes,,,,"S-Class, EQS, E-Class, Maybach, AMG GT; development centre",Cmbsin
+site:mercedes-benz-ag-sindelfingen,state:BW,located_in,,,,,Cmbsin
+site:mercedes-benz-ag-stuttgart-untertuerkheim,org:mercedes-benz-ag,site_of,,,,,Cmbut
+site:mercedes-benz-ag-stuttgart-untertuerkheim,sector:automotive,makes,,,,"electric drive units, engines, forging; with Mettingen, Hedelfingen, Brühl, Bad Cannstatt",Cmbut
+site:mercedes-benz-ag-stuttgart-untertuerkheim,state:BW,located_in,,,,,Cmbut
+site:mercedes-benz-ag-esslingen-mettingen,org:mercedes-benz-ag,site_of,,,,,Cmbut
+site:mercedes-benz-ag-esslingen-mettingen,sector:automotive,makes,,,,"axles, castings, parts of electric axles",Cmbut
+site:mercedes-benz-ag-esslingen-mettingen,state:BW,located_in,,,,,Cmbut
+site:mercedes-benz-ag-bremen,org:mercedes-benz-ag,site_of,,,,,Cmbbre
+site:mercedes-benz-ag-bremen,sector:automotive,makes,,,,"C-Class, GLC (electric too), SL",Cmbbre
+site:mercedes-benz-ag-bremen,state:HB,located_in,,,,,Cmbbre
+site:mercedes-benz-ag-rastatt,org:mercedes-benz-ag,site_of,,,,,Cmbras
+site:mercedes-benz-ag-rastatt,sector:automotive,makes,,,,"CLA, GLA",Cmbras
+site:mercedes-benz-ag-rastatt,state:BW,located_in,,,,,Cmbras
+site:mercedes-benz-ag-kuppenheim,org:mercedes-benz-ag,site_of,,,,,Cmbras
+site:mercedes-benz-ag-kuppenheim,sector:automotive,makes,,,,body panels and body shells for compact cars,Cmbras
+site:mercedes-benz-ag-kuppenheim,state:BW,located_in,,,,,Cmbras
+site:mercedes-benz-ag-hamburg-harburg,org:mercedes-benz-ag,site_of,,,,,Cmbham
+site:mercedes-benz-ag-hamburg-harburg,sector:automotive,makes,,,,"axles, electric axles, steering columns, exhaust parts",Cmbham
+site:mercedes-benz-ag-hamburg-harburg,state:HH,located_in,,,,,Cmbham
+site:mercedes-benz-ag-berlin-marienfelde,org:mercedes-benz-ag,site_of,,,,,Cmbber
+site:mercedes-benz-ag-berlin-marienfelde,sector:automotive,makes,,,,"engine parts, high-performance electric motors",Cmbber
+site:mercedes-benz-ag-berlin-marienfelde,state:BE,located_in,,,,,Cmbber
+site:mercedes-benz-ag-duesseldorf,org:mercedes-benz-ag,site_of,,,,,Cmbdus
+site:mercedes-benz-ag-duesseldorf,sector:automotive,makes,,,,"Sprinter and eSprinter, closed vans",Cmbdus
+site:mercedes-benz-ag-duesseldorf,state:NW,located_in,,,,,Cmbdus
+site:mercedes-benz-ag-ludwigsfelde,org:mercedes-benz-ag,site_of,,,,,Cmblud
+site:mercedes-benz-ag-ludwigsfelde,sector:automotive,makes,,,,"Sprinter with open body, Marco Polo camper",Cmblud
+site:mercedes-benz-ag-ludwigsfelde,state:BB,located_in,,,,,Cmblud
+site:mercedes-benz-ag-kecskemet,org:mercedes-benz-ag,site_of,,,,,Cmbkec
+site:mercedes-benz-ag-kecskemet,sector:automotive,makes,,,,"compact cars, electric C-Class",Cmbkec
+site:mercedes-benz-ag-vitoria-gasteiz,org:mercedes-benz-ag,site_of,,,,,Cmbvit
+site:mercedes-benz-ag-vitoria-gasteiz,sector:automotive,makes,,,,"V-Class, Vito",Cmbvit
+site:mercedes-benz-ag-sebes,org:mercedes-benz-ag,site_of,,,,,Cmbseb
+site:mercedes-benz-ag-sebes,sector:automotive,makes,,,,"automatic gearboxes, electric drive units",Cmbseb
+site:mercedes-benz-ag-cugir,org:mercedes-benz-ag,site_of,,,,,Cmbseb
+site:mercedes-benz-ag-cugir,sector:automotive,makes,,,,"parts for engines, gearboxes and steering",Cmbseb
+site:mercedes-benz-ag-jawor,org:mercedes-benz-ag,site_of,,,,,Cmbjaw
+site:mercedes-benz-ag-jawor,sector:automotive,makes,,,,large vans (plant being extended for them),Cmbjaw
+site:accumotive-kamenz,org:accumotive,site_of,,,,,Cmbkam
+site:accumotive-kamenz,sector:automotive,makes,,,,"battery systems, battery reconditioning",Cmbkam
+site:accumotive-kamenz,state:SN,located_in,,,,,Cmbkam
+site:mdc-power-koelleda,org:mdc-power,site_of,,,,,Cmbkoe
+site:mdc-power-koelleda,sector:automotive,makes,,,,four- and six-cylinder engines,Cmbkoe
+site:mdc-power-koelleda,state:TH,located_in,,,,,Cmbkoe
+site:mdc-power-arnstadt,org:mdc-power,site_of,,,,,Cmbkoe
+site:mdc-power-arnstadt,sector:automotive,makes,,,,engine components,Cmbkoe
+site:mdc-power-arnstadt,state:TH,located_in,,,,,Cmbkoe
+site:mercedes-amg-affalterbach,org:mercedes-amg,site_of,,,,,Cmbaff
+site:mercedes-amg-affalterbach,sector:automotive,makes,,,,hand-built V8 and four-cylinder engines,Cmbaff
+site:mercedes-amg-affalterbach,state:BW,located_in,,,,,Cmbaff
+site:daimler-truck-ag-woerth-am-rhein,org:daimler-truck-ag,site_of,,,,,Cprtr
+site:daimler-truck-ag-woerth-am-rhein,sector:automotive,makes,,,,"heavy lorries: Actros, Arocs, eActros, Unimog, Zetros",Cprtr
+site:daimler-truck-ag-woerth-am-rhein,state:RP,located_in,,,,,Cprtr
+site:daimler-truck-ag-mannheim,org:daimler-truck-ag,site_of,,,,,Cprtr
+site:daimler-truck-ag-mannheim,sector:automotive,makes,,,,"diesel engines for lorries, foundry",Cprtr
+site:daimler-truck-ag-mannheim,state:BW,located_in,,,,,Cprtr
+site:daimler-truck-ag-gaggenau,org:daimler-truck-ag,site_of,,,,,Cwiki_daimler-truck
+site:daimler-truck-ag-gaggenau,sector:automotive,makes,,,,"gearboxes, axles, torque converters",Cwiki_daimler-truck
+site:daimler-truck-ag-gaggenau,state:BW,located_in,,,,,Cwiki_daimler-truck
+site:daimler-truck-ag-kassel,org:daimler-truck-ag,site_of,,,,,Cprtr
+site:daimler-truck-ag-kassel,sector:automotive,makes,,,,"lorry axles, propeller shafts, electric axles",Cprtr
+site:daimler-truck-ag-kassel,state:HE,located_in,,,,,Cprtr
+site:daimler-buses-neu-ulm,org:daimler-buses,site_of,,,,,Cprtr
+site:daimler-buses-neu-ulm,sector:automotive,makes,,,,"touring coaches, bus assembly",Cprtr
+site:daimler-buses-neu-ulm,state:BY,located_in,,,,,Cprtr
+site:daimler-buses-mannheim,org:daimler-buses,site_of,,,,,Cprtr
+site:daimler-buses-mannheim,sector:automotive,makes,,,,"city buses, bus body shells",Cprtr
+site:daimler-buses-mannheim,state:BW,located_in,,,,,Cprtr
+site:daimler-buses-ligny-en-barrois,org:daimler-buses,site_of,,,,,Cwiki_daimler-truck
+site:daimler-buses-ligny-en-barrois,sector:automotive,makes,,,,city buses,Cwiki_daimler-truck
+site:daimler-buses-hosdere,org:daimler-buses,site_of,,,,,Cwtown
+site:daimler-buses-hosdere,sector:automotive,makes,,,,coaches and city buses,Cwtown
+site:bmw-ag-muenchen,org:bmw-ag,site_of,,,,,Cprtr
+site:bmw-ag-muenchen,sector:automotive,makes,,,,"BMW i3 (Neue Klasse), 3 Series, engines",Cprtr
+site:bmw-ag-muenchen,state:BY,located_in,,,,,Cprtr
+site:bmw-ag-dingolfing,org:bmw-ag,site_of,,,,,Cbmwdgf
+site:bmw-ag-dingolfing,sector:automotive,makes,,,,"5, 6, 7 and 8 Series, iX, electric drive units, batteries",Cbmwdgf
+site:bmw-ag-dingolfing,state:BY,located_in,,,,,Cbmwdgf
+site:bmw-ag-regensburg,org:bmw-ag,site_of,,,,,Cprtr
+site:bmw-ag-regensburg,sector:automotive,makes,,,,"X1, X2, battery assembly",Cprtr
+site:bmw-ag-regensburg,state:BY,located_in,,,,,Cprtr
+site:bmw-ag-leipzig,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-leipzig,sector:automotive,makes,,,,"1 Series, 2 Series, Mini Countryman, batteries",Cwiki_bmw
+site:bmw-ag-leipzig,state:SN,located_in,,,,,Cwiki_bmw
+site:bmw-ag-landshut,org:bmw-ag,site_of,,,,,Cprtr
+site:bmw-ag-landshut,sector:automotive,makes,,,,"light-metal castings, plastics, carbon parts, drive shafts",Cprtr
+site:bmw-ag-landshut,state:BY,located_in,,,,,Cprtr
+site:bmw-ag-wackersdorf,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-wackersdorf,sector:automotive,makes,,,,"cockpits, supply centre",Cwiki_bmw
+site:bmw-ag-wackersdorf,state:BY,located_in,,,,,Cwiki_bmw
+site:bmw-ag-berlin-spandau,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-berlin-spandau,sector:automotive,makes,,,,"motorcycles, brake discs",Cwiki_bmw
+site:bmw-ag-berlin-spandau,state:BE,located_in,,,,,Cwiki_bmw
+site:bmw-ag-eisenach,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-eisenach,sector:automotive,makes,,,,press tools,Cwiki_bmw
+site:bmw-ag-eisenach,state:TH,located_in,,,,,Cwiki_bmw
+site:bmw-ag-irlbach-strasskirchen,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-irlbach-strasskirchen,sector:automotive,makes,,,,high-voltage batteries (since October 2026),Cwiki_bmw
+site:bmw-ag-irlbach-strasskirchen,state:BY,located_in,,,,,Cwiki_bmw
+site:bmw-ag-steyr,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-steyr,sector:automotive,makes,,,,"engines, electric drive units",Cwiki_bmw
+site:bmw-ag-debrecen,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-debrecen,sector:automotive,makes,,,,"iX3 (Neue Klasse), batteries",Cwiki_bmw
+site:bmw-ag-oxford,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-oxford,sector:automotive,makes,,,,Mini,Cwiki_bmw
+site:bmw-ag-swindon,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-swindon,sector:automotive,makes,,,,pressed body parts for Mini,Cwiki_bmw
+site:bmw-ag-hams-hall,org:bmw-ag,site_of,,,,,Cwiki_bmw
+site:bmw-ag-hams-hall,sector:automotive,makes,,,,three- and four-cylinder engines,Cwiki_bmw
+site:rolls-royce-motor-cars-goodwood,org:rolls-royce-motor-cars,site_of,,,,,Cwiki_bmw
+site:rolls-royce-motor-cars-goodwood,sector:automotive,makes,,,,Rolls-Royce cars,Cwiki_bmw
+site:volkswagen-ag-wolfsburg,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-wolfsburg,sector:automotive,makes,,,,"Golf, Tiguan, Tayron; press shop, chassis, plastics",Cwiki_volkswagen-ag
+site:volkswagen-ag-wolfsburg,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-emden,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-emden,sector:automotive,makes,,,,"ID.4, ID.7",Cwiki_volkswagen-ag
+site:volkswagen-ag-emden,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-hannover,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-hannover,sector:automotive,makes,,,,"ID. Buzz, Multivan; foundry, heat exchangers",Cwiki_volkswagen-ag
+site:volkswagen-ag-hannover,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-kassel-baunatal,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-kassel-baunatal,sector:automotive,makes,,,,"gearboxes, electric drives, exhaust systems, castings",Cwiki_volkswagen-ag
+site:volkswagen-ag-kassel-baunatal,state:HE,located_in,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-braunschweig,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-braunschweig,sector:automotive,makes,,,,"battery systems, axles, steering",Cwiki_volkswagen-ag
+site:volkswagen-ag-braunschweig,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-salzgitter,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-salzgitter,sector:automotive,makes,,,,"engines, rotors and stators",Cwiki_volkswagen-ag
+site:volkswagen-ag-salzgitter,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-palmela,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-palmela,sector:automotive,makes,,,,T-Roc,Cwiki_volkswagen-ag
+site:volkswagen-ag-pamplona,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-pamplona,sector:automotive,makes,,,,"small cars, ID. Cross, Škoda Epiq",Cwiki_volkswagen-ag
+site:volkswagen-ag-bratislava,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-bratislava,sector:automotive,makes,,,,"Touareg, Cayenne, Audi Q7 and Q8, Karoq",Cwiki_volkswagen-ag
+site:volkswagen-ag-martin,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-martin,sector:automotive,makes,,,,chassis and gearbox parts,Cwiki_volkswagen-ag
+site:volkswagen-ag-poznan,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-poznan,sector:automotive,makes,,,,"Caddy, Transporter; foundry",Cwiki_volkswagen-ag
+site:volkswagen-ag-wrzesnia,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-wrzesnia,sector:automotive,makes,,,,"Crafter, MAN TGE",Cwiki_volkswagen-ag
+site:volkswagen-ag-polkowice,org:volkswagen-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-ag-polkowice,sector:automotive,makes,,,,engines,Cwiki_volkswagen-ag
+site:volkswagen-sachsen-zwickau,org:volkswagen-sachsen,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-sachsen-zwickau,sector:automotive,makes,,,,"ID.3, ID.4, Cupra Born, Audi Q4 e-tron",Cwiki_volkswagen-ag
+site:volkswagen-sachsen-zwickau,state:SN,located_in,,,,,Cwiki_volkswagen-ag
+site:volkswagen-sachsen-chemnitz,org:volkswagen-sachsen,site_of,,,,,Cwiki_volkswagen-ag
+site:volkswagen-sachsen-chemnitz,sector:automotive,makes,,,,engines,Cwiki_volkswagen-ag
+site:volkswagen-sachsen-chemnitz,state:SN,located_in,,,,,Cwiki_volkswagen-ag
+site:volkswagen-sachsen-dresden,org:volkswagen-sachsen,site_of,,,,,Cvwdd
+site:volkswagen-sachsen-dresden,sector:automotive,makes,,,,car production ended in December 2025; delivery centre and research campus,Cvwdd
+site:volkswagen-sachsen-dresden,state:SN,located_in,,,,,Cvwdd
+site:volkswagen-osnabrueck-osnabrueck,org:volkswagen-osnabrueck,site_of,,,,,Cosna
+site:volkswagen-osnabrueck-osnabrueck,sector:automotive,makes,,,,T-Roc Cabriolet; car production ends in 2027,Cosna
+site:volkswagen-osnabrueck-osnabrueck,state:NI,located_in,,,,,Cosna
+site:powerco-salzgitter,org:powerco,site_of,,,,,Cwiki_volkswagen-ag
+site:powerco-salzgitter,sector:automotive,makes,,,,battery cells,Cwiki_volkswagen-ag
+site:powerco-salzgitter,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:powerco-sagunt,org:powerco,site_of,,,,,Cwiki_volkswagen-ag
+site:powerco-sagunt,sector:automotive,makes,,,,battery cells (being built),Cwiki_volkswagen-ag
+site:sitech-wolfsburg,org:sitech,site_of,,,,,Cwiki_volkswagen-ag
+site:sitech-wolfsburg,sector:automotive,makes,,,,car seats,Cwiki_volkswagen-ag
+site:sitech-wolfsburg,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:sitech-emden,org:sitech,site_of,,,,,Cwiki_volkswagen-ag
+site:sitech-emden,sector:automotive,makes,,,,car seats,Cwiki_volkswagen-ag
+site:sitech-emden,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:sitech-glogow,org:sitech,site_of,,,,,Cwiki_volkswagen-ag
+site:sitech-glogow,sector:automotive,makes,,,,seat parts,Cwiki_volkswagen-ag
+site:audi-ingolstadt,org:audi,site_of,,,,,Cwiki_volkswagen-ag
+site:audi-ingolstadt,sector:automotive,makes,,,,"A3, Q3, Q6 e-tron, A6 e-tron",Cwiki_volkswagen-ag
+site:audi-ingolstadt,state:BY,located_in,,,,,Cwiki_volkswagen-ag
+site:audi-neckarsulm,org:audi,site_of,,,,,Cwiki_volkswagen-ag
+site:audi-neckarsulm,sector:automotive,makes,,,,"A5, A6, A8",Cwiki_volkswagen-ag
+site:audi-neckarsulm,state:BW,located_in,,,,,Cwiki_volkswagen-ag
+site:audi-heilbronn,org:audi,site_of,,,,,Cwiki_volkswagen-ag
+site:audi-heilbronn,sector:automotive,makes,,,,e-tron GT (Böllinger Höfe),Cwiki_volkswagen-ag
+site:audi-heilbronn,state:BW,located_in,,,,,Cwiki_volkswagen-ag
+site:audi-muenchsmuenster,org:audi,site_of,,,,,Cwiki_volkswagen-ag
+site:audi-muenchsmuenster,sector:automotive,makes,,,,chassis and structural parts,Cwiki_volkswagen-ag
+site:audi-muenchsmuenster,state:BY,located_in,,,,,Cwiki_volkswagen-ag
+site:audi-gyor,org:audi,site_of,,,,,Cwiki_volkswagen-ag
+site:audi-gyor,sector:automotive,makes,,,,"Q3, Cupra Terramar; engines, electric drives",Cwiki_volkswagen-ag
+site:lamborghini-sant-agata-bolognese,org:lamborghini,site_of,,,,,Cwiki_volkswagen-ag
+site:lamborghini-sant-agata-bolognese,sector:automotive,makes,,,,sports cars,Cwiki_volkswagen-ag
+site:ducati-bologna,org:ducati,site_of,,,,,Cwiki_volkswagen-ag
+site:ducati-bologna,sector:automotive,makes,,,,motorcycles,Cwiki_volkswagen-ag
+site:bentley-crewe,org:bentley,site_of,,,,,Cwiki_volkswagen-ag
+site:bentley-crewe,sector:automotive,makes,,,,luxury cars,Cwiki_volkswagen-ag
+site:porsche-ag-stuttgart-zuffenhausen,org:porsche-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:porsche-ag-stuttgart-zuffenhausen,sector:automotive,makes,,,,"911, 718, Taycan; engines, electric drives",Cwiki_volkswagen-ag
+site:porsche-ag-stuttgart-zuffenhausen,state:BW,located_in,,,,,Cwiki_volkswagen-ag
+site:porsche-ag-leipzig,org:porsche-ag,site_of,,,,,Cwiki_volkswagen-ag
+site:porsche-ag-leipzig,sector:automotive,makes,,,,"Macan, Panamera",Cwiki_volkswagen-ag
+site:porsche-ag-leipzig,state:SN,located_in,,,,,Cwiki_volkswagen-ag
+site:skoda-auto-mlada-boleslav,org:skoda-auto,site_of,,,,,Cwiki_volkswagen-ag
+site:skoda-auto-mlada-boleslav,sector:automotive,makes,,,,"Enyaq, Fabia, Octavia, Scala, Kamiq; batteries, castings",Cwiki_volkswagen-ag
+site:skoda-auto-kvasiny,org:skoda-auto,site_of,,,,,Cwiki_volkswagen-ag
+site:skoda-auto-kvasiny,sector:automotive,makes,,,,"Karoq, Kodiaq, Superb",Cwiki_volkswagen-ag
+site:skoda-auto-vrchlabi,org:skoda-auto,site_of,,,,,Cwiki_volkswagen-ag
+site:skoda-auto-vrchlabi,sector:automotive,makes,,,,"gearboxes, electric drives",Cwiki_volkswagen-ag
+site:seat-martorell,org:seat,site_of,,,,,Cwiki_volkswagen-ag
+site:seat-martorell,sector:automotive,makes,,,,"Ibiza, Arona, Leon, Formentor, Cupra Raval, ID. Polo",Cwiki_volkswagen-ag
+site:seat-barcelona,org:seat,site_of,,,,,Cwiki_volkswagen-ag
+site:seat-barcelona,sector:automotive,makes,,,,pressed body parts,Cwiki_volkswagen-ag
+site:seat-el-prat-de-llobregat,org:seat,site_of,,,,,Cwiki_volkswagen-ag
+site:seat-el-prat-de-llobregat,sector:automotive,makes,,,,gearboxes,Cwiki_volkswagen-ag
+site:man-truck-bus-muenchen,org:man-truck-bus,site_of,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-muenchen,sector:automotive,makes,,,,"heavy lorries, cabs, axles",Cwiki_volkswagen-ag
+site:man-truck-bus-muenchen,state:BY,located_in,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-nuernberg,org:man-truck-bus,site_of,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-nuernberg,sector:automotive,makes,,,,"diesel and gas engines, lorry batteries",Cwiki_volkswagen-ag
+site:man-truck-bus-nuernberg,state:BY,located_in,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-salzgitter,org:man-truck-bus,site_of,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-salzgitter,sector:automotive,makes,,,,"axles, crankshafts, parts store",Cwiki_volkswagen-ag
+site:man-truck-bus-salzgitter,state:NI,located_in,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-starachowice,org:man-truck-bus,site_of,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-starachowice,sector:automotive,makes,,,,city buses,Cwiki_volkswagen-ag
+site:man-truck-bus-krakow,org:man-truck-bus,site_of,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-krakow,sector:automotive,makes,,,,heavy lorries,Cwiki_volkswagen-ag
+site:man-truck-bus-ankara,org:man-truck-bus,site_of,,,,,Cwiki_volkswagen-ag
+site:man-truck-bus-ankara,sector:automotive,makes,,,,city buses and coaches,Cwiki_volkswagen-ag
+site:scania-soedertaelje,org:scania,site_of,,,,,Cwiki_volkswagen-ag
+site:scania-soedertaelje,sector:automotive,makes,,,,"lorries, engines, gearboxes, axles",Cwiki_volkswagen-ag
+site:scania-zwolle,org:scania,site_of,,,,,Cwiki_volkswagen-ag
+site:scania-zwolle,sector:automotive,makes,,,,lorries,Cwiki_volkswagen-ag
+site:scania-angers,org:scania,site_of,,,,,Cwiki_volkswagen-ag
+site:scania-angers,sector:automotive,makes,,,,lorries,Cwiki_volkswagen-ag
+site:scania-lulea,org:scania,site_of,,,,,Cwiki_volkswagen-ag
+site:scania-lulea,sector:automotive,makes,,,,"frames, axle housings",Cwiki_volkswagen-ag
+site:scania-oskarshamn,org:scania,site_of,,,,,Cwiki_volkswagen-ag
+site:scania-oskarshamn,sector:automotive,makes,,,,cabs,Cwiki_volkswagen-ag
+site:scania-meppel,org:scania,site_of,,,,,Cwiki_volkswagen-ag
+site:scania-meppel,sector:automotive,makes,,,,painting of cabs,Cwiki_volkswagen-ag
+site:scania-slupsk,org:scania,site_of,,,,,Cwiki_volkswagen-ag
+site:scania-slupsk,sector:automotive,makes,,,,bus bodies,Cwiki_volkswagen-ag
+site:everllence-augsburg,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-augsburg,sector:machinery,makes,,,,"large four-stroke engines, turbochargers",Cwiki_volkswagen-ag
+site:everllence-augsburg,state:BY,located_in,,,,,Cwiki_volkswagen-ag
+site:everllence-oberhausen,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-oberhausen,sector:machinery,makes,,,,"compressors, steam and gas turbines",Cwiki_volkswagen-ag
+site:everllence-oberhausen,state:NW,located_in,,,,,Cwiki_volkswagen-ag
+site:everllence-berlin,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-berlin,sector:machinery,makes,,,,compressors,Cwiki_volkswagen-ag
+site:everllence-berlin,state:BE,located_in,,,,,Cwiki_volkswagen-ag
+site:everllence-deggendorf,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-deggendorf,sector:machinery,makes,,,,reactors for the chemical industry,Cwiki_volkswagen-ag
+site:everllence-deggendorf,state:BY,located_in,,,,,Cwiki_volkswagen-ag
+site:everllence-hamburg,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-hamburg,sector:machinery,makes,,,,small steam turbines,Cwiki_volkswagen-ag
+site:everllence-hamburg,state:HH,located_in,,,,,Cwiki_volkswagen-ag
+site:everllence-zuerich,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-zuerich,sector:machinery,makes,,,,motor compressors,Cwiki_volkswagen-ag
+site:everllence-frederikshavn,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-frederikshavn,sector:machinery,makes,,,,ship engines,Cwiki_volkswagen-ag
+site:everllence-saint-nazaire,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-saint-nazaire,sector:machinery,makes,,,,"four-stroke engines, spare parts",Cwiki_volkswagen-ag
+site:everllence-velka-bites,org:everllence,site_of,,,,,Cwiki_volkswagen-ag
+site:everllence-velka-bites,sector:machinery,makes,,,,turbochargers,Cwiki_volkswagen-ag
+site:opel-ruesselsheim,org:opel,site_of,,,,,Cprtr
+site:opel-ruesselsheim,sector:automotive,makes,,,,"Astra, DS 4",Cprtr
+site:opel-ruesselsheim,state:HE,located_in,,,,,Cprtr
+site:opel-eisenach,org:opel,site_of,,,,,Cprtr
+site:opel-eisenach,sector:automotive,makes,,,,Grandland,Cprtr
+site:opel-eisenach,state:TH,located_in,,,,,Cprtr
+site:opel-kaiserslautern,org:opel,site_of,,,,,Cwiki_opel
+site:opel-kaiserslautern,sector:automotive,makes,,,,parts of bodies and chassis,Cwiki_opel
+site:opel-kaiserslautern,state:RP,located_in,,,,,Cwiki_opel
+site:opel-gliwice,org:opel,site_of,,,,,Cwiki_opel
+site:opel-gliwice,sector:automotive,makes,,,,vans,Cwiki_opel
+site:opel-tychy,org:opel,site_of,,,,,Cwiki_opel
+site:opel-tychy,sector:automotive,makes,,,,small cars,Cwiki_opel
+site:ford-werke-koeln,org:ford-werke,site_of,,,,,Cprtr
+site:ford-werke-koeln,sector:automotive,makes,,,,"Explorer and Capri electric, gearboxes",Cprtr
+site:ford-werke-koeln,state:NW,located_in,,,,,Cprtr
+site:ford-werke-saarlouis,org:ford-werke,site_of,,,,,Cford
+site:ford-werke-saarlouis,sector:automotive,makes,,,,parts and components; car production ended in November 2025,Cford
+site:ford-werke-saarlouis,state:SL,located_in,,,,,Cford
+site:ford-werke-valencia,org:ford-werke,site_of,,,,,Cwiki_ford-werke
+site:ford-werke-valencia,sector:automotive,makes,,,,Kuga,Cwiki_ford-werke
+site:ford-werke-craiova,org:ford-werke,site_of,,,,,Cwtown
+site:ford-werke-craiova,sector:automotive,makes,,,,"Puma, Transit Courier",Cwtown
+site:tesla-manufacturing-brandenburg-gruenheide,org:tesla-manufacturing-brandenburg,site_of,,,,,Cprtr
+site:tesla-manufacturing-brandenburg-gruenheide,sector:automotive,makes,,,,"Model Y, drive units, battery packs",Cprtr
+site:tesla-manufacturing-brandenburg-gruenheide,state:BB,located_in,,,,,Cprtr
+site:robert-bosch-gmbh-stuttgart-feuerbach,org:robert-bosch-gmbh,site_of,,,,,Cprtr
+site:robert-bosch-gmbh-stuttgart-feuerbach,sector:automotive-supplier,makes,,,,"diesel pumps, fuel cells; plant and offices",Cprtr
+site:robert-bosch-gmbh-stuttgart-feuerbach,state:BW,located_in,,,,,Cprtr
+site:robert-bosch-gmbh-reutlingen,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-reutlingen,sector:automotive-supplier,makes,,,,"chips on 150 and 200 mm wafers, sensors",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-reutlingen,state:BW,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-dresden,org:robert-bosch-gmbh,site_of,,,,,Cprtr
+site:robert-bosch-gmbh-dresden,sector:automotive-supplier,makes,,,,chips on 300 mm wafers,Cprtr
+site:robert-bosch-gmbh-dresden,state:SN,located_in,,,,,Cprtr
+site:robert-bosch-gmbh-schwieberdingen,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-schwieberdingen,sector:automotive-supplier,makes,,,,"control units, development",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-schwieberdingen,state:BW,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-waiblingen,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-waiblingen,sector:automotive-supplier,makes,,,,"connectors, plastics (closing by 2028)",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-waiblingen,state:BW,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-bamberg,org:robert-bosch-gmbh,site_of,,,,,Cprtr
+site:robert-bosch-gmbh-bamberg,sector:automotive-supplier,makes,,,,"spark plugs, injection, fuel cells",Cprtr
+site:robert-bosch-gmbh-bamberg,state:BY,located_in,,,,,Cprtr
+site:robert-bosch-gmbh-nuernberg,org:robert-bosch-gmbh,site_of,,,,,Cbonue
+site:robert-bosch-gmbh-nuernberg,sector:automotive-supplier,makes,,,,"electric motors, control units, injection",Cbonue
+site:robert-bosch-gmbh-nuernberg,state:BY,located_in,,,,,Cbonue
+site:robert-bosch-gmbh-homburg,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-homburg,sector:automotive-supplier,makes,,,,"diesel injection, hydrogen parts",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-homburg,state:SL,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-blaichach,org:robert-bosch-gmbh,site_of,,,,,Cwtown
+site:robert-bosch-gmbh-blaichach,sector:automotive-supplier,makes,,,,"brake control, sensors",Cwtown
+site:robert-bosch-gmbh-blaichach,state:BY,located_in,,,,,Cwtown
+site:robert-bosch-gmbh-hildesheim,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-hildesheim,sector:automotive-supplier,makes,,,,electric motors for cars,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-hildesheim,state:NI,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-eisenach,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-eisenach,sector:automotive-supplier,makes,,,,sensors,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-eisenach,state:TH,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-buehl,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-buehl,sector:automotive-supplier,makes,,,,small electric motors,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-buehl,state:BW,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-schwaebisch-gmuend,org:robert-bosch-gmbh,site_of,,,,,Cwtown
+site:robert-bosch-gmbh-schwaebisch-gmuend,sector:automotive-supplier,makes,,,,steering systems,Cwtown
+site:robert-bosch-gmbh-schwaebisch-gmuend,state:BW,located_in,,,,,Cwtown
+site:robert-bosch-gmbh-leinfelden-echterdingen,org:robert-bosch-gmbh,site_of,,,,,Cwtown
+site:robert-bosch-gmbh-leinfelden-echterdingen,sector:automotive-supplier,makes,,,,power tools (production ends),Cwtown
+site:robert-bosch-gmbh-leinfelden-echterdingen,state:BW,located_in,,,,,Cwtown
+site:robert-bosch-gmbh-murrhardt,org:robert-bosch-gmbh,site_of,,,,,Cwtown
+site:robert-bosch-gmbh-murrhardt,sector:automotive-supplier,makes,,,,industrial tools,Cwtown
+site:robert-bosch-gmbh-murrhardt,state:BW,located_in,,,,,Cwtown
+site:robert-bosch-gmbh-salzgitter,org:robert-bosch-gmbh,site_of,,,,,Cwtown
+site:robert-bosch-gmbh-salzgitter,sector:automotive-supplier,makes,,,,control units,Cwtown
+site:robert-bosch-gmbh-salzgitter,state:NI,located_in,,,,,Cwtown
+site:robert-bosch-gmbh-abstatt,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-abstatt,sector:automotive-supplier,makes,,,,"vehicle control, development",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-abstatt,state:BW,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-renningen,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-renningen,sector:automotive-supplier,makes,,,,research centre,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-renningen,state:BW,located_in,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-ansbach,org:robert-bosch-gmbh,site_of,,,,,Cwtown
+site:robert-bosch-gmbh-ansbach,sector:automotive-supplier,makes,,,,electronic control units,Cwtown
+site:robert-bosch-gmbh-ansbach,state:BY,located_in,,,,,Cwtown
+site:robert-bosch-gmbh-hatvan,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-hatvan,sector:automotive-supplier,makes,,,,automotive electronics,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-miskolc,org:robert-bosch-gmbh,site_of,,,,,Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-miskolc,sector:automotive-supplier,makes,,,,"power tools, starters and electric drives",Cwiki_robert-bosch-gmbh
+site:robert-bosch-gmbh-jihlava,org:robert-bosch-gmbh,site_of,,,,,Cwtown
+site:robert-bosch-gmbh-jihlava,sector:automotive-supplier,makes,,,,diesel pumps,Cwtown
+site:bosch-rexroth-lohr-am-main,org:bosch-rexroth,site_of,,,,,Cprtr
+site:bosch-rexroth-lohr-am-main,sector:machinery,makes,,,,"hydraulic valves, drives, controls",Cprtr
+site:bosch-rexroth-lohr-am-main,state:BY,located_in,,,,,Cprtr
+site:bosch-rexroth-elchingen,org:bosch-rexroth,site_of,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-elchingen,sector:machinery,makes,,,,hydraulic pumps and motors,Cwiki_bosch-rexroth
+site:bosch-rexroth-elchingen,state:BY,located_in,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-horb-am-neckar,org:bosch-rexroth,site_of,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-horb-am-neckar,sector:machinery,makes,,,,mobile hydraulics,Cwiki_bosch-rexroth
+site:bosch-rexroth-horb-am-neckar,state:BW,located_in,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-homburg,org:bosch-rexroth,site_of,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-homburg,sector:machinery,makes,,,,valves for mobile machines,Cwiki_bosch-rexroth
+site:bosch-rexroth-homburg,state:SL,located_in,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-schweinfurt,org:bosch-rexroth,site_of,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-schweinfurt,sector:machinery,makes,,,,linear motion,Cwiki_bosch-rexroth
+site:bosch-rexroth-schweinfurt,state:BY,located_in,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-ulm,org:bosch-rexroth,site_of,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-ulm,sector:machinery,makes,,,,hydraulics,Cwiki_bosch-rexroth
+site:bosch-rexroth-ulm,state:BW,located_in,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-erbach,org:bosch-rexroth,site_of,,,,,Cwiki_bosch-rexroth
+site:bosch-rexroth-erbach,sector:machinery,makes,,,,electric drives and controls,Cwiki_bosch-rexroth
+site:bosch-rexroth-erbach,state:HE,located_in,,,,,Cwiki_bosch-rexroth
+site:bsh-giengen-an-der-brenz,org:bsh,site_of,,,,,Cwiki_bsh-hausgeraete
+site:bsh-giengen-an-der-brenz,sector:appliances,makes,,,,refrigerators,Cwiki_bsh-hausgeraete
+site:bsh-giengen-an-der-brenz,state:BW,located_in,,,,,Cwiki_bsh-hausgeraete
+site:bsh-dillingen-an-der-donau,org:bsh,site_of,,,,,Cwiki_bsh-hausgeraete
+site:bsh-dillingen-an-der-donau,sector:appliances,makes,,,,dishwashers,Cwiki_bsh-hausgeraete
+site:bsh-dillingen-an-der-donau,state:BY,located_in,,,,,Cwiki_bsh-hausgeraete
+site:bsh-traunreut,org:bsh,site_of,,,,,Cprtr
+site:bsh-traunreut,sector:appliances,makes,,,,"ovens, hobs",Cprtr
+site:bsh-traunreut,state:BY,located_in,,,,,Cprtr
+site:bsh-bretten,org:bsh,site_of,,,,,Cbsh
+site:bsh-bretten,sector:appliances,makes,,,,"cooker hoods and cookers, to close in early 2028",Cbsh
+site:bsh-bretten,state:BW,located_in,,,,,Cbsh
+site:bsh-nauen,org:bsh,site_of,,,,,Cbsh
+site:bsh-nauen,sector:appliances,makes,,,,"washing machines, closing on 30 June 2027",Cbsh
+site:bsh-nauen,state:BB,located_in,,,,,Cbsh
+site:bsh-bad-neustadt-an-der-saale,org:bsh,site_of,,,,,Cwiki_bsh-hausgeraete
+site:bsh-bad-neustadt-an-der-saale,sector:appliances,makes,,,,vacuum cleaners,Cwiki_bsh-hausgeraete
+site:bsh-bad-neustadt-an-der-saale,state:BY,located_in,,,,,Cwiki_bsh-hausgeraete
+site:bsh-regensburg,org:bsh,site_of,,,,,Cwiki_bsh-hausgeraete
+site:bsh-regensburg,sector:appliances,makes,,,,electronics,Cwiki_bsh-hausgeraete
+site:bsh-regensburg,state:BY,located_in,,,,,Cwiki_bsh-hausgeraete
+site:bsh-lodz,org:bsh,site_of,,,,,Cwiki_bsh-hausgeraete
+site:bsh-lodz,sector:appliances,makes,,,,"washing machines, dryers, dishwashers",Cwiki_bsh-hausgeraete
+site:bsh-nazarje,org:bsh,site_of,,,,,Cwiki_bsh-hausgeraete
+site:bsh-nazarje,sector:appliances,makes,,,,small kitchen appliances,Cwiki_bsh-hausgeraete
+site:bsh-michalovce,org:bsh,site_of,,,,,Cwiki_bsh-hausgeraete
+site:bsh-michalovce,sector:appliances,makes,,,,motors and pumps,Cwiki_bsh-hausgeraete
+site:zf-friedrichshafen,org:zf,site_of,,,,,Cprtr
+site:zf-friedrichshafen,sector:automotive-supplier,makes,,,,"gearboxes for lorries, axles; head office",Cprtr
+site:zf-friedrichshafen,state:BW,located_in,,,,,Cprtr
+site:zf-saarbruecken,org:zf,site_of,,,,,Cprtr
+site:zf-saarbruecken,sector:automotive-supplier,makes,,,,automatic gearboxes for cars,Cprtr
+site:zf-saarbruecken,state:SL,located_in,,,,,Cprtr
+site:zf-schweinfurt,org:zf,site_of,,,,,Cprtr
+site:zf-schweinfurt,sector:automotive-supplier,makes,,,,"electric motors, clutches, dampers",Cprtr
+site:zf-schweinfurt,state:BY,located_in,,,,,Cprtr
+site:zf-passau,org:zf,site_of,,,,,Cprtr
+site:zf-passau,sector:automotive-supplier,makes,,,,"axles for buses, tractors and construction machines",Cprtr
+site:zf-passau,state:BY,located_in,,,,,Cprtr
+site:zf-brandenburg-an-der-havel,org:zf,site_of,,,,,Cwtown
+site:zf-brandenburg-an-der-havel,sector:automotive-supplier,makes,,,,gearboxes for cars,Cwtown
+site:zf-brandenburg-an-der-havel,state:BB,located_in,,,,,Cwtown
+site:zf-diepholz,org:zf,site_of,,,,,Cwtown
+site:zf-diepholz,sector:automotive-supplier,makes,,,,chassis parts,Cwtown
+site:zf-diepholz,state:NI,located_in,,,,,Cwtown
+site:zf-dielingen,org:zf,site_of,,,,,Cwtown
+site:zf-dielingen,sector:automotive-supplier,makes,,,,chassis parts,Cwtown
+site:zf-dielingen,state:NW,located_in,,,,,Cwtown
+site:zf-koblenz,org:zf,site_of,,,,,Cprtr
+site:zf-koblenz,sector:automotive-supplier,makes,,,,brakes,Cprtr
+site:zf-koblenz,state:RP,located_in,,,,,Cprtr
+site:zf-alfdorf,org:zf,site_of,,,,,Cprtr
+site:zf-alfdorf,sector:automotive-supplier,makes,,,,seat belts,Cprtr
+site:zf-alfdorf,state:BW,located_in,,,,,Cprtr
+site:zf-schwaebisch-gmuend,org:zf,site_of,,,,,Cwiki_zf-friedrichshafen
+site:zf-schwaebisch-gmuend,sector:automotive-supplier,makes,,,,steering,Cwiki_zf-friedrichshafen
+site:zf-schwaebisch-gmuend,state:BW,located_in,,,,,Cwiki_zf-friedrichshafen
+site:zf-eitorf,org:zf,site_of,,,,,Cwiki_zf-friedrichshafen
+site:zf-eitorf,sector:automotive-supplier,makes,,,,dampers,Cwiki_zf-friedrichshafen
+site:zf-eitorf,state:NW,located_in,,,,,Cwiki_zf-friedrichshafen
+site:zf-auerbach-in-der-oberpfalz,org:zf,site_of,,,,,Cwiki_zf-friedrichshafen
+site:zf-auerbach-in-der-oberpfalz,sector:automotive-supplier,makes,,,,electronics,Cwiki_zf-friedrichshafen
+site:zf-auerbach-in-der-oberpfalz,state:BY,located_in,,,,,Cwiki_zf-friedrichshafen
+site:zf-thyrnau,org:zf,site_of,,,,,Cwtown
+site:zf-thyrnau,sector:automotive-supplier,makes,,,,axles,Cwtown
+site:zf-thyrnau,state:BY,located_in,,,,,Cwtown
+site:zf-ahlen,org:zf,site_of,,,,,Cwiki_zf-friedrichshafen
+site:zf-ahlen,sector:automotive-supplier,makes,,,,dampers,Cwiki_zf-friedrichshafen
+site:zf-ahlen,state:NW,located_in,,,,,Cwiki_zf-friedrichshafen
+site:zf-steyr,org:zf,site_of,,,,,Cwtown
+site:zf-steyr,sector:automotive-supplier,makes,,,,commercial vehicle axles and gearboxes,Cwtown
+site:zf-eger,org:zf,site_of,,,,,Cwiki_zf-friedrichshafen
+site:zf-eger,sector:automotive-supplier,makes,,,,gearboxes,Cwiki_zf-friedrichshafen
+site:continental-ag-hannover,org:continental-ag,site_of,,,,,Cprtr
+site:continental-ag-hannover,sector:automotive-supplier,makes,,,,"head office, rubber technology (ContiTech)",Cprtr
+site:continental-ag-hannover,state:NI,located_in,,,,,Cprtr
+site:continental-ag-korbach,org:continental-ag,site_of,,,,,Cwiki_continental-ag
+site:continental-ag-korbach,sector:automotive-supplier,makes,,,,"car, motorcycle and industrial tyres, hoses",Cwiki_continental-ag
+site:continental-ag-korbach,state:HE,located_in,,,,,Cwiki_continental-ag
+site:continental-ag-aachen,org:continental-ag,site_of,,,,,Cwiki_continental-ag
+site:continental-ag-aachen,sector:automotive-supplier,makes,,,,car tyres (closed at the end of 2022),Cwiki_continental-ag
+site:continental-ag-aachen,state:NW,located_in,,,,,Cwiki_continental-ag
+site:continental-ag-northeim,org:continental-ag,site_of,,,,,Cprtr
+site:continental-ag-northeim,sector:automotive-supplier,makes,,,,"conveyor belts, rubber sheets",Cprtr
+site:continental-ag-northeim,state:NI,located_in,,,,,Cprtr
+site:continental-ag-otrokovice,org:continental-ag,site_of,,,,,Cwiki_continental-ag
+site:continental-ag-otrokovice,sector:automotive-supplier,makes,,,,tyres,Cwiki_continental-ag
+site:continental-ag-puchov,org:continental-ag,site_of,,,,,Cwiki_continental-ag
+site:continental-ag-puchov,sector:automotive-supplier,makes,,,,lorry and car tyres,Cwiki_continental-ag
+site:continental-ag-timisoara,org:continental-ag,site_of,,,,,Cwiki_continental-ag
+site:continental-ag-timisoara,sector:automotive-supplier,makes,,,,car tyres,Cwiki_continental-ag
+site:continental-ag-lousado,org:continental-ag,site_of,,,,,Cwiki_continental-ag
+site:continental-ag-lousado,sector:automotive-supplier,makes,,,,car tyres,Cwiki_continental-ag
+site:aumovio-frankfurt-am-main,org:aumovio,site_of,,,,,Cwiki_aumovio
+site:aumovio-frankfurt-am-main,sector:automotive-supplier,makes,,,,brake systems,Cwiki_aumovio
+site:aumovio-frankfurt-am-main,state:HE,located_in,,,,,Cwiki_aumovio
+site:aumovio-regensburg,org:aumovio,site_of,,,,,Cwtown
+site:aumovio-regensburg,sector:automotive-supplier,makes,,,,"electronics, displays",Cwtown
+site:aumovio-regensburg,state:BY,located_in,,,,,Cwtown
+site:aumovio-ingolstadt,org:aumovio,site_of,,,,,Cwiki_aumovio
+site:aumovio-ingolstadt,sector:automotive-supplier,makes,,,,"control units, driver assistance",Cwiki_aumovio
+site:aumovio-ingolstadt,state:BY,located_in,,,,,Cwiki_aumovio
+site:aumovio-villingen-schwenningen,org:aumovio,site_of,,,,,Cwtown
+site:aumovio-villingen-schwenningen,sector:automotive-supplier,makes,,,,tachographs,Cwtown
+site:aumovio-villingen-schwenningen,state:BW,located_in,,,,,Cwtown
+site:aumovio-karben,org:aumovio,site_of,,,,,Cwtown
+site:aumovio-karben,sector:automotive-supplier,makes,,,,electronics (production ended 2025),Cwtown
+site:aumovio-karben,state:HE,located_in,,,,,Cwtown
+site:aumovio-wetzlar,org:aumovio,site_of,,,,,Cwtown
+site:aumovio-wetzlar,sector:automotive-supplier,makes,,,,development (closed 2025),Cwtown
+site:aumovio-wetzlar,state:HE,located_in,,,,,Cwtown
+site:aumovio-schwalbach-am-taunus,org:aumovio,site_of,,,,,Cwtown
+site:aumovio-schwalbach-am-taunus,sector:automotive-supplier,makes,,,,development (moved to Frankfurt),Cwtown
+site:aumovio-schwalbach-am-taunus,state:HE,located_in,,,,,Cwtown
+site:aumovio-gifhorn,org:aumovio,site_of,,,,,Cprtr
+site:aumovio-gifhorn,sector:automotive-supplier,makes,,,,brakes (production ends by 2027),Cprtr
+site:aumovio-gifhorn,state:NI,located_in,,,,,Cprtr
+site:aumovio-rheinboellen,org:aumovio,site_of,,,,,Cprtr
+site:aumovio-rheinboellen,sector:automotive-supplier,makes,,,,brake calipers,Cprtr
+site:aumovio-rheinboellen,state:RP,located_in,,,,,Cprtr
+site:schaeffler-ag-herzogenaurach,org:schaeffler-ag,site_of,,,,,Cprtr
+site:schaeffler-ag-herzogenaurach,sector:automotive-supplier,makes,,,,"bearings, camshaft drives; head office",Cprtr
+site:schaeffler-ag-herzogenaurach,state:BY,located_in,,,,,Cprtr
+site:schaeffler-ag-schweinfurt,org:schaeffler-ag,site_of,,,,,Cprtr
+site:schaeffler-ag-schweinfurt,sector:automotive-supplier,makes,,,,rolling bearings for industry,Cprtr
+site:schaeffler-ag-schweinfurt,state:BY,located_in,,,,,Cprtr
+site:schaeffler-ag-buehl,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-buehl,sector:automotive-supplier,makes,,,,"clutches, electric drives",Cwiki_schaeffler-gruppe
+site:schaeffler-ag-buehl,state:BW,located_in,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-hoechstadt-an-der-aisch,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-hoechstadt-an-der-aisch,sector:automotive-supplier,makes,,,,"bearings, special machines",Cwiki_schaeffler-gruppe
+site:schaeffler-ag-hoechstadt-an-der-aisch,state:BY,located_in,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-homburg,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-homburg,sector:automotive-supplier,makes,,,,"linear guides, roller bearings",Cwiki_schaeffler-gruppe
+site:schaeffler-ag-homburg,state:SL,located_in,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-hirschaid,org:schaeffler-ag,site_of,,,,,Cwtown
+site:schaeffler-ag-hirschaid,sector:automotive-supplier,makes,,,,bearings,Cwtown
+site:schaeffler-ag-hirschaid,state:BY,located_in,,,,,Cwtown
+site:schaeffler-ag-eltmann,org:schaeffler-ag,site_of,,,,,Cwtown
+site:schaeffler-ag-eltmann,sector:automotive-supplier,makes,,,,large bearings,Cwtown
+site:schaeffler-ag-eltmann,state:BY,located_in,,,,,Cwtown
+site:schaeffler-ag-nuernberg,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-nuernberg,sector:automotive-supplier,makes,,,,power electronics,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-nuernberg,state:BY,located_in,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-regensburg,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-regensburg,sector:automotive-supplier,makes,,,,control units and drives (Vitesco),Cwiki_schaeffler-gruppe
+site:schaeffler-ag-regensburg,state:BY,located_in,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-morbach,org:schaeffler-ag,site_of,,,,,Cwtown
+site:schaeffler-ag-morbach,sector:automotive-supplier,makes,,,,engine parts (closing),Cwtown
+site:schaeffler-ag-morbach,state:RP,located_in,,,,,Cwtown
+site:schaeffler-ag-brasov,org:schaeffler-ag,site_of,,,,,Cwtown
+site:schaeffler-ag-brasov,sector:automotive-supplier,makes,,,,large bearings,Cwtown
+site:schaeffler-ag-szombathely,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-szombathely,sector:automotive-supplier,makes,,,,"clutches, electric drives",Cwiki_schaeffler-gruppe
+site:schaeffler-ag-debrecen,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-debrecen,sector:automotive-supplier,makes,,,,bearings,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-skalica,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-skalica,sector:automotive-supplier,makes,,,,bearings,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-kysucke-nove-mesto,org:schaeffler-ag,site_of,,,,,Cwiki_schaeffler-gruppe
+site:schaeffler-ag-kysucke-nove-mesto,sector:automotive-supplier,makes,,,,bearings,Cwiki_schaeffler-gruppe
+site:mahle-gmbh-stuttgart,org:mahle-gmbh,site_of,,,,,Cwiki_mahle
+site:mahle-gmbh-stuttgart,sector:automotive-supplier,makes,,,,"pistons, thermal management; head office",Cwiki_mahle
+site:mahle-gmbh-stuttgart,state:BW,located_in,,,,,Cwiki_mahle
+site:mahle-gmbh-rottweil,org:mahle-gmbh,site_of,,,,,Cprtr
+site:mahle-gmbh-rottweil,sector:automotive-supplier,makes,,,,piston rings and pistons,Cprtr
+site:mahle-gmbh-rottweil,state:BW,located_in,,,,,Cprtr
+site:mahle-gmbh-muehlacker,org:mahle-gmbh,site_of,,,,,Cwtown
+site:mahle-gmbh-muehlacker,sector:automotive-supplier,makes,,,,radiators and coolers,Cwtown
+site:mahle-gmbh-muehlacker,state:BW,located_in,,,,,Cwtown
+site:mahle-gmbh-oehringen,org:mahle-gmbh,site_of,,,,,Cwiki_mahle
+site:mahle-gmbh-oehringen,sector:automotive-supplier,makes,,,,air filters,Cwiki_mahle
+site:mahle-gmbh-oehringen,state:BW,located_in,,,,,Cwiki_mahle
+site:mahle-gmbh-neustadt-an-der-donau,org:mahle-gmbh,site_of,,,,,Cwiki_mahle
+site:mahle-gmbh-neustadt-an-der-donau,sector:automotive-supplier,makes,,,,air conditioning units,Cwiki_mahle
+site:mahle-gmbh-neustadt-an-der-donau,state:BY,located_in,,,,,Cwiki_mahle
+site:mahle-gmbh-sankt-michael-ob-bleiburg,org:mahle-gmbh,site_of,,,,,Cwiki_mahle
+site:mahle-gmbh-sankt-michael-ob-bleiburg,sector:automotive-supplier,makes,,,,filters,Cwiki_mahle
+site:siemens-ag-amberg,org:siemens-ag,site_of,,,,,Csiam
+site:siemens-ag-amberg,sector:electrical,makes,,,,"Simatic controllers, switching and protection devices",Csiam
+site:siemens-ag-amberg,state:BY,located_in,,,,,Csiam
+site:siemens-ag-erlangen,org:siemens-ag,site_of,,,,,Cwiki_siemens
+site:siemens-ag-erlangen,sector:electrical,makes,,,,converters and drive electronics,Cwiki_siemens
+site:siemens-ag-erlangen,state:BY,located_in,,,,,Cwiki_siemens
+site:siemens-ag-fuerth,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-fuerth,sector:electrical,makes,,,,"electronic boards, control panels",Csiloc
+site:siemens-ag-fuerth,state:BY,located_in,,,,,Csiloc
+site:siemens-ag-karlsruhe,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-karlsruhe,sector:electrical,makes,,,,"process controls, industrial computers and networks",Csiloc
+site:siemens-ag-karlsruhe,state:BW,located_in,,,,,Csiloc
+site:siemens-ag-chemnitz,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-chemnitz,sector:electrical,makes,,,,control cabinets for machines (WKC),Csiloc
+site:siemens-ag-chemnitz,state:SN,located_in,,,,,Csiloc
+site:siemens-ag-cham,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-cham,sector:electrical,makes,,,,switchgear for motors,Csiloc
+site:siemens-ag-cham,state:BY,located_in,,,,,Csiloc
+site:siemens-ag-regensburg,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-regensburg,sector:electrical,makes,,,,"fuses, sockets, circuit breakers",Csiloc
+site:siemens-ag-regensburg,state:BY,located_in,,,,,Csiloc
+site:siemens-ag-berlin,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-berlin,sector:electrical,makes,,,,medium-voltage switchgear and components,Csiloc
+site:siemens-ag-berlin,state:BE,located_in,,,,,Csiloc
+site:siemens-ag-frankfurt-am-main,org:siemens-ag,site_of,,,,,Csiffm
+site:siemens-ag-frankfurt-am-main,sector:electrical,makes,,,,medium-voltage switchgear,Csiffm
+site:siemens-ag-frankfurt-am-main,state:HE,located_in,,,,,Csiffm
+site:siemens-ag-offenbach-am-main,org:siemens-ag,site_of,,,,,Csiffm
+site:siemens-ag-offenbach-am-main,sector:electrical,makes,,,,pre-assembly for switchgear (from spring 2027),Csiffm
+site:siemens-ag-offenbach-am-main,state:HE,located_in,,,,,Csiffm
+site:siemens-ag-leipzig,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-leipzig,sector:electrical,makes,,,,low-voltage switchboards,Csiloc
+site:siemens-ag-leipzig,state:SN,located_in,,,,,Csiloc
+site:siemens-ag-bad-neustadt-an-der-saale,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-bad-neustadt-an-der-saale,sector:electrical,makes,,,,servo motors,Csiloc
+site:siemens-ag-bad-neustadt-an-der-saale,state:BY,located_in,,,,,Csiloc
+site:siemens-ag-veitsbronn,org:siemens-ag,site_of,,,,,Csiloc
+site:siemens-ag-veitsbronn,sector:electrical,makes,,,,production site,Csiloc
+site:siemens-ag-veitsbronn,state:BY,located_in,,,,,Csiloc
+site:siemens-ag-zug,org:siemens-ag,site_of,,,,,Cwiki_siemens
+site:siemens-ag-zug,sector:electrical,makes,,,,building automation,Cwiki_siemens
+site:siemens-mobility-krefeld,org:siemens-mobility,site_of,,,,,Csiloc
+site:siemens-mobility-krefeld,sector:rail,makes,,,,"high-speed and regional trains, ICE 3neo",Csiloc
+site:siemens-mobility-krefeld,state:NW,located_in,,,,,Csiloc
+site:siemens-mobility-muenchen-allach,org:siemens-mobility,site_of,,,,,Csiloc
+site:siemens-mobility-muenchen-allach,sector:rail,makes,,,,"locomotives (Vectron), service",Csiloc
+site:siemens-mobility-muenchen-allach,state:BY,located_in,,,,,Csiloc
+site:siemens-mobility-braunschweig,org:siemens-mobility,site_of,,,,,Csiloc
+site:siemens-mobility-braunschweig,sector:rail,makes,,,,signalling and signal boxes,Csiloc
+site:siemens-mobility-braunschweig,state:NI,located_in,,,,,Csiloc
+site:siemens-mobility-berlin,org:siemens-mobility,site_of,,,,,Cwiki_siemens-mobility
+site:siemens-mobility-berlin,sector:rail,makes,,,,"signal technology, components",Cwiki_siemens-mobility
+site:siemens-mobility-berlin,state:BE,located_in,,,,,Cwiki_siemens-mobility
+site:siemens-mobility-penig,org:siemens-mobility,site_of,,,,,Csiloc
+site:siemens-mobility-penig,sector:rail,makes,,,,gears for trains (Siemens Traction Gears),Csiloc
+site:siemens-mobility-penig,state:SN,located_in,,,,,Csiloc
+site:siemens-mobility-wegberg-wildenrath,org:siemens-mobility,site_of,,,,,Csiloc
+site:siemens-mobility-wegberg-wildenrath,sector:rail,makes,,,,test centre for trains,Csiloc
+site:siemens-mobility-wegberg-wildenrath,state:NW,located_in,,,,,Csiloc
+site:siemens-mobility-wien,org:siemens-mobility,site_of,,,,,Cwiki_siemens-mobility
+site:siemens-mobility-wien,sector:rail,makes,,,,"metro cars, passenger coaches",Cwiki_siemens-mobility
+site:siemens-mobility-graz,org:siemens-mobility,site_of,,,,,Cwiki_siemens-mobility
+site:siemens-mobility-graz,sector:rail,makes,,,,bogies,Cwiki_siemens-mobility
+site:siemens-mobility-goole,org:siemens-mobility,site_of,,,,,Cwiki_siemens-mobility
+site:siemens-mobility-goole,sector:rail,makes,,,,metro trains,Cwiki_siemens-mobility
+site:siemens-energy-de-berlin,org:siemens-energy-de,site_of,,,,,Cprtr
+site:siemens-energy-de-berlin,sector:electrical,makes,,,,"gas turbines (Huttenstraße), high-voltage switchgear, electrolysers",Cprtr
+site:siemens-energy-de-berlin,state:BE,located_in,,,,,Cprtr
+site:siemens-energy-de-muelheim-an-der-ruhr,org:siemens-energy-de,site_of,,,,,Cwiki_siemens-energy
+site:siemens-energy-de-muelheim-an-der-ruhr,sector:electrical,makes,,,,"large steam turbines, generators",Cwiki_siemens-energy
+site:siemens-energy-de-muelheim-an-der-ruhr,state:NW,located_in,,,,,Cwiki_siemens-energy
+site:siemens-energy-de-erfurt,org:siemens-energy-de,site_of,,,,,Csecio
+site:siemens-energy-de-erfurt,sector:electrical,makes,,,,generators,Csecio
+site:siemens-energy-de-erfurt,state:TH,located_in,,,,,Csecio
+site:siemens-energy-de-goerlitz,org:siemens-energy-de,site_of,,,,,Csecio
+site:siemens-energy-de-goerlitz,sector:electrical,makes,,,,industrial steam turbines,Csecio
+site:siemens-energy-de-goerlitz,state:SN,located_in,,,,,Csecio
+site:siemens-energy-de-duisburg,org:siemens-energy-de,site_of,,,,,Csecio
+site:siemens-energy-de-duisburg,sector:electrical,makes,,,,compressors,Csecio
+site:siemens-energy-de-duisburg,state:NW,located_in,,,,,Csecio
+site:siemens-energy-de-nuernberg,org:siemens-energy-de,site_of,,,,,Cwiki_siemens-energy
+site:siemens-energy-de-nuernberg,sector:electrical,makes,,,,transformers,Cwiki_siemens-energy
+site:siemens-energy-de-nuernberg,state:BY,located_in,,,,,Cwiki_siemens-energy
+site:siemens-energy-de-dresden,org:siemens-energy-de,site_of,,,,,Cwtown
+site:siemens-energy-de-dresden,sector:electrical,makes,,,,transformers,Cwtown
+site:siemens-energy-de-dresden,state:SN,located_in,,,,,Cwtown
+site:siemens-energy-de-weiz,org:siemens-energy-de,site_of,,,,,Cwtown
+site:siemens-energy-de-weiz,sector:electrical,makes,,,,transformers,Cwtown
+site:siemens-gamesa-cuxhaven,org:siemens-gamesa,site_of,,,,,Cwtown
+site:siemens-gamesa-cuxhaven,sector:electrical,makes,,,,nacelles for offshore wind turbines,Cwtown
+site:siemens-gamesa-cuxhaven,state:NI,located_in,,,,,Cwtown
+site:siemens-healthineers-ag-erlangen,org:siemens-healthineers-ag,site_of,,,,,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-erlangen,sector:medical,makes,,,,"magnetic resonance magnets and electronics, X-ray tubes",Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-erlangen,state:BY,located_in,,,,,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-forchheim,org:siemens-healthineers-ag,site_of,,,,,Cprtr
+site:siemens-healthineers-ag-forchheim,sector:medical,makes,,,,"computed tomography, X-ray systems, crystals for detectors",Cprtr
+site:siemens-healthineers-ag-forchheim,state:BY,located_in,,,,,Cprtr
+site:siemens-healthineers-ag-kemnath,org:siemens-healthineers-ag,site_of,,,,,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-kemnath,sector:medical,makes,,,,components for imaging systems,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-kemnath,state:BY,located_in,,,,,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-rudolstadt,org:siemens-healthineers-ag,site_of,,,,,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-rudolstadt,sector:medical,makes,,,,X-ray tubes and parts,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-rudolstadt,state:TH,located_in,,,,,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-marburg,org:siemens-healthineers-ag,site_of,,,,,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-marburg,sector:medical,makes,,,,laboratory reagents,Cwiki_siemens-healthineers
+site:siemens-healthineers-ag-marburg,state:HE,located_in,,,,,Cwiki_siemens-healthineers
+site:trumpf-ditzingen,org:trumpf,site_of,,,,,Cwiki_trumpf
+site:trumpf-ditzingen,sector:machinery,makes,,,,"laser cutting machines, laser amplifiers for chip making; head office",Cwiki_trumpf
+site:trumpf-ditzingen,state:BW,located_in,,,,,Cwiki_trumpf
+site:trumpf-gerlingen,org:trumpf,site_of,,,,,Cwtown
+site:trumpf-gerlingen,sector:machinery,makes,,,,"punching machines, tools",Cwtown
+site:trumpf-gerlingen,state:BW,located_in,,,,,Cwtown
+site:trumpf-schramberg,org:trumpf,site_of,,,,,Cwtown
+site:trumpf-schramberg,sector:machinery,makes,,,,solid-state lasers,Cwtown
+site:trumpf-schramberg,state:BW,located_in,,,,,Cwtown
+site:trumpf-hettingen,org:trumpf,site_of,,,,,Cwiki_trumpf
+site:trumpf-hettingen,sector:machinery,makes,,,,parts and tools,Cwiki_trumpf
+site:trumpf-hettingen,state:BW,located_in,,,,,Cwiki_trumpf
+site:trumpf-freiburg-im-breisgau,org:trumpf,site_of,,,,,Cwiki_trumpf
+site:trumpf-freiburg-im-breisgau,sector:machinery,makes,,,,radio-frequency generators,Cwiki_trumpf
+site:trumpf-freiburg-im-breisgau,state:BW,located_in,,,,,Cwiki_trumpf
+site:trumpf-gruesch,org:trumpf,site_of,,,,,Cwiki_trumpf
+site:trumpf-gruesch,sector:machinery,makes,,,,"laser machines, power tools",Cwiki_trumpf
+site:dmg-mori-ag-bielefeld,org:dmg-mori-ag,site_of,,,,,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-bielefeld,sector:machinery,makes,,,,lathes; head office,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-bielefeld,state:NW,located_in,,,,,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-pfronten,org:dmg-mori-ag,site_of,,,,,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-pfronten,sector:machinery,makes,,,,milling machines,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-pfronten,state:BY,located_in,,,,,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-seebach,org:dmg-mori-ag,site_of,,,,,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-seebach,sector:machinery,makes,,,,milling machines,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-seebach,state:TH,located_in,,,,,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-pleszew,org:dmg-mori-ag,site_of,,,,,Cwiki_dmg-mori-aktiengesellschaft
+site:dmg-mori-ag-pleszew,sector:machinery,makes,,,,machine parts and lathes,Cwiki_dmg-mori-aktiengesellschaft
+site:kuka-ag-augsburg,org:kuka-ag,site_of,,,,,Cwiki_kuka
+site:kuka-ag-augsburg,sector:machinery,makes,,,,industrial robots; head office,Cwiki_kuka
+site:kuka-ag-augsburg,state:BY,located_in,,,,,Cwiki_kuka
+site:kuka-ag-obernburg-am-main,org:kuka-ag,site_of,,,,,Cwiki_kuka
+site:kuka-ag-obernburg-am-main,sector:machinery,makes,,,,automation systems,Cwiki_kuka
+site:kuka-ag-obernburg-am-main,state:BY,located_in,,,,,Cwiki_kuka
+site:kuka-ag-bremen,org:kuka-ag,site_of,,,,,Cwiki_kuka
+site:kuka-ag-bremen,sector:machinery,makes,,,,production lines,Cwiki_kuka
+site:kuka-ag-bremen,state:HB,located_in,,,,,Cwiki_kuka
+site:festo-ag-esslingen-am-neckar,org:festo-ag,site_of,,,,,Cwiki_festo
+site:festo-ag-esslingen-am-neckar,sector:machinery,makes,,,,pneumatics; head office,Cwiki_festo
+site:festo-ag-esslingen-am-neckar,state:BW,located_in,,,,,Cwiki_festo
+site:festo-ag-ostfildern,org:festo-ag,site_of,,,,,Cwiki_festo
+site:festo-ag-ostfildern,sector:machinery,makes,,,,"valves, electronics",Cwiki_festo
+site:festo-ag-ostfildern,state:BW,located_in,,,,,Cwiki_festo
+site:festo-ag-sankt-ingbert,org:festo-ag,site_of,,,,,Cwtown
+site:festo-ag-sankt-ingbert,sector:machinery,makes,,,,"cylinders, valves, global production centre",Cwtown
+site:festo-ag-sankt-ingbert,state:SL,located_in,,,,,Cwtown
+site:liebherr-group-biberach-an-der-riss,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-biberach-an-der-riss,sector:machinery,makes,,,,"tower cranes, gearboxes, components",Cwiki_liebherr
+site:liebherr-group-biberach-an-der-riss,state:BW,located_in,,,,,Cwiki_liebherr
+site:liebherr-group-ehingen,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-ehingen,sector:machinery,makes,,,,mobile cranes,Cwiki_liebherr
+site:liebherr-group-ehingen,state:BW,located_in,,,,,Cwiki_liebherr
+site:liebherr-group-kirchdorf-an-der-iller,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-kirchdorf-an-der-iller,sector:machinery,makes,,,,excavators,Cwiki_liebherr
+site:liebherr-group-kirchdorf-an-der-iller,state:BW,located_in,,,,,Cwiki_liebherr
+site:liebherr-group-ochsenhausen,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-ochsenhausen,sector:machinery,makes,,,,refrigerators,Cwiki_liebherr
+site:liebherr-group-ochsenhausen,state:BW,located_in,,,,,Cwiki_liebherr
+site:liebherr-group-bad-schussenried,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-bad-schussenried,sector:machinery,makes,,,,concrete mixers,Cwiki_liebherr
+site:liebherr-group-bad-schussenried,state:BW,located_in,,,,,Cwiki_liebherr
+site:liebherr-group-kempten,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-kempten,sector:machinery,makes,,,,gear-cutting machines and automation,Cwiki_liebherr
+site:liebherr-group-kempten,state:BY,located_in,,,,,Cwiki_liebherr
+site:liebherr-group-lindenberg-im-allgaeu,org:liebherr-group,site_of,,,,,Cprtr
+site:liebherr-group-lindenberg-im-allgaeu,sector:machinery,makes,,,,aircraft landing gear and flight controls,Cprtr
+site:liebherr-group-lindenberg-im-allgaeu,state:BY,located_in,,,,,Cprtr
+site:liebherr-group-rostock,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-rostock,sector:machinery,makes,,,,ship and harbour cranes,Cwiki_liebherr
+site:liebherr-group-rostock,state:MV,located_in,,,,,Cwiki_liebherr
+site:liebherr-group-ettlingen,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-ettlingen,sector:machinery,makes,,,,machine tools,Cwiki_liebherr
+site:liebherr-group-ettlingen,state:BW,located_in,,,,,Cwiki_liebherr
+site:liebherr-group-bischofshofen,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-bischofshofen,sector:machinery,makes,,,,wheel loaders,Cwiki_liebherr
+site:liebherr-group-telfs,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-telfs,sector:machinery,makes,,,,crawler tractors,Cwiki_liebherr
+site:liebherr-group-nenzing,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-nenzing,sector:machinery,makes,,,,crawler cranes,Cwiki_liebherr
+site:liebherr-group-lienz,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-lienz,sector:machinery,makes,,,,refrigerators,Cwiki_liebherr
+site:liebherr-group-bulle,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-bulle,sector:machinery,makes,,,,"diesel engines, hydraulics",Cwiki_liebherr
+site:liebherr-group-colmar,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-colmar,sector:machinery,makes,,,,mining excavators,Cwiki_liebherr
+site:liebherr-group-toulouse,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-toulouse,sector:machinery,makes,,,,aircraft air systems,Cwiki_liebherr
+site:liebherr-group-killarney,org:liebherr-group,site_of,,,,,Cwiki_liebherr
+site:liebherr-group-killarney,sector:machinery,makes,,,,container cranes,Cwiki_liebherr
+site:voith-group-heidenheim-an-der-brenz,org:voith-group,site_of,,,,,Cprtr
+site:voith-group-heidenheim-an-der-brenz,sector:machinery,makes,,,,"paper machines, water turbines, drives",Cprtr
+site:voith-group-heidenheim-an-der-brenz,state:BW,located_in,,,,,Cprtr
+site:voith-group-crailsheim,org:voith-group,site_of,,,,,Cwiki_voith
+site:voith-group-crailsheim,sector:machinery,makes,,,,"couplings, fluid drives",Cwiki_voith
+site:voith-group-crailsheim,state:BW,located_in,,,,,Cwiki_voith
+site:voith-group-salzgitter,org:voith-group,site_of,,,,,Cwtown
+site:voith-group-salzgitter,sector:machinery,makes,,,,train couplings,Cwtown
+site:voith-group-salzgitter,state:NI,located_in,,,,,Cwtown
+site:voith-group-garching,org:voith-group,site_of,,,,,Cwiki_voith
+site:voith-group-garching,sector:machinery,makes,,,,drives,Cwiki_voith
+site:voith-group-garching,state:BY,located_in,,,,,Cwiki_voith
+site:voith-group-sankt-poelten,org:voith-group,site_of,,,,,Cwiki_voith
+site:voith-group-sankt-poelten,sector:machinery,makes,,,,"water turbines, parts for paper machines",Cwiki_voith
+site:krones-ag-neutraubling,org:krones-ag,site_of,,,,,Cprtr
+site:krones-ag-neutraubling,sector:machinery,makes,,,,bottling and labelling machines; head office,Cprtr
+site:krones-ag-neutraubling,state:BY,located_in,,,,,Cprtr
+site:krones-ag-nittenau,org:krones-ag,site_of,,,,,Cwiki_krones
+site:krones-ag-nittenau,sector:machinery,makes,,,,"stainless-steel units, parts",Cwiki_krones
+site:krones-ag-nittenau,state:BY,located_in,,,,,Cwiki_krones
+site:krones-ag-rosenheim,org:krones-ag,site_of,,,,,Cwiki_krones
+site:krones-ag-rosenheim,sector:machinery,makes,,,,blow-moulding and packing machines,Cwiki_krones
+site:krones-ag-rosenheim,state:BY,located_in,,,,,Cwiki_krones
+site:krones-ag-freising,org:krones-ag,site_of,,,,,Cwiki_krones
+site:krones-ag-freising,sector:machinery,makes,,,,brewing technology,Cwiki_krones
+site:krones-ag-freising,state:BY,located_in,,,,,Cwiki_krones
+site:krones-ag-flensburg,org:krones-ag,site_of,,,,,Cwiki_krones
+site:krones-ag-flensburg,sector:machinery,makes,,,,bottle washers and pasteurisers,Cwiki_krones
+site:krones-ag-flensburg,state:SH,located_in,,,,,Cwiki_krones
+site:krones-ag-debrecen,org:krones-ag,site_of,,,,,Cwtown
+site:krones-ag-debrecen,sector:machinery,makes,,,,machine parts,Cwtown
+site:claas-group-harsewinkel,org:claas-group,site_of,,,,,Cwiki_claas
+site:claas-group-harsewinkel,sector:machinery,makes,,,,"combine harvesters, forage harvesters; head office",Cwiki_claas
+site:claas-group-harsewinkel,state:NW,located_in,,,,,Cwiki_claas
+site:claas-group-bad-saulgau,org:claas-group,site_of,,,,,Cprtr
+site:claas-group-bad-saulgau,sector:machinery,makes,,,,hay machines,Cprtr
+site:claas-group-bad-saulgau,state:BW,located_in,,,,,Cprtr
+site:claas-group-paderborn,org:claas-group,site_of,,,,,Cwiki_claas
+site:claas-group-paderborn,sector:machinery,makes,,,,drives and hydraulics,Cwiki_claas
+site:claas-group-paderborn,state:NW,located_in,,,,,Cwiki_claas
+site:claas-group-le-mans,org:claas-group,site_of,,,,,Cwiki_claas
+site:claas-group-le-mans,sector:machinery,makes,,,,tractors,Cwiki_claas
+site:claas-group-metz,org:claas-group,site_of,,,,,Cwiki_claas
+site:claas-group-metz,sector:machinery,makes,,,,balers,Cwiki_claas
+site:claas-group-toeroekszentmiklos,org:claas-group,site_of,,,,,Cwiki_claas
+site:claas-group-toeroekszentmiklos,sector:machinery,makes,,,,cutting headers,Cwiki_claas
+site:stihl-group-waiblingen,org:stihl-group,site_of,,,,,Cwiki_stihl
+site:stihl-group-waiblingen,sector:machinery,makes,,,,chainsaws; head office,Cwiki_stihl
+site:stihl-group-waiblingen,state:BW,located_in,,,,,Cwiki_stihl
+site:stihl-group-pruem,org:stihl-group,site_of,,,,,Cwtown
+site:stihl-group-pruem,sector:machinery,makes,,,,"cutting tools, magnesium castings",Cwtown
+site:stihl-group-pruem,state:RP,located_in,,,,,Cwtown
+site:stihl-group-weinsheim,org:stihl-group,site_of,,,,,Cprtr
+site:stihl-group-weinsheim,sector:machinery,makes,,,,magnesium castings,Cprtr
+site:stihl-group-weinsheim,state:RP,located_in,,,,,Cprtr
+site:stihl-group-wil,org:stihl-group,site_of,,,,,Cwiki_stihl
+site:stihl-group-wil,sector:machinery,makes,,,,saw chains,Cwiki_stihl
+site:stihl-group-langkampfen,org:stihl-group,site_of,,,,,Cwtown
+site:stihl-group-langkampfen,sector:machinery,makes,,,,garden machines,Cwtown
+site:stihl-group-oradea,org:stihl-group,site_of,,,,,Cwiki_stihl
+site:stihl-group-oradea,sector:machinery,makes,,,,battery tools,Cwiki_stihl
+site:kaercher-winnenden,org:kaercher,site_of,,,,,Cwiki_kaercher
+site:kaercher-winnenden,sector:machinery,makes,,,,pressure washers; head office,Cwiki_kaercher
+site:kaercher-winnenden,state:BW,located_in,,,,,Cwiki_kaercher
+site:kaercher-obersontheim,org:kaercher,site_of,,,,,Cwtown
+site:kaercher-obersontheim,sector:machinery,makes,,,,"pressure washers, vacuum cleaners",Cwtown
+site:kaercher-obersontheim,state:BW,located_in,,,,,Cwtown
+site:sew-eurodrive-bruchsal,org:sew-eurodrive,site_of,,,,,Cwiki_sew-eurodrive
+site:sew-eurodrive-bruchsal,sector:machinery,makes,,,,"gearmotors, drive electronics; head office",Cwiki_sew-eurodrive
+site:sew-eurodrive-bruchsal,state:BW,located_in,,,,,Cwiki_sew-eurodrive
+site:sew-eurodrive-graben-neudorf,org:sew-eurodrive,site_of,,,,,Cwiki_sew-eurodrive
+site:sew-eurodrive-graben-neudorf,sector:machinery,makes,,,,gearmotors,Cwiki_sew-eurodrive
+site:sew-eurodrive-graben-neudorf,state:BW,located_in,,,,,Cwiki_sew-eurodrive
+site:phoenix-contact-blomberg,org:phoenix-contact,site_of,,,,,Cwiki_phoenix-contact
+site:phoenix-contact-blomberg,sector:electrical,makes,,,,"terminal blocks, connectors; head office",Cwiki_phoenix-contact
+site:phoenix-contact-blomberg,state:NW,located_in,,,,,Cwiki_phoenix-contact
+site:phoenix-contact-bad-pyrmont,org:phoenix-contact,site_of,,,,,Cwtown
+site:phoenix-contact-bad-pyrmont,sector:electrical,makes,,,,"electronics, power supplies",Cwtown
+site:phoenix-contact-bad-pyrmont,state:NI,located_in,,,,,Cwtown
+site:harting-espelkamp,org:harting,site_of,,,,,Cprtr
+site:harting-espelkamp,sector:electrical,makes,,,,industrial connectors; head office,Cprtr
+site:harting-espelkamp,state:NW,located_in,,,,,Cprtr
+site:harting-rahden,org:harting,site_of,,,,,Cwtown
+site:harting-rahden,sector:electrical,makes,,,,connector parts,Cwtown
+site:harting-rahden,state:NW,located_in,,,,,Cwtown
+site:weidmueller-detmold,org:weidmueller,site_of,,,,,Cprtr
+site:weidmueller-detmold,sector:electrical,makes,,,,connection technology; head office,Cprtr
+site:weidmueller-detmold,state:NW,located_in,,,,,Cprtr
+site:weidmueller-wutha-farnroda,org:weidmueller,site_of,,,,,Cwtown
+site:weidmueller-wutha-farnroda,sector:electrical,makes,,,,logistics and parts,Cwtown
+site:weidmueller-wutha-farnroda,state:TH,located_in,,,,,Cwtown
+site:beckhoff-verl,org:beckhoff,site_of,,,,,Cwiki_beckhoff-automation
+site:beckhoff-verl,sector:electrical,makes,,,,PC-based machine controls; head office,Cwiki_beckhoff-automation
+site:beckhoff-verl,state:NW,located_in,,,,,Cwiki_beckhoff-automation
+site:wago-minden,org:wago,site_of,,,,,Cwiki_wago
+site:wago-minden,sector:electrical,makes,,,,"spring terminals, controllers; head office",Cwiki_wago
+site:wago-minden,state:NW,located_in,,,,,Cwiki_wago
+site:wago-sondershausen,org:wago,site_of,,,,,Cwiki_wago
+site:wago-sondershausen,sector:electrical,makes,,,,terminals and connectors,Cwiki_wago
+site:wago-sondershausen,state:TH,located_in,,,,,Cwiki_wago
+site:miele-cie-guetersloh,org:miele-cie,site_of,,,,,Cprtr
+site:miele-cie-guetersloh,sector:appliances,makes,,,,"washing machines, dryers; head office",Cprtr
+site:miele-cie-guetersloh,state:NW,located_in,,,,,Cprtr
+site:miele-cie-bielefeld,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-bielefeld,sector:appliances,makes,,,,"dishwashers, vacuum cleaners",Cwiki_miele
+site:miele-cie-bielefeld,state:NW,located_in,,,,,Cwiki_miele
+site:miele-cie-buende,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-buende,sector:appliances,makes,,,,"hobs, steam ovens",Cwiki_miele
+site:miele-cie-buende,state:NW,located_in,,,,,Cwiki_miele
+site:miele-cie-lehrte,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-lehrte,sector:appliances,makes,,,,laundry and professional machines,Cwiki_miele
+site:miele-cie-lehrte,state:NI,located_in,,,,,Cwiki_miele
+site:miele-cie-oelde,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-oelde,sector:appliances,makes,,,,ovens,Cwiki_miele
+site:miele-cie-oelde,state:NW,located_in,,,,,Cwiki_miele
+site:miele-cie-arnsberg,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-arnsberg,sector:appliances,makes,,,,cooker hoods,Cwiki_miele
+site:miele-cie-arnsberg,state:NW,located_in,,,,,Cwiki_miele
+site:miele-cie-warendorf,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-warendorf,sector:appliances,makes,,,,plastic parts,Cwiki_miele
+site:miele-cie-warendorf,state:NW,located_in,,,,,Cwiki_miele
+site:miele-cie-euskirchen,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-euskirchen,sector:appliances,makes,,,,electric motors,Cwiki_miele
+site:miele-cie-euskirchen,state:NW,located_in,,,,,Cwiki_miele
+site:miele-cie-buermoos,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-buermoos,sector:appliances,makes,,,,professional disinfection machines,Cwiki_miele
+site:miele-cie-unicov,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-unicov,sector:appliances,makes,,,,"washing machines, dishwashers",Cwiki_miele
+site:miele-cie-brasov,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-brasov,sector:appliances,makes,,,,electronics,Cwiki_miele
+site:miele-cie-ksawerow,org:miele-cie,site_of,,,,,Cwiki_miele
+site:miele-cie-ksawerow,sector:appliances,makes,,,,washing machines,Cwiki_miele
+site:basf-se-ludwigshafen-am-rhein,org:basf-se,site_of,,,,,Cbasf
+site:basf-se-ludwigshafen-am-rhein,sector:chemicals,makes,,,,"about 200 linked plants: basic chemicals, plastics, vitamins",Cbasf
+site:basf-se-ludwigshafen-am-rhein,state:RP,located_in,,,,,Cbasf
+site:basf-se-schwarzheide,org:basf-se,site_of,,,,,Cprtr
+site:basf-se-schwarzheide,sector:chemicals,makes,,,,"plastics, battery materials",Cprtr
+site:basf-se-schwarzheide,state:BB,located_in,,,,,Cprtr
+site:basf-se-muenster,org:basf-se,site_of,,,,,Cprtr
+site:basf-se-muenster,sector:chemicals,makes,,,,coatings,Cprtr
+site:basf-se-muenster,state:NW,located_in,,,,,Cprtr
+site:basf-se-lemfoerde,org:basf-se,site_of,,,,,Cprtr
+site:basf-se-lemfoerde,sector:chemicals,makes,,,,polyurethanes,Cprtr
+site:basf-se-lemfoerde,state:NI,located_in,,,,,Cprtr
+site:basf-se-nienburg-weser,org:basf-se,site_of,,,,,Cprtr
+site:basf-se-nienburg-weser,sector:chemicals,makes,,,,catalysts,Cprtr
+site:basf-se-nienburg-weser,state:NI,located_in,,,,,Cprtr
+site:basf-se-duesseldorf,org:basf-se,site_of,,,,,Cprtr
+site:basf-se-duesseldorf,sector:chemicals,makes,,,,ingredients for care products,Cprtr
+site:basf-se-duesseldorf,state:NW,located_in,,,,,Cprtr
+site:basf-se-trostberg,org:basf-se,site_of,,,,,Cprtr
+site:basf-se-trostberg,sector:chemicals,makes,,,,additives,Cprtr
+site:basf-se-trostberg,state:BY,located_in,,,,,Cprtr
+site:basf-se-lampertheim,org:basf-se,site_of,,,,,Cprtr
+site:basf-se-lampertheim,sector:chemicals,makes,,,,plastic additives,Cprtr
+site:basf-se-lampertheim,state:HE,located_in,,,,,Cprtr
+site:basf-se-antwerpen,org:basf-se,site_of,,,,,Cwiki_basf
+site:basf-se-antwerpen,sector:chemicals,makes,,,,second linked chemical site,Cwiki_basf
+site:basf-se-tarragona,org:basf-se,site_of,,,,,Cwiki_basf
+site:basf-se-tarragona,sector:chemicals,makes,,,,"propylene, plastics",Cwiki_basf
+site:bayer-ag-leverkusen,org:bayer-ag,site_of,,,,,Cwiki_bayer-ag
+site:bayer-ag-leverkusen,sector:pharmaceuticals,makes,,,,medicines; head office,Cwiki_bayer-ag
+site:bayer-ag-leverkusen,state:NW,located_in,,,,,Cwiki_bayer-ag
+site:bayer-ag-wuppertal,org:bayer-ag,site_of,,,,,Cprtr
+site:bayer-ag-wuppertal,sector:pharmaceuticals,makes,,,,active ingredients for medicines,Cprtr
+site:bayer-ag-wuppertal,state:NW,located_in,,,,,Cprtr
+site:bayer-ag-berlin,org:bayer-ag,site_of,,,,,Cwiki_bayer-ag
+site:bayer-ag-berlin,sector:pharmaceuticals,makes,,,,"medicines, contrast agents, research",Cwiki_bayer-ag
+site:bayer-ag-berlin,state:BE,located_in,,,,,Cwiki_bayer-ag
+site:bayer-ag-bergkamen,org:bayer-ag,site_of,,,,,Cprtr
+site:bayer-ag-bergkamen,sector:pharmaceuticals,makes,,,,"active ingredients: hormones, contrast agents",Cprtr
+site:bayer-ag-bergkamen,state:NW,located_in,,,,,Cprtr
+site:bayer-ag-bitterfeld-wolfen,org:bayer-ag,site_of,,,,,Cwiki_bayer-ag
+site:bayer-ag-bitterfeld-wolfen,sector:pharmaceuticals,makes,,,,aspirin and other tablets,Cwiki_bayer-ag
+site:bayer-ag-bitterfeld-wolfen,state:ST,located_in,,,,,Cwiki_bayer-ag
+site:bayer-ag-weimar,org:bayer-ag,site_of,,,,,Cwiki_bayer-ag
+site:bayer-ag-weimar,sector:pharmaceuticals,makes,,,,hormone tablets,Cwiki_bayer-ag
+site:bayer-ag-weimar,state:TH,located_in,,,,,Cwiki_bayer-ag
+site:bayer-ag-grenzach-wyhlen,org:bayer-ag,site_of,,,,,Cwiki_bayer-ag
+site:bayer-ag-grenzach-wyhlen,sector:pharmaceuticals,makes,,,,creams and ointments,Cwiki_bayer-ag
+site:bayer-ag-grenzach-wyhlen,state:BW,located_in,,,,,Cwiki_bayer-ag
+site:bayer-ag-dormagen,org:bayer-ag,site_of,,,,,Cprtr
+site:bayer-ag-dormagen,sector:pharmaceuticals,makes,,,,crop protection,Cprtr
+site:bayer-ag-dormagen,state:NW,located_in,,,,,Cprtr
+site:bayer-ag-frankfurt-am-main,org:bayer-ag,site_of,,,,,Cprtr
+site:bayer-ag-frankfurt-am-main,sector:pharmaceuticals,makes,,,,crop protection (to close by 2028),Cprtr
+site:bayer-ag-frankfurt-am-main,state:HE,located_in,,,,,Cprtr
+site:bayer-ag-huerth,org:bayer-ag,site_of,,,,,Cprtr
+site:bayer-ag-huerth,sector:pharmaceuticals,makes,,,,glufosinate precursors (Knapsack),Cprtr
+site:bayer-ag-huerth,state:NW,located_in,,,,,Cprtr
+site:evonik-marl,org:evonik,site_of,,,,,Cprtr
+site:evonik-marl,sector:chemicals,makes,,,,"largest Evonik site: about 100 plants, polyamide 12",Cprtr
+site:evonik-marl,state:NW,located_in,,,,,Cprtr
+site:evonik-wesseling,org:evonik,site_of,,,,,Cprtr
+site:evonik-wesseling,sector:chemicals,makes,,,,"silica, feed additives",Cprtr
+site:evonik-wesseling,state:NW,located_in,,,,,Cprtr
+site:evonik-hanau,org:evonik,site_of,,,,,Cprtr
+site:evonik-hanau,sector:chemicals,makes,,,,"catalysts, silica",Cprtr
+site:evonik-hanau,state:HE,located_in,,,,,Cprtr
+site:evonik-rheinfelden,org:evonik,site_of,,,,,Cprtr
+site:evonik-rheinfelden,sector:chemicals,makes,,,,"silica, silanes",Cprtr
+site:evonik-rheinfelden,state:BW,located_in,,,,,Cprtr
+site:evonik-essen,org:evonik,site_of,,,,,Cprtr
+site:evonik-essen,sector:chemicals,makes,,,,"surfactants, silicones; head office",Cprtr
+site:evonik-essen,state:NW,located_in,,,,,Cprtr
+site:evonik-krefeld,org:evonik,site_of,,,,,Cprtr
+site:evonik-krefeld,sector:chemicals,makes,,,,superabsorbers,Cprtr
+site:evonik-krefeld,state:NW,located_in,,,,,Cprtr
+site:evonik-darmstadt,org:evonik,site_of,,,,,Cprtr
+site:evonik-darmstadt,sector:chemicals,makes,,,,"Plexiglas-related polymers, pharma coatings",Cprtr
+site:evonik-darmstadt,state:HE,located_in,,,,,Cprtr
+site:evonik-steinau-an-der-strasse,org:evonik,site_of,,,,,Cprtr
+site:evonik-steinau-an-der-strasse,sector:chemicals,makes,,,,specialty additives,Cprtr
+site:evonik-steinau-an-der-strasse,state:HE,located_in,,,,,Cprtr
+site:evonik-herne,org:evonik,site_of,,,,,Cprtr
+site:evonik-herne,sector:chemicals,makes,,,,isophorone chemistry,Cprtr
+site:evonik-herne,state:NW,located_in,,,,,Cprtr
+site:evonik-luelsdorf,org:evonik,site_of,,,,,Cprtr
+site:evonik-luelsdorf,sector:chemicals,makes,,,,"alcoholates, chlorine",Cprtr
+site:evonik-luelsdorf,state:NW,located_in,,,,,Cprtr
+site:covestro-ag-leverkusen,org:covestro-ag,site_of,,,,,Cprtr
+site:covestro-ag-leverkusen,sector:chemicals,makes,,,,"polycarbonate, coating materials; head office",Cprtr
+site:covestro-ag-leverkusen,state:NW,located_in,,,,,Cprtr
+site:covestro-ag-dormagen,org:covestro-ag,site_of,,,,,Cprtr
+site:covestro-ag-dormagen,sector:chemicals,makes,,,,"foam precursors, films",Cprtr
+site:covestro-ag-dormagen,state:NW,located_in,,,,,Cprtr
+site:covestro-ag-krefeld-uerdingen,org:covestro-ag,site_of,,,,,Cprtr
+site:covestro-ag-krefeld-uerdingen,sector:chemicals,makes,,,,"polycarbonate, MDI",Cprtr
+site:covestro-ag-krefeld-uerdingen,state:NW,located_in,,,,,Cprtr
+site:covestro-ag-brunsbuettel,org:covestro-ag,site_of,,,,,Cprtr
+site:covestro-ag-brunsbuettel,sector:chemicals,makes,,,,MDI for insulating foams,Cprtr
+site:covestro-ag-brunsbuettel,state:SH,located_in,,,,,Cprtr
+site:covestro-ag-antwerpen,org:covestro-ag,site_of,,,,,Cwiki_covestro
+site:covestro-ag-antwerpen,sector:chemicals,makes,,,,"polycarbonate, aniline",Cwiki_covestro
+site:covestro-ag-tarragona,org:covestro-ag,site_of,,,,,Cwtown
+site:covestro-ag-tarragona,sector:chemicals,makes,,,,"MDI, chlorine",Cwtown
+site:merck-kgaa-darmstadt,org:merck-kgaa,site_of,,,,,Cprtr
+site:merck-kgaa-darmstadt,sector:pharmaceuticals,makes,,,,"medicines, liquid crystals, laboratory products; head office",Cprtr
+site:merck-kgaa-darmstadt,state:HE,located_in,,,,,Cprtr
+site:merck-kgaa-gernsheim,org:merck-kgaa,site_of,,,,,Cprtr
+site:merck-kgaa-gernsheim,sector:pharmaceuticals,makes,,,,pigments,Cprtr
+site:merck-kgaa-gernsheim,state:HE,located_in,,,,,Cprtr
+site:wacker-chemie-burghausen,org:wacker-chemie,site_of,,,,,Cprtr
+site:wacker-chemie-burghausen,sector:chemicals,makes,,,,"polysilicon, silicones, polymers",Cprtr
+site:wacker-chemie-burghausen,state:BY,located_in,,,,,Cprtr
+site:wacker-chemie-nuenchritz,org:wacker-chemie,site_of,,,,,Cprtr
+site:wacker-chemie-nuenchritz,sector:chemicals,makes,,,,"silicones, polysilicon",Cprtr
+site:wacker-chemie-nuenchritz,state:SN,located_in,,,,,Cprtr
+site:wacker-chemie-freiberg,org:wacker-chemie,site_of,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-freiberg,sector:chemicals,makes,,,,silicon wafers (Siltronic),Cwiki_wacker-chemie
+site:wacker-chemie-freiberg,state:SN,located_in,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-koeln,org:wacker-chemie,site_of,,,,,Cprtr
+site:wacker-chemie-koeln,sector:chemicals,makes,,,,dispersions,Cprtr
+site:wacker-chemie-koeln,state:NW,located_in,,,,,Cprtr
+site:wacker-chemie-halle-saale,org:wacker-chemie,site_of,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-halle-saale,sector:chemicals,makes,,,,"biotech products, vaccines",Cwiki_wacker-chemie
+site:wacker-chemie-halle-saale,state:ST,located_in,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-jena,org:wacker-chemie,site_of,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-jena,sector:chemicals,makes,,,,proteins for medicines,Cwiki_wacker-chemie
+site:wacker-chemie-jena,state:TH,located_in,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-stetten,org:wacker-chemie,site_of,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-stetten,sector:chemicals,makes,,,,rock salt,Cwiki_wacker-chemie
+site:wacker-chemie-stetten,state:BW,located_in,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-amsterdam,org:wacker-chemie,site_of,,,,,Cwiki_wacker-chemie
+site:wacker-chemie-amsterdam,sector:chemicals,makes,,,,proteins for medicines,Cwiki_wacker-chemie
+site:lanxess-ag-leverkusen,org:lanxess-ag,site_of,,,,,Cprtr
+site:lanxess-ag-leverkusen,sector:chemicals,makes,,,,"intermediates, additives",Cprtr
+site:lanxess-ag-leverkusen,state:NW,located_in,,,,,Cprtr
+site:lanxess-ag-krefeld-uerdingen,org:lanxess-ag,site_of,,,,,Cprtr
+site:lanxess-ag-krefeld-uerdingen,sector:chemicals,makes,,,,"iron oxide pigments, chromium chemicals",Cprtr
+site:lanxess-ag-krefeld-uerdingen,state:NW,located_in,,,,,Cprtr
+site:lanxess-ag-dormagen,org:lanxess-ag,site_of,,,,,Cprtr
+site:lanxess-ag-dormagen,sector:chemicals,makes,,,,rubber and plant-protection precursors,Cprtr
+site:lanxess-ag-dormagen,state:NW,located_in,,,,,Cprtr
+site:lanxess-ag-mannheim,org:lanxess-ag,site_of,,,,,Cprtr
+site:lanxess-ag-mannheim,sector:chemicals,makes,,,,lubricant additives,Cprtr
+site:lanxess-ag-mannheim,state:BW,located_in,,,,,Cprtr
+site:lanxess-ag-bitterfeld,org:lanxess-ag,site_of,,,,,Cwtown
+site:lanxess-ag-bitterfeld,sector:chemicals,makes,,,,ion exchange resins,Cwtown
+site:lanxess-ag-bitterfeld,state:ST,located_in,,,,,Cwtown
+site:lanxess-ag-brunsbuettel,org:lanxess-ag,site_of,,,,,Cprtr
+site:lanxess-ag-brunsbuettel,sector:chemicals,makes,,,,additives,Cprtr
+site:lanxess-ag-brunsbuettel,state:SH,located_in,,,,,Cprtr
+site:lanxess-ag-koeln,org:lanxess-ag,site_of,,,,,Cwiki_lanxess
+site:lanxess-ag-koeln,sector:chemicals,makes,,,,head office,Cwiki_lanxess
+site:lanxess-ag-koeln,state:NW,located_in,,,,,Cwiki_lanxess
+site:boehringer-ingelheim-am-rhein,org:boehringer,site_of,,,,,Cprtr
+site:boehringer-ingelheim-am-rhein,sector:pharmaceuticals,makes,,,,"medicines, active ingredients; head office",Cprtr
+site:boehringer-ingelheim-am-rhein,state:RP,located_in,,,,,Cprtr
+site:boehringer-biberach-an-der-riss,org:boehringer,site_of,,,,,Cprtr
+site:boehringer-biberach-an-der-riss,sector:pharmaceuticals,makes,,,,"biotech medicines, research",Cprtr
+site:boehringer-biberach-an-der-riss,state:BW,located_in,,,,,Cprtr
+site:boehringer-dortmund,org:boehringer,site_of,,,,,Cwiki_boehringer-ingelheim
+site:boehringer-dortmund,sector:pharmaceuticals,makes,,,,inhalers,Cwiki_boehringer-ingelheim
+site:boehringer-dortmund,state:NW,located_in,,,,,Cwiki_boehringer-ingelheim
+site:boehringer-wien,org:boehringer,site_of,,,,,Cwiki_boehringer-ingelheim
+site:boehringer-wien,sector:pharmaceuticals,makes,,,,"biotech medicines, cancer research",Cwiki_boehringer-ingelheim
+site:henkel-kgaa-duesseldorf,org:henkel-kgaa,site_of,,,,,Cprtr
+site:henkel-kgaa-duesseldorf,sector:chemicals,makes,,,,"detergents, adhesives; head office",Cprtr
+site:henkel-kgaa-duesseldorf,state:NW,located_in,,,,,Cprtr
+site:henkel-kgaa-heidelberg,org:henkel-kgaa,site_of,,,,,Cwtown
+site:henkel-kgaa-heidelberg,sector:chemicals,makes,,,,adhesives,Cwtown
+site:henkel-kgaa-heidelberg,state:BW,located_in,,,,,Cwtown
+site:henkel-kgaa-hannover,org:henkel-kgaa,site_of,,,,,Cprtr
+site:henkel-kgaa-hannover,sector:chemicals,makes,,,,sealants,Cprtr
+site:henkel-kgaa-hannover,state:NI,located_in,,,,,Cprtr
+site:beiersdorf-ag-hamburg,org:beiersdorf-ag,site_of,,,,,Cprtr
+site:beiersdorf-ag-hamburg,sector:consumer,makes,,,,"creams, tesa tapes; head office",Cprtr
+site:beiersdorf-ag-hamburg,state:HH,located_in,,,,,Cprtr
+site:beiersdorf-ag-leipzig,org:beiersdorf-ag,site_of,,,,,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-leipzig,sector:consumer,makes,,,,"deodorants, hair and body care (Seehausen)",Cwiki_beiersdorf-ag
+site:beiersdorf-ag-leipzig,state:SN,located_in,,,,,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-waldheim,org:beiersdorf-ag,site_of,,,,,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-waldheim,sector:consumer,makes,,,,creams,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-waldheim,state:SN,located_in,,,,,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-offenburg,org:beiersdorf-ag,site_of,,,,,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-offenburg,sector:consumer,makes,,,,tesa adhesive tapes,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-offenburg,state:BW,located_in,,,,,Cwiki_beiersdorf-ag
+site:beiersdorf-ag-norderstedt,org:beiersdorf-ag,site_of,,,,,Cprtr
+site:beiersdorf-ag-norderstedt,sector:consumer,makes,,,,tesa head office,Cprtr
+site:beiersdorf-ag-norderstedt,state:SH,located_in,,,,,Cprtr
+site:thyssenkrupp-steel-duisburg,org:thyssenkrupp-steel,site_of,,,,,Cprtr
+site:thyssenkrupp-steel-duisburg,sector:steel,makes,,,,"blast furnaces, steel works, hot rolling",Cprtr
+site:thyssenkrupp-steel-duisburg,state:NW,located_in,,,,,Cprtr
+site:thyssenkrupp-steel-bochum,org:thyssenkrupp-steel,site_of,,,,,Cprtr
+site:thyssenkrupp-steel-bochum,sector:steel,makes,,,,"cold rolling, electrical steel",Cprtr
+site:thyssenkrupp-steel-bochum,state:NW,located_in,,,,,Cprtr
+site:thyssenkrupp-steel-dortmund,org:thyssenkrupp-steel,site_of,,,,,Cprtr
+site:thyssenkrupp-steel-dortmund,sector:steel,makes,,,,"cold rolling, galvanising",Cprtr
+site:thyssenkrupp-steel-dortmund,state:NW,located_in,,,,,Cprtr
+site:thyssenkrupp-steel-andernach,org:thyssenkrupp-steel,site_of,,,,,Cprtr
+site:thyssenkrupp-steel-andernach,sector:steel,makes,,,,tinplate (Rasselstein),Cprtr
+site:thyssenkrupp-steel-andernach,state:RP,located_in,,,,,Cprtr
+site:thyssenkrupp-steel-finnentrop,org:thyssenkrupp-steel,site_of,,,,,Cprtr
+site:thyssenkrupp-steel-finnentrop,sector:steel,makes,,,,galvanising,Cprtr
+site:thyssenkrupp-steel-finnentrop,state:NW,located_in,,,,,Cprtr
+site:thyssenkrupp-steel-hagen,org:thyssenkrupp-steel,site_of,,,,,Cwiki_thyssenkrupp-steel-europe
+site:thyssenkrupp-steel-hagen,sector:steel,makes,,,,medium-wide strip (Hohenlimburg),Cwiki_thyssenkrupp-steel-europe
+site:thyssenkrupp-steel-hagen,state:NW,located_in,,,,,Cwiki_thyssenkrupp-steel-europe
+site:thyssenkrupp-steel-gelsenkirchen,org:thyssenkrupp-steel,site_of,,,,,Cwiki_thyssenkrupp-steel-europe
+site:thyssenkrupp-steel-gelsenkirchen,sector:steel,makes,,,,electrical steel,Cwiki_thyssenkrupp-steel-europe
+site:thyssenkrupp-steel-gelsenkirchen,state:NW,located_in,,,,,Cwiki_thyssenkrupp-steel-europe
+site:tkms-kiel,org:tkms,site_of,,,,,Cprtr
+site:tkms-kiel,sector:defence,makes,,,,submarines,Cprtr
+site:tkms-kiel,state:SH,located_in,,,,,Cprtr
+site:tkms-wismar,org:tkms,site_of,,,,,Cwiki_tkms
+site:tkms-wismar,sector:defence,makes,,,,submarines and surface ships (from the former MV yards),Cwiki_tkms
+site:tkms-wismar,state:MV,located_in,,,,,Cwiki_tkms
+site:tkms-hamburg,org:tkms,site_of,,,,,Cwiki_tkms
+site:tkms-hamburg,sector:defence,makes,,,,ship design,Cwiki_tkms
+site:tkms-hamburg,state:HH,located_in,,,,,Cwiki_tkms
+site:salzgitter-ag-salzgitter,org:salzgitter-ag,site_of,,,,,Cprtr
+site:salzgitter-ag-salzgitter,sector:steel,makes,,,,"blast furnaces, flat steel, hydrogen direct reduction (Salcos)",Cprtr
+site:salzgitter-ag-salzgitter,state:NI,located_in,,,,,Cprtr
+site:salzgitter-ag-peine,org:salzgitter-ag,site_of,,,,,Cprtr
+site:salzgitter-ag-peine,sector:steel,makes,,,,beams from scrap,Cprtr
+site:salzgitter-ag-peine,state:NI,located_in,,,,,Cprtr
+site:salzgitter-ag-ilsenburg,org:salzgitter-ag,site_of,,,,,Cprtr
+site:salzgitter-ag-ilsenburg,sector:steel,makes,,,,heavy plate,Cprtr
+site:salzgitter-ag-ilsenburg,state:ST,located_in,,,,,Cprtr
+site:salzgitter-ag-muelheim-an-der-ruhr,org:salzgitter-ag,site_of,,,,,Cprtr
+site:salzgitter-ag-muelheim-an-der-ruhr,sector:steel,makes,,,,large pipes,Cprtr
+site:salzgitter-ag-muelheim-an-der-ruhr,state:NW,located_in,,,,,Cprtr
+site:salzgitter-ag-zeithain,org:salzgitter-ag,site_of,,,,,Cprtr
+site:salzgitter-ag-zeithain,sector:steel,makes,,,,seamless tubes,Cprtr
+site:salzgitter-ag-zeithain,state:SN,located_in,,,,,Cprtr
+site:salzgitter-ag-hamm,org:salzgitter-ag,site_of,,,,,Cwtown
+site:salzgitter-ag-hamm,sector:steel,makes,,,,precision tubes,Cwtown
+site:salzgitter-ag-hamm,state:NW,located_in,,,,,Cwtown
+site:arcelormittal-de-bremen,org:arcelormittal-de,site_of,,,,,Cprtr
+site:arcelormittal-de-bremen,sector:steel,makes,,,,flat steel,Cprtr
+site:arcelormittal-de-bremen,state:HB,located_in,,,,,Cprtr
+site:arcelormittal-de-eisenhuettenstadt,org:arcelormittal-de,site_of,,,,,Cprtr
+site:arcelormittal-de-eisenhuettenstadt,sector:steel,makes,,,,flat steel,Cprtr
+site:arcelormittal-de-eisenhuettenstadt,state:BB,located_in,,,,,Cprtr
+site:arcelormittal-de-duisburg,org:arcelormittal-de,site_of,,,,,Cprtr
+site:arcelormittal-de-duisburg,sector:steel,makes,,,,wire rod,Cprtr
+site:arcelormittal-de-duisburg,state:NW,located_in,,,,,Cprtr
+site:arcelormittal-de-hamburg,org:arcelormittal-de,site_of,,,,,Cprtr
+site:arcelormittal-de-hamburg,sector:steel,makes,,,,"wire rod, direct reduced iron",Cprtr
+site:arcelormittal-de-hamburg,state:HH,located_in,,,,,Cprtr
+site:saarstahl-group-voelklingen,org:saarstahl-group,site_of,,,,,Cprtr
+site:saarstahl-group-voelklingen,sector:steel,makes,,,,"long products, converters",Cprtr
+site:saarstahl-group-voelklingen,state:SL,located_in,,,,,Cprtr
+site:saarstahl-group-dillingen-saar,org:saarstahl-group,site_of,,,,,Cprtr
+site:saarstahl-group-dillingen-saar,sector:steel,makes,,,,heavy plate,Cprtr
+site:saarstahl-group-dillingen-saar,state:SL,located_in,,,,,Cprtr
+site:saarstahl-group-neunkirchen,org:saarstahl-group,site_of,,,,,Cprtr
+site:saarstahl-group-neunkirchen,sector:steel,makes,,,,wire rod,Cprtr
+site:saarstahl-group-neunkirchen,state:SL,located_in,,,,,Cprtr
+site:aurubis-ag-hamburg,org:aurubis-ag,site_of,,,,,Cprtr
+site:aurubis-ag-hamburg,sector:metals,makes,,,,copper,Cprtr
+site:aurubis-ag-hamburg,state:HH,located_in,,,,,Cprtr
+site:aurubis-ag-luenen,org:aurubis-ag,site_of,,,,,Cprtr
+site:aurubis-ag-luenen,sector:metals,makes,,,,copper recycling,Cprtr
+site:aurubis-ag-luenen,state:NW,located_in,,,,,Cprtr
+site:aurubis-ag-stolberg,org:aurubis-ag,site_of,,,,,Cprtr
+site:aurubis-ag-stolberg,sector:metals,makes,,,,copper strip,Cprtr
+site:aurubis-ag-stolberg,state:NW,located_in,,,,,Cprtr
+site:aurubis-ag-emmerich-am-rhein,org:aurubis-ag,site_of,,,,,Cwiki_aurubis
+site:aurubis-ag-emmerich-am-rhein,sector:metals,makes,,,,copper wire rod,Cwiki_aurubis
+site:aurubis-ag-emmerich-am-rhein,state:NW,located_in,,,,,Cwiki_aurubis
+site:infineon-ag-dresden,org:infineon-ag,site_of,,,,,Cprtr
+site:infineon-ag-dresden,sector:semiconductors,makes,,,,power and automotive chips on 200 and 300 mm wafers,Cprtr
+site:infineon-ag-dresden,state:SN,located_in,,,,,Cprtr
+site:infineon-ag-regensburg,org:infineon-ag,site_of,,,,,Cprtr
+site:infineon-ag-regensburg,sector:semiconductors,makes,,,,"chip front end, assembly and test",Cprtr
+site:infineon-ag-regensburg,state:BY,located_in,,,,,Cprtr
+site:infineon-ag-warstein,org:infineon-ag,site_of,,,,,Cwiki_infineon-technologies
+site:infineon-ag-warstein,sector:semiconductors,makes,,,,power modules,Cwiki_infineon-technologies
+site:infineon-ag-warstein,state:NW,located_in,,,,,Cwiki_infineon-technologies
+site:infineon-ag-neubiberg,org:infineon-ag,site_of,,,,,Cwiki_infineon-technologies
+site:infineon-ag-neubiberg,sector:semiconductors,makes,,,,"head office, development",Cwiki_infineon-technologies
+site:infineon-ag-neubiberg,state:BY,located_in,,,,,Cwiki_infineon-technologies
+site:infineon-ag-villach,org:infineon-ag,site_of,,,,,Cwiki_infineon-technologies
+site:infineon-ag-villach,sector:semiconductors,makes,,,,power chips,Cwiki_infineon-technologies
+site:infineon-ag-cegled,org:infineon-ag,site_of,,,,,Cwiki_infineon-technologies
+site:infineon-ag-cegled,sector:semiconductors,makes,,,,power modules,Cwiki_infineon-technologies
+site:globalfoundries-dresden-dresden,org:globalfoundries-dresden,site_of,,,,,Cprtr
+site:globalfoundries-dresden-dresden,sector:semiconductors,makes,,,,chips from 22 to 55 nm on 300 mm wafers,Cprtr
+site:globalfoundries-dresden-dresden,state:SN,located_in,,,,,Cprtr
+site:esmc-dresden,org:esmc,site_of,,,,,Cesmc
+site:esmc-dresden,sector:semiconductors,makes,,,,"chips for cars and industry; being built, production planned from autumn 2027, 2,000 jobs planned",Cesmc
+site:esmc-dresden,state:SN,located_in,,,,,Cesmc
+site:x-fab-group-erfurt,org:x-fab-group,site_of,,,,,Cwiki_x-fab
+site:x-fab-group-erfurt,sector:semiconductors,makes,,,,analogue chips,Cwiki_x-fab
+site:x-fab-group-erfurt,state:TH,located_in,,,,,Cwiki_x-fab
+site:x-fab-group-dresden,org:x-fab-group,site_of,,,,,Cwiki_x-fab
+site:x-fab-group-dresden,sector:semiconductors,makes,,,,analogue chips,Cwiki_x-fab
+site:x-fab-group-dresden,state:SN,located_in,,,,,Cwiki_x-fab
+site:x-fab-group-itzehoe,org:x-fab-group,site_of,,,,,Cwiki_x-fab
+site:x-fab-group-itzehoe,sector:semiconductors,makes,,,,micro-mechanical sensors,Cwiki_x-fab
+site:x-fab-group-itzehoe,state:SH,located_in,,,,,Cwiki_x-fab
+site:x-fab-group-corbeil-essonnes,org:x-fab-group,site_of,,,,,Cwiki_x-fab
+site:x-fab-group-corbeil-essonnes,sector:semiconductors,makes,,,,automotive chips,Cwiki_x-fab
+site:zeiss-oberkochen,org:zeiss,site_of,,,,,Cprtr
+site:zeiss-oberkochen,sector:optics,makes,,,,"EUV optics for chip machines (Zeiss SMT), measuring machines; head office",Cprtr
+site:zeiss-oberkochen,state:BW,located_in,,,,,Cprtr
+site:zeiss-wetzlar,org:zeiss,site_of,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-wetzlar,sector:optics,makes,,,,"optics for chip machines, binoculars",Cwiki_carl-zeiss-ag
+site:zeiss-wetzlar,state:HE,located_in,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-jena,org:zeiss,site_of,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-jena,sector:optics,makes,,,,"microscopes, eye surgery devices",Cwiki_carl-zeiss-ag
+site:zeiss-jena,state:TH,located_in,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-goettingen,org:zeiss,site_of,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-goettingen,sector:optics,makes,,,,microscopes,Cwiki_carl-zeiss-ag
+site:zeiss-goettingen,state:NI,located_in,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-aalen,org:zeiss,site_of,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-aalen,sector:optics,makes,,,,spectacle lenses,Cwiki_carl-zeiss-ag
+site:zeiss-aalen,state:BW,located_in,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-rossdorf,org:zeiss,site_of,,,,,Cwiki_carl-zeiss-ag
+site:zeiss-rossdorf,sector:optics,makes,,,,mask repair systems,Cwiki_carl-zeiss-ag
+site:zeiss-rossdorf,state:HE,located_in,,,,,Cwiki_carl-zeiss-ag
+site:airbus-de-hamburg-finkenwerder,org:airbus-de,site_of,,,,,Cairbus
+site:airbus-de-hamburg-finkenwerder,sector:aerospace,makes,,,,"final assembly of the A320 family, fuselages",Cairbus
+site:airbus-de-hamburg-finkenwerder,state:HH,located_in,,,,,Cairbus
+site:airbus-de-bremen,org:airbus-de,site_of,,,,,Cairbus
+site:airbus-de-bremen,sector:aerospace,makes,,,,"wings: fitting out, high-lift systems",Cairbus
+site:airbus-de-bremen,state:HB,located_in,,,,,Cairbus
+site:airbus-de-stade,org:airbus-de,site_of,,,,,Cairbus
+site:airbus-de-stade,sector:aerospace,makes,,,,"vertical tails, carbon parts",Cairbus
+site:airbus-de-stade,state:NI,located_in,,,,,Cairbus
+site:airbus-de-buxtehude,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-buxtehude,sector:aerospace,makes,,,,cabin electronics,Cwiki_airbus
+site:airbus-de-buxtehude,state:NI,located_in,,,,,Cwiki_airbus
+site:airbus-de-augsburg,org:airbus-de,site_of,,,,,Cprtr
+site:airbus-de-augsburg,sector:aerospace,makes,,,,fuselage sections,Cprtr
+site:airbus-de-augsburg,state:BY,located_in,,,,,Cprtr
+site:airbus-de-varel,org:airbus-de,site_of,,,,,Cprtr
+site:airbus-de-varel,sector:aerospace,makes,,,,milled parts,Cprtr
+site:airbus-de-varel,state:NI,located_in,,,,,Cprtr
+site:airbus-de-nordenham,org:airbus-de,site_of,,,,,Cprtr
+site:airbus-de-nordenham,sector:aerospace,makes,,,,fuselage shells,Cprtr
+site:airbus-de-nordenham,state:NI,located_in,,,,,Cprtr
+site:airbus-de-laupheim,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-laupheim,sector:aerospace,makes,,,,cabin linings (Aerotec/Diehl),Cwiki_airbus
+site:airbus-de-laupheim,state:BW,located_in,,,,,Cwiki_airbus
+site:airbus-de-donauwoerth,org:airbus-de,site_of,,,,,Cprtr
+site:airbus-de-donauwoerth,sector:aerospace,makes,,,,helicopters,Cprtr
+site:airbus-de-donauwoerth,state:BY,located_in,,,,,Cprtr
+site:airbus-de-manching,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-manching,sector:aerospace,makes,,,,"Eurofighter final assembly, drones",Cwiki_airbus
+site:airbus-de-manching,state:BY,located_in,,,,,Cwiki_airbus
+site:airbus-de-friedrichshafen,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-friedrichshafen,sector:aerospace,makes,,,,satellites,Cwiki_airbus
+site:airbus-de-friedrichshafen,state:BW,located_in,,,,,Cwiki_airbus
+site:airbus-de-ottobrunn,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-ottobrunn,sector:aerospace,makes,,,,"space, solar arrays",Cwiki_airbus
+site:airbus-de-ottobrunn,state:BY,located_in,,,,,Cwiki_airbus
+site:airbus-de-kassel,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-kassel,sector:aerospace,makes,,,,helicopter service,Cwiki_airbus
+site:airbus-de-kassel,state:HE,located_in,,,,,Cwiki_airbus
+site:airbus-de-toulouse,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-toulouse,sector:aerospace,makes,,,,"final assembly of A320, A330, A350",Cwiki_airbus
+site:airbus-de-saint-nazaire,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-saint-nazaire,sector:aerospace,makes,,,,fuselage sections,Cwiki_airbus
+site:airbus-de-nantes,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-nantes,sector:aerospace,makes,,,,centre wing boxes,Cwiki_airbus
+site:airbus-de-marignane,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-marignane,sector:aerospace,makes,,,,helicopters,Cwiki_airbus
+site:airbus-de-getafe,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-getafe,sector:aerospace,makes,,,,"tail parts, military aircraft",Cwiki_airbus
+site:airbus-de-sevilla,org:airbus-de,site_of,,,,,Cwiki_airbus
+site:airbus-de-sevilla,sector:aerospace,makes,,,,A400M final assembly,Cwiki_airbus
+site:airbus-de-filton,org:airbus-de,site_of,,,,,Cwtown
+site:airbus-de-filton,sector:aerospace,makes,,,,wing design,Cwtown
+site:mtu-aero-muenchen,org:mtu-aero,site_of,,,,,Cprtr
+site:mtu-aero-muenchen,sector:aerospace,makes,,,,"engine modules, turbine blades; head office",Cprtr
+site:mtu-aero-muenchen,state:BY,located_in,,,,,Cprtr
+site:mtu-aero-hannover-langenhagen,org:mtu-aero,site_of,,,,,Cprtr
+site:mtu-aero-hannover-langenhagen,sector:aerospace,makes,,,,engine repair,Cprtr
+site:mtu-aero-hannover-langenhagen,state:NI,located_in,,,,,Cprtr
+site:mtu-aero-ludwigsfelde,org:mtu-aero,site_of,,,,,Cprtr
+site:mtu-aero-ludwigsfelde,sector:aerospace,makes,,,,repair of small engines and gas turbines,Cprtr
+site:mtu-aero-ludwigsfelde,state:BB,located_in,,,,,Cprtr
+site:rolls-royce-power-systems-friedrichshafen,org:rolls-royce-power-systems,site_of,,,,,Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-friedrichshafen,sector:machinery,makes,,,,"large diesel engines for ships, tanks, power sets",Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-friedrichshafen,state:BW,located_in,,,,,Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-augsburg,org:rolls-royce-power-systems,site_of,,,,,Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-augsburg,sector:machinery,makes,,,,"gas engines, power sets",Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-augsburg,state:BY,located_in,,,,,Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-ruhstorf-an-der-rott,org:rolls-royce-power-systems,site_of,,,,,Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-ruhstorf-an-der-rott,sector:machinery,makes,,,,power electronics,Cwiki_rolls-royce-power-systems
+site:rolls-royce-power-systems-ruhstorf-an-der-rott,state:BY,located_in,,,,,Cwiki_rolls-royce-power-systems
+site:rolls-royce-deutschland-dahlewitz,org:rolls-royce-deutschland,site_of,,,,,Cwiki_rolls-royce-deutschland
+site:rolls-royce-deutschland-dahlewitz,sector:aerospace,makes,,,,aircraft engines for business jets,Cwiki_rolls-royce-deutschland
+site:rolls-royce-deutschland-dahlewitz,state:BB,located_in,,,,,Cwiki_rolls-royce-deutschland
+site:rolls-royce-deutschland-oberursel,org:rolls-royce-deutschland,site_of,,,,,Cprtr
+site:rolls-royce-deutschland-oberursel,sector:aerospace,makes,,,,rotating engine parts,Cprtr
+site:rolls-royce-deutschland-oberursel,state:HE,located_in,,,,,Cprtr
+site:rheinmetall-ag-duesseldorf,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-duesseldorf,sector:defence,makes,,,,head office; armoured vehicle development,Cwiki_rheinmetall
+site:rheinmetall-ag-duesseldorf,state:NW,located_in,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-unterluess,org:rheinmetall-ag,site_of,,,,,Crhunt
+site:rheinmetall-ag-unterluess,sector:defence,makes,,,,"155 mm shells, tank guns, Lynx and Puma parts, test range",Crhunt
+site:rheinmetall-ag-unterluess,state:NI,located_in,,,,,Crhunt
+site:rheinmetall-ag-kassel,org:rheinmetall-ag,site_of,,,,,Cwtown
+site:rheinmetall-ag-kassel,sector:defence,makes,,,,wheeled armoured vehicles,Cwtown
+site:rheinmetall-ag-kassel,state:HE,located_in,,,,,Cwtown
+site:rheinmetall-ag-kiel,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-kiel,sector:defence,makes,,,,vehicle upgrades,Cwiki_rheinmetall
+site:rheinmetall-ag-kiel,state:SH,located_in,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-bremen,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-bremen,sector:defence,makes,,,,"electronics, simulators",Cwiki_rheinmetall
+site:rheinmetall-ag-bremen,state:HB,located_in,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-neuenburg-am-rhein,org:rheinmetall-ag,site_of,,,,,Cwtown
+site:rheinmetall-ag-neuenburg-am-rhein,sector:defence,makes,,,,medium-calibre ammunition fuzes,Cwtown
+site:rheinmetall-ag-neuenburg-am-rhein,state:BW,located_in,,,,,Cwtown
+site:rheinmetall-ag-oberndorf-am-neckar,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-oberndorf-am-neckar,sector:defence,makes,,,,automatic cannon,Cwiki_rheinmetall
+site:rheinmetall-ag-oberndorf-am-neckar,state:BW,located_in,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-trittau,org:rheinmetall-ag,site_of,,,,,Cprtr
+site:rheinmetall-ag-trittau,sector:defence,makes,,,,pyrotechnics,Cprtr
+site:rheinmetall-ag-trittau,state:SH,located_in,,,,,Cprtr
+site:rheinmetall-ag-aschau-am-inn,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-aschau-am-inn,sector:defence,makes,,,,propellant powder,Cwiki_rheinmetall
+site:rheinmetall-ag-aschau-am-inn,state:BY,located_in,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-neuss,org:rheinmetall-ag,site_of,,,,,Cprtr
+site:rheinmetall-ag-neuss,sector:defence,makes,,,,car parts plant being turned to defence,Cprtr
+site:rheinmetall-ag-neuss,state:NW,located_in,,,,,Cprtr
+site:rheinmetall-ag-neckarsulm,org:rheinmetall-ag,site_of,,,,,Cprtr
+site:rheinmetall-ag-neckarsulm,sector:defence,makes,,,,pistons and engine blocks,Cprtr
+site:rheinmetall-ag-neckarsulm,state:BW,located_in,,,,,Cprtr
+site:rheinmetall-ag-weeze,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-weeze,sector:defence,makes,,,,centre fuselages for the F-35,Cwiki_rheinmetall
+site:rheinmetall-ag-weeze,state:NW,located_in,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-wien,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-wien,sector:defence,makes,,,,military lorries,Cwiki_rheinmetall
+site:rheinmetall-ag-varpalota,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-varpalota,sector:defence,makes,,,,ammunition,Cwiki_rheinmetall
+site:rheinmetall-ag-zalaegerszeg,org:rheinmetall-ag,site_of,,,,,Cwiki_rheinmetall
+site:rheinmetall-ag-zalaegerszeg,sector:defence,makes,,,,Lynx infantry fighting vehicle,Cwiki_rheinmetall
+site:knds-deutschland-muenchen,org:knds-deutschland,site_of,,,,,Cwiki_knds-deutschland
+site:knds-deutschland-muenchen,sector:defence,makes,,,,"Leopard 2, Boxer, howitzers; head office",Cwiki_knds-deutschland
+site:knds-deutschland-muenchen,state:BY,located_in,,,,,Cwiki_knds-deutschland
+site:knds-deutschland-kassel,org:knds-deutschland,site_of,,,,,Cwiki_knds-deutschland
+site:knds-deutschland-kassel,sector:defence,makes,,,,"turrets, howitzers, vehicle hulls",Cwiki_knds-deutschland
+site:knds-deutschland-kassel,state:HE,located_in,,,,,Cwiki_knds-deutschland
+site:knds-deutschland-goerlitz,org:knds-deutschland,site_of,,,,,Cwiki_knds-deutschland
+site:knds-deutschland-goerlitz,sector:defence,makes,,,,"modules for Leopard 2, Puma and Boxer (from a train factory)",Cwiki_knds-deutschland
+site:knds-deutschland-goerlitz,state:SN,located_in,,,,,Cwiki_knds-deutschland
+site:knds-deutschland-roanne,org:knds-deutschland,site_of,,,,,Cwiki_knds-deutschland
+site:knds-deutschland-roanne,sector:defence,makes,,,,"Caesar howitzer, Leclerc",Cwiki_knds-deutschland
+site:knds-deutschland-bourges,org:knds-deutschland,site_of,,,,,Cwiki_knds-deutschland
+site:knds-deutschland-bourges,sector:defence,makes,,,,"gun barrels, ammunition",Cwiki_knds-deutschland
+site:hensoldt-ag-taufkirchen,org:hensoldt-ag,site_of,,,,,Cwiki_hensoldt
+site:hensoldt-ag-taufkirchen,sector:defence,makes,,,,sensors; head office,Cwiki_hensoldt
+site:hensoldt-ag-taufkirchen,state:BY,located_in,,,,,Cwiki_hensoldt
+site:hensoldt-ag-ulm,org:hensoldt-ag,site_of,,,,,Cwiki_hensoldt
+site:hensoldt-ag-ulm,sector:defence,makes,,,,radars,Cwiki_hensoldt
+site:hensoldt-ag-ulm,state:BW,located_in,,,,,Cwiki_hensoldt
+site:hensoldt-ag-oberkochen,org:hensoldt-ag,site_of,,,,,Cwiki_hensoldt
+site:hensoldt-ag-oberkochen,sector:defence,makes,,,,"periscopes, optics",Cwiki_hensoldt
+site:hensoldt-ag-oberkochen,state:BW,located_in,,,,,Cwiki_hensoldt
+site:hensoldt-ag-immenstaad-am-bodensee,org:hensoldt-ag,site_of,,,,,Cwiki_hensoldt
+site:hensoldt-ag-immenstaad-am-bodensee,sector:defence,makes,,,,"avionics, self-protection",Cwiki_hensoldt
+site:hensoldt-ag-immenstaad-am-bodensee,state:BW,located_in,,,,,Cwiki_hensoldt
+site:hensoldt-ag-wetzlar,org:hensoldt-ag,site_of,,,,,Cwiki_hensoldt
+site:hensoldt-ag-wetzlar,sector:defence,makes,,,,sights,Cwiki_hensoldt
+site:hensoldt-ag-wetzlar,state:HE,located_in,,,,,Cwiki_hensoldt
+site:hensoldt-ag-pforzheim,org:hensoldt-ag,site_of,,,,,Cwiki_hensoldt
+site:hensoldt-ag-pforzheim,sector:defence,makes,,,,electronics,Cwiki_hensoldt
+site:hensoldt-ag-pforzheim,state:BW,located_in,,,,,Cwiki_hensoldt
+site:hensoldt-ag-kiel,org:hensoldt-ag,site_of,,,,,Cwiki_hensoldt
+site:hensoldt-ag-kiel,sector:defence,makes,,,,naval optronics,Cwiki_hensoldt
+site:hensoldt-ag-kiel,state:SH,located_in,,,,,Cwiki_hensoldt
+site:thales-de-ditzingen,org:thales-de,site_of,,,,,Cwiki_thales-group
+site:thales-de-ditzingen,sector:defence,makes,,,,"radio, air traffic control, encryption; head office",Cwiki_thales-group
+site:thales-de-ditzingen,state:BW,located_in,,,,,Cwiki_thales-group
+site:thales-de-ulm,org:thales-de,site_of,,,,,Cwtown
+site:thales-de-ulm,sector:defence,makes,,,,travelling-wave tubes for satellites,Cwtown
+site:thales-de-ulm,state:BW,located_in,,,,,Cwtown
+site:thales-de-wilhelmshaven,org:thales-de,site_of,,,,,Cwiki_thales-group
+site:thales-de-wilhelmshaven,sector:defence,makes,,,,naval systems,Cwiki_thales-group
+site:thales-de-wilhelmshaven,state:NI,located_in,,,,,Cwiki_thales-group
+site:diehl-group-ueberlingen,org:diehl-group,site_of,,,,,Cwiki_diehl
+site:diehl-group-ueberlingen,sector:defence,makes,,,,"guided missiles, IRIS-T",Cwiki_diehl
+site:diehl-group-ueberlingen,state:BW,located_in,,,,,Cwiki_diehl
+site:diehl-group-roethenbach-an-der-pegnitz,org:diehl-group,site_of,,,,,Cprtr
+site:diehl-group-roethenbach-an-der-pegnitz,sector:defence,makes,,,,"brass, ammunition, missile systems",Cprtr
+site:diehl-group-roethenbach-an-der-pegnitz,state:BY,located_in,,,,,Cprtr
+site:diehl-group-nonnweiler,org:diehl-group,site_of,,,,,Cprtr
+site:diehl-group-nonnweiler,sector:defence,makes,,,,"ammunition, rocket motors",Cprtr
+site:diehl-group-nonnweiler,state:SL,located_in,,,,,Cprtr
+site:diehl-group-laupheim,org:diehl-group,site_of,,,,,Cwiki_diehl
+site:diehl-group-laupheim,sector:defence,makes,,,,aircraft cabins,Cwiki_diehl
+site:diehl-group-laupheim,state:BW,located_in,,,,,Cwiki_diehl
+site:diehl-group-frankfurt-am-main,org:diehl-group,site_of,,,,,Cwiki_diehl
+site:diehl-group-frankfurt-am-main,sector:defence,makes,,,,avionics,Cwiki_diehl
+site:diehl-group-frankfurt-am-main,state:HE,located_in,,,,,Cwiki_diehl
+site:diehl-group-nuernberg,org:diehl-group,site_of,,,,,Cwiki_diehl
+site:diehl-group-nuernberg,sector:defence,makes,,,,"head office, controls, meters",Cwiki_diehl
+site:diehl-group-nuernberg,state:BY,located_in,,,,,Cwiki_diehl
+site:bbraun-melsungen,org:bbraun,site_of,,,,,Cwiki_b-braun-melsungen
+site:bbraun-melsungen,sector:medical,makes,,,,"infusion solutions, pumps, syringes; head office",Cwiki_b-braun-melsungen
+site:bbraun-melsungen,state:HE,located_in,,,,,Cwiki_b-braun-melsungen
+site:bbraun-berlin,org:bbraun,site_of,,,,,Cwiki_b-braun-melsungen
+site:bbraun-berlin,sector:medical,makes,,,,medicines,Cwiki_b-braun-melsungen
+site:bbraun-berlin,state:BE,located_in,,,,,Cwiki_b-braun-melsungen
+site:bbraun-glandorf,org:bbraun,site_of,,,,,Cwtown
+site:bbraun-glandorf,sector:medical,makes,,,,infusion containers,Cwtown
+site:bbraun-glandorf,state:NI,located_in,,,,,Cwtown
+site:aesculap-tuttlingen,org:aesculap,site_of,,,,,Cwiki_aesculap-ag
+site:aesculap-tuttlingen,sector:medical,makes,,,,"surgical instruments, implants",Cwiki_aesculap-ag
+site:aesculap-tuttlingen,state:BW,located_in,,,,,Cwiki_aesculap-ag
+site:karl-storz-tuttlingen,org:karl-storz,site_of,,,,,Cwiki_karl-storz
+site:karl-storz-tuttlingen,sector:medical,makes,,,,endoscopes,Cwiki_karl-storz
+site:karl-storz-tuttlingen,state:BW,located_in,,,,,Cwiki_karl-storz
+site:knorr-bremse-systeme-muenchen,org:knorr-bremse-systeme,site_of,,,,,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-muenchen,sector:automotive-supplier,makes,,,,brakes for trains; head office,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-muenchen,state:BY,located_in,,,,,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-aldersbach,org:knorr-bremse-systeme,site_of,,,,,Cprtr
+site:knorr-bremse-systeme-aldersbach,sector:automotive-supplier,makes,,,,disc brakes for lorries,Cprtr
+site:knorr-bremse-systeme-aldersbach,state:BY,located_in,,,,,Cprtr
+site:knorr-bremse-systeme-berlin,org:knorr-bremse-systeme,site_of,,,,,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-berlin,sector:automotive-supplier,makes,,,,compressors and parts for train brakes,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-berlin,state:BE,located_in,,,,,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-schwieberdingen,org:knorr-bremse-systeme,site_of,,,,,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-schwieberdingen,sector:automotive-supplier,makes,,,,electronics for lorry brakes,Cwiki_knorr-bremse
+site:knorr-bremse-systeme-schwieberdingen,state:BW,located_in,,,,,Cwiki_knorr-bremse
+site:heidelberger-druck-wiesloch,org:heidelberger-druck,site_of,,,,,Cwiki_heidelberger-druckmaschinen
+site:heidelberger-druck-wiesloch,sector:machinery,makes,,,,printing presses; head office,Cwiki_heidelberger-druckmaschinen
+site:heidelberger-druck-wiesloch,state:BW,located_in,,,,,Cwiki_heidelberger-druckmaschinen
+site:heidelberger-druck-brandenburg-an-der-havel,org:heidelberger-druck,site_of,,,,,Cprtr
+site:heidelberger-druck-brandenburg-an-der-havel,sector:machinery,makes,,,,parts for printing presses,Cprtr
+site:heidelberger-druck-brandenburg-an-der-havel,state:BB,located_in,,,,,Cprtr
+site:heidelberger-druck-amstetten,org:heidelberger-druck,site_of,,,,,Cwiki_heidelberger-druckmaschinen
+site:heidelberger-druck-amstetten,sector:machinery,makes,,,,castings,Cwiki_heidelberger-druckmaschinen
+site:heidelberger-druck-amstetten,state:BW,located_in,,,,,Cwiki_heidelberger-druckmaschinen
+site:hella-lippstadt,org:hella,site_of,,,,,Cprtr
+site:hella-lippstadt,sector:automotive-supplier,makes,,,,"headlamps, electronics; head office",Cprtr
+site:hella-lippstadt,state:NW,located_in,,,,,Cprtr
+site:hella-recklinghausen,org:hella,site_of,,,,,Cwiki_hella
+site:hella-recklinghausen,sector:automotive-supplier,makes,,,,electronics,Cwiki_hella
+site:hella-recklinghausen,state:NW,located_in,,,,,Cwiki_hella
+site:hella-hamm,org:hella,site_of,,,,,Cwiki_hella
+site:hella-hamm,sector:automotive-supplier,makes,,,,"electronics, sensors",Cwiki_hella
+site:hella-hamm,state:NW,located_in,,,,,Cwiki_hella
+site:hella-bremen,org:hella,site_of,,,,,Cwiki_hella
+site:hella-bremen,sector:automotive-supplier,makes,,,,sensors,Cwiki_hella
+site:hella-bremen,state:HB,located_in,,,,,Cwiki_hella
+site:hella-wembach,org:hella,site_of,,,,,Cwiki_hella
+site:hella-wembach,sector:automotive-supplier,makes,,,,special lamps,Cwiki_hella
+site:hella-wembach,state:BW,located_in,,,,,Cwiki_hella
+site:brose-coburg,org:brose,site_of,,,,,Cwiki_brose-fahrzeugteile
+site:brose-coburg,sector:automotive-supplier,makes,,,,"window lifters, seat adjusters; head office",Cwiki_brose-fahrzeugteile
+site:brose-coburg,state:BY,located_in,,,,,Cwiki_brose-fahrzeugteile
+site:brose-bamberg,org:brose,site_of,,,,,Cwiki_brose-fahrzeugteile
+site:brose-bamberg,sector:automotive-supplier,makes,,,,"development, electronics",Cwiki_brose-fahrzeugteile
+site:brose-bamberg,state:BY,located_in,,,,,Cwiki_brose-fahrzeugteile
+site:brose-wuerzburg,org:brose,site_of,,,,,Cwiki_brose-fahrzeugteile
+site:brose-wuerzburg,sector:automotive-supplier,makes,,,,electric motors,Cwiki_brose-fahrzeugteile
+site:brose-wuerzburg,state:BY,located_in,,,,,Cwiki_brose-fahrzeugteile
+site:brose-hallstadt,org:brose,site_of,,,,,Cwiki_brose-fahrzeugteile
+site:brose-hallstadt,sector:automotive-supplier,makes,,,,door systems,Cwiki_brose-fahrzeugteile
+site:brose-hallstadt,state:BY,located_in,,,,,Cwiki_brose-fahrzeugteile
+site:meyer-werft-papenburg,org:meyer-werft,site_of,,,,,Cprtr
+site:meyer-werft-papenburg,sector:shipbuilding,makes,,,,"cruise ships, converter platforms",Cprtr
+site:meyer-werft-papenburg,state:NI,located_in,,,,,Cprtr
+site:sma-niestetal,org:sma,site_of,,,,,Cwiki_sma-solar-technology
+site:sma-niestetal,sector:electrical,makes,,,,solar inverters; head office,Cwiki_sma-solar-technology
+site:sma-niestetal,state:HE,located_in,,,,,Cwiki_sma-solar-technology
+site:enercon-aurich,org:enercon,site_of,,,,,Cwiki_enercon
+site:enercon-aurich,sector:electrical,makes,,,,wind turbines; head office,Cwiki_enercon
+site:enercon-aurich,state:NI,located_in,,,,,Cwiki_enercon
+site:enercon-magdeburg,org:enercon,site_of,,,,,Cwiki_enercon
+site:enercon-magdeburg,sector:electrical,makes,,,,wind turbine parts,Cwiki_enercon
+site:enercon-magdeburg,state:ST,located_in,,,,,Cwiki_enercon
+site:enercon-emden,org:enercon,site_of,,,,,Cwiki_enercon
+site:enercon-emden,sector:electrical,makes,,,,towers (former),Cwiki_enercon
+site:enercon-emden,state:NI,located_in,,,,,Cwiki_enercon
+site:wieland-ulm,org:wieland,site_of,,,,,Cprtr
+site:wieland-ulm,sector:metals,makes,,,,copper alloys; head office,Cprtr
+site:wieland-ulm,state:BW,located_in,,,,,Cprtr
+site:wieland-voehringen,org:wieland,site_of,,,,,Cprtr
+site:wieland-voehringen,sector:metals,makes,,,,"copper alloys: strip, rods, tubes",Cprtr
+site:wieland-voehringen,state:BY,located_in,,,,,Cprtr
+site:heidelberg-materials-de-lengfurt,org:heidelberg-materials-de,site_of,,,,,Cprtr
+site:heidelberg-materials-de-lengfurt,sector:building-materials,makes,,,,cement,Cprtr
+site:heidelberg-materials-de-lengfurt,state:BY,located_in,,,,,Cprtr
+site:heidelberg-materials-de-geseke,org:heidelberg-materials-de,site_of,,,,,Cwtown
+site:heidelberg-materials-de-geseke,sector:building-materials,makes,,,,cement,Cwtown
+site:heidelberg-materials-de-geseke,state:NW,located_in,,,,,Cwtown
+site:heidelberg-materials-de-ennigerloh,org:heidelberg-materials-de,site_of,,,,,Cprtr
+site:heidelberg-materials-de-ennigerloh,sector:building-materials,makes,,,,cement,Cprtr
+site:heidelberg-materials-de-ennigerloh,state:NW,located_in,,,,,Cprtr
+site:heidelberg-materials-de-burglengenfeld,org:heidelberg-materials-de,site_of,,,,,Cprtr
+site:heidelberg-materials-de-burglengenfeld,sector:building-materials,makes,,,,cement,Cprtr
+site:heidelberg-materials-de-burglengenfeld,state:BY,located_in,,,,,Cprtr
+site:heidelberg-materials-de-leimen,org:heidelberg-materials-de,site_of,,,,,Cprtr
+site:heidelberg-materials-de-leimen,sector:building-materials,makes,,,,cement,Cprtr
+site:heidelberg-materials-de-leimen,state:BW,located_in,,,,,Cprtr
+site:heidelberg-materials-de-schelklingen,org:heidelberg-materials-de,site_of,,,,,Cprtr
+site:heidelberg-materials-de-schelklingen,sector:building-materials,makes,,,,cement,Cprtr
+site:heidelberg-materials-de-schelklingen,state:BW,located_in,,,,,Cprtr

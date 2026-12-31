@@ -1,0 +1,1681 @@
+# written by bin/longread/assemble.py
+- key: ac
+  short: NIST CODATA
+  pub: National Institute of Standards and Technology
+  title: Speed of light in vacuum (exact)
+  date: 2022 adjustment
+  url: https://physics.nist.gov/cgi-bin/cuu/Value?c
+  status: opened
+- key: akit
+  short: KIT 2011
+  pub: Karlsruhe Institute of Technology
+  title: Press release 165/2011 on Heinrich Hertz
+  date: '2011'
+  url: https://www.kit.edu/kit/english/pi_2011_8434.php
+  status: opened
+- key: aband
+  short: ITU-R V.431-8
+  pub: International Telecommunication Union
+  title: Nomenclature of the frequency and wavelength bands used in telecommunications
+  date: 2015-08
+  url: https://www.itu.int/dms_pubrec/itu-r/rec/v/R-REC-V.431-8-201508-I!!PDF-E.pdf
+  status: primary
+- key: adip
+  short: 'Wikipedia: dipole'
+  pub: Wikipedia
+  title: Dipole antenna
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Dipole_antenna
+  status: opened
+- key: aown
+  short: own calculation
+  pub: Own calculation
+  title: Simple formulas named in the text, with the inputs given there
+  date: 2026-12
+  url: ''
+  status: own
+- key: adroit
+  short: 'Wikipedia: Droitwich'
+  pub: Wikipedia
+  title: Droitwich Transmitting Station
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Droitwich_Transmitting_Station
+  status: opened
+- key: albbc
+  short: RadioToday 2026
+  pub: RadioToday
+  title: BBC sets June date for Radio 4 Long Wave closedown
+  date: 2026-05
+  url: https://radiotoday.co.uk/2026/05/bbc-sets-june-date-for-radio-4-long-wave-closedown/
+  status: opened
+- key: aicnirp
+  short: ICNIRP
+  pub: International Commission on Non-Ionizing Radiation Protection
+  title: Radiofrequency electromagnetic fields
+  date: read 2026-12
+  url: https://www.icnirp.org/en/frequencies/radiofrequency/index.html
+  status: opened
+- key: agsm
+  short: ETSI GSM 05.05
+  pub: ETSI
+  title: 'GSM 05.05 version 5.0.0: Radio transmission and reception'
+  date: '1996'
+  url: https://www.etsi.org/deliver/etsi_gts/05/0505/05.00.00_60/gsmts_0505v050000p.pdf
+  status: primary
+- key: anoise
+  short: 'Wikipedia: thermal noise'
+  pub: Wikipedia
+  title: Johnson-Nyquist noise
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise
+  status: opened
+- key: afsl
+  short: ITU-R P.525-5
+  pub: International Telecommunication Union
+  title: Calculation of free-space attenuation
+  date: 2024-11
+  url: https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.525-5-202411-I!!PDF-E.pdf
+  status: primary
+- key: aground
+  short: 'Wikipedia: ground wave'
+  pub: Wikipedia
+  title: Ground wave
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Ground_wave
+  status: opened
+- key: adcf
+  short: 'Wikipedia: DCF77'
+  pub: Wikipedia
+  title: DCF77
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/DCF77
+  status: opened
+- key: aiono
+  short: NOAA SWPC
+  pub: NOAA Space Weather Prediction Center
+  title: Ionosphere
+  date: read 2026-12
+  url: https://www.spaceweather.gov/phenomena/ionosphere
+  status: opened
+- key: asky
+  short: 'Wikipedia: skywave'
+  pub: Wikipedia
+  title: Skywave
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Skywave
+  status: opened
+- key: awall
+  short: arXiv 2203.03813
+  pub: arXiv
+  title: Dense Urban Outdoor-Indoor Coverage from 3.5 to 28 GHz (uses the 3GPP model for losses in building materials)
+  date: 2022-03
+  url: https://arxiv.org/pdf/2203.03813
+  status: opened
+- key: arain
+  short: ITU-R P.838-3
+  pub: International Telecommunication Union
+  title: Specific attenuation model for rain for use in prediction methods
+  date: 2005-03
+  url: https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.838-3-200503-I!!MSW-E.docx
+  status: primary
+- key: afade
+  short: 'Wikipedia: Rayleigh fading'
+  pub: Wikipedia
+  title: Rayleigh fading
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Rayleigh_fading
+  status: opened
+- key: amorse
+  short: 'Wikipedia: Morse'
+  pub: Wikipedia
+  title: Morse code
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Morse_code
+  status: opened
+- key: asos
+  short: 'Wikipedia: SOS'
+  pub: Wikipedia
+  title: SOS
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/SOS
+  status: opened
+- key: afm
+  short: 'Wikipedia: FM broadcasting'
+  pub: Wikipedia
+  title: FM broadcasting
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/FM_broadcasting
+  status: opened
+- key: anyq
+  short: 'Wikipedia: sampling theorem'
+  pub: Wikipedia
+  title: Nyquist-Shannon sampling theorem
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem
+  status: opened
+- key: avoice
+  short: 'Wikipedia: voice frequency'
+  pub: Wikipedia
+  title: Voice frequency
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Voice_frequency
+  status: opened
+- key: apcm
+  short: ITU-T G.711
+  pub: International Telecommunication Union
+  title: Pulse code modulation (PCM) of voice frequencies
+  date: 1988-11
+  url: https://www.itu.int/rec/T-REC-G.711/en
+  status: primary
+- key: acodec
+  short: ETSI TS 146 010
+  pub: ETSI
+  title: GSM full rate speech transcoding
+  date: '2022'
+  url: https://www.etsi.org/deliver/etsi_ts/146000_146099/146010/17.00.00_60/ts_146010v170000p.pdf
+  status: primary
+- key: anr
+  short: 3GPP TS 38.211
+  pub: 3GPP
+  title: 'NR: Physical channels and modulation, Release 19'
+  date: 2026-09
+  url: https://www.3gpp.org/ftp/specs/PDF/2026-09/Rel-19/38_series/38211-j50.pdf
+  status: primary
+- key: awifi
+  short: Liu et al. 2023
+  pub: arXiv 2309.15951
+  title: 'IEEE 802.11be Wi-Fi 7: Feature Summary and Performance Evaluation'
+  date: 2023-09
+  url: https://arxiv.org/pdf/2309.15951
+  status: opened
+- key: ashan
+  short: Shannon 1948
+  pub: Bell System Technical Journal 27
+  title: A Mathematical Theory of Communication
+  date: '1948'
+  url: https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf
+  status: primary
+- key: adbm
+  short: 'Wikipedia: dBm'
+  pub: Wikipedia
+  title: dBm, table of typical powers
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/DBm
+  status: opened
+- key: acoding
+  short: ETSI TS 145 003
+  pub: ETSI
+  title: GSM/EDGE channel coding
+  date: '2022'
+  url: https://www.etsi.org/deliver/etsi_ts/145000_145099/145003/17.00.00_60/ts_145003v170000p.pdf
+  status: primary
+- key: apolar
+  short: 'Wikipedia: polar code'
+  pub: Wikipedia
+  title: Polar code (coding theory)
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Polar_code_(coding_theory)
+  status: opened
+- key: aaes
+  short: NIST FIPS 197
+  pub: National Institute of Standards and Technology
+  title: Advanced Encryption Standard (AES)
+  date: updated 2023-05
+  url: https://www.nist.gov/publications/advanced-encryption-standard-aes-0
+  status: opened
+- key: acdma
+  short: 'Wikipedia: CDMA'
+  pub: Wikipedia
+  title: Code-division multiple access
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Code-division_multiple_access
+  status: opened
+- key: ascs
+  short: 'Wikipedia: 5G NR'
+  pub: Wikipedia
+  title: 5G NR
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/5G_NR
+  status: opened
+- key: abeam
+  short: Ericsson
+  pub: Ericsson
+  title: Advanced antenna systems for 5G networks (white paper)
+  date: read 2026-12
+  url: https://www.ericsson.com/en/reports-and-papers/white-papers/advanced-antenna-systems-for-5g-networks
+  status: opened
+- key: amimo
+  short: 'Wikipedia: MIMO'
+  pub: Wikipedia
+  title: MIMO
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/MIMO
+  status: opened
+- key: bfp
+  short: Frequenzplan 2026
+  pub: Bundesnetzagentur
+  title: Frequenzplan gemäß § 90 TKG, August 2026
+  date: 2026-08
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/202608_Frequenzplan.pdf
+  status: primary
+- key: bsub
+  short: 'Wikipedia: submarines'
+  pub: Wikipedia
+  title: Communication with submarines
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Communication_with_submarines
+  status: opened
+- key: bsch
+  short: 'Wikipedia: Schumann'
+  pub: Wikipedia
+  title: Schumann resonances
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Schumann_resonances
+  status: opened
+- key: bdho
+  short: 'Wikipedia: DHO38'
+  pub: Wikipedia
+  title: VLF transmitter DHO38
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/VLF_transmitter_DHO38
+  status: opened
+- key: bdcf
+  short: PTB, transmitter
+  pub: Physikalisch-Technische Bundesanstalt
+  title: DCF77 transmitting facilities
+  date: read 2026-12
+  url: https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-442/dissemination-of-legal-time/dcf77/dcf77-transmitting-facilities.html
+  status: primary
+- key: bdca
+  short: PTB, amplitude
+  pub: Physikalisch-Technische Bundesanstalt
+  title: DCF77 amplitude modulation
+  date: read 2026-12
+  url: https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-442/dissemination-of-legal-time/dcf77/dcf77-amplitude-modulation.html
+  status: primary
+- key: blw
+  short: 'Wikipedia: long wave'
+  pub: Wikipedia
+  title: Longwave
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Longwave
+  status: opened
+- key: bmw
+  short: 'Wikipedia: medium wave'
+  pub: Wikipedia
+  title: Medium wave
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Medium_wave
+  status: opened
+- key: bft8
+  short: 'Wikipedia: FT8'
+  pub: Wikipedia
+  title: FT8
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/FT8
+  status: opened
+- key: bnfc
+  short: 'Wikipedia: NFC'
+  pub: Wikipedia
+  title: Near-field communication
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Near-field_communication
+  status: opened
+- key: bais
+  short: 'Wikipedia: AIS'
+  pub: Wikipedia
+  title: Automatic identification system
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Automatic_identification_system
+  status: opened
+- key: bdab
+  short: 'Wikipedia: DAB'
+  pub: Wikipedia
+  title: Digital Audio Broadcasting
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Digital_Audio_Broadcasting
+  status: opened
+- key: bmux
+  short: teltarif 2026
+  pub: teltarif.de
+  title: 'DAB+: 25 Millionen Hörer und 192 Standorte im Bundesmux'
+  date: '2026-12-25'
+  url: https://www.teltarif.de/arch/2026/kw52/s108893.html
+  status: opened
+- key: btet
+  short: 'Wikipedia: TETRA'
+  pub: Wikipedia
+  title: Terrestrial Trunked Radio
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Terrestrial_Trunked_Radio
+  status: opened
+- key: bhib
+  short: Bundestag 2026
+  pub: Deutscher Bundestag, hib 264/2026
+  title: Antwort auf Große Anfrage (digital radio of the security services)
+  date: '2026-03-31'
+  url: https://www.bundestag.de/presse/hib/kurzmeldungen-1161366
+  status: opened
+- key: bdvb
+  short: dvb-t2hd.de
+  pub: Projektbüro DVB-T2 HD
+  title: Programmangebot
+  date: read 2026-12
+  url: https://www.dvb-t2hd.de/programmangebot
+  status: opened
+- key: blora
+  short: 'Wikipedia: LoRa'
+  pub: Wikipedia
+  title: LoRa
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/LoRa
+  status: opened
+- key: bttn
+  short: The Things Network
+  pub: The Things Network
+  title: Regional limitations of RF use in LoRaWAN
+  date: read 2026-12
+  url: https://www.thethingsnetwork.org/docs/lorawan/regional-limitations-of-rf-use/
+  status: opened
+- key: bgal
+  short: 'Wikipedia: Galileo'
+  pub: Wikipedia
+  title: Galileo (satellite navigation)
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Galileo_(satellite_navigation)
+  status: opened
+- key: bgps
+  short: IS-GPS-200N
+  pub: US Space Force
+  title: NAVSTAR GPS space segment and navigation user interfaces
+  date: 2022-08
+  url: https://www.navcen.uscg.gov/sites/default/files/pdf/gps/IS-GPS-200N.pdf
+  status: primary
+- key: bssr
+  short: 'Wikipedia: secondary radar'
+  pub: Wikipedia
+  title: Secondary surveillance radar
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Secondary_surveillance_radar
+  status: opened
+- key: biri
+  short: 'Wikipedia: Iridium'
+  pub: Wikipedia
+  title: Iridium satellite constellation
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Iridium_satellite_constellation
+  status: opened
+- key: bhl
+  short: 'Wikipedia: hydrogen line'
+  pub: Wikipedia
+  title: Hydrogen line
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Hydrogen_line
+  status: opened
+- key: bbt
+  short: 'Wikipedia: Bluetooth'
+  pub: Wikipedia
+  title: Bluetooth
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Bluetooth
+  status: opened
+- key: bloc
+  short: Local 5G networks
+  pub: Bundesnetzagentur
+  title: Regionale und lokale Netze, lists of holders at 3.7 and 26 GHz, November 2025
+  date: 2025-11
+  url: https://bundesnetzagentur.de/lokalesbreitband
+  status: primary
+- key: bra
+  short: 'Wikipedia: altimeter'
+  pub: Wikipedia
+  title: Radar altimeter
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Radar_altimeter
+  status: opened
+- key: bdwd
+  short: Transport ministry
+  pub: Bundesministerium für Verkehr
+  title: Wetterradar und Windenergieanlagen in Deutschland
+  date: read 2026-12
+  url: https://www.bmv.de/SharedDocs/DE/Artikel/LF/wetterradar_und_windenergieanlagen_in_deutschland.html
+  status: snippet
+- key: bku
+  short: 'Wikipedia: Ku band'
+  pub: Wikipedia
+  title: Ku band
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Ku_band
+  status: opened
+- key: borb
+  short: Orbital Radar
+  pub: Orbital Radar
+  title: How many Starlink satellites are in orbit?
+  date: 2026-12
+  url: https://orbitalradar.com/how-many-starlink-satellites
+  status: opened
+- key: b60
+  short: 'Wikipedia: EHF'
+  pub: Wikipedia
+  title: Extremely high frequency
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Extremely_high_frequency
+  status: opened
+- key: bay
+  short: 'Wikipedia: 802.11ay'
+  pub: Wikipedia
+  title: IEEE 802.11ay
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/IEEE_802.11ay
+  status: opened
+- key: bti
+  short: Texas Instruments
+  pub: Texas Instruments
+  title: Automotive radar at 76 to 81 GHz (white paper SPYY003)
+  date: read 2026-12
+  url: https://www.ti.com/lit/wp/spyy003a/spyy003a.pdf
+  status: opened
+- key: bqps
+  short: Rohde & Schwarz
+  pub: Rohde & Schwarz
+  title: Safe, high resolution radio frequency security screening
+  date: read 2026-12
+  url: https://www.rohde-schwarz.com/uk/_56279-609411.html
+  status: snippet
+- key: bitu
+  short: ITU
+  pub: International Telecommunication Union
+  title: About ITU
+  date: read 2026-12
+  url: https://www.itu.int/en/about/Pages/default.aspx
+  status: opened
+- key: bwrc
+  short: ITU, WRC-27
+  pub: International Telecommunication Union
+  title: WRC-27 to take place in Shanghai
+  date: 2025-12
+  url: https://www.itu.int/en/mediacentre/Pages/PR-2025-12-01-WRC27-Shanghai.aspx
+  status: snippet
+- key: bueb
+  short: Bundesnetzagentur, blocks
+  pub: Bundesnetzagentur
+  title: Drahtloser Netzzugang in den Bereichen von 700 MHz bis 3,8 GHz (overview, 29 January 2026)
+  date: 2026-01
+  url: https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/OffentlicheNetze/Mobilfunk/DrahtloserNetzzugang/UebersichtFrequenzbereiche.pdf?__blob=publicationFile&v=3
+  status: primary
+- key: bext
+  short: Bundesnetzagentur 2025
+  pub: Bundesnetzagentur
+  title: Bundesnetzagentur extends mobile spectrum subject to conditions
+  date: '2025-03-24'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2025/20250324_frequenzen.html
+  status: primary
+- key: b00h
+  short: heise 2025
+  pub: heise online
+  title: 'The billion-dollar game: 25 years of the UMTS auction'
+  date: 2025-08
+  url: https://heise.de/-10538989
+  status: opened
+- key: b00
+  short: ECB 2000
+  pub: European Central Bank
+  title: 'Monthly Bulletin September 2000: receipts from the UMTS auctions'
+  date: 2000-09
+  url: https://www.ecb.europa.eu/pub/pdf/other/mb200009_focus01.en.pdf
+  status: snippet
+- key: b10
+  short: Auction 2010
+  pub: Bundesnetzagentur
+  title: Frequenzvergabeverfahren 2010, with the results of all 224 rounds
+  date: 2010-05
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/MobilesBreitband/Frequenzauktion/Z_Auktion2010.html
+  status: primary
+- key: b15
+  short: Auction 2015
+  pub: Bundesnetzagentur
+  title: 'Mobiles Breitband, Projekt 2016: result of round 181'
+  date: 2015-06
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/MobilesBreitband/Frequenzauktion/Z_Auktion2016.html
+  status: primary
+- key: b19
+  short: Auction 2019
+  pub: Bundesnetzagentur
+  title: 'Frequenzauktion 2019: result of round 497'
+  date: 2019-06
+  url: https://www.bundesnetzagentur.de/_tools/_alt/FrequenzXml/Auktion2019_XML/497.html
+  status: primary
+- key: bdpa
+  short: Der Standard 2025
+  pub: Der Standard / dpa
+  title: Deutschlands Handynetze sollen besser werden
+  date: '2025-03-24'
+  url: https://www.derstandard.at/story/3000000262707/deutschlands-handynetze-sollen-besser-werden
+  status: snippet
+- key: btel
+  short: Telekom 2025
+  pub: Deutsche Telekom
+  title: 'Annual Report 2025: major regulatory decisions'
+  date: '2026'
+  url: https://report.telekom.com/annual-report-2025/management-report/the-economic-environment/major-regulatory-decisions.html
+  status: primary
+- key: bneu
+  short: Bundesnetzagentur 2026
+  pub: Bundesnetzagentur
+  title: Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz
+  date: '2026-12-16'
+  url: https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html
+  status: primary
+- key: brspg
+  short: heise, RSPG
+  pub: heise online
+  title: 'EU Frequency Group: Upper 6 GHz Band Needed for 6G, WLAN Loses Out'
+  date: 2025-11
+  url: https://www.heise.de/en/news/EU-Frequency-Group-Upper-6-GHz-Band-Needed-for-6G-WLAN-Loses-Out-11082164.html
+  status: opened
+- key: c501
+  short: 3GPP TS 33.501
+  pub: ETSI, 3GPP
+  title: Security architecture and procedures for the 5G system
+  date: Release 17
+  url: https://www.etsi.org/deliver/etsi_ts/133500_133599/133501/17.05.00_60/ts_133501v170500p.pdf
+  status: primary
+- key: c304
+  short: 3GPP TS 36.304
+  pub: ETSI, 3GPP
+  title: 'LTE: procedures of the phone in idle mode'
+  date: Release 17
+  url: https://www.etsi.org/deliver/etsi_ts/136300_136399/136304/17.00.00_60/ts_136304v170000p.pdf
+  status: primary
+- key: cook
+  short: Ookla 2026 via ISPreview
+  pub: ISPreview UK
+  title: Ookla examine performance of 4G calling (VoLTE) and 5G voice (VoNR)
+  date: 2026-10
+  url: https://www.ispreview.co.uk/index.php/2026/10/ookla-examine-performance-of-4g-calling-volte-and-5g-voice-vonr-mobile-tech.html
+  status: opened
+- key: cvolte
+  short: Field study 2018
+  pub: arXiv 1810.02968
+  title: Performance evaluation of VoLTE based on field measurement data
+  date: '2018'
+  url: https://arxiv.org/pdf/1810.02968
+  status: opened
+- key: cuitm
+  short: UiTM field trial
+  pub: Universiti Teknologi MARA
+  title: VoLTE call setup time in connected and idle state
+  date: n.d.
+  url: https://ir.uitm.edu.my/82397/1/82397.pdf
+  status: snippet
+- key: cjb
+  short: Bundesnetzagentur 2026
+  pub: Bundesnetzagentur
+  title: Jahresbericht Telekommunikation 2025
+  date: '2026'
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf
+  status: primary
+- key: c942
+  short: 3GPP TR 36.942
+  pub: ETSI, 3GPP
+  title: 'LTE: radio frequency system scenarios'
+  date: Release 15
+  url: https://www.etsi.org/deliver/etsi_TR/136900_136999/136942/15.00.00_60/tr_136942v150000p.pdf
+  status: primary
+- key: cbat
+  short: Bundestag 21/7682
+  pub: Deutscher Bundestag
+  title: Drucksache 21/7682 on emergency power for mobile networks
+  date: '2026'
+  url: https://dserver.bundestag.de/btd/21/076/2107682.pdf
+  status: primary
+- key: cbat2
+  short: inside digital, power cuts
+  pub: inside digital
+  title: 'Dein Handy im Notfall: Nach 30 Minuten Stromausfall ist Schluss'
+  date: '2026'
+  url: https://www.inside-digital.de/news/handy-im-notfall-nach-30-minuten-stromausfall
+  status: opened
+- key: ccell
+  short: Wikipedia, cellular network
+  pub: Wikipedia
+  title: Cellular network
+  date: read 2026-12
+  url: https://en.wikipedia.org/wiki/Cellular_network
+  status: opened
+- key: cizmf
+  short: IZMF 2020
+  pub: Informationszentrum Mobilfunk
+  title: 'Mobilfunk: Infrastruktur und Technik'
+  date: 2020-09
+  url: https://www.braunschweig.de/digitalisierung-online-services/breitbandausbau/medien/IZMF_Broschuere_02_Infrastruktur-und-Technik_DStGB_A4_K4_300920.pdf
+  status: opened
+- key: csmall
+  short: Bundesnetzagentur EMF
+  pub: Bundesnetzagentur
+  title: 'Elektromagnetische Felder: site certificate and small cells'
+  date: read 2026-12
+  url: https://www.bundesnetzagentur.de/DE/Vportal/TK/Funktechnik/EMF/start.html
+  status: primary
+- key: cho
+  short: Aalborg University
+  pub: Aalborg University and Nokia Bell Labs
+  title: Mobility performance in slow and high speed LTE real scenarios
+  date: '2016'
+  url: https://vbn.aau.dk/ws/files/232547880/Mobility_Performance_in_Slow_and_High_Speed_LTE_Real_Scenarios.pdf
+  status: opened
+- key: c211
+  short: 3GPP TS 36.211
+  pub: ETSI, 3GPP
+  title: 'LTE: physical channels and modulation'
+  date: Release 18
+  url: https://www.etsi.org/deliver/etsi_ts/136200_136299/136211/18.00.01_60/ts_136211v180001p.pdf
+  status: primary
+- key: crb
+  short: Tabany and Guy 2017
+  pub: EURASIP Journal on Wireless Communications and Networking
+  title: Scheduling of voice in LTE, with the table of resource blocks per bandwidth
+  date: '2017'
+  url: https://centaur.reading.ac.uk/69531/8/art%253A10.1186%252Fs13638-017-0846-y.pdf
+  status: opened
+- key: c38
+  short: 3GPP TS 38.211
+  pub: ETSI, 3GPP
+  title: '5G NR: physical channels and modulation'
+  date: Release 18
+  url: https://www.etsi.org/deliver/etsi_ts/138200_138299/138211/18.02.00_60/ts_138211v180200p.pdf
+  status: primary
+- key: crwth
+  short: RWTH Aachen 2015
+  pub: RWTH Aachen, ComNets
+  title: 'VoIP performance of LTE networks: VoLTE versus OTT (PhD thesis, abstract)'
+  date: '2015'
+  url: https://www.comnets.rwth-aachen.de/publications/abstracts/1335.html
+  status: opened
+- key: cbay
+  short: Telekom, BayArena 2026
+  pub: Deutsche Telekom
+  title: 41 neue Antennen für die BayArena
+  date: 2026-08
+  url: https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/08/41-neue-antennen-fuer-die-bayarena
+  status: opened
+- key: ckth
+  short: KTH
+  pub: KTH Royal Institute of Technology
+  title: 'Exercise: dimensioning of data and voice capacity'
+  date: '2014'
+  url: https://kth.se/social/files/5490752ff276543a07ce550a/Exercise+on+voce+and+data+service+dimensioning.pdf
+  status: opened
+- key: csil
+  short: Telekom, New Year 2026
+  pub: Deutsche Telekom
+  title: 'Silvesterbilanz: Mehr Daten und viele Telefonate'
+  date: 2026-01
+  url: https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/01/silvesterbilanz
+  status: opened
+- key: csilv
+  short: inside digital, New Year
+  pub: inside digital
+  title: 'Vodafone jubelt: Noch nie dagewesen'
+  date: 2026-01
+  url: https://www.inside-digital.de/news/vodafone-jubelt-noch-nie-dagewesen
+  status: opened
+- key: csrg
+  short: Signals Research via RCR 2025
+  pub: RCR Wireless
+  title: Massive MIMO radios benchmark in Seoul
+  date: 2025-04
+  url: https://rcrwireless.com/20250421/test-and-measurement/massive-mimo-radios-srg
+  status: snippet
+- key: cins
+  short: inside digital 2026
+  pub: inside digital
+  title: So lief der Netzausbau von Telekom, Vodafone und O2 wirklich
+  date: 2026-01
+  url: https://www.inside-digital.de/news/neue-zahlen-decken-auf-so-lief-der-netzausbau-von-telekom-vodafone-o2-wirklich
+  status: opened
+- key: croam
+  short: European Commission
+  pub: European Commission
+  title: Roaming in the EU
+  date: read 2026-12
+  url: https://digital-strategy.ec.europa.eu/en/policies/roaming
+  status: primary
+- key: canb
+  short: Monitoring by operator 2026
+  pub: Bundesnetzagentur, Gigabit-Grundbuch
+  title: Flächenversorgung nach Mobilfunknetzbetreiber
+  date: June 2026
+  url: https://gigabitgrundbuch.bund.de/GIGA/DE/Downloads_Suche/aktuell/Auswertung_Bund_anbieterspezifisch.pdf?__blob=publicationFile&v=11
+  status: primary
+- key: c112
+  short: Stiftung Warentest 2009
+  pub: Stiftung Warentest
+  title: Notruf 112 künftig nur noch mit Sim-Karte
+  date: '2009-03-17'
+  url: https://www.test.de/Handy-Notruf-112-kuenftig-nur-noch-mit-Sim-Karte-1762892-0/
+  status: opened
+- key: caml
+  short: Wikipedia, AML
+  pub: Wikipedia (de)
+  title: Advanced Mobile Location
+  date: read 2026-12
+  url: https://de.wikipedia.org/wiki/Advanced_Mobile_Location
+  status: opened
+- key: ccb
+  short: BBK
+  pub: Bundesamt für Bevölkerungsschutz und Katastrophenhilfe
+  title: Cell Broadcast
+  date: read 2026-12
+  url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html
+  status: primary
+- key: cemr
+  short: Ericsson, Nov 2026
+  pub: Ericsson
+  title: Ericsson Mobility Report November 2026, press release
+  date: '2026-11-30'
+  url: https://www.kosmo.com.my/2026/11/30/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing/
+  status: opened
+- key: c6g
+  short: ComSoc 2026
+  pub: IEEE ComSoc Technology Blog
+  title: 3GPP approves timelines for Release 21
+  date: '2026-06-16'
+  url: https://techblog.comsoc.org/2026/06/16/3gpp-approves-timelines-for-release-21-which-will-specify-6g-ran-and-5g-advanced/
+  status: opened
+- key: c3g
+  short: ComputerBase 2021
+  pub: ComputerBase
+  title: '3G-Abschaltung: Was Telekom, Vodafone und Telefónica heute Nacht ändern'
+  date: '2021-06-30'
+  url: https://www.computerbase.de/2021-06/3g-abschaltung-telekom-vodafone-telefonica/
+  status: opened
+- key: c2g
+  short: 2G switch-off
+  pub: Bundesnetzagentur
+  title: 2G-Abschaltung
+  date: read 2026-12
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/2GAbschaltung/artikel.html
+  status: primary
+- key: cmon
+  short: Mobilfunk-Monitoring 2026
+  pub: Bundesnetzagentur, Gigabit-Grundbuch
+  title: Auswertung Mobilfunk-Monitoring, table down to municipalities
+  date: June 2026
+  url: https://gigabitgrundbuch.bund.de/GIGA/DE/MobilfunkMonitoring/Downloads/start.html
+  status: data
+- key: cemf
+  short: Site certificates 2025
+  pub: Bundesnetzagentur
+  title: Statistik zu standortbescheinigungspflichtigen Funkanlagenstandorten
+  date: '2025-01-01'
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/EMF/Standortbescheinigung/_functions/statistiken_table.html
+  status: primary
+- key: cwhite
+  short: BMDS study 2025
+  pub: Bundesministerium für Digitales und Staatsmodernisierung
+  title: Studie weiße Flecken 2025
+  date: 2025-10
+  url: https://bmds.bund.de/fileadmin/BMDS/Dokumente/Publikationen/251020_Studie_wei%C3%9Fe_Flecken_2025_barrierefrei-final.pdf
+  status: primary
+- key: cweek
+  short: Measuring week 2026
+  pub: Bundesnetzagentur
+  title: Erste Ergebnisse der zweiten bundesweiten Mobilfunkmesswoche
+  date: '2026-07-09'
+  url: https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260709_Messwoche.html
+  status: primary
+- key: cdfmg
+  short: KBRA 2026
+  pub: Kroll Bond Rating Agency
+  title: Rating of DFMG Holding GmbH (GD Towers)
+  date: '2026'
+  url: https://www.kbra.com/publications/CdbQXjGR
+  status: opened
+- key: cvt
+  short: Vantage Towers 2026
+  pub: Vantage Towers AG
+  title: Geschäftsbericht to 31 March 2026
+  date: '2026'
+  url: https://www.lobbyregister.bundestag.de/media/77/af/852880/VTAG-Gechaeftsbericht-31-Maerz-2026-final.pdf
+  status: primary
+- key: catc
+  short: American Tower 2025
+  pub: American Tower Corporation
+  title: Annual report 2025 (Form 10-K)
+  date: '2026'
+  url: https://www.lobbyregister.bundestag.de/media/be/10/772672/American-Tower-Corporation-2025-AnnualReport.pdf
+  status: primary
+- key: comd
+  short: Omdia via TelecomTV 2026
+  pub: TelecomTV
+  title: RAN market stabilises at $35bn
+  date: '2026'
+  url: https://www.telecomtv.com/content/the-future-of-ran/ran-market-stabilises-at-35bn-omdia-54878/
+  status: opened
+- key: chw
+  short: Light Reading
+  pub: Light Reading
+  title: Not banning Huawei just got hard for Germany to explain
+  date: '2025'
+  url: https://www.lightreading.com/5g/not-banning-huawei-just-got-hard-for-germany-to-explain
+  status: opened
+- key: chw2
+  short: heise 2024
+  pub: heise online
+  title: 'German 5G networks: no more critical components from Huawei by 2029'
+  date: 2024-07
+  url: https://heise.de/-9797236
+  status: opened
+- key: cwik
+  short: WIK 2025
+  pub: WIK, Diskussionsbeitrag 545
+  title: Energy use of mobile networks in Germany
+  date: '2025'
+  url: https://www.wik.org/fileadmin/user_upload/Unternehmen/Veroeffentlichungen/Diskus/2025/WIK_Diskussionsbeitrag_Nr_545.pdf
+  status: opened
+- key: cgsma
+  short: GSMA 2026
+  pub: GSMA
+  title: The Mobile Economy 2026
+  date: 2026-02
+  url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2026/02/The-Mobile-Economy-2026.pdf
+  status: primary
+- key: csim
+  short: SIM profiles Q3 2026
+  pub: Bundesnetzagentur
+  title: Teilnehmerentwicklung im Mobilfunk
+  date: 2026-Q3
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/Mobilfunkteilnehmer/artikel.html
+  status: primary
+- key: ccn
+  short: MIIT via TelecomTV
+  pub: TelecomTV
+  title: China's 5G scale is immense
+  date: 2026-01
+  url: https://www.telecomtv.com/content/5g/china-s-5g-scale-is-immense-54611/
+  status: opened
+- key: Lesaorb
+  short: ESA, orbits
+  pub: ESA
+  title: Types of orbits
+  date: 2020-03
+  url: https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits
+  status: opened
+- key: Lcalc
+  short: own calculation
+  pub: This post
+  title: Speeds, periods, delays, footprints, signal strengths and heights computed from textbook formulas and the CelesTrak elements (bin/radio_article/40_orbits.py)
+  date: '2026-12-31'
+  url: https://celestrak.org/NORAD/elements/
+  status: own
+- key: Lmcd
+  short: McDowell, 23 Dec 2026
+  pub: Jonathan's Space Report
+  title: Satellite and debris population
+  date: '2026-12-23'
+  url: https://planet4589.org/space/stats/active.html
+  status: opened
+- key: Lsdup
+  short: ESA debris office, Nov 2026
+  pub: ESA Space Debris Office
+  title: Space environment statistics
+  date: '2026-11-17'
+  url: https://sdup.esoc.esa.int/discosweb/statistics/
+  status: opened
+- key: Lcon
+  short: McDowell, 28 Dec 2026
+  pub: Jonathan's Space Report
+  title: Enormous (mega) satellite constellations
+  date: '2026-12-28'
+  url: https://planet4589.org/space/con/conlist.html
+  status: opened
+- key: Lacc
+  short: GPS.gov, accuracy
+  pub: GPS.gov
+  title: GPS accuracy
+  date: '2026'
+  url: https://www.gps.gov/gps-accuracy
+  status: primary
+- key: Lisg
+  short: IS-GPS-200N
+  pub: US Space Force, GPS Directorate
+  title: 'IS-GPS-200N: Navstar GPS space segment and navigation user interfaces'
+  date: 2022-08
+  url: https://navcen.uscg.gov/sites/default/files/pdf/gps/IS-GPS-200N.pdf
+  status: primary
+- key: Lsig
+  short: ESA Navipedia, signals
+  pub: ESA Navipedia
+  title: GPS signal plan
+  date: '2011'
+  url: https://gssc.esa.int/navipedia/index.php/GPS_Signal_Plan
+  status: opened
+- key: Lcorr
+  short: ESA Navipedia, correlators
+  pub: ESA Navipedia
+  title: Correlators
+  date: '2011'
+  url: https://gssc.esa.int/navipedia/index.php/Correlators
+  status: opened
+- key: Lash
+  short: Ashby 2003
+  pub: Living Reviews in Relativity
+  title: Relativity in the Global Positioning System
+  date: '2003'
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC5253894/
+  status: opened
+- key: Lerr
+  short: GPS error analysis
+  pub: Wikipedia
+  title: Error analysis for the Global Positioning System
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System
+  status: opened
+- key: Ldg
+  short: ESA Navipedia, DGNSS
+  pub: ESA Navipedia
+  title: DGNSS fundamentals
+  date: '2011'
+  url: https://gssc.esa.int/navipedia/index.php/DGNSS_Fundamentals
+  status: opened
+- key: Lrtk
+  short: Real-time kinematic
+  pub: Wikipedia
+  title: Real-time kinematic positioning
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Real-time_kinematic_positioning
+  status: opened
+- key: Lhas
+  short: ESA, Galileo HAS
+  pub: ESA
+  title: New Galileo service set to deliver 20 cm accuracy
+  date: 2023-01
+  url: https://www.esa.int/Applications/Satellite_navigation/New_Galileo_service_set_to_deliver_20_cm_accuracy
+  status: opened
+- key: Lgsc
+  short: Galileo service centre
+  pub: European GNSS Service Centre
+  title: Constellation information
+  date: '2026-12-31'
+  url: https://www.gsc-europa.eu/system-service-status/constellation-information
+  status: primary
+- key: Lspace
+  short: GPS.gov, satellites
+  pub: GPS.gov
+  title: Space segment
+  date: '2026'
+  url: https://www.gps.gov/space-segment
+  status: primary
+- key: Lglo
+  short: ESA Navipedia, GLONASS
+  pub: ESA Navipedia
+  title: GLONASS space segment
+  date: '2011'
+  url: https://gssc.esa.int/navipedia/index.php/GLONASS_Space_Segment
+  status: opened
+- key: Lsps
+  short: SPS standard 2020
+  pub: US Department of Defense
+  title: GPS Standard Positioning Service performance standard, 5th edition
+  date: 2020-04
+  url: https://www.gps.gov/sites/default/files/2025-07/2020-SPS-performance-standard.pdf
+  status: primary
+- key: Lpan
+  short: FAA, Galileo Q2 2024
+  pub: US Federal Aviation Administration
+  title: Galileo performance analysis report, April to June 2024
+  date: '2024'
+  url: https://www.nstb.tc.faa.gov/reports/2024_Q2_Galileo_PAN_v1.0.pdf
+  status: primary
+- key: Lglp
+  short: ESA Navipedia, GLONASS accuracy
+  pub: ESA Navipedia
+  title: GLONASS performances
+  date: '2011'
+  url: https://gssc.esa.int/navipedia/index.php/GLONASS_Performances
+  status: opened
+- key: Lbds
+  short: BeiDou standard 3.0
+  pub: China Satellite Navigation Office
+  title: BeiDou Navigation Satellite System Open Service Performance Standard, version 3.0
+  date: 2021-05
+  url: http://en.beidou.gov.cn/SYSTEMS/Officialdocument/202110/P020211014595952404052.pdf
+  status: primary
+- key: Lagps
+  short: Assisted GNSS
+  pub: Wikipedia
+  title: Assisted GNSS
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Assisted_GNSS
+  status: opened
+- key: Lapl
+  short: Apple, location
+  pub: Apple
+  title: Location Services and privacy
+  date: '2026'
+  url: https://support.apple.com/en-us/102515
+  status: primary
+- key: Ltraf
+  short: Traficom 2026
+  pub: Finnish Transport and Communications Agency
+  title: Interference affecting mobile communications and satellite navigation services continues in Finland
+  date: '2026'
+  url: https://traficom.fi/en/news/interference-affecting-mobile-communications-and-satellite-navigation-services-continues-finland
+  status: primary
+- key: Lflights
+  short: Ukrainska Pravda, Sept 2025
+  pub: Ukrainska Pravda
+  title: Thousands of flights in Europe affected by Russian GPS jamming
+  date: '2025-09-07'
+  url: https://www.pravda.com.ua/eng/news/2025/09/7/7529725/
+  status: opened
+- key: Leuro
+  short: European Pravda, Nov 2026
+  pub: European Pravda
+  title: GPS disruptions reported in Estonia, Sweden and Finland
+  date: '2026-11-26'
+  url: https://www.eurointegration.com.ua/eng/news/2026/11/26/7250879/
+  status: opened
+- key: Leasa
+  short: EASA
+  pub: European Union Aviation Safety Agency
+  title: Global navigation satellite system outages and alterations
+  date: '2026'
+  url: https://www.easa.europa.eu/en/domains/air-operations/global-navigation-satellite-system-outages-and-alterations
+  status: primary
+- key: Liri
+  short: Iridium
+  pub: Iridium
+  title: The Iridium network
+  date: '2026'
+  url: https://www.iridium.com/network/
+  status: primary
+- key: Lgsw
+  short: Globalstar
+  pub: Wikipedia
+  title: Globalstar
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Globalstar
+  status: opened
+- key: Linm
+  short: Inmarsat
+  pub: Wikipedia
+  title: Inmarsat
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Inmarsat
+  status: opened
+- key: Lthu
+  short: Thuraya
+  pub: Wikipedia
+  title: Thuraya
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Thuraya
+  status: opened
+- key: Lthu4
+  short: Via Satellite, Nov 2025
+  pub: Via Satellite
+  title: Space42's Thuraya-4 satellite enters service
+  date: '2025-11-05'
+  url: https://www.satellitetoday.com/connectivity/2025/11/05/space42s-thuraya-4-satellite-enters-service-now-available-to-global-customers
+  status: opened
+- key: Lbb
+  short: Broadband Breakfast, Oct 2026
+  pub: Broadband Breakfast
+  title: Starlink reaches 13.6 million subscribers globally
+  date: '2026-10-20'
+  url: https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/
+  status: opened
+- key: Lku
+  short: Humphreys et al. 2023
+  pub: University of Texas at Austin, arXiv
+  title: Signal structure of the Starlink Ku-band downlink
+  date: 2022-10
+  url: https://arxiv.org/abs/2210.11578
+  status: opened
+- key: Lquil
+  short: Quilty, April 2026
+  pub: Advanced Television
+  title: 'Analyst: SpaceX making 340 satellites per month'
+  date: '2026-04-13'
+  url: https://www.advanced-television.com/2026/04/13/analyst-spacex-making-340-satellites-per-month/
+  status: snippet
+- key: Lprog
+  short: Starlink report 2025
+  pub: SpaceX
+  title: Starlink progress report 2025
+  date: 2025-12
+  url: https://starlink.com/public-files/starlinkProgressReport_2025.pdf
+  status: primary
+- key: Look
+  short: Ookla, Q1 2026
+  pub: Broadband Breakfast on Ookla data
+  title: Starlink now faster than wireline in one third of European markets
+  date: 2026-05
+  url: https://broadbandbreakfast.com/ookla-starlink-now-faster-than-wireline-in-one-third-of-european-markets/
+  status: opened
+- key: Lreg
+  short: The Register, July 2025
+  pub: The Register
+  title: 'Starlink network update: median latency, capacity, third-generation satellites'
+  date: '2025-07-16'
+  url: https://www.theregister.com/2025/07/16/starlink_network_update/
+  status: opened
+- key: Lv3
+  short: SatNews, Dec 2026
+  pub: SatNews
+  title: SpaceX targets near-gigabit Starlink speeds in 2027 following Starship V3 deployments
+  date: '2026-12-22'
+  url: https://satnews.com/2026/12/22/spacex-targets-near-gigabit-starlink-speeds-in-2027-following-starship-v3-deployments/
+  status: opened
+- key: Lleo
+  short: Amazon, Dec 2026
+  pub: Amazon
+  title: 'Amazon Leo mission updates: more than 450 satellites in orbit'
+  date: '2026-12-19'
+  url: https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates
+  status: primary
+- key: Liris
+  short: EUSPA, Aug 2026
+  pub: EU Agency for the Space Programme
+  title: Commission accelerates IRIS² deployment with enhanced security and expanded satellites network
+  date: 2026-08
+  url: https://www.euspa.europa.eu/newsroom-events/news/commission-accelerates-iris2-deployment-enhanced-security-and-expanded
+  status: primary
+- key: Lfcc
+  short: FCC order, June 2026
+  pub: US Federal Communications Commission
+  title: 'Order DA 26-553: Amazon Leo deployment milestones'
+  date: '2026-06-05'
+  url: https://docs.fcc.gov/public/attachments/DA-26-553A1.txt
+  status: primary
+- key: Lhack
+  short: Hackaday, Nov 2026
+  pub: Hackaday
+  title: How modern smartphones talk to satellites
+  date: '2026-11-23'
+  url: https://hackaday.com/2026/11/23/how-modern-smartphones-talk-to-satellites/
+  status: opened
+- key: Ldopp
+  short: Notre Dame study, Nov 2026
+  pub: University of Notre Dame, arXiv
+  title: Analysis of the effect of Doppler on direct-to-cell
+  date: 2026-11
+  url: https://arxiv.org/abs/2611.11065
+  status: opened
+- key: Lsos
+  short: Apple, Emergency SOS
+  pub: Apple
+  title: Use Emergency SOS via satellite on your iPhone
+  date: '2026'
+  url: https://support.apple.com/en-us/101573
+  status: primary
+- key: Lamz
+  short: MacRumors, April 2026
+  pub: MacRumors
+  title: Apple and Amazon ink satellite deal amid Globalstar takeover
+  date: '2026-04-14'
+  url: https://www.macrumors.com/2026/04/14/apple-and-amazon-ink-satellite-deal-globalstar/
+  status: opened
+- key: Ldtc
+  short: Mobile World Live, Oct 2026
+  pub: Mobile World Live
+  title: SpaceX targets early 2028 for own D2D service launch
+  date: 2026-10
+  url: https://www.mobileworldlive.com/starlink/spacex-targets-early-2028-for-own-d2d-service-launch/
+  status: snippet
+- key: Ltel
+  short: Deutsche Telekom, March 2026
+  pub: Deutsche Telekom
+  title: Telekom closes the last whitespots in Europe with Starlink satellite-to-mobile
+  date: '2026-03-02'
+  url: https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/3/telekom-and-starlink-close-whitespots-across-europe
+  status: primary
+- key: Last
+  short: GCN, Aug 2026
+  pub: GCN
+  title: AST SpaceMobile puts 3 more BlueBird satellites in orbit
+  date: 2026-08
+  url: https://gcn.com/ast-spacemobile-puts-bluebird-satellites-orbit/20493/
+  status: opened
+- key: Ltv
+  short: Astra TV-Monitor 2025
+  pub: SES Astra
+  title: Astra TV-Monitor 2025, press release
+  date: '2026-05-13'
+  url: https://astra.de/sites/default/files/2026-05/260513_ASTRA_TV-Monitor%202025_PM_final.pdf
+  status: primary
+- key: Lastra
+  short: Astra 19.2° E
+  pub: Wikipedia
+  title: Astra 19.2°E
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Astra_19.2%C2%B0E
+  status: opened
+- key: Llnb
+  short: LNB
+  pub: Wikipedia
+  title: Low-noise block downconverter
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Low-noise_block_downconverter
+  status: opened
+- key: Ltp
+  short: KingOfSat
+  pub: KingOfSat
+  title: Astra 1N (19.2°E) transponder 109
+  date: '2026-05-15'
+  url: https://en.kingofsat.net/tp.php?tp=109
+  status: opened
+- key: Ldvb
+  short: DVB-S2
+  pub: Wikipedia
+  title: DVB-S2
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/DVB-S2
+  status: opened
+- key: Lmet
+  short: Meteosat
+  pub: Wikipedia
+  title: Meteosat
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Meteosat
+  status: opened
+- key: Leum
+  short: EUMETSAT, ground
+  pub: EUMETSAT
+  title: Ground segment
+  date: '2026'
+  url: https://www.eumetsat.int/ground-segment
+  status: primary
+- key: Lctl
+  short: GPS.gov, ground
+  pub: GPS.gov
+  title: Control segment
+  date: '2026'
+  url: https://www.gps.gov/control-segment
+  status: primary
+- key: Lgseg
+  short: ESA Navipedia, Galileo ground
+  pub: ESA Navipedia
+  title: Galileo ground segment
+  date: '2018'
+  url: https://gssc.esa.int/navipedia/index.php/Galileo_Ground_Segment
+  status: opened
+- key: ebfsw
+  short: BfS 2026, wireless
+  pub: Bundesamt für Strahlenschutz
+  title: 'Wireless technologies: DECT, WLAN and Bluetooth, transmit powers and assessment'
+  date: 2026-11
+  url: https://www.bfs.de/EN/topics/emf/hff/sources/cordless/cordless.html
+  status: primary
+- key: emob
+  short: mobiFlip 2026
+  pub: mobiFlip
+  title: 'WLAN-Frequenzen in Deutschland: 2,4 GHz, 5 GHz und 6 GHz im Vergleich'
+  date: 2026-11
+  url: https://www.mobiflip.de/daten/wlan-frequenzen/
+  status: opened
+- key: ewmod
+  short: Teigen et al. 2021
+  pub: arXiv 2101.12512
+  title: A model of WiFi performance with bounded latency
+  date: 2021-01
+  url: https://arxiv.org/pdf/2101.12512
+  status: opened
+- key: ecsma
+  short: Wikipedia, CSMA/CA
+  pub: Wikipedia
+  title: Carrier-sense multiple access with collision avoidance
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_avoidance
+  status: opened
+- key: ewf6
+  short: Wikipedia, Wi-Fi 6
+  pub: Wikipedia
+  title: 'Wi-Fi 6: rates and OFDMA'
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Wi-Fi_6
+  status: opened
+- key: ewfa
+  short: Wi-Fi Alliance
+  pub: Wi-Fi Alliance
+  title: 'Discover Wi-Fi: Wi-Fi 6, Wi-Fi 7'
+  date: '2026'
+  url: https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-7
+  status: primary
+- key: eabi
+  short: ABI Research 2026
+  pub: ABI Research
+  title: Wi-Fi 8 presents both lucrative opportunities and challenges
+  date: '2026'
+  url: https://www.abiresearch.com/market-research/insight/7788568-wi-fi-8-presents-both-lucrative-opportunit?hsLang=en
+  status: opened
+- key: ebtc
+  short: MathWorks
+  pub: MathWorks
+  title: Comparison of Bluetooth BR/EDR and Bluetooth LE specifications
+  date: '2026'
+  url: https://www.mathworks.com/help/bluetooth/gs/comparison-of-bluetooth-bredr-and-bluetooth-le.html
+  status: snippet
+- key: etag
+  short: Wikipedia, AirTag
+  pub: Wikipedia
+  title: AirTag
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/AirTag
+  status: opened
+- key: edect
+  short: Wikipedia, DECT
+  pub: Wikipedia
+  title: 'DECT: frequencies and time slots'
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/DECT
+  status: opened
+- key: egiro
+  short: girocard 2026
+  pub: EURO Kartensysteme
+  title: girocard, figures for the first half of 2026
+  date: '2026'
+  url: https://www.girocard.eu/wp-content/uploads/Pressemitteilung_girocard-Halbjahreszahlen_2026.pdf
+  status: primary
+- key: eiso
+  short: Wikipedia, ISO 14443
+  pub: Wikipedia
+  title: ISO/IEC 14443, contactless cards
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/ISO/IEC_14443
+  status: opened
+- key: erfid
+  short: Wikipedia, RFID
+  pub: Wikipedia
+  title: Radio-frequency identification
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Radio-frequency_identification
+  status: opened
+- key: erke
+  short: Wikipedia, car keys
+  pub: Wikipedia
+  title: Remote keyless system
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Remote_keyless_system
+  status: opened
+- key: eadac
+  short: ADAC, keyless
+  pub: ADAC
+  title: 'Keyless-Test: which cars can be opened with range extenders'
+  date: '2026'
+  url: https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/assistenzsysteme/keyless/
+  status: opened
+- key: euwb
+  short: Wikipedia, UWB
+  pub: Wikipedia
+  title: Ultra-wideband
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Ultra-wideband
+  status: opened
+- key: edon
+  short: Wikipedia, Donebach
+  pub: Wikipedia (German)
+  title: Sendemasten Donebach
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Sendemasten_Donebach
+  status: opened
+- key: elang
+  short: Wikipedia, Langenberg
+  pub: Wikipedia
+  title: Langenberg transmission tower
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Langenberg_transmission_tower
+  status: opened
+- key: eukw
+  short: teltarif, FM
+  pub: teltarif.de
+  title: 'UKW-Radio: 100 Jahre alt und langsam etwas leiser'
+  date: '2026'
+  url: https://www.teltarif.de/radio/ukw/
+  status: opened
+- key: emw
+  short: Wikipedia, medium wave
+  pub: Wikipedia (German)
+  title: Mittelwellenrundfunk
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Mittelwellenrundfunk
+  status: opened
+- key: erds
+  short: Wikipedia, RDS
+  pub: Wikipedia
+  title: Radio Data System
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Radio_Data_System
+  status: opened
+- key: etvw
+  short: Wikipedia, DVB-T2
+  pub: Wikipedia
+  title: DVB-T2, use by country
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/DVB-T2
+  status: opened
+- key: etv
+  short: teltarif 2026, DVB-T2
+  pub: teltarif.de, study by Kantar
+  title: 'DVB-T2: Antennen-TV erreicht nur noch 6,5 Millionen Haushalte'
+  date: 2026-12
+  url: https://www.teltarif.de/arch/2026/kw52/s108880.html
+  status: opened
+- key: emast
+  short: Mast tables, Wikipedia and OSM
+  pub: Wikipedia (German), CC BY-SA; OpenStreetMap, ODbL
+  title: Transmitter tables of 65 larger German sites, mast heights from OpenStreetMap
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/Sender_Ochsenkopf
+  status: data
+- key: eair
+  short: Wikipedia, airband
+  pub: Wikipedia
+  title: Airband
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Airband
+  status: opened
+- key: esea
+  short: Wikipedia, marine radio
+  pub: Wikipedia
+  title: Marine VHF radio
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Marine_VHF_radio
+  status: opened
+- key: ebosf
+  short: BNetzA, BOS radio
+  pub: Bundesnetzagentur
+  title: Funkanwendungen für Behörden und Organisationen mit Sicherheitsaufgaben
+  date: '2026'
+  url: https://bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Firmennetze/BOS-Funk/start.html
+  status: primary
+- key: eham
+  short: BNetzA, amateur radio
+  pub: Bundesnetzagentur
+  title: Amateurfunk
+  date: '2026'
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/start.html
+  status: primary
+- key: evlf
+  short: Wikipedia, Rhauderfehn
+  pub: Wikipedia (German)
+  title: Marinefunksendestelle Rhauderfehn (DHO38)
+  date: 2026-12
+  url: https://de.wikipedia.org/wiki/DHO38
+  status: opened
+- key: edwd
+  short: DWD 2021
+  pub: Deutscher Wetterdienst, on wetterdienst.de
+  title: Der deutsche Radarverbund, parts 1 and 2
+  date: 2021-08
+  url: https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4668/der-deutsche-radarverbund-teil-2
+  status: opened
+- key: edwdp
+  short: DWD, radar products
+  pub: Deutscher Wetterdienst
+  title: 'Radarprodukte: scan strategy and range'
+  date: '2026'
+  url: https://www.dwd.de/DE/leistungen/radarprodukte/radarprodukte.html
+  status: primary
+- key: eti
+  short: Texas Instruments 2022
+  pub: Texas Instruments
+  title: Moving from 24 GHz to 77 GHz radar
+  date: 2022-03
+  url: https://www.ti.com/document-viewer/lit/html/SPRY346/GUID-67638DB4-7B6E-4DE0-B4D0-6FD48A1A1911
+  status: opened
+- key: eads
+  short: Wikipedia, ADS-B
+  pub: Wikipedia
+  title: Automatic Dependent Surveillance-Broadcast
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast
+  status: opened
+- key: ebna
+  short: BNetzA 2026
+  pub: Bundesnetzagentur
+  title: Jahresbericht Telekommunikation 2025, press release
+  date: 2026-06
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260605_TK_JB.html
+  status: primary
+- key: evds
+  short: Wikipedia, VDSL
+  pub: Wikipedia
+  title: 'VDSL: frequencies, rate and distance'
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/VDSL
+  status: opened
+- key: ebnm
+  short: mobiFlip on BNetzA 2026
+  pub: mobiFlip
+  title: So stark verändert sich das Internet in Deutschland (annual report 2025)
+  date: 2026-06
+  url: https://www.mobiflip.de/bundesnetzagentur-zeigt-so-stark-veraendert-sich-das-internet-in-deutschland/amp/
+  status: opened
+- key: edcn
+  short: DE-CIX, July 2026
+  pub: DE-CIX
+  title: World Cup drives DE-CIX traffic to a new record high
+  date: 2026-07
+  url: https://www.de-cix.net/en/about-de-cix/media/press-releases/world-cup-drives-global-de-cix-internet-traffic-to-a-new-record-high
+  status: primary
+- key: edcx
+  short: IT Brief 2026, DE-CIX
+  pub: IT Brief
+  title: Frankfurt internet exchange hits record 21.47 terabits
+  date: 2026-10
+  url: https://itbrief.com.au/story/frankfurt-internet-exchange-hits-record-21-47-terabits
+  status: opened
+- key: emar
+  short: Wikipedia, MAREA
+  pub: Wikipedia
+  title: MAREA cable
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/MAREA
+  status: opened
+- key: eopt
+  short: Wikipedia, optical fibre
+  pub: Wikipedia
+  title: 'Optical fiber: refractive index, speed'
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Optical_fiber
+  status: opened
+- key: etg
+  short: TeleGeography FAQ 2026
+  pub: TeleGeography
+  title: Submarine cable frequently asked questions
+  date: '2026'
+  url: https://www2.telegeography.com/submarine-cable-faqs-frequently-asked-questions
+  status: primary
+- key: efuj
+  short: Fujitsu
+  pub: Fujitsu Scientific & Technical Journal 35-1
+  title: 'Undersea repeaters: span and power feed'
+  date: '1999'
+  url: https://www.fujitsu.com/global/documents/about/resources/publications/fstj/archives/vol35-1/paper05.pdf
+  status: snippet
+- key: etgc
+  short: TeleGeography, Sept 2026
+  pub: TeleGeography
+  title: How many submarine cables are there, anyway?
+  date: 2026-09
+  url: https://resources.telegeography.com/how-many-submarine-cables-are-there-anyway
+  status: primary
+- key: etgs
+  short: TeleGeography, testimony
+  pub: TeleGeography, written testimony to the US Congress
+  title: 'Submarine cables: share of data, faults, repair'
+  date: '2025'
+  url: https://resources.telegeography.com/hubfs/Tim%20Stronge%20Written%20Congressional%20Testimony%20%7C%20TeleGeography.pdf
+  status: primary
+- key: ealm
+  short: Web Almanac 2025
+  pub: HTTP Archive
+  title: Web Almanac 2025, page weight
+  date: '2025'
+  url: https://almanac.httparchive.org/en/2025/page-weight
+  status: primary
+- key: ebrob
+  short: BfS brochure
+  pub: Bundesamt für Strahlenschutz
+  title: 'Strahlung und Strahlenschutz: Mobilfunk, brochure on heating and SAR'
+  date: '2008'
+  url: https://archiv.bge.de/archiv/www.asse.bund.de/SharedDocs/Downloads/BfS/DE/broschueren/emf/stth-mobilfunke808.pdf
+  status: snippet
+- key: essk
+  short: SSK 2008
+  pub: Strahlenschutzkommission
+  title: Deutsches Mobilfunk-Forschungsprogramm, final statement
+  date: '2008'
+  url: https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Strahlenschutz/dmf_abschluss_ssk.pdf
+  status: snippet
+- key: esar
+  short: BfS 2026, SAR list
+  pub: Bundesamt für Strahlenschutz, press release
+  title: Handy-Kauf geplant? BfS-Datenbank listet strahlungsarme Modelle auf
+  date: 2026-11
+  url: https://idw-online.de/de/news881225
+  status: primary
+- key: ebfss
+  short: BfS 2026, phones
+  pub: Bundesamt für Strahlenschutz
+  title: 'Smartphones and tablets: SAR values and precaution'
+  date: 2026-11
+  url: https://www.bfs.de/EN/topics/emf/mobile-communication/protection/smartphone-tablet/smartphone-tablet.html
+  status: primary
+- key: ebim
+  short: 26. BImSchV
+  pub: Federal law
+  title: Verordnung über elektromagnetische Felder, Anhang 1b
+  date: '2013'
+  url: https://www.gesetze-im-internet.de/bimschv_26/BJNR196600996.html
+  status: primary
+- key: eiarc
+  short: IARC 2011
+  pub: IARC, World Health Organization
+  title: IARC classifies radiofrequency electromagnetic fields as possibly carcinogenic to humans, press release 208
+  date: 2011-05
+  url: https://www.iarc.who.int/wp-content/uploads/2018/07/pr208_E.pdf
+  status: primary
+- key: emwn
+  short: Microwave News 2024
+  pub: Microwave News
+  title: IARC again asked to review RF cancer risk, just not right away
+  date: 2024-04
+  url: https://microwavenews.com/news-tags/iarc
+  status: opened
+- key: ekari
+  short: Karipidis et al. 2024
+  pub: Environment International, reported by Medical News Today
+  title: 'Review for the WHO on exposure to radiofrequency fields and cancer: 63 studies'
+  date: 2024-09
+  url: https://www.medicalnewstoday.com/articles/no-link-between-mobile-phones-and-brain-cancer-who-backed-study-says
+  status: opened
+- key: ebfsd
+  short: BfS 2026, effects
+  pub: Bundesamt für Strahlenschutz
+  title: 'Hochfrequente Felder: diskutierte Wirkungen'
+  date: 2026-11
+  url: https://www.bfs.de/DE/themen/emf/hff/wirkung/hff-diskutiert/hff-diskutiert.html
+  status: primary

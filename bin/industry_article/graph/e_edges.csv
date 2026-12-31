@@ -1,0 +1,331 @@
+source,target,type,value,unit,year,note,src
+state:BW,state:BY,flows_to,29450000,tonnes by German lorries,2025,,ekba
+state:BW,state:BB,flows_to,504100,tonnes by German lorries,2025,limited reliability,ekba
+state:BW,state:HB,flows_to,350900,tonnes by German lorries,2025,limited reliability,ekba
+state:BW,state:HH,flows_to,425800,tonnes by German lorries,2025,limited reliability,ekba
+state:BW,state:HE,flows_to,9967800,tonnes by German lorries,2025,,ekba
+state:BW,state:NI,flows_to,1559500,tonnes by German lorries,2025,,ekba
+state:BW,state:NW,flows_to,5165100,tonnes by German lorries,2025,,ekba
+state:BW,state:RP,flows_to,14061900,tonnes by German lorries,2025,,ekba
+state:BW,state:SL,flows_to,2264200,tonnes by German lorries,2025,,ekba
+state:BW,state:SN,flows_to,1035800,tonnes by German lorries,2025,,ekba
+state:BW,state:ST,flows_to,746200,tonnes by German lorries,2025,,ekba
+state:BW,state:SH,flows_to,330000,tonnes by German lorries,2025,limited reliability,ekba
+state:BW,state:TH,flows_to,1217500,tonnes by German lorries,2025,,ekba
+state:BY,state:BW,flows_to,30523500,tonnes by German lorries,2025,,ekba
+state:BY,state:BE,flows_to,308000,tonnes by German lorries,2025,limited reliability,ekba
+state:BY,state:BB,flows_to,1254800,tonnes by German lorries,2025,,ekba
+state:BY,state:HB,flows_to,486800,tonnes by German lorries,2025,limited reliability,ekba
+state:BY,state:HH,flows_to,579300,tonnes by German lorries,2025,limited reliability,ekba
+state:BY,state:HE,flows_to,11024300,tonnes by German lorries,2025,,ekba
+state:BY,state:MV,flows_to,232200,tonnes by German lorries,2025,limited reliability,ekba
+state:BY,state:NI,flows_to,3117100,tonnes by German lorries,2025,,ekba
+state:BY,state:NW,flows_to,6187300,tonnes by German lorries,2025,,ekba
+state:BY,state:RP,flows_to,3466000,tonnes by German lorries,2025,,ekba
+state:BY,state:SL,flows_to,422200,tonnes by German lorries,2025,limited reliability,ekba
+state:BY,state:SN,flows_to,5036700,tonnes by German lorries,2025,,ekba
+state:BY,state:ST,flows_to,2608900,tonnes by German lorries,2025,,ekba
+state:BY,state:SH,flows_to,447700,tonnes by German lorries,2025,limited reliability,ekba
+state:BY,state:TH,flows_to,6142200,tonnes by German lorries,2025,,ekba
+state:BE,state:BB,flows_to,10278400,tonnes by German lorries,2025,,ekba
+state:BE,state:MV,flows_to,297600,tonnes by German lorries,2025,limited reliability,ekba
+state:BE,state:NI,flows_to,286500,tonnes by German lorries,2025,limited reliability,ekba
+state:BE,state:SN,flows_to,441000,tonnes by German lorries,2025,limited reliability,ekba
+state:BE,state:ST,flows_to,740000,tonnes by German lorries,2025,limited reliability,ekba
+state:BB,state:BW,flows_to,522500,tonnes by German lorries,2025,limited reliability,ekba
+state:BB,state:BY,flows_to,1334100,tonnes by German lorries,2025,,ekba
+state:BB,state:BE,flows_to,10432600,tonnes by German lorries,2025,,ekba
+state:BB,state:HH,flows_to,580100,tonnes by German lorries,2025,limited reliability,ekba
+state:BB,state:HE,flows_to,725500,tonnes by German lorries,2025,limited reliability,ekba
+state:BB,state:MV,flows_to,4976200,tonnes by German lorries,2025,,ekba
+state:BB,state:NI,flows_to,2455000,tonnes by German lorries,2025,,ekba
+state:BB,state:NW,flows_to,1550700,tonnes by German lorries,2025,,ekba
+state:BB,state:RP,flows_to,303600,tonnes by German lorries,2025,limited reliability,ekba
+state:BB,state:SN,flows_to,5214100,tonnes by German lorries,2025,,ekba
+state:BB,state:ST,flows_to,6465800,tonnes by German lorries,2025,,ekba
+state:BB,state:SH,flows_to,869500,tonnes by German lorries,2025,,ekba
+state:BB,state:TH,flows_to,998800,tonnes by German lorries,2025,,ekba
+state:HB,state:BW,flows_to,306500,tonnes by German lorries,2025,limited reliability,ekba
+state:HB,state:BY,flows_to,341700,tonnes by German lorries,2025,limited reliability,ekba
+state:HB,state:HH,flows_to,853700,tonnes by German lorries,2025,limited reliability,ekba
+state:HB,state:HE,flows_to,362900,tonnes by German lorries,2025,limited reliability,ekba
+state:HB,state:NI,flows_to,10826600,tonnes by German lorries,2025,,ekba
+state:HB,state:NW,flows_to,2044100,tonnes by German lorries,2025,,ekba
+state:HB,state:ST,flows_to,373000,tonnes by German lorries,2025,limited reliability,ekba
+state:HB,state:SH,flows_to,376500,tonnes by German lorries,2025,limited reliability,ekba
+state:HH,state:BW,flows_to,336000,tonnes by German lorries,2025,limited reliability,ekba
+state:HH,state:BY,flows_to,754700,tonnes by German lorries,2025,,ekba
+state:HH,state:BE,flows_to,229200,tonnes by German lorries,2025,limited reliability,ekba
+state:HH,state:BB,flows_to,812600,tonnes by German lorries,2025,,ekba
+state:HH,state:HB,flows_to,1210800,tonnes by German lorries,2025,limited reliability,ekba
+state:HH,state:HE,flows_to,1297300,tonnes by German lorries,2025,,ekba
+state:HH,state:MV,flows_to,2298600,tonnes by German lorries,2025,,ekba
+state:HH,state:NI,flows_to,11075000,tonnes by German lorries,2025,,ekba
+state:HH,state:NW,flows_to,2218900,tonnes by German lorries,2025,,ekba
+state:HH,state:RP,flows_to,186500,tonnes by German lorries,2025,limited reliability,ekba
+state:HH,state:SN,flows_to,351300,tonnes by German lorries,2025,limited reliability,ekba
+state:HH,state:ST,flows_to,1041400,tonnes by German lorries,2025,,ekba
+state:HH,state:SH,flows_to,8851600,tonnes by German lorries,2025,,ekba
+state:HH,state:TH,flows_to,330600,tonnes by German lorries,2025,limited reliability,ekba
+state:HE,state:BW,flows_to,9536500,tonnes by German lorries,2025,,ekba
+state:HE,state:BY,flows_to,11891100,tonnes by German lorries,2025,,ekba
+state:HE,state:BE,flows_to,232400,tonnes by German lorries,2025,limited reliability,ekba
+state:HE,state:BB,flows_to,716500,tonnes by German lorries,2025,limited reliability,ekba
+state:HE,state:HB,flows_to,437500,tonnes by German lorries,2025,limited reliability,ekba
+state:HE,state:HH,flows_to,1026300,tonnes by German lorries,2025,,ekba
+state:HE,state:MV,flows_to,229600,tonnes by German lorries,2025,limited reliability,ekba
+state:HE,state:NI,flows_to,5816400,tonnes by German lorries,2025,,ekba
+state:HE,state:NW,flows_to,14182900,tonnes by German lorries,2025,,ekba
+state:HE,state:RP,flows_to,12946100,tonnes by German lorries,2025,,ekba
+state:HE,state:SL,flows_to,1118300,tonnes by German lorries,2025,limited reliability,ekba
+state:HE,state:SN,flows_to,1427600,tonnes by German lorries,2025,,ekba
+state:HE,state:ST,flows_to,1450100,tonnes by German lorries,2025,,ekba
+state:HE,state:SH,flows_to,484700,tonnes by German lorries,2025,limited reliability,ekba
+state:HE,state:TH,flows_to,3895300,tonnes by German lorries,2025,,ekba
+state:MV,state:BY,flows_to,217900,tonnes by German lorries,2025,limited reliability,ekba
+state:MV,state:BE,flows_to,395400,tonnes by German lorries,2025,limited reliability,ekba
+state:MV,state:BB,flows_to,3581700,tonnes by German lorries,2025,,ekba
+state:MV,state:HH,flows_to,1672300,tonnes by German lorries,2025,,ekba
+state:MV,state:HE,flows_to,299700,tonnes by German lorries,2025,limited reliability,ekba
+state:MV,state:NI,flows_to,2990300,tonnes by German lorries,2025,,ekba
+state:MV,state:NW,flows_to,656800,tonnes by German lorries,2025,limited reliability,ekba
+state:MV,state:SN,flows_to,336800,tonnes by German lorries,2025,limited reliability,ekba
+state:MV,state:ST,flows_to,1088800,tonnes by German lorries,2025,,ekba
+state:MV,state:SH,flows_to,3190500,tonnes by German lorries,2025,,ekba
+state:NI,state:BW,flows_to,2139800,tonnes by German lorries,2025,,ekba
+state:NI,state:BY,flows_to,3404200,tonnes by German lorries,2025,,ekba
+state:NI,state:BE,flows_to,756700,tonnes by German lorries,2025,limited reliability,ekba
+state:NI,state:BB,flows_to,2389800,tonnes by German lorries,2025,,ekba
+state:NI,state:HB,flows_to,10027300,tonnes by German lorries,2025,,ekba
+state:NI,state:HH,flows_to,7391800,tonnes by German lorries,2025,,ekba
+state:NI,state:HE,flows_to,6486000,tonnes by German lorries,2025,,ekba
+state:NI,state:MV,flows_to,2782800,tonnes by German lorries,2025,,ekba
+state:NI,state:NW,flows_to,30277700,tonnes by German lorries,2025,,ekba
+state:NI,state:RP,flows_to,1543900,tonnes by German lorries,2025,,ekba
+state:NI,state:SN,flows_to,1817900,tonnes by German lorries,2025,,ekba
+state:NI,state:ST,flows_to,8126600,tonnes by German lorries,2025,,ekba
+state:NI,state:SH,flows_to,6124600,tonnes by German lorries,2025,,ekba
+state:NI,state:TH,flows_to,2166200,tonnes by German lorries,2025,,ekba
+state:NW,state:BW,flows_to,6590900,tonnes by German lorries,2025,,ekba
+state:NW,state:BY,flows_to,7060100,tonnes by German lorries,2025,,ekba
+state:NW,state:BE,flows_to,401600,tonnes by German lorries,2025,limited reliability,ekba
+state:NW,state:BB,flows_to,1455500,tonnes by German lorries,2025,,ekba
+state:NW,state:HB,flows_to,1921700,tonnes by German lorries,2025,,ekba
+state:NW,state:HH,flows_to,2213300,tonnes by German lorries,2025,,ekba
+state:NW,state:HE,flows_to,15112500,tonnes by German lorries,2025,,ekba
+state:NW,state:MV,flows_to,739500,tonnes by German lorries,2025,,ekba
+state:NW,state:NI,flows_to,29055800,tonnes by German lorries,2025,,ekba
+state:NW,state:RP,flows_to,14771300,tonnes by German lorries,2025,,ekba
+state:NW,state:SL,flows_to,842700,tonnes by German lorries,2025,limited reliability,ekba
+state:NW,state:SN,flows_to,2032400,tonnes by German lorries,2025,,ekba
+state:NW,state:ST,flows_to,2603000,tonnes by German lorries,2025,,ekba
+state:NW,state:SH,flows_to,2079000,tonnes by German lorries,2025,,ekba
+state:NW,state:TH,flows_to,2496100,tonnes by German lorries,2025,,ekba
+state:RP,state:BW,flows_to,14017600,tonnes by German lorries,2025,,ekba
+state:RP,state:BY,flows_to,4156800,tonnes by German lorries,2025,,ekba
+state:RP,state:BB,flows_to,369400,tonnes by German lorries,2025,limited reliability,ekba
+state:RP,state:HH,flows_to,182400,tonnes by German lorries,2025,limited reliability,ekba
+state:RP,state:HE,flows_to,13128900,tonnes by German lorries,2025,,ekba
+state:RP,state:NI,flows_to,1823200,tonnes by German lorries,2025,,ekba
+state:RP,state:NW,flows_to,15202600,tonnes by German lorries,2025,,ekba
+state:RP,state:SL,flows_to,4009400,tonnes by German lorries,2025,,ekba
+state:RP,state:SN,flows_to,533600,tonnes by German lorries,2025,limited reliability,ekba
+state:RP,state:ST,flows_to,457900,tonnes by German lorries,2025,limited reliability,ekba
+state:RP,state:SH,flows_to,194800,tonnes by German lorries,2025,limited reliability,ekba
+state:RP,state:TH,flows_to,653700,tonnes by German lorries,2025,limited reliability,ekba
+state:SL,state:BW,flows_to,1345800,tonnes by German lorries,2025,,ekba
+state:SL,state:BY,flows_to,437000,tonnes by German lorries,2025,limited reliability,ekba
+state:SL,state:HE,flows_to,757400,tonnes by German lorries,2025,limited reliability,ekba
+state:SL,state:NW,flows_to,672900,tonnes by German lorries,2025,limited reliability,ekba
+state:SL,state:RP,flows_to,3928000,tonnes by German lorries,2025,,ekba
+state:SN,state:BW,flows_to,1244000,tonnes by German lorries,2025,,ekba
+state:SN,state:BY,flows_to,4949400,tonnes by German lorries,2025,,ekba
+state:SN,state:BE,flows_to,608500,tonnes by German lorries,2025,limited reliability,ekba
+state:SN,state:BB,flows_to,6914900,tonnes by German lorries,2025,,ekba
+state:SN,state:HB,flows_to,242400,tonnes by German lorries,2025,limited reliability,ekba
+state:SN,state:HH,flows_to,253600,tonnes by German lorries,2025,limited reliability,ekba
+state:SN,state:HE,flows_to,1354900,tonnes by German lorries,2025,,ekba
+state:SN,state:MV,flows_to,335600,tonnes by German lorries,2025,limited reliability,ekba
+state:SN,state:NI,flows_to,1865800,tonnes by German lorries,2025,,ekba
+state:SN,state:NW,flows_to,1607600,tonnes by German lorries,2025,,ekba
+state:SN,state:RP,flows_to,475700,tonnes by German lorries,2025,limited reliability,ekba
+state:SN,state:ST,flows_to,11788400,tonnes by German lorries,2025,,ekba
+state:SN,state:SH,flows_to,247900,tonnes by German lorries,2025,limited reliability,ekba
+state:SN,state:TH,flows_to,6160800,tonnes by German lorries,2025,,ekba
+state:ST,state:BW,flows_to,988000,tonnes by German lorries,2025,,ekba
+state:ST,state:BY,flows_to,2994200,tonnes by German lorries,2025,,ekba
+state:ST,state:BE,flows_to,1006700,tonnes by German lorries,2025,limited reliability,ekba
+state:ST,state:BB,flows_to,6189700,tonnes by German lorries,2025,,ekba
+state:ST,state:HB,flows_to,313100,tonnes by German lorries,2025,limited reliability,ekba
+state:ST,state:HH,flows_to,686700,tonnes by German lorries,2025,limited reliability,ekba
+state:ST,state:HE,flows_to,1585300,tonnes by German lorries,2025,,ekba
+state:ST,state:MV,flows_to,1189400,tonnes by German lorries,2025,,ekba
+state:ST,state:NI,flows_to,9506900,tonnes by German lorries,2025,,ekba
+state:ST,state:NW,flows_to,2851100,tonnes by German lorries,2025,,ekba
+state:ST,state:RP,flows_to,499200,tonnes by German lorries,2025,limited reliability,ekba
+state:ST,state:SN,flows_to,9575200,tonnes by German lorries,2025,,ekba
+state:ST,state:SH,flows_to,665200,tonnes by German lorries,2025,limited reliability,ekba
+state:ST,state:TH,flows_to,5903200,tonnes by German lorries,2025,,ekba
+state:SH,state:BW,flows_to,280700,tonnes by German lorries,2025,limited reliability,ekba
+state:SH,state:BY,flows_to,414600,tonnes by German lorries,2025,limited reliability,ekba
+state:SH,state:BB,flows_to,658700,tonnes by German lorries,2025,limited reliability,ekba
+state:SH,state:HB,flows_to,362800,tonnes by German lorries,2025,limited reliability,ekba
+state:SH,state:HH,flows_to,8692800,tonnes by German lorries,2025,,ekba
+state:SH,state:HE,flows_to,451500,tonnes by German lorries,2025,limited reliability,ekba
+state:SH,state:MV,flows_to,2883400,tonnes by German lorries,2025,,ekba
+state:SH,state:NI,flows_to,6080100,tonnes by German lorries,2025,,ekba
+state:SH,state:NW,flows_to,1344400,tonnes by German lorries,2025,,ekba
+state:SH,state:SN,flows_to,188200,tonnes by German lorries,2025,limited reliability,ekba
+state:SH,state:ST,flows_to,654200,tonnes by German lorries,2025,limited reliability,ekba
+state:TH,state:BW,flows_to,1173400,tonnes by German lorries,2025,,ekba
+state:TH,state:BY,flows_to,5741100,tonnes by German lorries,2025,,ekba
+state:TH,state:BE,flows_to,222800,tonnes by German lorries,2025,limited reliability,ekba
+state:TH,state:BB,flows_to,1169200,tonnes by German lorries,2025,,ekba
+state:TH,state:HE,flows_to,4733000,tonnes by German lorries,2025,,ekba
+state:TH,state:MV,flows_to,174200,tonnes by German lorries,2025,limited reliability,ekba
+state:TH,state:NI,flows_to,2476700,tonnes by German lorries,2025,,ekba
+state:TH,state:NW,flows_to,2092500,tonnes by German lorries,2025,,ekba
+state:TH,state:RP,flows_to,666000,tonnes by German lorries,2025,limited reliability,ekba
+state:TH,state:SN,flows_to,6082500,tonnes by German lorries,2025,,ekba
+state:TH,state:ST,flows_to,6623200,tonnes by German lorries,2025,,ekba
+state:BW,state:BY,flows_to,117554,commuters,2024,,epend
+state:BW,state:BE,flows_to,14343,commuters,2024,,epend
+state:BW,state:BB,flows_to,2192,commuters,2024,,epend
+state:BW,state:HB,flows_to,1359,commuters,2024,,epend
+state:BW,state:HH,flows_to,7703,commuters,2024,,epend
+state:BW,state:HE,flows_to,61043,commuters,2024,,epend
+state:BW,state:MV,flows_to,832,commuters,2024,,epend
+state:BW,state:NI,flows_to,10415,commuters,2024,,epend
+state:BW,state:NW,flows_to,47516,commuters,2024,,epend
+state:BW,state:RP,flows_to,49628,commuters,2024,,epend
+state:BW,state:SL,flows_to,2778,commuters,2024,,epend
+state:BW,state:SN,flows_to,4309,commuters,2024,,epend
+state:BW,state:ST,flows_to,1537,commuters,2024,,epend
+state:BW,state:SH,flows_to,3847,commuters,2024,,epend
+state:BW,state:TH,flows_to,2475,commuters,2024,,epend
+state:BY,state:BW,flows_to,138618,commuters,2024,,epend
+state:BY,state:BE,flows_to,22456,commuters,2024,,epend
+state:BY,state:BB,flows_to,3405,commuters,2024,,epend
+state:BY,state:HB,flows_to,2363,commuters,2024,,epend
+state:BY,state:HH,flows_to,11536,commuters,2024,,epend
+state:BY,state:HE,flows_to,76830,commuters,2024,,epend
+state:BY,state:MV,flows_to,1097,commuters,2024,,epend
+state:BY,state:NI,flows_to,13388,commuters,2024,,epend
+state:BY,state:NW,flows_to,55855,commuters,2024,,epend
+state:BY,state:RP,flows_to,9880,commuters,2024,,epend
+state:BY,state:SL,flows_to,1896,commuters,2024,,epend
+state:BY,state:SN,flows_to,8832,commuters,2024,,epend
+state:BY,state:ST,flows_to,2296,commuters,2024,,epend
+state:BY,state:SH,flows_to,4579,commuters,2024,,epend
+state:BY,state:TH,flows_to,9860,commuters,2024,,epend
+state:HE,state:BW,flows_to,65385,commuters,2024,,epend
+state:HE,state:BY,flows_to,55295,commuters,2024,,epend
+state:HE,state:BE,flows_to,12708,commuters,2024,,epend
+state:HE,state:BB,flows_to,1752,commuters,2024,,epend
+state:HE,state:HB,flows_to,1186,commuters,2024,,epend
+state:HE,state:HH,flows_to,7739,commuters,2024,,epend
+state:HE,state:MV,flows_to,633,commuters,2024,,epend
+state:HE,state:NI,flows_to,18289,commuters,2024,,epend
+state:HE,state:NW,flows_to,56785,commuters,2024,,epend
+state:HE,state:RP,flows_to,61992,commuters,2024,,epend
+state:HE,state:SL,flows_to,2077,commuters,2024,,epend
+state:HE,state:SN,flows_to,3231,commuters,2024,,epend
+state:HE,state:ST,flows_to,1461,commuters,2024,,epend
+state:HE,state:SH,flows_to,2977,commuters,2024,,epend
+state:HE,state:TH,flows_to,7602,commuters,2024,,epend
+state:NI,state:BW,flows_to,17898,commuters,2024,,epend
+state:NI,state:BY,flows_to,22625,commuters,2024,,epend
+state:NI,state:BE,flows_to,15012,commuters,2024,,epend
+state:NI,state:BB,flows_to,4007,commuters,2024,,epend
+state:NI,state:HB,flows_to,121503,commuters,2024,,epend
+state:NI,state:HH,flows_to,112349,commuters,2024,,epend
+state:NI,state:HE,flows_to,27843,commuters,2024,,epend
+state:NI,state:MV,flows_to,3537,commuters,2024,,epend
+state:NI,state:NW,flows_to,115418,commuters,2024,,epend
+state:NI,state:RP,flows_to,4817,commuters,2024,,epend
+state:NI,state:SL,flows_to,795,commuters,2024,,epend
+state:NI,state:SN,flows_to,3979,commuters,2024,,epend
+state:NI,state:ST,flows_to,9364,commuters,2024,,epend
+state:NI,state:SH,flows_to,20343,commuters,2024,,epend
+state:NI,state:TH,flows_to,4847,commuters,2024,,epend
+state:NW,state:BW,flows_to,47096,commuters,2024,,epend
+state:NW,state:BY,flows_to,55840,commuters,2024,,epend
+state:NW,state:BE,flows_to,30476,commuters,2024,,epend
+state:NW,state:BB,flows_to,5064,commuters,2024,,epend
+state:NW,state:HB,flows_to,4792,commuters,2024,,epend
+state:NW,state:HH,flows_to,21769,commuters,2024,,epend
+state:NW,state:HE,flows_to,77298,commuters,2024,,epend
+state:NW,state:MV,flows_to,1943,commuters,2024,,epend
+state:NW,state:NI,flows_to,98834,commuters,2024,,epend
+state:NW,state:RP,flows_to,38335,commuters,2024,,epend
+state:NW,state:SL,flows_to,2739,commuters,2024,,epend
+state:NW,state:SN,flows_to,7058,commuters,2024,,epend
+state:NW,state:ST,flows_to,5552,commuters,2024,,epend
+state:NW,state:SH,flows_to,10091,commuters,2024,,epend
+state:NW,state:TH,flows_to,4040,commuters,2024,,epend
+state:SN,state:BW,flows_to,12087,commuters,2024,,epend
+state:SN,state:BY,flows_to,27711,commuters,2024,,epend
+state:SN,state:BE,flows_to,16319,commuters,2024,,epend
+state:SN,state:BB,flows_to,15891,commuters,2024,,epend
+state:SN,state:HB,flows_to,667,commuters,2024,,epend
+state:SN,state:HH,flows_to,3923,commuters,2024,,epend
+state:SN,state:HE,flows_to,9411,commuters,2024,,epend
+state:SN,state:MV,flows_to,1336,commuters,2024,,epend
+state:SN,state:NI,flows_to,6623,commuters,2024,,epend
+state:SN,state:NW,flows_to,15760,commuters,2024,,epend
+state:SN,state:RP,flows_to,2272,commuters,2024,,epend
+state:SN,state:SL,flows_to,479,commuters,2024,,epend
+state:SN,state:ST,flows_to,25561,commuters,2024,,epend
+state:SN,state:SH,flows_to,1986,commuters,2024,,epend
+state:SN,state:TH,flows_to,17877,commuters,2024,,epend
+state:TH,state:BW,flows_to,6208,commuters,2024,,epend
+state:TH,state:BY,flows_to,34110,commuters,2024,,epend
+state:TH,state:BE,flows_to,4272,commuters,2024,,epend
+state:TH,state:BB,flows_to,1737,commuters,2024,,epend
+state:TH,state:HB,flows_to,357,commuters,2024,,epend
+state:TH,state:HH,flows_to,1575,commuters,2024,,epend
+state:TH,state:HE,flows_to,20392,commuters,2024,,epend
+state:TH,state:MV,flows_to,616,commuters,2024,,epend
+state:TH,state:NI,flows_to,13302,commuters,2024,,epend
+state:TH,state:NW,flows_to,9103,commuters,2024,,epend
+state:TH,state:RP,flows_to,1598,commuters,2024,,epend
+state:TH,state:SL,flows_to,411,commuters,2024,,epend
+state:TH,state:SN,flows_to,21724,commuters,2024,,epend
+state:TH,state:ST,flows_to,9581,commuters,2024,,epend
+state:TH,state:SH,flows_to,1084,commuters,2024,,epend
+org:asml,org:zeiss-smt,owns,24.9,%,2025,,easml
+org:zeiss-smt,org:asml,supplies,4410,EUR m,2025,purchases by ASML from Zeiss SMT and its subsidiaries,easml
+org:trumpf,org:asml,supplies,,,2025,drive laser for EUV light,etrumpf
+org:asml-berlin,org:asml,supplies,470.6,EUR m,2025,contract manufacture; revenue of ASML Berlin,easmlb
+org:trumpf,org:zeiss-smt,partner_of,,,2020,"EUV development, with Fraunhofer IOF",ezp
+site:catl-arnstadt,site:audi-ingolstadt,supplies,,,2025,"battery cells, Audi Q6 e-tron",ecatl
+site:catl-arnstadt,site:porsche-leipzig,supplies,,,2025,"battery cells, Macan",ecatl
+site:bmw-leipzig,site:bmw-dingolfing,supplies,,,2024,plastic outer parts,etek
+site:bmw-leipzig,site:bmw-regensburg,supplies,,,2024,plastic outer parts,etek
+org:thyssenkrupp-steel,org:bmw,supplies,,,2026,"CO2-reduced sheet, iX3",etks
+site:robert-bosch-bamberg,site:robert-bosch-feuerbach,supplies,,,2024,fuel-cell stacks,ebosch
+org:tsmc,org:esmc,owns,70,%,2026,,eesmc
+org:robert-bosch,org:esmc,owns,10,%,2026,,eesmc
+org:infineon,org:esmc,owns,10,%,2026,,eesmc
+org:nxp,org:esmc,owns,10,%,2026,,eesmc
+org:basf,org:surventis,owns,40,%,2026,,ebasf
+own:germany,org:knds,owns,50,%,2026,,eknds
+own:france,org:knds,owns,50,%,2026,,eknds
+site:zeiss-smt-wetzlar,org:zeiss-smt,site_of,,,,,ezeiss
+site:zeiss-smt-rossdorf,org:zeiss-smt,site_of,,,,,ezeiss
+site:zeiss-smt-jena,org:zeiss-smt,site_of,,,,,ezeiss
+site:zeiss-smt-oberkochen,org:zeiss-smt,site_of,,,,,ezeiss
+site:catl-arnstadt,org:catl,site_of,,,,,ecatl
+site:audi-ingolstadt,org:audi,site_of,,,,,eaudig
+site:audi-neckarsulm,org:audi,site_of,,,,,eaudin
+site:porsche-leipzig,org:porsche,site_of,,,,,ecatl
+site:bmw-leipzig,org:bmw,site_of,,,,,etek
+site:bmw-dingolfing,org:bmw,site_of,,,,,etek
+site:bmw-regensburg,org:bmw,site_of,,,,,etek
+site:zf-friedrichshafen-schweinfurt,org:zf-friedrichshafen,site_of,,,,,ezfs
+site:zf-friedrichshafen-friedrichshafen,org:zf-friedrichshafen,site_of,,,,,ezf
+site:robert-bosch-feuerbach,org:robert-bosch,site_of,,,,,ebosch
+site:robert-bosch-bamberg,org:robert-bosch,site_of,,,,,ebosch
+site:daimler-buses-mannheim,org:daimler-buses,site_of,,,,,ebus
+site:daimler-buses-neu-ulm,org:daimler-buses,site_of,,,,,ebus
+site:mercedes-benz-group-sindelfingen,org:mercedes-benz-group,site_of,,,,,eschuon

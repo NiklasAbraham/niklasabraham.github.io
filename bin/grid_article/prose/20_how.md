@@ -2,11 +2,11 @@
 
 <h2 id="phases" data-rail="Three phases">Three phases and a rotating field</h2>
 
-A generator is a magnet that turns inside a ring of coils. As a pole passes a coil, the voltage rises, falls, reverses and returns: one turn, one cycle. With one coil the power would pulse with every half turn, and the shaft would shake. So the ring holds three coils, a third of a turn apart, and each feeds its own wire. That is what the three conductors on a pylon are.
+A generator is a magnet that turns inside a ring of coils. You can [turn one by hand](/blog/2026/power-plants/#induction) in the companion article. As a pole passes a coil, the voltage rises, falls, reverses and returns: one turn, one cycle. With one coil the power would pulse with every half turn, and the shaft would shake. So the ring holds three coils, a third of a turn apart, and each feeds its own wire. That is what the three conductors on a pylon are.
 
 {% include gr.html kind="phases" title="Three waves, <em>one turning field</em>" caption="Pull the slider or let it run. The three voltages add up to zero at every moment, so a balanced system needs no return wire, and the total power is constant although each phase pulses. Three coils fed with these currents make a magnetic field that turns: put a piece of metal inside and it follows. That is an electric motor." %}
 
-Three phases do three things at once. The power is smooth. The return currents cancel, so three wires do the work that would otherwise take six. And three coils fed from the grid produce a **rotating magnetic field**, which is all a simple motor needs. It also works in reverse: a generator connected to a live grid is held by that field as if by a spring. Push its shaft harder and it runs a few degrees ahead and delivers power. Brake it and it lags and draws power. In normal operation it cannot run at a speed of its own.
+Three phases do three things at once. The power is smooth. The return currents cancel, so three wires do the work that would otherwise take six. And three coils fed from the grid produce a **rotating magnetic field**, which is all a simple motor needs. It also works in reverse: a generator connected to a live grid is held by that field as if by a spring. Push its shaft harder and it runs a few degrees ahead and delivers power. Brake it and it lags and draws power. In normal operation it cannot run at a speed of its own. How a plant is [brought into step and connected](/blog/2026/power-plants/#sync) can be tried out in the article on power plants.
 
 If the push becomes too great, the spring snaps. The machine slips past the field, currents swing violently, and protection disconnects it. This is called **loss of synchronism**, and it can happen between two halves of a continent as well as between one machine and the grid. It happened to Spain at 12:33:19.
 
@@ -36,7 +36,7 @@ A line does both. With little load the electric field wins and the line produces
 
 {% include gr.html kind="line" title="A long line, <em>empty and full</em>" caption="Computed from the equations of a lossless overhead line, 380 kV at the sending end, natural load 580 MW, no compensation. Set the load to zero and lengthen the line: the voltage at the far end climbs above the permitted range. This is the Ferranti effect, first noticed on a cable in London around 1890. Then add load until the voltage collapses." %}
 
-Frequency can be repaired from anywhere. Voltage must be repaired on the spot, because reactive power does not travel well. The tools are generators, whose excitation can be turned up or down; coils and capacitors that are switched in; and power electronics. If a region has too few of them, it does not help that there are plenty elsewhere.
+Frequency can be repaired from anywhere. Voltage must be repaired on the spot, because reactive power does not travel well. The tools are generators, whose [excitation](/blog/2026/power-plants/#generator) can be turned up or down; coils and capacitors that are switched in; and power electronics. If a region has too few of them, it does not help that there are plenty elsewhere.
 
 <h2 id="flows" data-rail="Power flows">Power takes every path at once</h2>
 
@@ -50,7 +50,7 @@ The defence against surprises is the **(n−1) rule**: at every moment the grid 
 
 {% include gr-fig.html src="grid-article/media/grid_machine.webp" kind="3D" title="Two ways to make the same three phases" wide=true caption="Left, a synchronous machine cut open: a rotating electromagnet inside three sets of coils, and the mass on its shaft. Right, a battery and an inverter, which cuts direct current into pieces and assembles them into the same three waves. Schematic." %}
 
-Everything so far was built around heavy rotating machines. Solar panels, batteries and most modern wind turbines are connected through **inverters**, which assemble the waves electronically. They differ in three ways that matter.
+Everything so far was built around heavy rotating machines. Solar panels, batteries and most modern wind turbines are connected through **inverters**, which assemble the waves electronically. [How switches build a wave](/blog/2026/power-plants/#inverter) is shown step by step in the companion article. They differ in three ways that matter.
 
 - **No mass.** An inverter has no inertia unless it is programmed to imitate it and has energy at hand to do so.
 - **Little fault current.** A synchronous machine pushes five to six times its rated current into a short circuit, and the relays use that surge to recognise the fault. A typical inverter manages about 1.5 times before it must protect its transistors {% ref p:fault %}.

@@ -1,0 +1,1513 @@
+# written by bin/longread/assemble.py
+- key: aOwn
+  short: own calculation
+  pub: this article
+  title: Own calculations of the parts on the machine and on the socket; the steps are given in the text
+  date: 2026-12
+  url: ''
+  status: own
+- key: aIse
+  short: Fraunhofer ISE 2026
+  pub: Fraunhofer ISE
+  title: Stromerzeugung in Deutschland im Jahr 2025, detailed slides (full-load hours, pages 51 and 52)
+  date: 2026-01
+  url: https://www.ise.fraunhofer.de/content/dam/ise/de/documents/presseinformationen/2026/Stromerzeugung_2025_ausfuehrliche%20Daten.pdf
+  status: primary
+- key: aEia
+  short: EIA
+  pub: US Energy Information Administration
+  title: 'Electricity explained: how electricity is generated'
+  date: '2023'
+  url: https://www.eia.gov/energyexplained/electricity/how-electricity-is-generated.php
+  status: opened
+- key: aFla
+  short: NEI on Flamanville 3
+  pub: Nuclear Engineering International
+  title: Full steam ahead (turbine and generator data of Flamanville 3)
+  date: '2010'
+  url: https://www.neimagazine.com/analysis/full-steam-ahead/
+  status: opened
+- key: aNeu
+  short: 'KuLaDig: Neurath F'
+  pub: Landschaftsverband Rheinland, KuLaDig
+  title: Transformers and line bay of Block F, Neurath power station
+  date: '2026'
+  url: https://www.kuladig.de/Objektansicht/Drucken/BKM-20304168
+  status: snippet
+- key: aIta
+  short: Itaipu
+  pub: International Water Power
+  title: Data of the Itaipu units
+  date: undated
+  url: https://waterpowermagazine.com/?p=7957
+  status: opened
+- key: aMel
+  short: Mitsubishi Electric
+  pub: Mitsubishi Electric
+  title: Hydrogen-cooled turbine generators, data
+  date: '2026'
+  url: https://mitsubishielectric.com/eig/energysystems/products/pg/generator/index_02.html
+  status: opened
+- key: aRdk
+  short: POWER 2019
+  pub: POWER Magazine
+  title: The World-Class Coal Power Efficiency of Rheinhafen-Dampfkraftwerk Block 8
+  date: '2019'
+  url: https://www.powermag.com/the-world-class-coal-power-efficiency-of-rheinhafen-dampfkraftwerk-block-8/
+  status: opened
+- key: aTp2
+  short: Turbomachinery on T-Point 2
+  pub: Turbomachinery Magazine
+  title: MHPS's T-Point 2 enters commercial operation with 60 Hz gas turbine
+  date: '2020'
+  url: https://www.turbomachinerymag.com/view/mhps-t-point-2-enters-commercial-operation-with-60-hz-gas-turbine
+  status: opened
+- key: aKea
+  short: Guinness 2024
+  pub: Guinness World Records
+  title: Most efficient combined cycle power plant (Keadby 2)
+  date: 2024-05
+  url: https://www.guinnessworldrecords.com/world-records/431420-most-efficient-combined-cycle-power-plant
+  status: opened
+- key: aSie
+  short: Siemens 2014
+  pub: Siemens Energy
+  title: Full-converter wind turbine technology (lecture slides, Iowa State University)
+  date: '2014'
+  url: https://home.engineering.iastate.edu/~jdm/wesep594/Full-converter%20WTG%20Technology.pdf
+  status: opened
+- key: bWagon
+  short: DB Cargo
+  pub: DB Cargo
+  title: 'Freight wagon catalogue: Falns 183, load table'
+  date: '2026'
+  url: https://gueterwagenkatalog.dbcargo.com/catalogue/by-wagon-category/f-open-bulk-freight-wagons/Falns-183-9120512
+  status: opened
+- key: bDatWiki
+  short: 'Wikipedia: Datteln'
+  pub: Wikipedia (de)
+  title: Kraftwerk Datteln
+  date: '2026'
+  url: https://de.wikipedia.org/wiki/Kraftwerk_Datteln
+  status: opened
+- key: bNs
+  short: NS Energy 2008
+  pub: NS Energy (Modern Power Systems)
+  title: Neurath F and G set new benchmarks
+  date: 2008-05
+  url: https://www.nsenergybusiness.com/?p=164011
+  status: opened
+- key: bScr
+  short: EPA 2016
+  pub: US EPA
+  title: Air Pollution Control Cost Manual, chapter Selective Catalytic Reduction
+  date: '2016'
+  url: https://www.epa.gov/sites/default/files/2017-12/documents/scrcostmanualchapter7thedition_2016revisions2017.pdf
+  status: primary
+- key: bGips
+  short: ingenieur.de
+  pub: ingenieur.de
+  title: 'Gips wird knapp: wie der Kohleausstieg einen unsichtbaren Baustoff bedroht (figures of the gypsum industry association, BGR and RWI)'
+  date: '2026'
+  url: https://www.ingenieur.de/fachmedien/bauingenieur/baustoffe/gips-wird-knapp-wie-der-kohleausstieg-einen-unsichtbaren-baustoff-bedroht/
+  status: opened
+- key: bUba
+  short: UBA 2026
+  pub: Umweltbundesamt
+  title: Entwicklung der spezifischen Treibhausgas-Emissionen des deutschen Strommix 1990 bis 2025, Climate Change 16/2026
+  date: 2026-03
+  url: https://www.umweltbundesamt.de/system/files/medien/11850/publikationen/2026-03/16_2026_CC.pdf
+  status: primary
+- key: bAgora
+  short: Agora 2017
+  pub: Agora Energiewende, Prognos, Fichtner
+  title: Flexibility in thermal power plants, table 1
+  date: 2017-06
+  url: https://www.agora-energiewende.org/fileadmin/Projekte/2017/Flexibility_in_thermal_plants/115_flexibility-report-WEB.pdf
+  status: primary
+- key: bEpf
+  short: Rekultivierung III
+  pub: Forschungsstelle Rekultivierung
+  title: 'Rekultivierung im Rheinischen Braunkohlenrevier, Exkursionsführer Teil III: Tagebautechnik und Kraftwerke'
+  date: n.d.
+  url: https://epflicht.ulb.uni-bonn.de/download/pdf/373270
+  status: opened
+- key: bDrweb
+  short: Dr. Web 2026
+  pub: drweb.de, after Statistik der Kohlenwirtschaft
+  title: Braunkohle
+  date: '2026'
+  url: https://www.drweb.de/braunkohle/
+  status: opened
+- key: bGarz
+  short: RWE Garzweiler
+  pub: RWE
+  title: Tagebau Garzweiler
+  date: '2026'
+  url: https://www.rwe.com/unser-portfolio-leistungen/betriebsstandorte-finden/tagebau-garzweiler
+  status: primary
+- key: bHam
+  short: RWE Hambach
+  pub: RWE
+  title: Tagebau Hambach
+  date: '2026'
+  url: https://www.rwe.com/der-konzern/laender-und-standorte/tagebau-hambach/
+  status: primary
+- key: bNied
+  short: RWE Niederaußem
+  pub: RWE
+  title: Kraftwerk Niederaußem
+  date: '2026'
+  url: https://www.rwe.com/der-konzern/laender-und-standorte/kraftwerk-niederaussem/
+  status: primary
+- key: bBox
+  short: LEAG Boxberg
+  pub: LEAG
+  title: Kraftwerk Boxberg
+  date: '2026'
+  url: https://www.leag.de/de/geschaeftsfelder/kraftwerke/kraftwerk-boxberg/
+  status: primary
+- key: bNeu
+  short: RWE Neurath
+  pub: RWE
+  title: Kraftwerk Neurath
+  date: '2026'
+  url: https://www.rwe.com/der-konzern/laender-und-standorte/kraftwerk-neurath/
+  status: primary
+- key: bIse
+  short: Fraunhofer ISE 2026
+  pub: Fraunhofer ISE
+  title: Öffentliche Stromerzeugung 2025
+  date: 2026-01
+  url: https://www.ise.fraunhofer.de/de/presse-und-medien/presseinformationen/2026/oeffentliche-stromerzeugung-2025-wind-und-solar-erstmals-als-doppelspitze.html
+  status: primary
+- key: bEnbw
+  short: EnBW
+  pub: EnBW
+  title: Rheinhafen-Dampfkraftwerk Karlsruhe
+  date: '2026'
+  url: https://www.enbw.com/unternehmen/themen/kohleausstieg/rheinhafen-dampfkraftwerk-karlsruhe/
+  status: primary
+- key: bDeal
+  short: BMWK 2022
+  pub: Bundesministerium für Wirtschaft und Klimaschutz
+  title: Verständigung auf beschleunigten Kohleausstieg 2030
+  date: '2022-10-04'
+  url: https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2022/10/20221004-bundeswirtschaftsminister-habeck-landesministerin-neubaur-und-rwe-verstandigen-sich-auf-beschleunigten-kohleausstieg-2030.html
+  status: snippet
+- key: bHl
+  short: Siemens Energy 2021
+  pub: Siemens Energy
+  title: SGT-9000HL series fact sheet
+  date: 2021-09
+  url: https://assets.siemens-energy.com/dam/6a81abd9-6c46-42c9-9034-b036013f322b/210923-HL-ClassFactSheet-05-pdf_Original%20file.pdf
+  status: primary
+- key: bOsti
+  short: 'OSTI: 1,500 °C class'
+  pub: OSTI
+  title: Study on the turbine vane and blade for a 1,500 °C class industrial gas turbine
+  date: '1994'
+  url: https://www.osti.gov/biblio/7130419
+  status: opened
+- key: bBlade
+  short: 'Wikipedia: Turbine blade'
+  pub: Wikipedia
+  title: Turbine blade
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Turbine_blade
+  status: opened
+- key: bIrs4
+  short: Irsching 4
+  pub: wissenschaft.de
+  title: Weltrekord mit Ansage
+  date: '2011'
+  url: https://wissenschaft.de/artikel/weltrekord-mit-ansage
+  status: opened
+- key: bH8
+  short: Siemens SGT-8000H
+  pub: Siemens
+  title: SGT-8000H gas turbine series, with the Lausward reference
+  date: '2016'
+  url: https://assets.new.siemens.com/siemens/assets/api/uuid:13a463f34cfb80b549bf3f46da7a552e5e11c349/sgt-8000h-gas-turbine-series-en.pdf
+  status: primary
+- key: bIrs6
+  short: Uniper Irsching 6
+  pub: Uniper
+  title: Irsching 6
+  date: '2023'
+  url: https://www.uniper.energy/de/deutschland/kraftwerke-deutschland/irsching/irsching-6
+  status: snippet
+- key: bKiel
+  short: Stadtwerke Kiel
+  pub: Stadtwerke Kiel
+  title: Küstenkraftwerk Kiel (brochure)
+  date: '2020'
+  url: https://www.stadtwerke-kiel.de/fileadmin/user_upload/Medien/Dokumente/Publikationen/stadtwerke-kiel-unternehmensbroschueren-kuestenkraftwerk-kiel.pdf
+  status: primary
+- key: bNetl
+  short: NETL 2020
+  pub: NETL
+  title: Sensitivity to CO2 capture rate in coal-fired power plants
+  date: 2020-12
+  url: https://www.osti.gov/servlets/purl/1573492
+  status: primary
+- key: bNetlg
+  short: NETL baseline
+  pub: NETL
+  title: Update of the cost and performance baseline studies (T. Fout)
+  date: '2018'
+  url: https://www.netl.doe.gov/sites/default/files/netl-file/T-Fout-NETL-SEA-Update.pdf
+  status: primary
+- key: bBd
+  short: 'MIT: Boundary Dam'
+  pub: MIT CCS programme, filed with the California Air Resources Board
+  title: Boundary Dam Fact Sheet
+  date: 2016-09
+  url: https://ww2.arb.ca.gov/system/files/webform/public_comments/4796/BD3%20Factsheet%20-%20MIT%2009%2030%2016.pdf
+  status: opened
+- key: bH2
+  short: NETL 2022
+  pub: NETL
+  title: A literature review of hydrogen and natural gas turbines
+  date: 2022-08
+  url: https://netl.doe.gov/sites/default/files/publication/A-Literature-Review-of-Hydrogen-and-Natural-Gas-Turbines-081222.pdf
+  status: primary
+- key: bRound
+  short: S&P Global 2021
+  pub: S&P Global Market Intelligence
+  title: Hydrogen technology faces efficiency disadvantage in power storage race
+  date: 2021-06
+  url: https://www.spglobal.com/market-intelligence/en/news-insights/articles/2021/6/hydrogen-technology-faces-efficiency-disadvantage-in-power-storage-race-65162028
+  status: snippet
+- key: bZdf
+  short: ZDF 2026
+  pub: ZDFheute
+  title: 'Netzagentur bewilligt Zuschläge: Milliarden für neue Kraftwerke'
+  date: '2026-11-03'
+  url: https://www.zdfheute.de/wirtschaft/bundesnetzagentur-milliardenhilfe-kraftwerke-100.html
+  status: opened
+- key: cPhys
+  short: WNA physics 2026
+  pub: World Nuclear Association
+  title: Physics of Uranium and Nuclear Energy
+  date: '2026-03-30'
+  url: https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/physics-of-nuclear-energy
+  status: opened
+- key: cOwn
+  short: own calculation
+  pub: Own calculation
+  title: Calculated for this post from the values named in the text
+  date: '2026-12-31'
+  url: https://niklas-abraham.de/
+  status: own
+- key: cChain
+  short: Chain reaction
+  pub: Wikipedia
+  title: Nuclear chain reaction (prompt neutron lifetime, after Duderstadt)
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Nuclear_chain_reaction
+  status: opened
+- key: cGroups
+  short: Delayed neutrons
+  pub: Wikipedia
+  title: Delayed neutron (table of the six groups for uranium-235, after Duderstadt and Hamilton 1976)
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Delayed_neutron
+  status: opened
+- key: cReact
+  short: WNA reactors 2026
+  pub: World Nuclear Association
+  title: Nuclear Power Reactors
+  date: '2026-12-08'
+  url: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/nuclear-power-reactors
+  status: opened
+- key: cRods
+  short: Control rod data
+  pub: nuclear-power.com
+  title: Control Rods
+  date: '2026'
+  url: https://www.nuclear-power.com/nuclear-power-plant/control-rods/
+  status: opened
+- key: cPwr
+  short: PWR data
+  pub: nuclear-power.com
+  title: Pressurized Water Reactor
+  date: '2026'
+  url: https://www.nuclear-power.com/pwr-pressurized-water-reactor/
+  status: opened
+- key: cSg
+  short: Steam generator data
+  pub: nuclear-power.com
+  title: Steam Generator
+  date: '2026'
+  url: https://www.nuclear-power.com/nuclear-power-plant/steam-generator/
+  status: opened
+- key: cWpwr
+  short: PWR overview
+  pub: Wikipedia
+  title: Pressurized water reactor
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Pressurized_water_reactor
+  status: opened
+- key: cVessel
+  short: ENS vessel
+  pub: European Nuclear Society
+  title: 'Glossary: Pressure vessel (1,300 MWe pressurised water reactor)'
+  date: '2026'
+  url: https://www.euronuclear.org/glossary/pressure-vessel/
+  status: snippet
+- key: cWall
+  short: EPR containment
+  pub: NCSU, SMiRT-22
+  title: Paper on the EPR containment (wall 1.3 m, dome 1.0 m)
+  date: '2013'
+  url: https://repository.lib.ncsu.edu/server/api/core/bitstreams/768c2990-b022-4f4f-abfa-0f4072d3d154/content
+  status: snippet
+- key: cWbwr
+  short: BWR overview
+  pub: Wikipedia
+  title: Boiling water reactor
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Boiling_water_reactor
+  status: opened
+- key: cAgr
+  short: WNA UK 2026
+  pub: World Nuclear Association
+  title: 'World Nuclear Outlook Report: United Kingdom'
+  date: '2026'
+  url: https://world-nuclear.org/our-association/publications/world-nuclear-outlook-report/united-kingdom---world-nuclear-outlook-report
+  status: snippet
+- key: cHtr
+  short: HTR-PM
+  pub: Wikipedia
+  title: HTR-PM
+  date: 2026-11
+  url: https://en.wikipedia.org/wiki/HTR-PM
+  status: opened
+- key: cPfbr
+  short: India DAE 2026
+  pub: Department of Atomic Energy, India
+  title: Prototype Fast Breeder Reactor at Kalpakkam attains first criticality
+  date: 2026-04
+  url: https://dae.gov.in/prototype-fast-breeder-reactor-at-kalpakkam-tamil-nadu-attains-first-criticality
+  status: snippet
+- key: cSmr
+  short: WNA SMR 2026
+  pub: World Nuclear Association
+  title: Small Nuclear Power Reactors
+  date: '2026-10-23'
+  url: https://world-nuclear.org/information-library/nuclear-fuel-cycle/nuclear-power-reactors/small-nuclear-power-reactors
+  status: opened
+- key: cLom
+  short: NEI Lomonosov
+  pub: Nuclear Engineering International
+  title: Akademik Lomonosov begins commercial operation
+  date: 2020-05
+  url: https://www.neimagazine.com/news/newsakademik-lomonosov-begins-commercial-operation-7938482
+  status: snippet
+- key: cChina
+  short: WNA China
+  pub: World Nuclear Association
+  title: Nuclear Power in China
+  date: '2026-12-14'
+  url: https://world-nuclear.org/information-library/country-profiles/countries-a-f/china-nuclear-power
+  status: opened
+- key: cOpg
+  short: Darlington SMR
+  pub: Power Engineering
+  title: OPG says Darlington SMR won't meet 2030 start date or cost target
+  date: '2026'
+  url: https://www.power-eng.com/nuclear/smrs/darlington-smr-opg-delay-budget/
+  status: snippet
+- key: cCycle
+  short: WNA fuel cycle
+  pub: World Nuclear Association
+  title: Nuclear Fuel Cycle Overview
+  date: '2026'
+  url: https://world-nuclear.org/information-library/nuclear-fuel-cycle/introduction/nuclear-fuel-cycle-overview
+  status: opened
+- key: cFab
+  short: WNA fuel 2026
+  pub: World Nuclear Association
+  title: Nuclear Fuel and its Fabrication
+  date: '2026-12-23'
+  url: https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/fuel-fabrication
+  status: opened
+- key: cDecay
+  short: Decay heat
+  pub: Wikipedia
+  title: Decay heat (Way-Wigner approximation)
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Decay_heat
+  status: opened
+- key: cNrcTmi
+  short: NRC Three Mile Island
+  pub: US Nuclear Regulatory Commission
+  title: Backgrounder on the Three Mile Island Accident
+  date: archived 2020
+  url: https://web.archive.org/web/20200601/https://www.nrc.gov/reading-rm/doc-collections/fact-sheets/3mile-isle.html
+  status: primary
+- key: cTmi
+  short: WNA Three Mile Island
+  pub: World Nuclear Association
+  title: Three Mile Island Accident
+  date: '2026-03-23'
+  url: https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/three-mile-island-accident
+  status: opened
+- key: cSeq
+  short: Chernobyl sequence
+  pub: World Nuclear Association
+  title: Sequence of Events, Chernobyl Accident Appendix 1
+  date: '2026'
+  url: https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/appendices/chernobyl-accident-appendix-1-sequence-of-events
+  status: opened
+- key: cChern
+  short: WNA Chernobyl
+  pub: World Nuclear Association
+  title: Chernobyl Accident 1986
+  date: '2026-11-20'
+  url: https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/chernobyl-accident
+  status: opened
+- key: cInsag
+  short: IAEA INSAG-7
+  pub: International Atomic Energy Agency
+  title: 'The Chernobyl Accident: Updating of INSAG-1 (INSAG-7)'
+  date: '1992'
+  url: https://pub.iaea.org/MTCD/publications/PDF/Pub913e_web.pdf
+  status: primary
+- key: cWho
+  short: WHO 2005
+  pub: World Health Organization
+  title: 'Chernobyl: the true scale of the accident'
+  date: '2005-09-05'
+  url: https://www.who.int/news/item/05-09-2005-chernobyl-the-true-scale-of-the-accident
+  status: snippet
+- key: cFuku
+  short: WNA Fukushima
+  pub: World Nuclear Association
+  title: Fukushima Daiichi Accident
+  date: '2026-12-23'
+  url: https://world-nuclear.org/information-library/safety-and-security/safety-of-plants/fukushima-daiichi-accident
+  status: opened
+- key: cDebris
+  short: Fukushima debris
+  pub: PBS, AP
+  title: Japan's Fukushima nuclear plant faces new delay in removing melted fuel debris
+  date: 2025-07
+  url: https://www.pbs.org/newshour/world/japans-fukushima-nuclear-plant-faces-new-delay-in-removing-melted-fuel-debris
+  status: snippet
+- key: cBge
+  short: evangelisch.de, epd
+  pub: epd
+  title: 'Atommüll: Kommission schließt weitere Flächen für Endlagerung aus'
+  date: '2026-10-27'
+  url: https://www.evangelisch.de/inhalte/260393/27-10-2026/atommuell-kommission-schliesst-weitere-flaechen-fuer-endlagerung-aus
+  status: opened
+- key: cNapro
+  short: NaPro 2025
+  pub: Bundesumweltministerium
+  title: Nationales Entsorgungsprogramm 2025
+  date: '2025'
+  url: https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Nukleare_Sicherheit/napro_2025_bf.pdf
+  status: primary
+- key: cOnk
+  short: Onkalo licence
+  pub: Al Jazeera
+  title: Finland nearing opening of world's first permanent nuclear waste repository
+  date: '2026-10-23'
+  url: https://www.aljazeera.com/news/2026/10/23/finland-nearing-opening-of-worlds-first-permanent-nuclear-waste-repository
+  status: opened
+- key: cZdf
+  short: ZDF 2025
+  pub: ZDFheute
+  title: 'Atomendlager: Bericht grenzt mögliche Gebiete deutlich ein'
+  date: '2025-11-03'
+  url: https://www.zdfheute.de/politik/deutschland/atom-muell-endlager-suche-schneider-100.html
+  status: opened
+- key: cPosiva
+  short: Posiva
+  pub: Posiva
+  title: Final disposal
+  date: '2026'
+  url: https://www.posiva.fi/en/index/finaldisposal.html
+  status: primary
+- key: cOnk2
+  short: Balkan Green Energy News
+  pub: Balkan Green Energy News
+  title: Finland greenlights final nuclear waste disposal facility, first on Earth
+  date: 2026-10
+  url: https://balkangreenenergynews.com/finland-greenlights-final-nuclear-waste-disposal-facility-first-on-earth/
+  status: snippet
+- key: cGer
+  short: WNA Germany
+  pub: World Nuclear Association
+  title: Nuclear Power in Germany
+  date: '2026-12-23'
+  url: https://world-nuclear.org/information-library/country-profiles/countries-g-n/germany
+  status: opened
+- key: cLast
+  short: WNN 2023
+  pub: World Nuclear News
+  title: 'A guide: The end of Germany''s nuclear power'
+  date: 2023-04
+  url: https://world-nuclear-news.org/articles/a-guide-the-end-of-germany’s-nuclear-power
+  status: snippet
+- key: cGrs
+  short: GRS 2026
+  pub: Gesellschaft für Anlagen- und Reaktorsicherheit
+  title: Stilllegung kerntechnischer Anlagen
+  date: '2026'
+  url: https://www.grs.de/sites/default/files/publications/GRS_Stilllegungsbroschuere_2026_Web_FINAL.pdf
+  status: primary
+- key: cAbbau
+  short: t-online
+  pub: t-online
+  title: 'AKW-Rückbau: So geht es mit dem Abbau der Kernkraftwerke weiter'
+  date: '2023'
+  url: https://www.t-online.de/klima/verkehr-energie/id_100161504/akw-rueckbau-so-geht-es-mit-dem-abbau-der-kernkraftwerke-weiter.html
+  status: snippet
+- key: cWnor
+  short: WNA Outlook 2026
+  pub: World Nuclear Association
+  title: World Nuclear Outlook Report 2026
+  date: '2026'
+  url: https://world-nuclear.org/images/articles/World-Nuclear-Outlook-Report_1e247e19.pdf
+  status: primary
+- key: cRamp
+  short: EPJ Nuclear 2022
+  pub: EPJ Nuclear Sciences and Technologies
+  title: Article on load following of French reactors
+  date: '2022'
+  url: https://www.epj-n.org/10.1051/epjn/2022005
+  status: snippet
+- key: cToday
+  short: WNA world 2026
+  pub: World Nuclear Association
+  title: Nuclear Power in the World Today
+  date: '2026-12-22'
+  url: https://world-nuclear.org/information-library/current-and-future-generation/nuclear-power-in-the-world-today
+  status: opened
+- key: cPris
+  short: IAEA PRIS 2026
+  pub: International Atomic Energy Agency
+  title: Power Reactor Information System, world statistics
+  date: 2026-01
+  url: https://pris.iaea.org/pris/
+  status: snippet
+- key: cFra
+  short: WNA France
+  pub: World Nuclear Association
+  title: Nuclear Power in France
+  date: '2026-12-22'
+  url: https://world-nuclear.org/information-library/country-profiles/countries-a-f/france
+  status: opened
+- key: cDb
+  short: WNA reactor database
+  pub: World Nuclear Association
+  title: 'Reactor Database: construction start and first grid connection of each unit'
+  date: 2026-12
+  url: https://world-nuclear.org/nuclear-reactor-database/details/OLKILUOTO-3
+  status: data
+- key: cOlk
+  short: Euronews 2023
+  pub: Euronews
+  title: 'Finland''s new nuclear reactor: What does it mean for climate goals and energy security?'
+  date: '2023-04-17'
+  url: https://www.euronews.com/green/2023/04/17/finlands-new-nuclear-reactor-what-does-it-mean-for-climate-goals-and-energy-security
+  status: snippet
+- key: cFla
+  short: Europe 1, AFP
+  pub: Europe 1
+  title: 'Construction de réacteurs EPR: la Cour des comptes alerte sur le risque de nouvelles dérives'
+  date: '2025-01-14'
+  url: https://www.europe1.fr/economie/construction-de-reacteurs-epr-la-cour-des-comptes-alerte-sur-le-risque-de-nouvelles-derives-240381
+  status: snippet
+- key: cHpc
+  short: Construction Enquirer
+  pub: Construction Enquirer
+  title: M&E delay pushes Hinkley C first reactor start up back a year
+  date: '2026-02-22'
+  url: https://www.constructionenquirer.com/2026/02/22/me-delay-pushes-hinkley-c-first-reactor-start-up-back-a-year/
+  status: opened
+- key: cVog
+  short: EIA 2024
+  pub: US Energy Information Administration
+  title: Plant Vogtle Unit 4 begins commercial operation
+  date: '2024-05-01'
+  url: https://www.eia.gov/todayinenergy/detail.php?id=61963
+  status: snippet
+- key: cVog2
+  short: AP 2024
+  pub: AP, Fox News
+  title: Georgia's second new nuclear reactor comes online, most expensive power plant ever built at around $35B
+  date: 2024-04
+  url: https://www.foxnews.com/us/georgias-second-new-nuclear-reactor-comes-online-most-expensive-power-plant-ever-built-around-35b.print
+  status: snippet
+- key: cEpr2
+  short: EDF 2026
+  pub: EDF
+  title: The EDF Board of Directors authorises the final investment decision for the first 6 reactors of the EPR2 programme
+  date: 2026-12
+  url: https://www.edf.fr/en/the-edf-group/dedicated-sections/journalists/all-press-releases/the-edf-board-of-directors-authorises-the-final-investment-decision-for-the-first-6-reactors-of-the-epr2-programme-and-the-launch-of-studies-for-8-additional-reactors
+  status: snippet
+- key: cFus
+  short: WNA fusion
+  pub: World Nuclear Association
+  title: Nuclear Fusion Power
+  date: '2026-12-23'
+  url: https://world-nuclear.org/information-library/current-and-future-generation/nuclear-fusion-power
+  status: opened
+- key: ddoe
+  short: US DOE
+  pub: US Department of Energy
+  title: How do wind turbines work?
+  date: '2026'
+  url: https://www.energy.gov/eere/wind/how-do-wind-turbines-work
+  status: opened
+- key: dnre
+  short: NREL 2009
+  pub: NREL
+  title: Definition of a 5-MW Reference Wind Turbine for Offshore System Development
+  date: 2009-02
+  url: https://www.osti.gov/servlets/purl/947422
+  status: primary
+- key: diea
+  short: NREL / IEA Wind 2020
+  pub: NREL
+  title: Definition of the IEA 15-Megawatt Offshore Reference Wind Turbine
+  date: 2020-03
+  url: https://www.osti.gov/servlets/purl/1603478
+  status: primary
+- key: dwgy
+  short: Deutsche WindGuard / FA Wind und Solar 2026
+  pub: Fachagentur Wind und Solar
+  title: Status des Windenergieausbaus an Land in Deutschland, Jahr 2025
+  date: 2026-01
+  url: https://www.fachagentur-wind-solar.de/fileadmin/Veroeffentlichungen/Wind/Analysen/FA_Wind_Solar_Status_des_Windenergieausbaus_an_Land_Jahr_2025.pdf
+  status: primary
+- key: down
+  short: own calculation
+  pub: this post
+  title: Own calculation from the formulas and data named in the text (bin/plants_article/40_solar_wind_data.py)
+  date: '2026-12-31'
+  url: https://open-meteo.com/en/docs/historical-weather-api
+  status: own
+- key: dbet
+  short: Wikipedia, Betz
+  pub: Wikipedia
+  title: Betz's law, with the derivation
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Betz%27s_law
+  status: opened
+- key: dves
+  short: Vestas 2026
+  pub: Vestas
+  title: V172-7.2 MW, product page
+  date: '2026'
+  url: https://vestas.com/en/products/enventus-platform/V172-7-2-MW
+  status: primary
+- key: dnor
+  short: Nordex 2023
+  pub: Nordex
+  title: Technische Beschreibung Nordex N163/6.X
+  date: 2023-05
+  url: https://uvp-verbund.de/documents-ige-ng/igc_nw/c07acf07-955e-40c1-bed7-6c611ecbcd8b/04.1_Technische%20Beschreibung_N163_6.X.pdf
+  status: primary
+- key: dsgr
+  short: CompositesWorld 2020
+  pub: CompositesWorld
+  title: Siemens Gamesa launches 14-MW offshore direct drive turbine
+  date: 2020-05
+  url: https://compositesworld.com/news/siemens-gamesa-launches-14-mw-offshore-direct-drive-turbine-
+  status: opened
+- key: doff
+  short: Deutsche WindGuard 2026
+  pub: Stiftung Offshore-Windenergie
+  title: Status of Offshore Wind Energy Development, First Half 2026
+  date: 2026-07
+  url: https://offshore-stiftung.de/dokumente/publikationen/Status_of_Offshore_Wind_Energy_Development_First_Half_2026.pdf
+  status: primary
+- key: denb
+  short: EnBW 2026
+  pub: EnBW
+  title: The He Dreiht North Sea wind farm at a glance
+  date: 2026-09
+  url: https://www.enbw.com/company/topics/wind-power/our-offshore-wind-farms/he-dreiht/
+  status: primary
+- key: dcor
+  short: Correctiv
+  pub: Correctiv
+  title: 'Faktencheck: Trotz Zement im Fundament, Windkraft spart CO2'
+  date: 2023-11
+  url: https://correctiv.org/?p=170840
+  status: opened
+- key: dmim
+  short: Mimikama
+  pub: Mimikama
+  title: 'Falsche Zahlen: Für das Fundament einer Windenergieanlage werden 100 bis 200 Tonnen Stahl benötigt'
+  date: '2025'
+  url: https://www.mimikama.org/windrad-fundament-stahlbedarf/
+  status: snippet
+- key: dfou
+  short: EnBW 2024
+  pub: EnBW
+  title: All 64 foundations of offshore wind farm He Dreiht are installed
+  date: '2024'
+  url: https://www.enbw.com/press/all-64-foundations-of-offshore-wind-farm-he-dreiht-are-installed.html
+  status: primary
+- key: dlie
+  short: Liebherr 2026
+  pub: Liebherr
+  title: Three Liebherr 800-tonne cranes at a wind farm
+  date: 2026-02
+  url: https://www.liebherr.com/en-gb/n/three-liebherr-800-tonne-cranes-at-a-wind-farm-224704-4715716
+  status: opened
+- key: dbor
+  short: TenneT / Power Technology
+  pub: Power Technology
+  title: TenneT, offshore grid connection BorWin5
+  date: '2020'
+  url: https://www.power-technology.com/news/tennet-offshore-grid-connection-system-borwin5/
+  status: snippet
+- key: dall
+  short: Offshore Magazine 2025
+  pub: Offshore Magazine
+  title: Pioneering Spirit vessel sets down North Sea BorWin converter station
+  date: 2025-05
+  url: https://www.offshore-mag.com/renewable-energy/news/55295781/allseas-pioneering-spirit-vessel-sets-down-north-sea-borwin-converter-station
+  status: snippet
+- key: dlin
+  short: Patent US 9,519,056
+  pub: US patent 9,519,056
+  title: Evaluating wind flow fields using remote sensing devices, citing the Horns Rev measurements
+  date: '2016'
+  url: https://patents.google.com/patent/US9519056
+  status: snippet
+- key: dwak
+  short: Porté-Agel et al. 2013
+  pub: Energies
+  title: Effects of Wind Direction on Turbine Wakes and Power Losses in a Large Wind Farm
+  date: 2013-10
+  url: https://www.mdpi.com/1996-1073/6/10/5297
+  status: opened
+- key: dwgh
+  short: FA Wind und Solar 2026
+  pub: Fachagentur Wind und Solar
+  title: Status of Onshore Wind Energy Development in Germany, first half of 2026
+  date: 2026-07
+  url: https://www.fachagentur-wind-solar.de/fileadmin/Veroeffentlichungen/Wind/Daten/FA_Wind_Solar_Status_of_Onshore_Wind_Energy_Development_in_Germany_first_half_2026.pdf
+  status: primary
+- key: dhal
+  short: Fraunhofer ISE 2026
+  pub: Fraunhofer ISE
+  title: Press release on the first half of 2026
+  date: 2026-07
+  url: https://www.ise.fraunhofer.de/content/dam/ise/de/documents/presseinformationen/2026/1826_ISE_d_PI_Halbjahresauswertung.pdf
+  status: primary
+- key: dsil
+  short: PVEducation
+  pub: PVEducation
+  title: General properties of silicon
+  date: '2026'
+  url: https://www.pveducation.org/pvcdrom/materials/general-properties-of-silicon
+  status: opened
+- key: dsho
+  short: Wikipedia, Shockley–Queisser
+  pub: Wikipedia
+  title: Shockley–Queisser limit
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/Shockley%E2%80%93Queisser_limit
+  status: opened
+- key: dtno
+  short: Polman et al. 2016
+  pub: Science
+  title: 'Photovoltaic materials: Present efficiencies and future challenges'
+  date: '2016'
+  url: https://publications.tno.nl/publication/34633785/C3aD09/w16016.pdf
+  status: opened
+- key: dric
+  short: Richter et al. 2013
+  pub: IEEE Journal of Photovoltaics
+  title: Reassessment of the Limiting Efficiency for Crystalline Silicon Solar Cells
+  date: '2013'
+  url: https://publica.fraunhofer.de/signposting/describedby/5be112ff-7397-4af7-8062-82c7123ebf85
+  status: snippet
+- key: dlon
+  short: pv magazine 2026
+  pub: pv magazine
+  title: Longi announces world record efficiency of 28.13% for silicon solar cell
+  date: '2026-04-28'
+  url: https://www.pv-magazine.com/2026/04/28/longi-announces-world-record-efficiency-of-28-13-for-silicon-solar-cell/
+  status: opened
+- key: dpvr
+  short: Fraunhofer ISE, PV Report 2026
+  pub: Fraunhofer ISE
+  title: Photovoltaics Report
+  date: '2026'
+  url: https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf
+  status: primary
+- key: dtri
+  short: Trina 2025
+  pub: Trina Solar
+  title: Vertex S+ NEG9RC.27, 425 to 450 W, data sheet
+  date: '2025'
+  url: https://www-cdn.trinasolar.com/wwwstorage/sites/5/DT-M-0069-AUS-EN-G-Datasheet_VertexS_NEG9RC.27_425-450-2025_B-web.pdf
+  status: primary
+- key: dfak
+  short: Fraunhofer ISE, Fakten 2026
+  pub: Fraunhofer ISE
+  title: Aktuelle Fakten zur Photovoltaik in Deutschland
+  date: 2026-12
+  url: https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/aktuelle-fakten-zur-photovoltaik-in-deutschland.pdf
+  status: primary
+- key: dupm
+  short: UPM 2022
+  pub: Universidad Politécnica de Madrid
+  title: How are silicon solar cells manufactured?
+  date: 2022-06
+  url: https://blogs.upm.es/mastersolar/en/2022/06/02/how-are-silicon-solar-cells-manufactured/
+  status: opened
+- key: dcry
+  short: US DOE, silicon
+  pub: US Department of Energy
+  title: Crystalline Silicon Photovoltaics Research
+  date: '2026'
+  url: https://www.energy.gov/eere/solar/crystalline-silicon-photovoltaics-research
+  status: opened
+- key: detp
+  short: IEA ETP 2026
+  pub: IEA
+  title: 'Energy Technology Perspectives 2026: manufacturing and trade'
+  date: '2026'
+  url: https://www.iea.org/reports/energy-technology-perspectives-2026/energy-technology-manufacturing-and-trade
+  status: snippet
+- key: dnoo
+  short: SolarPACES, Noor III
+  pub: NREL / SolarPACES
+  title: NOOR III CSP Project
+  date: '2025'
+  url: https://solarpaces.nrel.gov/project/noor-iii
+  status: snippet
+- key: dine
+  short: Energy-Storage.news 2026
+  pub: Energy-Storage.news
+  title: Germany's TSOs begin inertia procurement with long-term contracts for grid-forming BESS
+  date: 2026-01
+  url: https://www.energy-storage.news/germanys-tso-begin-inertia-procurement-with-long-term-contracts-for-grid-forming-bess/
+  status: snippet
+- key: dfnn
+  short: VDE FNN 2026
+  pub: VDE FNN
+  title: Requirements for system stability
+  date: '2026'
+  url: https://www.vde.com/en/fnn/topics/requirements-for-system-stability
+  status: snippet
+- key: Eitaipu
+  short: 'Wikipedia: Itaipu'
+  pub: Wikipedia
+  title: Itaipu Dam
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Itaipu_Dam
+  status: opened
+- key: Ebieudron
+  short: 'Wikipedia: Bieudron'
+  pub: Wikipedia
+  title: Bieudron Hydroelectric Power Station
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Bieudron_Hydroelectric_Power_Station
+  status: opened
+- key: Ebaihetan
+  short: 'Wikipedia: Baihetan'
+  pub: Wikipedia
+  title: Baihetan Dam
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Baihetan_Dam
+  status: opened
+- key: Ebairunner
+  short: China Daily 2019
+  pub: China Daily
+  title: Report on the first 1,000 MW runner for Baihetan
+  date: 2019-01
+  url: https://www.chinadaily.com.cn/a/201901/12/WS5c39d03ba3106c65c34e40f5.html
+  status: opened
+- key: Evoith
+  short: Voith
+  pub: Voith Hydro
+  title: 'Turbines: technical data by type'
+  date: 2026-12
+  url: https://voith.com/corp-en/products-services/hydropower-components/turbines.html
+  status: primary
+- key: Eeia45956
+  short: EIA 2020
+  pub: U.S. Energy Information Administration
+  title: About a quarter of U.S. power plants can start up within an hour
+  date: 2020-11
+  url: https://www.eia.gov/todayinenergy/detail.php?id=45956
+  status: primary
+- key: Egold
+  short: Vattenfall
+  pub: Vattenfall
+  title: Goldisthal power plant
+  date: 2026-12
+  url: https://powerplants.vattenfall.com/goldisthal
+  status: primary
+- key: Edinorwig
+  short: 'Wikipedia: Dinorwig'
+  pub: Wikipedia
+  title: Dinorwig Power Station
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Dinorwig_Power_Station
+  status: opened
+- key: Ewehr
+  short: Schluchseewerk
+  pub: Schluchseewerk AG
+  title: Wehr cavern power plant, information panel
+  date: 2026-12
+  url: https://www.schluchseewerk.de/info/qr09-tafel-kavernenkraftwerk-wehr/kavernenkraftwerk-wehr-en
+  status: primary
+- key: Eiha
+  short: IHA 2026
+  pub: International Hydropower Association
+  title: 2026 World Hydropower Outlook
+  date: 2026-06
+  url: https://www.hydropower.org/publications/2026-world-hydropower-outlook
+  status: primary
+- key: Etgd
+  short: 'Wikipedia: Three Gorges'
+  pub: Wikipedia
+  title: Three Gorges Dam
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Three_Gorges_Dam
+  status: opened
+- key: Ecypc
+  short: China Yangtze Power 2026
+  pub: China Yangtze Power
+  title: Announcement on electricity generation in 2025
+  date: 2026-01
+  url: https://www.investegate.co.uk/announcement/rns/china-yangtze-power-co-ltd--cypc/announcement-on-electricity-generation-in-2025/9333457
+  status: primary
+- key: Eitaipu25
+  short: La Nación 2026
+  pub: La Nación (Paraguay)
+  title: Itaipú generó en 2025 energía suficiente para abastecer al mundo por un día
+  date: 2026-01
+  url: https://www.lanacion.com.py/negocios/2026/01/04/itaipu-genero-en-2025-energia-suficiente-para-abastecer-al-mundo-por-un-dia/
+  status: opened
+- key: Emedog
+  short: 'Wikipedia: Medog'
+  pub: Wikipedia
+  title: Medog Hydropower Station
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Medog_Hydropower_Station
+  status: opened
+- key: Emedogcost
+  short: Al Jazeera 2025
+  pub: Al Jazeera
+  title: China starts construction of world’s biggest hydropower dam in Tibet
+  date: 2025-07
+  url: https://www.aljazeera.com/news/2025/7/22/china-starts-construction-of-worlds-biggest-hydropower-dam-in-tibet
+  status: opened
+- key: Enorway
+  short: Energifakta Norge 2025
+  pub: Norwegian Ministry of Energy
+  title: Electricity production
+  date: '2025'
+  url: https://energifaktanorge.no/en/norsk-energiforsyning/kraftproduksjon/
+  status: primary
+- key: Ech
+  short: BFE 2026
+  pub: Swiss Federal Office of Energy
+  title: Statistik der Wasserkraftanlagen der Schweiz, Stand 1.1.2026
+  date: 2026-05
+  url: https://www.admin.ch/de/newnsb/fE2dUJAXwqRaZzBX999Rt
+  status: primary
+- key: Euba
+  short: UBA 2026
+  pub: Umweltbundesamt
+  title: Erneuerbare Energien in Zahlen
+  date: '2026'
+  url: https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/erneuerbare-energien-in-zahlen
+  status: primary
+- key: Eubawater
+  short: 'UBA: Wasserkraft'
+  pub: Umweltbundesamt
+  title: Nutzung der Wasserkraft
+  date: '2026'
+  url: https://www.umweltbundesamt.de/themen/klima-energie/erneuerbare-energien/nutzung-der-wasserkraft
+  status: primary
+- key: Efish
+  short: IGB 2022
+  pub: Leibniz Institute of Freshwater Ecology
+  title: One in five fish dies from passing hydroelectric turbines
+  date: 2022-01
+  url: https://igb-berlin.de/en/node/11019
+  status: primary
+- key: Efish2
+  short: Radinger and others 2022
+  pub: Conservation Biology
+  title: Evident but context-dependent mortality of fish passing hydroelectric turbines
+  date: '2022'
+  url: https://doi.org/10.1111/cobi.13870
+  status: snippet
+- key: Erance
+  short: 'Wikipedia: La Rance'
+  pub: Wikipedia
+  title: Rance Tidal Power Station
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Rance_Tidal_Power_Station
+  status: opened
+- key: Esihwa
+  short: 'Wikipedia: Sihwa'
+  pub: Wikipedia
+  title: Sihwa Lake Tidal Power Station
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Sihwa_Lake_Tidal_Power_Station
+  status: opened
+- key: Egoldvoith
+  short: 'Voith: Goldisthal'
+  pub: Voith Hydro
+  title: Goldisthal, Germany
+  date: 2026-12
+  url: https://voith.com/corp-en/industry-solutions/hydropower/pumped-storage-plants/goldisthal-germany.html
+  status: primary
+- key: Ewehrrwe
+  short: 'RWE: Schluchseewerk'
+  pub: RWE
+  title: Pumpspeicherkraftwerke der Schluchseewerk AG
+  date: 2026-12
+  url: https://www.rwe.com/unser-portfolio-leistungen/betriebsstandorte-finden/pumpspeicherkraftwerk-schluchseewerk
+  status: primary
+- key: Evianden
+  short: 'Wikipedia: Vianden'
+  pub: Wikipedia
+  title: Vianden Pumped Storage Plant
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/Vianden_Pumped_Storage_Plant
+  status: opened
+- key: Ebdew
+  short: BDEW
+  pub: BDEW
+  title: Pumpspeicherkraftwerke
+  date: '2026'
+  url: https://www.bdew.de/energie/pumpspeicherkraftwerk/
+  status: primary
+- key: Esmard
+  short: SMARD 28 May 2026
+  pub: Bundesnetzagentur
+  title: Day-ahead price DE/LU, generation and consumption of pumped storage, 28 May 2026
+  date: 2026-05
+  url: https://www.smard.de/
+  status: data
+- key: Eihapress
+  short: IHA press 2026
+  pub: International Hydropower Association
+  title: Global pumped storage capacity surpasses 200 GW
+  date: 2026-06
+  url: https://www.hydropower.org/news/year-of-the-water-battery-global-pumped-storage-capacity-surpasses-200-gw
+  status: opened
+- key: Esuntech
+  short: Suntech
+  pub: Suntech
+  title: STE-5ML-DC data sheet
+  date: '2026'
+  url: https://www.suntech-power.com/download/STE-5ML-DC_EN.pdf
+  status: primary
+- key: Ehambach
+  short: Börse Express 2026
+  pub: Börse Express
+  title: 236 MW at Hambach, 300 MW at Förderstedt
+  date: 2026-07
+  url: https://www.boerse-express.com/news/articles/stromspeicher-boom-236-mw-hambach-300-mw-foerderstedt-online-933334
+  status: opened
+- key: Eenbw
+  short: EnBW 2026
+  pub: EnBW
+  title: Großbatteriespeicher
+  date: '2026'
+  url: https://www.enbw.com/unternehmen/eco-journal/batteriespeicher.html
+  status: opened
+- key: Eise
+  short: Fraunhofer ISE 2024
+  pub: Fraunhofer ISE
+  title: Stromgestehungskosten Erneuerbare Energien
+  date: 2024-07
+  url: https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/DE2024_ISE_Studie_Stromgestehungskosten_Erneuerbare_Energien.pdf
+  status: primary
+- key: Epvmag
+  short: pv magazine 21 Dec 2026
+  pub: pv magazine
+  title: 2026 bereits mehr als 500.000 Batteriespeicher installiert
+  date: 2026-12
+  url: https://www.pv-magazine.de/2026/12/21/2026-bereits-mehr-als-500-000-batteriespeicher-installiert/
+  status: opened
+- key: Edena
+  short: dena 2026
+  pub: Deutsche Energie-Agentur
+  title: Analyse Großbatteriespeicher
+  date: '2026'
+  url: https://www.dena.de/fileadmin/dena/Publikationen/PDFs/2026/Analyse_Grossbatteriespeicher_UA.pdf
+  status: primary
+- key: Eleuna
+  short: Volksstimme 2026
+  pub: Volksstimme / dpa
+  title: Größter Batteriespeicher Deutschlands startet bei Leuna
+  date: '2026'
+  url: https://www.volksstimme.de/panorama/grosster-batteriespeicher-deutschlands-startet-bei-leuna-4301060
+  status: opened
+- key: Eirena
+  short: IRENA 2026
+  pub: IRENA
+  title: Renewable Power Generation Costs in 2025
+  date: 2026-07
+  url: https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_TEC_RPGC_in_2025_2026.pdf
+  status: primary
+- key: Ebnef
+  short: BloombergNEF 2026
+  pub: BloombergNEF
+  title: Battery pack prices rise 5% to $117 per kilowatt-hour
+  date: 2026-12
+  url: https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/
+  status: primary
+- key: Ebiogas
+  short: top agrar 2026
+  pub: top agrar / Fachverband Biogas
+  title: 'Biogasbranche 2025: neue Zahlen'
+  date: 2026-03
+  url: https://www.topagrar.com/energie/news/biogasbranche-2025-neue-zahlen-zeigen-grosses-potenzial-politik-bremst-ausbau-a-20023918.html
+  status: opened
+- key: Elovering
+  short: Lovering and others 2022
+  pub: PLoS ONE
+  title: Land-use intensity of electricity production and tomorrow’s energy landscape
+  date: 2022-07
+  url: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0270155
+  status: primary
+- key: Ebimschv
+  short: 17. BImSchV
+  pub: Bundesministerium der Justiz
+  title: 17. BImSchV, § 6 Verbrennungsbedingungen
+  date: '2013'
+  url: https://www.gesetze-im-internet.de/bimschv_17_2013/__6.html
+  status: primary
+- key: Ewaste
+  short: 'UBA: waste'
+  pub: Umweltbundesamt
+  title: Thermische Behandlung
+  date: '2026'
+  url: https://www.umweltbundesamt.de/themen/abfall-ressourcen/entsorgung/thermische-behandlung
+  status: primary
+- key: Egeo
+  short: 'EnBW 2026: geothermal'
+  pub: EnBW
+  title: Geothermie in Deutschland
+  date: '2026'
+  url: https://www.enbw.com/unternehmen/themen/geothermie/geothermie-in-deutschland.html
+  status: opened
+- key: Ezarrouk
+  short: Zarrouk and Moon 2014
+  pub: Geothermics 51
+  title: 'Efficiency of geothermal power plants: A worldwide review'
+  date: '2014'
+  url: https://doi.org/10.1016/j.geothermics.2013.11.001
+  status: snippet
+- key: Eipcc
+  short: IPCC 2014
+  pub: IPCC
+  title: AR5 Working Group III, Annex III, table A.III.2
+  date: '2014'
+  url: https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf
+  status: primary
+- key: Eunece
+  short: UNECE 2021 via OWID
+  pub: Our World in Data
+  title: Greenhouse gas emissions of energy sources (UNECE life cycle assessment)
+  date: '2021'
+  url: https://ourworldindata.org/grapher/impacts-of-energy-sources
+  status: data
+- key: Eeiacf
+  short: EIA 2026
+  pub: U.S. Energy Information Administration
+  title: Capacity factors, Electric Power Monthly table 6.07.B
+  date: '2026'
+  url: https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=table_6_07_b
+  status: primary
+- key: aMon
+  short: Monitoring report 2026
+  pub: Bundesnetzagentur and Bundeskartellamt
+  title: Monitoringbericht 2026, electricity balance 2025
+  date: 2026-11
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Monitoringberichte/monitoringberichtenergie2026.pdf
+  status: primary
+- key: aOsw
+  short: Oswald 2011
+  pub: Prof. B. R. Oswald, Leibniz University Hannover
+  title: 'Expert opinion on a 380 kV underground cable: line resistances and losses, tables 4.1 and 4.3'
+  date: 2011-08
+  url: https://uvp-verbund.de/documents-ige-ng/igc_ni/0431E457-A7FB-41CC-927C-3AE2506FED59/Auslegung%2FAuslegungsunterlagen%2FOrdner%201%2FAnlage%201%20Erl%C3%A4uterungsbericht%2F01.1%20Gutachten%20Oswald.pdf
+  status: opened
+- key: aLau
+  short: 'Wikipedia: Frankfurt 1891'
+  pub: Wikipedia
+  title: International Electrotechnical Exhibition
+  date: '2026'
+  url: https://en.wikipedia.org/wiki/International_Electrotechnical_Exhibition
+  status: opened
+- key: aEco
+  short: Regulation 548/2014
+  pub: European Commission
+  title: Ecodesign requirements for power transformers, table I.7 (minimum peak efficiency, stage of July 2021)
+  date: '2014'
+  url: https://www.legislation.gov.uk/eur/2014/548/annex/I/division/2/adopted
+  status: primary
+- key: aPsrc
+  short: IEEE PSRC 2024
+  pub: IEEE Power System Relaying and Control Committee, Working Group J20
+  title: Practices for generator synchronizing systems
+  date: 2024-04
+  url: https://pes-psrc.org/kb/report/119.pdf
+  status: primary
+- key: aBch
+  short: BC Hydro case 2022
+  pub: R. Chowdhury and M. Thompson, SEL, and others, Western Protective Relay Conference
+  title: A tale of two out-of-phase synchronizing events at BC Hydro
+  date: '2022'
+  url: https://esic.wsu.edu/documents/2023/10/western-protective-relay-conference-2022-a-tale-of-two-out-of-phase-synchronizing-events-at-bc-hydro.pdf
+  status: opened
+- key: aSun
+  short: Sungrow SG350HX
+  pub: Sungrow
+  title: SG350HX-US, multi-MPPT string inverter for 1500 V DC systems, data sheet
+  date: undated
+  url: https://info-support.sungrowpower.com/datasheet-materials/726ad188-2cca-4dde-8673-7e05c65dec80.pdf
+  status: primary
+- key: aGfm
+  short: Sadeque and Fateh
+  pub: Kansas State University, via OSTI
+  title: On control schemes for grid-forming inverters
+  date: '2022'
+  url: https://www.osti.gov/servlets/purl/1905752
+  status: opened
+- key: aEeg
+  short: EEG in Zahlen 2019
+  pub: Bundesnetzagentur
+  title: EEG in Zahlen 2019, table 5.2.1, installed capacity by voltage level
+  date: 2021-04
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Downloads/DE/Sachgebiete/Energie/Unternehmen_Institutionen/ErneuerbareEnergien/ZahlenDatenInformationen/eeginzahlen_2019.xlsx
+  status: data
+- key: aNav
+  short: NAV § 7
+  pub: German Federal Ministry of Justice
+  title: Niederspannungsanschlussverordnung, section 7, type of connection
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/nav/BJNR247710006.html
+  status: primary
+- key: aSogl
+  short: SOGL
+  pub: European Commission
+  title: Regulation (EU) 2017/1485, guideline on electricity transmission system operation
+  date: 2017-08
+  url: https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32017R1485
+  status: opened
+- key: gEmber
+  short: Ember 2026
+  pub: Ember
+  title: 'Yearly electricity data: generation and capacity by country and source, 2000 to 2025 (CC BY 4.0)'
+  date: '2026'
+  url: https://ember-energy.org/data/yearly-electricity-data/
+  status: data
+- key: gWri
+  short: WRI 2021
+  pub: World Resources Institute
+  title: Global Power Plant Database v1.3 (CC BY 4.0)
+  date: '2021'
+  url: https://github.com/wri/global-power-plant-database
+  status: data
+- key: gWiki
+  short: 'Wikipedia: largest power stations'
+  pub: Wikipedia
+  title: List of largest power stations
+  date: 2026-12
+  url: https://en.wikipedia.org/wiki/List_of_largest_power_stations
+  status: opened
+- key: gAns
+  short: ANS 2026
+  pub: American Nuclear Society
+  title: Japan's TEPCO resumes operations; Monday earthquake triggers response
+  date: '2026-04-20'
+  url: https://www.ans.org/news/2026-04-20/article-7962/japans-tepco-resumes-operations-monday-earthquake-triggers-response/
+  status: snippet
+- key: gTaiyang
+  short: TaiyangNews 2026
+  pub: TaiyangNews, after China's National Energy Administration
+  title: China Adds 142 GW Of Solar PV In January-November 2026
+  date: 2026-12
+  url: https://taiyangnews.info/markets/china-adds-142-gw-solar-pv-january-november-2026
+  status: snippet
+- key: gMercom
+  short: Mercom 2026
+  pub: Mercom India, after China's National Energy Administration
+  title: China's Installed Solar Capacity Rises 15.7% YoY to 1,344 GW in November
+  date: 2026-12
+  url: https://mercomindia.com/chinas-installed-solar-capacity-rises-15-7-yoy-to-1344-gw-in-november
+  status: opened
+- key: gCreaB
+  short: CREA and GEM, Feb 2026
+  pub: Centre for Research on Energy and Clean Air, Global Energy Monitor
+  title: 'Built to peak: coal power expansion runs out of room in China (review of the second half of 2025)'
+  date: 2026-02
+  url: https://globalenergymonitor.org/sites/default/files/migration/reports/CREA_GEM_China_Coal-power_H2-2025_3.pdf
+  status: primary
+- key: gBoom
+  short: 'GEM: Boom and Bust 2026'
+  pub: Global Energy Monitor
+  title: Boom and Bust Coal 2026
+  date: 2026-05
+  url: https://globalenergymonitor.org/research/boom-and-bust-coal-2026
+  status: primary
+- key: gCreaA
+  short: CREA and GEM, Aug 2026
+  pub: Centre for Research on Energy and Clean Air, Global Energy Monitor
+  title: 'Built for backup, contracted to run: review of coal power in China, first half of 2026'
+  date: 2026-08
+  url: https://energyandcleanair.org/wp/wp-content/uploads/2026/08/CREA_GEM_China_Coal-power_H1-2026.pdf
+  status: primary
+- key: gXinhua
+  short: Xinhua, Aug 2026
+  pub: Xinhua (in Chinese)
+  title: Coal industry plan for 2026 to 2030 published
+  date: '2026-08-11'
+  url: https://www.news.cn/fortune/20260811/e6942559227e44aabc77cf9fe175156f/c.html
+  status: opened
+- key: gIea
+  short: IEA, mid-2026
+  pub: International Energy Agency
+  title: 'Coal Mid-Year Update 2026: production'
+  date: 2026-07
+  url: https://www.iea.org/reports/coal-mid-year-update-2026/production
+  status: snippet
+- key: gCaixin
+  short: Caixin 2026
+  pub: Caixin Global
+  title: China's coal output hits record as growth slows under clampdown
+  date: '2026-01-20'
+  url: https://www.caixinglobal.com/2026-01-20/chinas-coal-output-hits-record-as-growth-slows-under-clampdown-102405610.html
+  status: snippet
+- key: gCnyes
+  short: Anue 2026
+  pub: Anue (cnyes.com, in Chinese)
+  title: 'China''s coal output sets another record: 4.83 billion tonnes, 54.6 percent of the world total'
+  date: 2026-01
+  url: https://hao.cnyes.com/post/229957
+  status: snippet
+- key: gDig
+  short: 'GEM: Still Digging 2026'
+  pub: Global Energy Monitor
+  title: 'Still Digging 2026: tracking global coal mine proposals'
+  date: 2026-08
+  url: https://globalenergymonitor.org/sites/default/files/2026-08/GEM%20Still%20Digging%202026.pdf
+  status: primary
+- key: gWna
+  short: WNA, Dec 2026
+  pub: World Nuclear Association
+  title: World Nuclear Power Reactors and Uranium Requirements
+  date: '2026-12-22'
+  url: https://world-nuclear.org/information-library/facts-and-figures/world-nuclear-power-reactors-and-uranium-requireme
+  status: opened
+- key: gGipt
+  short: 'GEM: power tracker, Sep 2026'
+  pub: Global Energy Monitor
+  title: Global Integrated Power Tracker, summary tables by country and status
+  date: 2026-09
+  url: https://globalenergymonitor.org/projects/global-integrated-power-tracker
+  status: data
+- key: gBloom
+  short: Bloomberg 2025
+  pub: Bloomberg
+  title: China Advances $167 Billion Tibetan Mega-Dam Despite Risks
+  date: '2025-07-21'
+  url: https://www.bloomberg.com/news/articles/2025-07-21/china-moves-ahead-with-167-billion-tibet-mega-dam-despite-risks
+  status: snippet
+- key: gNbc
+  short: NBC 2025
+  pub: NBC News
+  title: China starts construction on world's largest hydropower dam in Tibet
+  date: 2025-07
+  url: https://www.nbcnews.com/news/amp/rcna219940
+  status: snippet
+- key: gScmp
+  short: SCMP 2026
+  pub: South China Morning Post
+  title: Global hydropower outlook report puts China at head of pack
+  date: '2026'
+  url: https://scmp.com/economy/china-economy/article/3358452/global-hydropower-outlook-report-puts-china-head-pack
+  status: snippet
+- key: gRfa
+  short: RFA 2024
+  pub: Radio Free Asia
+  title: China approves construction of mega-dam in Tibet
+  date: '2024-12-27'
+  url: https://rfa.org/english/tibet/2024/12/27/tibet-china-approves-mega-dam-construction/
+  status: snippet
+- key: gIndia
+  short: Government of India 2026
+  pub: Press Information Bureau, Ministry of New and Renewable Energy
+  title: Record renewable capacity additions in the financial year 2025-26
+  date: 2026-04
+  url: https://pib.gov.in/PressReleasePage.aspx?PRID=2250039
+  status: snippet
+- key: gEia
+  short: EIA 2026
+  pub: US Energy Information Administration
+  title: Planned additions of generating capacity in 2026
+  date: '2026-02-20'
+  url: https://www.eia.gov/todayinenergy/detail.php?id=67205
+  status: opened
+- key: gEestat
+  short: BNetzA, Dec 2026
+  pub: Bundesnetzagentur
+  title: Statistics on renewable generating capacity from the Marktstammdatenregister, November 2026
+  date: '2026-12-14'
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/EE-Statistik/DL/EEStatistikMaStR.html
+  status: primary
+- key: gKwl
+  short: 'BNetzA: plant list, Nov 2026'
+  pub: Bundesnetzagentur
+  title: Kraftwerksliste, state of 5 November 2026
+  date: '2026-11-05'
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Versorgungssicherheit/Erzeugungskapazitaeten/Kraftwerksliste/start.html
+  status: data
+- key: gMastr
+  short: Marktstammdatenregister
+  pub: Bundesnetzagentur
+  title: Marktstammdatenregister, public view of generating units, own query (dl-de/by-2-0)
+  date: '2026-12-31'
+  url: https://www.marktstammdatenregister.de/MaStR/Einheit/Einheiten/OeffentlicheEinheitenuebersicht
+  status: data
+- key: gKvbg
+  short: 'BNetzA: coal exit'
+  pub: Bundesnetzagentur
+  title: Kohleausstieg
+  date: '2026'
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Kohleausstieg/start.html
+  status: opened
+- key: gKohle
+  short: BNetzA, Sep 2026
+  pub: Bundesnetzagentur
+  title: 'Kohleausstieg: Erneut kein Kohleverfeuerungsverbot erforderlich'
+  date: '2026-09-01'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260901_Kohle.html
+  status: primary
+- key: gEc
+  short: Energy-Charts 2026
+  pub: Fraunhofer ISE
+  title: 'Energy-Charts: public net electricity generation in Germany in 2026, quarter-hour values (CC BY 4.0)'
+  date: '2026-12-31'
+  url: https://www.energy-charts.info/charts/power/chart.htm?l=en&c=DE&interval=year&year=2026
+  status: data
+- key: gIse
+  short: Fraunhofer ISE, Jan 2026
+  pub: Fraunhofer ISE
+  title: 'Public electricity generation 2025: wind and solar on top together for the first time'
+  date: 2026-01
+  url: https://www.ise.fraunhofer.de/content/dam/ise/de/documents/presseinformationen/2026/0126_ISE_d_PI_Jahreszahlen%202025.pdf
+  status: primary

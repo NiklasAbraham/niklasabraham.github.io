@@ -2,11 +2,11 @@
 
 <h2 id="machine" data-rail="One machine">One machine, thousands of kilometres wide</h2>
 
-A water pipe can be half full. A gas pipeline is a store that lasts for hours. An alternating-current grid stores next to nothing: the electricity that a kettle in Freiburg uses is made while the kettle runs, and if nobody makes it, every generator in the network is braked a little. Since all of these generators turn in step, a grid behaves less like a network of roads and more like a single machine with thousands of shafts, coupled by magnetic force through the wires.
+A water pipe can be half full. A gas pipeline is a store that lasts for hours. An alternating-current grid stores next to nothing: the electricity that a kettle in Freiburg uses is made while the kettle runs, and if nobody makes it, every generator in the network is braked a little. The companion article follows [that second at the kettle](/blog/2026/power-plants/#kettle) step by step. Since all of these generators turn in step, a grid behaves less like a network of roads and more like a single machine with thousands of shafts, coupled by magnetic force through the wires.
 
 That one fact explains most of this article. It is why frequency matters, why a fault in northern Germany once switched off the light in Portugal, why Spain's collapse took seconds and its repair took most of a day, and why the question "will only Germany go dark?" has a physical answer before it has a political one.
 
-Three words will come back often. **Power** (watts, or gigawatts for a country) is how much is flowing right now. **Voltage** is the electrical pressure that pushes it, and it is a local property: it can be too high in Seville and normal in Madrid. **Frequency** is how fast the voltage swings back and forth, 50 times a second in Europe, and it is a shared property: it is the same from Lisbon to Istanbul, apart from tiny swings.
+Where the power comes from, plant by plant, is the subject of [How power plants work](/blog/2026/power-plants/). This article begins where the wires leave the plant. Three words will come back often. **Power** (watts, or gigawatts for a country) is how much is flowing right now. **Voltage** is the electrical pressure that pushes it, and it is a local property: it can be too high in Seville and normal in Madrid. **Frequency** is how fast the voltage swings back and forth, 50 times a second in Europe, and it is a shared property: it is the same from Lisbon to Istanbul, apart from tiny swings.
 
 {: .da-bridge}
 Before the physics, the parts. Grids come in a few types, and they can be sorted in four ways.
@@ -15,7 +15,7 @@ Before the physics, the parts. Grids come in a few types, and they can be sorted
 
 **By task and voltage.** The **transmission grid** moves large amounts of power over long distances at 220 kV and above. The **distribution grid** hands it out to customers, in Germany at 110 kV, around 20 kV and 0.4 kV. Many countries count a layer in between as **subtransmission**. The comparison with motorways and side streets is fair for the sizes; it fails for the traffic, because nobody steers a kilowatt-hour onto a route.
 
-{% include gr-fig.html src="energy-article/media/grid_overview.webp" kind="3D" title="The chain of voltages, from plant to socket" wide=true caption="Schematic, not to scale. The four voltage levels of the German grid: extra-high (violet), high (blue), medium (green), low (orange). The article on the <a href='/blog/2026/german-energy-market/#grid'>German energy market</a> walks through each of these stations in detail." %}
+{% include gr-fig.html src="energy-article/media/grid_overview.webp" kind="3D" title="The chain of voltages, from plant to socket" wide=true caption="Schematic, not to scale. The four voltage levels of the German grid: extra-high (violet), high (blue), medium (green), low (orange). The article on the <a href='/blog/2026/german-energy-market/#grid'>German energy market</a> walks through each of these stations in detail, and <a href='/blog/2026/power-plants/#way'>How power plants work</a> follows one kettle's current along the whole way." %}
 
 **By shape.** How the wires are connected decides who loses power when one of them fails.
 
@@ -40,11 +40,11 @@ The hardware that all of these share is a short list, and most of it stands in p
 
 $$\frac{P_{\text{loss}}}{P} = \frac{R\,P}{U^2\cos^2\varphi}$$
 
-Ten times the voltage means a hundredth of the relative loss. This is the whole reason for pylons.
+Ten times the voltage means a hundredth of the relative loss. This is the whole reason for pylons. The [loss calculator in the companion article](/blog/2026/power-plants/#stepup) shows how far a gigawatt gets at 27 kV and at 380 kV.
 
 {% include gr-fig.html src="energy-article/media/grid_line.webp" kind="3D" title="A 380 kV line" wide=true caption="Two circuits of three phases, each phase a bundle of conductors, with an earth wire on top against lightning. Schematic; spans shortened." %}
 
-**Transformers** change the voltage. The large ones between 380 and 110 kV weigh hundreds of tonnes, are built to order, and are the part of the grid that is hardest to replace. If several are destroyed at once, the wait is counted in months or longer, not days. Of all the parts, they decide how bad a physical attack can get.
+**Transformers** change the voltage; [how two coils do that](/blog/2026/power-plants/#stepup) is explained in the article on power plants. The large ones between 380 and 110 kV weigh hundreds of tonnes, are built to order, and are the part of the grid that is hardest to replace. If several are destroyed at once, the wait is counted in months or longer, not days. Of all the parts, they decide how bad a physical attack can get.
 
 **Substations** are the junctions. Their **circuit breakers** can interrupt the enormous current of a short circuit within a few cycles, and their **busbars** let the operator decide which lines are connected to which.
 
