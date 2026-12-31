@@ -8,7 +8,7 @@ Each part looked at one kind of line: owned by, made at, founded in, sent to. La
 
 **In the south-west the pattern is easy to see.** Bosch, Mahle, ZF, Trumpf, Würth and the Schwarz Group all sit in Baden-Württemberg, and all belong to families or foundations. The state is also where most machine builders work, 283,686 people {% ref Cba %}. And it exchanges about 30 million tonnes a year in each direction with Bavaria, by German lorries alone {% ref ekba %}. Owners who do not sell, small towns with one large factory, and suppliers an hour away belong together: each makes the others possible.
 
-**A name on a gate tells less than it seems to.** There are three listed companies with Siemens in their history. A plant can keep its sign and change its owner. The product at the end carries the badge of the last company in a chain, and the export statistics give the whole value to the last state in it.
+**A name on a gate tells less than it seems to.** There are three listed companies with Siemens in their name. A plant can keep its sign and change its owner. The product at the end carries the badge of the last company in a chain, and the export statistics give the whole value to the last state in it.
 
 **The old and the new hardly touch in the data.** Start-ups gather in Berlin and Munich, and the plants are spread over hundreds of towns. The founders themselves report that their ties to established companies are getting weaker {% ref ddsm %}. In the graph, most start-ups are joined to nothing but a city and a theme. Part of that is missing data. But at a time when car plants are looking for a new use, it is the line one would most like to see drawn.
 

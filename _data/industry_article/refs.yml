@@ -139,6 +139,13 @@
   date: '2026-12-31'
   url: https://portal.mvp.bafin.de/database/AnteileInfo/
   status: data
+- key: agwg
+  short: GwG § 23
+  pub: Bundesministerium der Justiz
+  title: Money Laundering Act, section 23, inspection of the transparency register
+  date: '2026'
+  url: https://www.gesetze-im-internet.de/gwg_2017/__23.html
+  status: primary
 - key: aeea
   short: EEA 2026
   pub: European Environment Agency

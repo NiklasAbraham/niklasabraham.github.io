@@ -27,7 +27,7 @@ For the knowledge graph of this article I collected the owners of 132 groups. Ev
 
 @@FIG id="b-explorer" js="owners" kind="explorer" title="Choose a company and see its owners" h="600" caption="Choose a company, or click a card marked open to walk up and down the chain. The two bars compare capital and votes; hover for the names. Good ones to try: Robert Bosch, Mahle, Volkswagen, Hapag-Lloyd, Aurubis. The year on each card is the date of the stake. The grey rest includes holders below the reporting limits and shares the company holds itself. Source: company pages, annual reports, Monopolkommission and encyclopedia articles, listed with each line in the graph file."@@
 
-Three patterns appear quickly. At **Mercedes-Benz** the three largest known holders sit abroad: the Chinese state company BAIC with 9.98 per cent, the founder of Geely, Li Shufu, with 9.69 per cent and the state fund of Kuwait with 5.33 per cent (June 2026) {% ref bmb %}. At **Hapag-Lloyd**, the shipping line, five holders share almost everything: the Kühne holding and the Chilean shipping company CSAV with 30 per cent each, the city of Hamburg with 13.9, Qatar with 12.1 and Saudi Arabia with 10.2 per cent (December 2026) {% ref bwhapaglloyd %}. And at **SAP** the founders have become small: in March 2024 Hasso Plattner and his foundation held 6.6 per cent and the foundation of Dietmar Hopp 5.1 per cent {% ref bwsap %}.
+Three patterns appear quickly. At **Mercedes-Benz** the three largest known holders sit abroad: the Chinese state company BAIC with 9.98 per cent, the founder of the Chinese car maker Geely with 9.69 per cent and the state fund of Kuwait with 5.33 per cent (June 2026) {% ref bmb %}. At **Hapag-Lloyd**, the shipping line, five holders share almost everything: the Kühne holding and the Chilean shipping company CSAV with 30 per cent each, the city of Hamburg with 13.9, Qatar with 12.1 and Saudi Arabia with 10.2 per cent (December 2026) {% ref bwhapaglloyd %}. And at **SAP** the founders have become small: in March 2024 one founder and his foundation held 6.6 per cent and the foundation of Dietmar Hopp 5.1 per cent {% ref bwsap %}.
 
 The group that needs the most explaining is the one at the top of the count, the families.
 {: .da-bridge}
@@ -46,15 +46,15 @@ Others are listed and still controlled by a family:
 | Henkel | Henkel family, by a pooling contract | 61.85 % of the voting shares {% ref bhenkel %} | March 2026 |
 | Knorr-Bremse | Thiele family foundation | 58.99 % {% ref bwknorrbremse %} | December 2024 |
 | Beiersdorf | Herz family, through Maxingvest | 55.1 % of the shares issued {% ref bbdf %} | 2026 |
-| United Internet | Ralph Dommermuth | 48.9 % {% ref bwunitedinternet %} | April 2026 |
+| United Internet | its founder | 48.9 % {% ref bwunitedinternet %} | April 2026 |
 | Continental | Schaeffler family, through IHO | 46.0 % {% ref bconti %} | end of 2025 |
-| Heidelberg Materials | Ludwig Merckle | 28.9 % {% ref bwheidelbergmaterials %} | 2025 |
+| Heidelberg Materials | Merckle family | 28.9 % {% ref bwheidelbergmaterials %} | 2025 |
 
 ### Preference shares: money without a vote
 
 The simplest tool for pulling money and vote apart is the **preference share**. It pays a little more dividend, or pays it first, and has no vote. A family that needs money for its company can sell preference shares to the public and keep the voting ones, called ordinary shares.
 
-BMW shows what happens when this ends. At the end of 2025 Stefan Quandt held 27.7 per cent and Susanne Klatten 22.5 per cent of the ordinary shares, together 50.2 per cent and so a narrow majority {% ref bbmw %}. In May 2026 the shareholders agreed to turn all preference shares, about 9 per cent of the capital, into ordinary shares, one for one {% ref bbmwp %}. Since 30 June 2026 there is one kind of share, 615.8 million of them, each with a vote {% ref bbmwv %}. The number of votes grew and the family's shares did not. I calculate that the same holding is now about 45.7 per cent of the votes. BMW itself lists Stefan Quandt with 25.3 per cent in July 2026 {% ref bbmw %}, which fits. At a meeting where part of the free float stays at home, 45.7 per cent will normally still win.
+BMW shows what happens when this ends. At the end of 2025 two members of the Quandt family held 27.7 and 22.5 per cent of the ordinary shares, together 50.2 per cent and so a narrow majority {% ref bbmw %}. In May 2026 the shareholders agreed to turn all preference shares, about 9 per cent of the capital, into ordinary shares, one for one {% ref bbmwp %}. Since 30 June 2026 there is one kind of share, 615.8 million of them, each with a vote {% ref bbmwv %}. The number of votes grew and the family's shares did not. I calculate that the same holding is now about 45.7 per cent of the votes. BMW itself lists the larger of the two stakes with 25.3 per cent in July 2026 {% ref bbmw %}, which fits. At a meeting where part of the free float stays at home, 45.7 per cent will normally still win.
 
 ### The pyramid over Volkswagen
 

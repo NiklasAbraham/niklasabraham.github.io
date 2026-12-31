@@ -16,7 +16,7 @@ export default async function (el, K) {
     ['Unternehmensregister', 'look', 'published annual accounts, one by one', [2, 1, 2, 0, 1], 'Accounts carry the list of holdings. Small firms show little, and every firm words it differently.'],
     ['North Data', 'paid', 'register entries and accounts joined up', [2, 2, 2, 0, 2], 'A commercial service: it has done the joining that this graph does by hand, and sells the result.'],
     ['Orbis (Moody’s)', 'paid', '650+ million entities worldwide', [2, 2, 2, 1, 2], 'The large commercial database. Data are sold by licence, so a public graph cannot be built on it.'],
-    ['Listflix', 'paid', 'address lists by branch, from €0.10 a firm', [2, 0, 1, 0, 0], 'Made for selling. Owners and groups are missing.'],
+    ['Listflix', 'paid', 'address lists by branch, from €0.10 a firm', [2, 0, 1, 0, 0], 'Made for selling. Shareholdings and groups are missing.'],
     ['EuroGroups Register', 'shut', 'multinational groups in the EU', [2, 2, 2, 0, 1], 'Exactly the graph one would want. Only statistical offices may look inside.'],
   ];
   const A = { open: ['Open data', c.a], look: ['Look up one by one', c.d], paid: ['Paid', c.b], shut: ['Closed', c.mut] };

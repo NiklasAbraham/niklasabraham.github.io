@@ -13,7 +13,7 @@ bvw|Volkswagen|Volkswagen Group|Shareholder structure, 31 December 2025|2025-12|
 bpse|Porsche SE|Porsche Automobil Holding SE|Shareholder structure|2026|https://www.porsche-se.com/en/investor-relations/shareholder-structure|primary
 bpsegb|Porsche SE 2025|Porsche Automobil Holding SE|Annual report 2025|2026-03|https://www.porsche-se.com/fileadmin/downloads/investorrelations/mandatorypublications/annualreport-25/PSE-GB_Englisch_2025_.pdf|primary
 bvwg|VW Act|Federal Ministry of Justice|Gesetz über die Überführung der Anteilsrechte an der Volkswagenwerk GmbH in private Hand, section 4|2026|https://www.gesetze-im-internet.de/vwgmbh_g/BJNR005850960.html|primary
-bbmw|BMW stakes 2025|uamr.de, quoting BMW|Stefan Quandt: holdings at 31 December 2025 and in July 2026|2026-12|https://www.uamr.de/stefan-quandt-vermoegen-und-biografie/|opened
+bbmw|BMW stakes 2025|uamr.de, quoting BMW|Quandt family (larger stake): holdings at 31 December 2025 and in July 2026|2026-12|https://www.uamr.de/stefan-quandt-vermoegen-und-biografie/|opened
 bbmwp|BMW 2026|BMW Group|Umwandlung von Vorzugsaktien in Stammaktien|2026-05|https://newsroom.bmwgroup.com/global/de/umwandlung-von-vorzugsaktien-in-stammaktien-bmw-ag-vereinfacht-kapitalstruktur|primary
 bbmwv|BMW votes 2026|BMW AG via Deutsche Börse|Publication of the total number of voting rights, 615,810,431|2026-07|https://live.deutsche-boerse.com/nachrichten/Bayerische-Motoren-Werke-Aktiengesellschaft-Veroeffentlichung-der-Gesamtzahl-der-Stimmrechte-nach--41-WpHG-a6aa949a-0055-4ea7-9626-d08c5df8abf9|snippet
 bbmwz|Börsen-Zeitung on BMW|Börsen-Zeitung|BMW will Vorzugsaktien abschaffen|2025-12|https://www.boersen-zeitung.de/unternehmen-branchen/bmw-will-vorzugsaktien-abschaffen|opened

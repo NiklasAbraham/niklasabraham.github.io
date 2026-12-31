@@ -89,7 +89,7 @@ org:rossmann,company,Rossmann,,NI,Burgwedel,52.5,9.867,1972,,60500,12150.0,2022,
 org:merck,company,Merck,,HE,Darmstadt,49.867,8.65,1668,,60348,17534.0,2021,pharma-and-medical,Q156959,529900OAREIS0MOPTW25,employees 2021; revenue 2020,awd
 org:adidas,company,Adidas,,BY,Herzogenaurach,49.57,10.882,1924,,59030,21427.0,2023,textiles-and-clothing,Q3895,549300JSX0Z4CW0V5023,employees 2023; revenue 2023; 2 German legal entities below it in GLEIF,awd
 org:korian,company,Korian,,,Paris,48.857,2.352,2023,,57518,5310.3,2022,,Q3198944,969500WEPS61H6TJM037,employees 2022; revenue 2025,awd
-org:man,company,MAN,org:traton,BY,München,48.138,11.575,1758,2021,55235,,2012,machinery,Q35953,52990018UPG26YRFSM46,employees 2012,awd
+org:man,company,MAN,org:volkswagen,BY,München,48.138,11.575,1758,2021,55235,,2012,machinery,Q35953,52990018UPG26YRFSM46,employees 2012,awd
 org:boehringer-ingelheim,company,Boehringer Ingelheim,,RP,Ingelheim am Rhein,49.975,8.056,1885,,54300,27751.0,2025,pharma-and-medical,Q699532,,employees 2025; revenue 2025,awd
 org:heidelberg-materials,group,Heidelberg Materials,,BW,Heidelberg,49.409,8.695,1874,,53122,17605.9,2020,construction-and-property,Q632233,LZ2C6E0W5W7LQMX5ZI37,employees 2020; revenue 2020; 5 German legal entities below it in GLEIF,awd
 org:infineon,company,Infineon,,BY,Neubiberg,48.075,11.677,1999,,50280,11060.0,2021,electrical-and-electronics,Q311394,TSI2PJM6EPETEQ4X1U25,employees 2021; revenue 2021; 2 German legal entities below it in GLEIF,awd
@@ -111,7 +111,7 @@ org:commerzbank,group,Commerzbank,,HE,Frankfurt am Main,50.111,8.682,1870,,38565
 org:siemens-mobility,company,Siemens Mobility,org:siemens,BY,München,48.138,11.575,2018,,38200,9690.0,2022,transport-and-logistics,Q391895,,employees 2022; revenue 2022,awd
 org:dhl-global-forwarding,company,DHL Global Forwarding,org:dhl-group,NW,Bonn,50.735,7.102,2006,,38000,,,,Q514108,,employees undated,awd
 org:hella,group,Hella,,NW,Lippstadt,51.667,8.35,1899,,37448,7954.1,2023,automotive,Q452726,529900PLX4ADJFWIY024,employees 2023; revenue 2023; 7 German legal entities below it in GLEIF,awd
-org:porsche,company,Porsche,org:porsche-automobil-holding,BW,Stuttgart,48.778,9.18,1931,,36996,33138.0,2021,automotive,Q40993,529900EWEX125AULXI58,employees 2021; revenue 2021,awd
+org:porsche,company,Porsche,org:volkswagen,BW,Stuttgart,48.778,9.18,1931,,36996,33138.0,2021,automotive,Q40993,529900EWEX125AULXI58,employees 2021; revenue 2021,awd
 org:schlecker,company,Schlecker,,BW,Ehingen,48.283,9.724,1975,2012,36000,6550.0,2012,retail-and-wholesale,Q680145,,employees 2012; revenue 2010,awd
 org:db-netz,company,DB Netz,org:deutsche-bahn,HE,Frankfurt am Main,50.111,8.682,1998,2023,35249,,2012,transport-and-logistics,Q896765,,employees 2012,awd
 org:deutsche-vermoegensberatung,company,Deutsche Vermögensberatung,,HE,Frankfurt am Main,50.111,8.682,1975,,35000,,,banking,Q320111,,employees undated,awd
@@ -147,7 +147,7 @@ org:beiersdorf,company,Beiersdorf AG,,HH,Hamburg,53.55,10.0,1880,,21743,9447.0,2
 org:franz-haniel-cie,group,Franz Haniel & Cie.,,NW,Duisburg,51.432,6.761,1756,,21519,4223.0,2022,energy-and-water,Q320785,,employees 2022; revenue 2022,awd
 org:apleona,company,Apleona,,HE,Neu-Isenburg,50.056,8.697,2016,,21508,2000.0,2016,construction-and-property,Q31920439,,employees 2016; revenue 2016,awd
 org:kaufhof,company,Kaufhof,org:signa-holding,NW,Köln,50.942,6.958,1879,2020,21500,2600.0,2014,retail-and-wholesale,Q322598,,employees 2014; revenue 2023,awd
-org:dresdner-bank,company,Dresdner Bank,org:commerzbank,HE,Silberturm,50.11,8.669,1872,2009,21341,,2008,banking,Q1258529,,employees 2008,awd
+org:dresdner-bank,company,Dresdner Bank,org:allianz,HE,Silberturm,50.11,8.669,1872,2009,21341,,2008,banking,Q1258529,,employees 2008,awd
 org:jungheinrich,group,Jungheinrich AG,,HH,Hamburg,53.55,10.0,1953,,21000,5500.0,2023,machinery,Q536228,529900PHZORTU6FSXE73,employees 2023; revenue 2023; 12 German legal entities below it in GLEIF,awd
 org:miele,company,Miele,,NW,Gütersloh,51.9,8.383,1899,,20944,,2020,,Q695230,,employees 2020,awd
 org:agaplesion,company,Agaplesion,,HE,Frankfurt am Main,50.111,8.682,2002,,20582,1935.2,2024,health-and-care,Q55445,,employees 2024; revenue 2024,awd
@@ -167,7 +167,7 @@ org:securitas-deutschland,company,Securitas Deutschland,org:securitas-ab,NW,Düs
 org:puma,company,Puma SE,,BY,Herzogenaurach,49.57,10.882,1948,,18668,8817.2,2024,textiles-and-clothing,Q157064,529900GRZ2BQY5ZM9N49,employees 2024; revenue 2024; 2 German legal entities below it in GLEIF,awd
 org:staples-advantage,company,Staples Advantage,,BW,Stuttgart,48.778,9.18,1993,,18529,,,hospitality-and-services,Q469281,,employees undated,awd
 org:suedzucker,company,Südzucker AG,,BW,Mannheim,49.488,8.466,1988,,18459,9694.0,2025,food-and-drink,Q474565,529900S8QNB101D40S72,employees undated; revenue 2025; 5 German legal entities below it in GLEIF,awd
-org:charite,company,Charité,org:humboldt-universitaet-zu-berlin,BE,Berlin,52.517,13.383,1710,,18298,2273.2,2022,health-and-care,Q162684,391200Q7IWH0XFTAZJ39,employees 2022; revenue 2022,awd
+org:charite,company,Charité,org:freie-universitaet-berlin,BE,Berlin,52.517,13.383,1710,,18298,2273.2,2022,health-and-care,Q162684,391200Q7IWH0XFTAZJ39,employees 2022; revenue 2022,awd
 org:rwe,group,RWE,,NW,Essen,51.451,7.013,1898,,18246,24526.0,2021,energy-and-water,Q138133,529900GB7KCA94ACC940,employees 2021; revenue 2021; 20 German legal entities below it in GLEIF,awd
 org:fraport,company,Fraport,,HE,Frankfurt am Main,50.111,8.682,1947,,18057,4000.5,2023,transport-and-logistics,Q643578,5299001ERX0K10IZUL40,employees 2023; revenue 2023,awd
 org:epcos,company,Epcos,,BY,München,48.138,11.575,1999,,17900,,2006,electrical-and-electronics,Q451526,529900V8JZ7XB4VPWW48,employees 2006,awd
@@ -324,7 +324,7 @@ org:elringklinger,company,ElringKlinger,,BW,Dettingen an der Erms,48.53,9.347,18
 own:landesbank-hessen-thueringen,owner_state,Landesbank Hessen-Thüringen,,HE,Frankfurt am Main,50.111,8.682,1953,1953,6148,,2015,banking,Q464702,DIZES5CFO5K3I5R58746,employees 2015; 9 German legal entities below it in GLEIF,awd
 org:universitaet-duisburg-essen,group,Universität Duisburg-Essen,,NW,Essen,51.451,7.013,1972,,6070,,2021,,Q696757,,employees 2021,awd
 org:kern-liebers,company,Kern Liebers,,BW,Schramberg,48.227,8.384,1888,,6050,,,,Q15816143,,employees undated,awd
-org:nordsee,company,Nordsee,org:unilever-deutschland,HB,Bremerhaven,53.55,8.583,1896,,6000,,2020,hospitality-and-services,Q74866,,employees 2020,awd
+org:nordsee,company,Nordsee,org:margarine-union,HB,Bremerhaven,53.55,8.583,1896,,6000,,2020,hospitality-and-services,Q74866,,employees 2020,awd
 org:siemens-mobile,company,Siemens Mobile,org:siemens,BY,München,48.138,11.575,2000,2005,6000,,,software-and-telecoms,Q639440,,employees undated,awd
 org:hoeffner-moebelhaus,company,Höffner (Möbelhaus),org:krieger-handel-holding,BB,Schönefeld,52.392,13.5,1874,,6000,,,retail-and-wholesale,Q1643397,,employees undated,awd
 org:hamburg-sued,company,Hamburg Süd,,HH,Hamburg,53.55,10.0,1869,,5960,6058.0,2015,transport-and-logistics,Q565050,,employees undated; revenue 2015,awd
@@ -491,7 +491,7 @@ org:deutsche-apotheker-und-aerztebank,company,Deutsche Apotheker- und Ärztebank
 org:universitaet-konstanz,company,Universität Konstanz,,BW,Konstanz,47.663,9.175,1966,,2560,,2022,,Q835440,,employees 2022,awd
 org:mekra-lang-gruppe,company,MEKRA Lang Gruppe,,BY,Ergersheim,49.511,10.327,1932,,2557,,2023,,Q19963958,,employees 2023,awd
 org:statistisches-bundesamt,company,Statistisches Bundesamt,org:bundesministerium-des-innern,HE,Wiesbaden,50.083,8.24,1948,,2553,,2023,,Q764739,,employees 2023,awd
-org:unitymedia,company,Unitymedia,org:vodafone-deutschland,NW,Köln,50.942,6.958,2012,2020,2550,,,,Q2495483,,employees undated,awd
+org:unitymedia,company,Unitymedia,org:liberty-global,NW,Köln,50.942,6.958,2012,2020,2550,,,,Q2495483,,employees undated,awd
 org:wintershall,company,Wintershall,org:basf,HE,Kassel,51.316,9.498,1894,2019,2514,,2012,energy-and-water,Q567050,,employees 2012,awd
 org:awg-mode,company,AWG Mode,,BW,Köngen,48.682,9.367,1969,,2500,,2026,textiles-and-clothing,Q300220,,employees 2026,awd
 org:bischof-klein,company,Bischof + Klein,,NW,Lengerich,52.19,7.853,1892,,2500,,,,Q866115,,employees undated,awd
@@ -527,7 +527,7 @@ org:carl-thiem-klinikum-cottbus,company,Carl-Thiem-Klinikum Cottbus,,,,,,1914,,2
 org:drahtnagel-und-metallwarenfabrik-gebrueder-rentrop,company,Drahtnagel- und Metallwarenfabrik Gebrüder Rentrop,,NI,Stadthagen,52.325,9.207,1917,,2300,,1980,steel-and-metals,Q124364315,,employees 1980,awd
 org:lorenz-snack-world,company,Lorenz Snack-World,org:bahlsen,HE,Neu-Isenburg,50.056,8.697,1999,,2250,528.6,2019,,Q876429,,employees 2019; revenue 2018,awd
 org:landesbetrieb-strassenwesen-brandenburg,company,Landesbetrieb Straßenwesen Brandenburg,,BB,Hoppegarten,52.516,13.668,2005,,2244,,2020,,Q1562587,,employees 2020,awd
-org:lufthansa-cityline,company,Lufthansa CityLine,org:lufthansa,BY,Flughafen München,48.354,11.786,1958,,2236,,2017,,Q162189,,employees 2017,awd
+org:lufthansa-cityline,company,Lufthansa CityLine,org:lufthansa-group,BY,Flughafen München,48.354,11.786,1958,,2236,,2017,,Q162189,,employees 2017,awd
 org:stadtwerke-bielefeld,company,Stadtwerke Bielefeld,,NW,Bielefeld,52.017,8.533,1856,,2230,,,,Q2328433,529900LSD7VM10D3EO29,employees undated,awd
 org:ahlers-unternehmen,company,Ahlers (Unternehmen),,NW,Herford,52.115,8.673,1919,,2201,,,textiles-and-clothing,Q400472,,employees undated,awd
 org:staedtler,company,Staedtler,,BY,Nürnberg,49.454,11.078,1835,,2200,,,,Q691150,,employees undated,awd
@@ -548,7 +548,7 @@ org:hansemerkur-versicherungsgruppe,company,HanseMerkur Versicherungsgruppe,,HH,
 org:bauerfeind,company,Bauerfeind,,TH,Zeulenroda-Triebes,50.649,11.981,1929,,2070,,,,Q320200,,employees undated,awd
 org:universitaet-hohenheim,company,Universität Hohenheim,,BW,Stuttgart,48.778,9.18,1818,,2066,,,,Q690912,,employees undated,awd
 org:hdi-global,company,HDI Global,org:talanx,NI,Hannover,52.374,9.739,1903,,2045,3270.0,2013,insurance,Q17322068,,employees 2013; revenue 2013,awd
-org:henkell-sektkellerei,company,Henkell & Co. Sektkellerei,org:dr-august-oetker,HE,Sektkellerei Henkell,50.053,8.245,1832,,2028,689.9,2013,food-and-drink,Q199239,529900DFO1AY4ZVVZI49,employees 2013; revenue 2013,awd
+org:henkell-sektkellerei,company,Henkell & Co. Sektkellerei,org:dr-oetker,HE,Sektkellerei Henkell,50.053,8.245,1832,,2028,689.9,2013,food-and-drink,Q199239,529900DFO1AY4ZVVZI49,employees 2013; revenue 2013,awd
 org:duale-hochschule-baden-wuerttemberg,company,Duale Hochschule Baden-Württemberg,,,,,,1974,,2004,,,,Q1262605,,employees undated,awd
 org:technische-hochschule-koeln,company,Technische Hochschule Köln,,NW,Köln,50.942,6.958,1971,,2000,,,,Q54166,,employees undated,awd
 org:kettler,company,Kettler,,NW,Ense,51.502,7.97,1949,2019,2000,,,automotive,Q420919,,employees undated,awd
@@ -653,7 +653,7 @@ org:berliner-hochschule-fuer-technik,company,Berliner Hochschule für Technik,,,
 org:nardini-klinikum,company,Nardini Klinikum,,RP,Landstuhl,49.412,7.572,2012,,1525,114.4,2024,,Q15836297,,employees 2024; revenue 2024,awd
 org:emka,company,EMKA,,NW,Velbert,51.34,7.042,1932,,1520,237.0,,machinery,Q1275206,,employees undated; revenue undated,awd
 org:volksbank-darmstadt-mainz,company,Volksbank Darmstadt Mainz,,RP,Mainz,49.999,8.274,1862,,1512,,2022,banking,Q1885779,529900KA1X3855ZIY689,employees 2022,awd
-org:mercedes-amg,company,Mercedes-AMG,org:mercedes-benz-group,BW,Affalterbach,48.922,9.322,1967,,1500,,2017,automotive,Q26966,,employees 2017,awd
+org:mercedes-amg,company,Mercedes-AMG,org:mercedes-benz,BW,Affalterbach,48.922,9.322,1967,,1500,,2017,automotive,Q26966,,employees 2017,awd
 org:bundesministerium-des-innern,group,Bundesministerium des Innern,,BE,Berlin,52.517,13.383,1949,,1500,,2017,,Q502698,,employees 2017,awd
 org:schattdecor,company,Schattdecor SE,,BY,Rohrdorf,47.799,12.168,1985,,1500,440.0,2010,,Q824099,,employees 2010; revenue 2010,awd
 org:hanseyachts,company,HanseYachts,,MV,Greifswald,54.083,13.383,1990,,1500,,2023,textiles-and-clothing,Q869817,529900D476JST576RT25,employees 2023,awd
@@ -665,7 +665,7 @@ org:ganske-verlagsgruppe,company,Ganske-Verlagsgruppe,,HH,Hamburg,53.55,10.0,190
 org:hellmich-unternehmen,company,Hellmich (Unternehmen),,NW,Dinslaken,51.567,6.733,1932,,1500,,,,Q1602904,,employees undated,awd
 org:roehm,company,Röhm,,BW,Sontheim an der Brenz,48.552,10.291,1909,,1500,,,chemicals,Q1633829,5299001WZ62NIOWSDK94,employees undated,awd
 org:inn-salzach-klinikum,company,Inn-Salzach-Klinikum,,,,,,1883,,1500,,,,Q1663850,,employees undated,awd
-org:sportscheck,company,SportScheck,org:otto-group,BY,Unterhaching,48.066,11.61,1946,,1500,,,,Q1664847,,employees undated,awd
+org:sportscheck,company,SportScheck,org:galeria,BY,Unterhaching,48.066,11.61,1946,,1500,,,,Q1664847,,employees undated,awd
 org:maschinenfabrik-kappel-a-g,company,Maschinenfabrik Kappel A.G.,,SN,Kappel,50.814,12.891,1860,1951,1500,,,machinery,Q1906874,,employees undated,awd
 org:reifenhaeuser-gruppe,company,Reifenhäuser Gruppe,,NW,Troisdorf,50.816,7.156,1911,,1500,450.0,2013,machinery,Q2139990,,employees undated; revenue 2013,awd
 org:n26,company,N26,,BE,Berlin,52.517,13.383,2013,,1500,120.4,2021,banking,Q27479372,529900JB9XYZ8E87N345,employees 2021; revenue 2021,awd
@@ -978,7 +978,7 @@ org:muenchener-verein,group,Münchener Verein,,BY,München,48.138,11.575,1922,,6
 org:sparkasse-schwarzwald-baar,company,Sparkasse Schwarzwald-Baar,,BY,Schwenningen,48.65,10.65,,,695,,2016,,Q33133663,529900NDGXZ3LYLNJ560,employees 2016,awd
 org:ubisoft-blue-byte,company,Ubisoft Blue Byte,org:ubisoft,NW,Düsseldorf,51.226,6.777,1988,,695,,2024,software-and-telecoms,Q107257663,,employees 2024,awd
 org:e-netz-suedhessen,company,e-netz Südhessen AG,,HE,Darmstadt,49.867,8.65,2014,,690,,,energy-and-water,Q17353510,,employees undated,awd
-org:blohm-voss,company,Blohm + Voss,org:luerssen,HH,Blohm + Voss-Werft,53.539,9.962,1877,,689,,,machinery,Q218715,,employees undated,awd
+org:blohm-voss,company,Blohm + Voss,org:thyssenkrupp,HH,Blohm + Voss-Werft,53.539,9.962,1877,,689,,,machinery,Q218715,,employees undated,awd
 org:stahlwerk-thueringen,company,Stahlwerk Thüringen,,TH,Unterwellenborn,50.659,11.442,1972,,687,,2011,,Q2329064,529900BV4Y1GMFTCQH52,employees 2011,awd
 org:braunschweigische-landessparkasse,company,Braunschweigische Landessparkasse,org:nord-lb,NI,Braunschweig,52.269,10.521,1765,,685,,2016,,Q902027,,employees 2016,awd
 org:borsig,company,Borsig,,BE,Berlin,52.517,13.383,1837,,680,,,machinery,Q546769,,employees undated,awd
@@ -1522,7 +1522,7 @@ org:vereinte-volksbank,company,Vereinte Volksbank eG,,NW,Bottrop,51.523,6.925,18
 org:bankhaus-neelmeyer,company,Bankhaus Neelmeyer,org:oldenburgische-landesbank,HB,Bremen,53.076,8.807,1907,2018,262,,2016,,Q806777,529900QTVDWLOOGK1N62,employees 2016,awd
 org:volksbank-hochrhein,company,Volksbank Hochrhein,,BW,Waldshut-Tiengen,47.623,8.214,,,262,,2016,,Q16295288,529900UDY9479LIZM613,employees 2016,awd
 org:vr-bank-passau,company,VR-Bank Passau,,BY,Passau,48.575,13.461,1900,,261,,2016,,Q20850625,529900C850VGJ80C6E84,employees 2016,awd
-org:pfaff,company,Pfaff,org:svp-worldwide,RP,Kaiserslautern,49.445,7.769,1862,,260,,2011,machinery,Q183401,,employees 2011,awd
+org:pfaff,company,Pfaff,org:vsm-group,RP,Kaiserslautern,49.445,7.769,1862,,260,,2011,machinery,Q183401,,employees 2011,awd
 org:bvb-volksbank,company,BVB-Volksbank,,HE,Bad Vilbel,50.178,8.736,1924,,260,,1997,,Q797101,,employees 1997,awd
 org:gottlob-rommel-bauunternehmung,company,Gottlob Rommel Bauunternehmung,,BW,Stuttgart,48.778,9.18,1901,,260,,,,Q1539957,,employees undated,awd
 org:volksbank-dreilaendereck,company,Volksbank Dreiländereck,,,,,,1866,,260,,2016,,Q18632487,52990031PUC4WB4ZK445,employees 2016,awd
@@ -1638,7 +1638,7 @@ own:leer,owner_state,Leer,,,,,,,,,,,,Q15984,,,awd
 org:a-p-mller-mersk,company,A. P. Møller-Mersk,,,Kopenhagen,55.676,12.569,1904,,,,,,Q18224,549300D2K6PKKKXVNN73,region:dk,awd
 org:arcelormittal,company,ArcelorMittal,,,Luxemburg,49.611,6.13,2006,,,,,,Q27893,2EULGUTUI56JI9SAL165,region:lu,awd
 org:deutsches-musikarchiv,company,Deutsches Musikarchiv,org:deutsche-nationalbibliothek,SN,Leipzig,51.341,12.375,1970,,,,,,Q27901,,below the size threshold or size unknown,awd
-org:db-schenker-logistics,company,DB Schenker Logistics,org:deutsche-bahn,NW,Essen,51.451,7.013,,,,,,,Q31341,,below the size threshold or size unknown,awd
+org:db-schenker-logistics,company,DB Schenker Logistics,org:db-schenker,NW,Essen,51.451,7.013,,,,,,,Q31341,,below the size threshold or size unknown,awd
 org:ibm,company,IBM,,,Armonk,41.129,-73.708,1911,,,,,,Q37156,VGRQXHF3J8VDLUA7XE92,region:us; 3 German legal entities below it in GLEIF,awd
 org:ufa,company,UFA,org:rtl-group,BB,Potsdam,52.401,13.059,1917,,,,,media,Q41468,,below the size threshold or size unknown,awd
 org:ford,company,Ford,,,Dearborn,42.311,-83.213,1903,,,,,,Q44294,20S05OYHG0MQM4VUIC57,region:us; 3 German legal entities below it in GLEIF,awd
@@ -1653,7 +1653,7 @@ org:droemer-knaur,company,Droemer Knaur,org:verlagsgruppe-georg-von-holtzbrinck,
 org:zf-lenksysteme,company,ZF Lenksysteme,org:robert-bosch,BW,Schwäbisch Gmünd,48.8,9.8,1999,,,,,,Q136114,529900I2Z8K3EFX0Q316,below the size threshold or size unknown,awd
 org:bvr-busverkehr-rheinland,company,BVR Busverkehr Rheinland,org:db-regio,NW,Düsseldorf,51.226,6.777,,,,,,,Q151378,,below the size threshold or size unknown,awd
 org:albert-ludwigs-universitaet-freiburg,company,Albert-Ludwigs-Universität Freiburg,,BW,Freiburg im Breisgau,47.995,7.85,1457,,,,,,Q153987,,below the size threshold or size unknown,awd
-org:germanwings,company,Germanwings,org:lufthansa,NW,Köln,50.942,6.958,1996,2020,,,,,Q155038,,,awd
+org:germanwings,company,Germanwings,org:lufthansa-group,NW,Köln,50.942,6.958,1996,2020,,,,,Q155038,,,awd
 org:i-g-farben,company,I.G. Farben,,HE,Frankfurt am Main,50.111,8.682,1916,2012,,,,chemicals,Q156152,,,awd
 org:bild,company,Bild,org:axel-springer,BE,Berlin,52.517,13.383,1952,,,,,,Q156203,,below the size threshold or size unknown,awd
 org:smart,company,smart,org:mercedes-benz-group,BW,Stuttgart,48.778,9.18,1994,,,,,automotive,Q156490,,below the size threshold or size unknown,awd
@@ -1666,7 +1666,7 @@ org:mitteldeutscher-rundfunk,company,Mitteldeutscher Rundfunk,,SN,Leipzig,51.341
 own:krupp-familie,owner_family,Krupp-Familie,,,,,,,,,,,,Q159656,,,awd
 org:dornier-werke,company,Dornier-Werke,,BY,Lindau,47.546,9.684,1922,2002,,,,rail-vehicles-ships-aircraft,Q165765,,,awd
 org:abu-dhabi-national-oil-company,company,Abu Dhabi National Oil Company,,,Abu Dhabi,24.451,54.397,1971,,,,,,Q166729,5493009O1JMLWDLTIC26,region:ae,awd
-org:eurowings,company,Eurowings,org:lufthansa,NW,Düsseldorf,51.226,6.777,1993,,,,,,Q168836,,below the size threshold or size unknown,awd
+org:eurowings,company,Eurowings,org:lufthansa-group,NW,Düsseldorf,51.226,6.777,1993,,,,,,Q168836,,below the size threshold or size unknown,awd
 org:maerklin,company,Märklin,org:simba-dickie-group,BW,Göppingen,48.703,9.653,1859,,,112.0,2019,electrical-and-electronics,Q170127,529900NLZEHQQNSYNN35,revenue 2019,awd
 org:bmw-m,company,BMW M,org:bmw,BY,München,48.138,11.575,1972,,,,,automotive,Q173339,,below the size threshold or size unknown,awd
 org:atlas-elektronik,company,Atlas Elektronik,org:tkms,HB,Bremen,53.076,8.807,1902,,,,,rail-vehicles-ships-aircraft,Q176856,529900W080ZUNJJI6P76,below the size threshold or size unknown,awd
@@ -1687,7 +1687,7 @@ org:blackrock,group,BlackRock,,,New York City,40.713,-74.006,1988,,,,,,Q219635,5
 org:zur-muehlen-gruppe,company,Zur-Mühlen-Gruppe,org:toennies-holding,SH,Böklund,54.601,9.584,1998,,,,,food-and-drink,Q230332,529900YRS5N0WC1LXH87,below the size threshold or size unknown,awd
 org:zurich-insurance-group,company,Zurich Insurance Group,,,Zürich,47.374,8.541,1872,,,,,,Q230426,529900QVNRBND50TXP03,region:ch; 5 German legal entities below it in GLEIF,awd
 org:ssi-schaefer-gruppe,company,SSI Schäfer Gruppe,,NW,Neunkirchen,50.786,8.006,1937,,,,,,Q240175,529900H6R17S2B38TB91,below the size threshold or size unknown,awd
-org:lufthansa-cargo,company,Lufthansa Cargo,org:lufthansa,HE,Frankfurt am Main,50.111,8.682,1994,,,,,transport-and-logistics,Q265138,,below the size threshold or size unknown,awd
+org:lufthansa-cargo,company,Lufthansa Cargo,org:lufthansa-group,HE,Frankfurt am Main,50.111,8.682,1994,,,,,transport-and-logistics,Q265138,,below the size threshold or size unknown,awd
 org:randstad-n-v,company,Randstad N.V.,,,Diemen,52.344,4.963,1960,,,,,,Q267840,7245009EAAUUQJ0U4T57,3 German legal entities below it in GLEIF,awd
 org:quelle,company,Quelle GmbH,org:otto-group,BY,"Ehemaliges Exporthaus Borgfeldt, später Verwaltung des Versandhauses Quelle, seit 2010 Außenstelle des Landesamts für Statistik",49.468,11.005,1927,2009,,,,retail-and-wholesale,Q268275,,,awd
 org:penny,company,Penny,org:rewe-group,NW,Köln,50.942,6.958,1973,,,,,retail-and-wholesale,Q284688,,below the size threshold or size unknown,awd
@@ -1710,7 +1710,7 @@ org:abieta-chemie,company,Abieta Chemie,,BY,Gersthofen,48.417,10.867,1957,2009,,
 org:neptun-werft,company,Neptun Werft,org:meyer-werft,MV,Rostock,54.083,12.133,1850,,,,,rail-vehicles-ships-aircraft,Q321221,,below the size threshold or size unknown,awd
 org:cassella-farbwerke-mainkur,company,Cassella Farbwerke Mainkur,,HE,Frankfurt am Main,50.111,8.682,1798,1995,,,,chemicals,Q321312,,,awd
 org:united-internet,group,United Internet,,RP,Montabaur,50.438,7.826,2000,,,,,software-and-telecoms,Q322579,3VEKWPJHTD4NKMBVG947,5 German legal entities below it in GLEIF; below the size threshold or size unknown,awd
-org:k-g-saur-verlag,company,K. G. Saur Verlag,org:verlag-walter-de-gruyter,BY,München,48.138,11.575,1948,,,,,media,Q324303,,below the size threshold or size unknown,awd
+org:k-g-saur-verlag,company,K. G. Saur Verlag,org:de-gruyter-brill,BY,München,48.138,11.575,1948,,,,,media,Q324303,,below the size threshold or size unknown,awd
 org:telefunken,company,Telefunken,,BE,Berlin,52.517,13.383,1903,1967,,,,electrical-and-electronics,Q325635,,,awd
 org:accenture,company,Accenture,,,Dublin,53.35,-6.26,2001,,,,,,Q338825,5493000EWHDSR3MZWH98,region:ie; 6 German legal entities below it in GLEIF,awd
 org:eswe-verkehrsgesellschaft,company,ESWE Verkehrsgesellschaft,,HE,Wiesbaden,50.083,8.24,,,,,,transport-and-logistics,Q372587,,below the size threshold or size unknown,awd
@@ -1751,7 +1751,7 @@ org:rohde-schwarz,group,Rohde & Schwarz,,BY,München,48.138,11.575,1933,,,,,,Q57
 org:tui,group,TUI,,NI,Hannover,52.374,9.739,1968,,,20665.9,2023,hospitality-and-services,Q573103,529900SL2WSPV293B552,revenue 2023; 13 German legal entities below it in GLEIF,awd
 org:european-air-transport,company,European Air Transport,,,Flughafen Brüssel-Zaventem,50.901,4.484,1971,2010,,,,,Q573300,,,awd
 org:klinikum-grosshadern,company,Klinikum Großhadern,,BY,München,48.138,11.575,1971,,,,,health-and-care,Q598814,,below the size threshold or size unknown,awd
-org:bsh-hausgeraete,company,BSH Hausgeräte GmbH,org:siemens,BY,München,48.138,11.575,1967,,,,,machinery,Q614920,,below the size threshold or size unknown,awd
+org:bsh-hausgeraete,company,BSH Hausgeräte GmbH,org:robert-bosch,BY,München,48.138,11.575,1967,,,,,machinery,Q614920,,below the size threshold or size unknown,awd
 org:goodyear-tire-rubber-company,company,Goodyear Tire & Rubber Company,,,Akron,41.073,-81.518,1898,,,,,,Q620875,5493002BI0S2ZQUY3437,region:us,awd
 org:archer-daniels-midland,company,Archer Daniels Midland,,,77 West Wacker Drive,41.886,-87.63,1902,,,,,,Q632694,549300LO13MQ9HYSTR83,region:us; 9 German legal entities below it in GLEIF,awd
 org:arena-one,company,Arena One,,BY,München,48.138,11.575,2004,,,71.0,2013,energy-and-water,Q641437,,revenue 2013,awd
@@ -1765,7 +1765,7 @@ org:permira,company,Permira,,,London,51.507,-0.128,1985,,,,,,Q662030,,region:gb,
 org:securitas-ab,company,Securitas AB,,,Stockholm,59.329,18.069,1934,,,,,,Q662174,254900ETUVBW71WT4671,region:se,awd
 org:assicurazioni-generali,company,Assicurazioni Generali,,,Triest,45.65,13.77,1831,,,,,,Q670482,549300X5UKJVE386ZB61,region:it; 33 German legal entities below it in GLEIF,awd
 org:ineos,company,Ineos,,,Luxemburg,49.611,6.13,1998,,,,,,Q673231,,region:gb,awd
-org:mannesmann,company,Mannesmann,org:vodafone-deutschland,NW,Duisburg,51.432,6.761,1890,2001,,,,steel-and-metals,Q674911,,,awd
+org:mannesmann,company,Mannesmann,org:vodafone,NW,Duisburg,51.432,6.761,1890,2001,,,,steel-and-metals,Q674911,,,awd
 org:gen-digital,group,Gen Digital,,,Tempe,33.426,-111.94,1982,,,,,,Q677085,YF6ZV0M6AU4FY94MK914,region:us,awd
 org:saint-gobain,group,Saint-Gobain,,,La Défense,48.892,2.241,1665,,,,,,Q678565,529900VHGS3F092FTK82,region:fr,awd
 org:leibniz-gemeinschaft,company,Leibniz-Gemeinschaft,,BE,Berlin,52.517,13.383,1990,,,,,,Q680090,,below the size threshold or size unknown,awd
@@ -1785,7 +1785,7 @@ org:bechtle,company,Bechtle AG,,BW,Neckarsulm,49.192,9.224,1983,,,,,software-and
 org:askania-media-filmproduktion,company,Askania Media Filmproduktion,org:bavaria-film,BE,Berlin,52.517,13.383,1997,,,,,,Q731055,,below the size threshold or size unknown,awd
 org:franklin-templeton-investments,company,Franklin Templeton Investments,,,San Mateo,37.554,-122.313,1947,,,,,,Q744683,RIFQSET379FOGTEFKS80,region:us,awd
 org:bertelsmann-music-group,company,Bertelsmann Music Group,org:bertelsmann,,New York City,40.713,-74.006,1983,2008,,,,media,Q770103,,,awd
-org:autokraft,company,Autokraft,org:db-regio,HH,Hamburg,53.55,10.0,1945,,,,,transport-and-logistics,Q786975,,below the size threshold or size unknown,awd
+org:autokraft,company,Autokraft,org:db-regio-bus-nord,HH,Hamburg,53.55,10.0,1945,,,,,transport-and-logistics,Q786975,,below the size threshold or size unknown,awd
 org:surventis,company,Surventis,org:basf,NW,Münster,51.962,7.626,1888,1972,,,,chemicals,Q795443,,,awd
 org:bnp-paribas-fortis,company,BNP Paribas Fortis,,,Brüssel,50.847,4.352,1990,,,,,,Q796827,KGCEPHLVVKVRZYO1T647,region:be,awd
 org:bahnbus-hochstift,company,BahnBus Hochstift,org:db-regio,NW,Paderborn,51.717,8.767,,,,,,,Q800264,,below the size threshold or size unknown,awd
@@ -1825,7 +1825,7 @@ org:unternehmensgruppe-theo-mueller,company,Unternehmensgruppe Theo Müller,,,Lu
 org:dresdner-kleinwort,company,Dresdner Kleinwort,,HE,Frankfurt am Main,50.111,8.682,1995,2006,,,,,Q884607,,,awd
 org:lufthansa-systems,company,Lufthansa Systems,org:lufthansa-group,HE,Kelsterbach,50.069,8.53,1995,,,,,software-and-telecoms,Q884611,,below the size threshold or size unknown,awd
 org:bodensee-oberschwaben-verkehrsverbund,company,Bodensee-Oberschwaben Verkehrsverbund,org:db-regio,BW,Ravensburg,47.783,9.611,,,,,,,Q889680,,below the size threshold or size unknown,awd
-org:bonn-cologne-graduate-school-of-physics-and-astronomy,company,Bonn-Cologne Graduate School of Physics and Astronomy,org:rheinische-friedrich-wilhelms-universitaet-bonn,,,,,2007,,,,,,Q892666,,below the size threshold or size unknown,awd
+org:bonn-cologne-graduate-school-of-physics-and-astronomy,company,Bonn-Cologne Graduate School of Physics and Astronomy,org:universitaet-zu-koeln,,,,,2007,,,,,,Q892666,,below the size threshold or size unknown,awd
 org:bonprix,company,Bonprix,org:otto-group,HH,Hamburg,53.55,10.0,1986,,,,,,Q892852,,below the size threshold or size unknown,awd
 org:bosch-engineering,company,Bosch Engineering GmbH,org:robert-bosch,BW,Abstatt,49.067,9.3,1999,,,,,hospitality-and-services,Q894367,,below the size threshold or size unknown,awd
 org:bosch-industriekessel,company,Bosch Industriekessel,,BY,Gunzenhausen,49.115,10.754,1865,,,170.0,2008,,Q894370,,revenue 2008,awd
@@ -1977,7 +1977,7 @@ org:verkehrsgesellschaft-untermain,company,Verkehrsgesellschaft Untermain,org:db
 org:lloyd-dynamowerke,company,Lloyd Dynamowerke,,HB,Bremen,53.076,8.807,1915,,,,,electrical-and-electronics,Q1779370,,below the size threshold or size unknown,awd
 org:weser-elbe-sparkasse,company,Weser-Elbe-Sparkasse,,HB,Bürgermeister-Smidt-Straße,53.551,8.572,,,,,,,Q1787820,529900YI8T6QA0JQK313,below the size threshold or size unknown,awd
 org:kreisverkehrsgesellschaft-mettmann,company,Kreisverkehrsgesellschaft Mettmann,,,,,,1999,,,,,,Q1787838,,below the size threshold or size unknown,awd
-org:kulturwissenschaftliches-institut-essen,company,Kulturwissenschaftliches Institut Essen,org:universitaet-duisburg-essen,,,,,1989,,,,,,Q1791897,,below the size threshold or size unknown,awd
+org:kulturwissenschaftliches-institut-essen,company,Kulturwissenschaftliches Institut Essen,org:ruhr-universitaet-bochum,,,,,1989,,,,,,Q1791897,,below the size threshold or size unknown,awd
 org:koelner-verkehrs-betriebe,company,Kölner Verkehrs-Betriebe,,NW,Köln,50.942,6.958,1876,,,286.9,2017,,Q1795880,,revenue 2017,awd
 own:landkreis-rotenburg,owner_state,Landkreis Rotenburg,,HE,Rotenburg an der Fulda,50.995,9.727,1821,1972,,,,,Q1803417,,,awd
 org:varta-microbattery,company,VARTA Microbattery GmbH,org:varta,BW,Ellwangen,48.961,10.131,2002,,,,,,Q1806400,,below the size threshold or size unknown,awd
@@ -2043,7 +2043,7 @@ org:verkehrsverbund-mainfranken,company,Verkehrsverbund Mainfranken,org:db-regio
 org:verlag-herder,company,Verlag Herder,,BW,Freiburg im Breisgau,47.995,7.85,1801,,,,,,Q2516698,529900D0CF1UY90AFG38,below the size threshold or size unknown,awd
 org:verlagsgesellschaft-madsack,company,Verlagsgesellschaft Madsack,,NI,Hannover,52.374,9.739,1893,,,,,,Q2516801,,below the size threshold or size unknown,awd
 org:volksfuersorge,company,Volksfürsorge,org:generali-deutschland,HH,Hamburg,53.55,10.0,1968,2014,,,,insurance,Q2531909,,,awd
-org:saturn,company,Saturn,org:mediamarktsaturn-retail-group,,,,,1961,,,,,,Q2543504,,below the size threshold or size unknown,awd
+org:saturn,company,Saturn,org:ceconomy,,,,,1961,,,,,,Q2543504,,below the size threshold or size unknown,awd
 org:weser-ems-bus,company,Weser-Ems-Bus,org:db-regio,HB,Bremen,53.076,8.807,,,,,,,Q2563812,,below the size threshold or size unknown,awd
 org:westfalenbus,company,Westfalenbus,org:db-regio,NW,Münster,51.962,7.626,,,,,,,Q2565118,,below the size threshold or size unknown,awd
 org:westfaelische-drahtindustrie,company,Westfälische Drahtindustrie,,NW,Hamm,51.681,7.819,1856,,,,,steel-and-metals,Q2565213,,below the size threshold or size unknown,awd
@@ -2108,7 +2108,7 @@ org:home24,company,home24,org:rocket-internet,BE,Berlin,52.517,13.383,2012,,,,,r
 org:vereinigte-aluminium-werke,company,Vereinigte Aluminium-Werke,org:e-on,BE,Berlin,52.517,13.383,1917,2002,,,,,Q17326770,,,awd
 org:neue-pressegesellschaft,company,Neue Pressegesellschaft,,BW,Ulm,48.399,9.991,,,,,,,Q17578759,,below the size threshold or size unknown,awd
 org:lansdowne-partners,company,Lansdowne Partners,,,,,,1998,,,,,,Q18345094,,,awd
-org:porsche-engineering-group,company,Porsche Engineering Group,org:porsche-automobil-holding,BW,Weissach,48.848,8.92,2001,,,,,,Q18389376,,below the size threshold or size unknown,awd
+org:porsche-engineering-group,company,Porsche Engineering Group,org:volkswagen,BW,Weissach,48.848,8.92,2001,,,,,,Q18389376,,below the size threshold or size unknown,awd
 org:generali-versicherungen,company,Generali Versicherungen,org:generali-deutschland,BY,München,48.138,11.575,1831,,,,,,Q18624445,,below the size threshold or size unknown,awd
 org:zeppelin-rental,company,Zeppelin Rental,org:zeppelin-konzern,BY,Garching bei München,48.25,11.65,,,,,,,Q18633229,,below the size threshold or size unknown,awd
 org:national-express-holding,group,National Express Holding,,NW,Düsseldorf,51.226,6.777,2014,,,,,transport-and-logistics,Q19296997,,below the size threshold or size unknown,awd
@@ -2129,7 +2129,7 @@ org:international-chemical-investors-group,company,International Chemical Invest
 org:cranach-digital-archive,company,Cranach Digital Archive,org:technische-hochschule-koeln,,,,,,,,,,,Q26161508,,below the size threshold or size unknown,awd
 org:db-regionalverkehr-bayern,company,DB Regionalverkehr Bayern GmbH,org:db-regio,,,,,,,,,,,Q26277119,,below the size threshold or size unknown,awd
 org:db-regio-bus-nord,company,DB Regio Bus Nord,org:db-regio,HH,Hamburg,53.55,10.0,,,,,,,Q26277121,,below the size threshold or size unknown,awd
-org:db-regionetz-verkehrs,company,DB RegioNetz Verkehrs GmbH,org:deutsche-bahn,HE,Frankfurt am Main,50.111,8.682,2002,,,,,,Q26277154,,below the size threshold or size unknown,awd
+org:db-regionetz-verkehrs,company,DB RegioNetz Verkehrs GmbH,org:db-regio,HE,Frankfurt am Main,50.111,8.682,2002,,,,,,Q26277154,,below the size threshold or size unknown,awd
 org:vorpommernbahn,company,Vorpommernbahn GmbH,org:db-regio,MV,Stralsund,54.309,13.082,,,,,,,Q26278396,,below the size threshold or size unknown,awd
 org:connect-fahrplanauskunft,company,Connect-Fahrplanauskunft GmbH,org:db-regio,NI,Hannover,52.374,9.739,,,,,,,Q26278710,,below the size threshold or size unknown,awd
 org:nsh-nahverkehr-schleswig-holstein,company,NSH Nahverkehr Schleswig-Holstein GmbH,org:db-regio,SH,Kiel,54.323,10.139,,,,,,,Q26278942,,below the size threshold or size unknown,awd
@@ -2329,7 +2329,7 @@ org:oetker-collection,group,Oetker Collection,,NW,Bielefeld,52.017,8.533,2021,,,
 org:eurogrid,company,Eurogrid,,BE,Berlin,52.517,13.383,2010,,,10027.8,2023,,Q115167387,967600Q53854Z2NBCC81,revenue 2023,awd
 org:tum-school-of-computation-information-and-technology,company,"TUM School of Computation, Information and Technology",org:technische-universitaet-muenchen,,,,,2022,,,,,,Q115824082,,below the size threshold or size unknown,awd
 org:hagen-business-school,company,Hagen Business School,org:fernuniversitaet-in-hagen,,,,,,,,,,,Q115929609,,below the size threshold or size unknown,awd
-org:aroundhome,company,Aroundhome,org:general-atlantic,BE,Berlin,52.517,13.383,2019,,,,,,Q115960158,,below the size threshold or size unknown,awd
+org:aroundhome,company,Aroundhome,org:prosiebensat-1-media,BE,Berlin,52.517,13.383,2019,,,,,,Q115960158,,below the size threshold or size unknown,awd
 org:edeka-rhein-ruhr,company,EDEKA Rhein-Ruhr,org:edeka,,,,,,,,,,,Q116056874,,below the size threshold or size unknown,awd
 org:edeka-hessenring,company,EDEKA Hessenring,org:edeka,,,,,,,,,,,Q116060196,,below the size threshold or size unknown,awd
 org:edeka-nordbayern-sachsen-thueringen,company,EDEKA Nordbayern-Sachsen-Thüringen,org:edeka,,,,,,,,,,,Q116075225,,below the size threshold or size unknown,awd

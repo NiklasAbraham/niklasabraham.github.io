@@ -70,6 +70,8 @@ The **Unternehmensregister** publishes annual accounts. {% ref aur %} The treasu
 
 **BaFin**, the financial supervisor, keeps the best data on ownership anywhere in Germany. Whoever crosses 3, 5, 10 or more per cent of the votes in a listed company must report it. {% ref awphg %} The export on 31 December 2026 had 1,907 rows on 330 companies, each with a date. {% ref abf %} Volkswagen is in it, Bosch and Aldi are not, because only listed companies have to report. For the graph I took the organisations with at least 3 per cent, counted a block reported by a whole chain of holding companies once, and left out private persons. The date matters: a notice stays in the file until the next threshold is crossed, and some are more than ten years old.
 
+There is also a transparency register of the people who ultimately own or control a company. It is closed to casual readers: apart from authorities and firms with a duty to check their customers, only somebody who can show a legitimate interest may look. {% ref agwg %}
+
 ### Plants, and the giants’ list
 
 For plants, the best open source was built for another purpose. The **Industrial Emissions Portal** of the European Environment Agency lists large installations and what they release; version 16 of February 2026 covers reports for 2007 to 2024. {% ref aeea %} It has coordinates and operators. A steelworks is certain to be in it; an assembly hall that emits little may not be. **OpenStreetMap** adds shapes: 245,514 objects worldwide are tagged as works, {% ref aosm %} often without a word about the owner.

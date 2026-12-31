@@ -144,10 +144,10 @@ org:dr-august-oetker,group,Dr. August Oetker KG,,NW,Bielefeld,52.022,8.535,,,,,,
 own:porsche-piech,owner_family,Porsche and Piëch families,,,,,,,,,,,,,,,bpse
 own:niedersachsen,owner_state,State of Lower Saxony,,,,,,,,,,,,,,,bvw
 own:qatar,owner_state,"State of Qatar (Qatar Holding, QIA)",,,,,,,,,,,,,,,bvw
-own:quandt,owner_family,Stefan Quandt,,,,,,,,,,,,,,,bbmw
-own:klatten,owner_family,Susanne Klatten,,,,,,,,,,,,,,,bbmw
+own:quandt,owner_family,Quandt family (larger stake),,,,,,,,,,,,,,,bbmw
+own:klatten,owner_family,Quandt family (second stake),,,,,,,,,,,,,,,bbmw
 own:baic,owner_state,"BAIC Group (Beijing, state-owned)",,,,,,,,,,,,,,region:china,bmb
-own:li-shufu,owner_family,Li Shufu (Geely),,,,,,,,,,,,,,region:china,bmb
+own:li-shufu,owner_family,Founder of Geely,,,,,,,,,,,,,,region:china,bmb
 own:kuwait,owner_fund,Kuwait Investment Authority,,,,,,,,,,,,,,region:kuwait,bmb
 own:bosch-stiftung,owner_foundation,Robert Bosch Stiftung,,,,,,,,,,,,,,charitable,bbosch
 own:bosch-industrietreuhand,owner_foundation,Robert Bosch Industrietreuhand KG,,,,,,,,,,,,,,trustees,bbosch
@@ -161,7 +161,7 @@ own:forvia,owner_fund,Forvia,,,,,,,,,,,,,,region:france; industrial parent,bwhel
 own:stellantis,owner_fund,Stellantis,,,,,,,,,,,,,,region:netherlands; industrial parent,bwopel
 own:ford,owner_fund,Ford Motor Company,,,,,,,,,,,,,,region:usa; industrial parent,bwfordwerke
 own:siemens-family,owner_family,Siemens family,,,,,,,,,,,,,,,bsiemens
-own:plattner,owner_family,Hasso Plattner and foundation,,,,,,,,,,,,,,,bwsap
+own:plattner,owner_family,SAP founder and foundation,,,,,,,,,,,,,,,bwsap
 own:hopp,owner_foundation,Dietmar Hopp Foundation,,,,,,,,,,,,,,,bwsap
 own:merck-family,owner_family,Merck family (E. Merck KG),,,,,,,,,,,,,,,bwmerckkgaa
 own:henkel-family,owner_family,Henkel family (share-pooling agreement),,,,,,,,,,,,,,,bhenkel
@@ -170,7 +170,7 @@ own:max-herz-stiftung,owner_foundation,Max and Ingeburg Herz Foundation,,,,,,,,,
 own:rag-stiftung,owner_foundation,RAG-Stiftung,,,,,,,,,,,,,,,bwevonik
 own:adnoc,owner_state,ADNOC / XRG (Abu Dhabi),,,,,,,,,,,,,,region:uae,bwcovestro
 own:wacker,owner_family,Wacker family,,,,,,,,,,,,,,,bwwackerchemie
-own:merckle,owner_family,Ludwig Merckle,,,,,,,,,,,,,,,bwheidelbergmaterials
+own:merckle,owner_family,Merckle family,,,,,,,,,,,,,,,bwheidelbergmaterials
 own:kuehne,owner_foundation,Kühne Holding (Kühne Foundation since 2026),,,,,,,,,,,,,,region:switzerland,bwbrenntag
 own:acs,owner_fund,ACS,,,,,,,,,,,,,,region:spain; industrial parent,bwhochtief
 own:krupp-stiftung,owner_foundation,Alfried Krupp von Bohlen und Halbach Foundation,,,,,,,,,,,,,,,bwthyssenkrupp
@@ -236,7 +236,7 @@ own:lenovo,owner_fund,Lenovo,,,,,,,,,,,,,,region:china; industrial parent,bwmedi
 own:bertelsmann-stiftung,owner_foundation,Bertelsmann Stiftung and other foundations,,,,,,,,,,,,,,charitable,bwbertelsmann
 own:mohn,owner_family,Mohn family,,,,,,,,,,,,,,,bwbertelsmann
 own:bvg,owner_foundation,Bertelsmann Verwaltungsgesellschaft (BVG),,,,,,,,,,,,,,bundles the votes,bwbertelsmann
-own:springer-doepfner,owner_family,Friede Springer and Mathias Döpfner,,,,,,,,,,,,,,,bwaxelspringer
+own:springer-doepfner,owner_family,Heir and chief executive of Axel Springer,,,,,,,,,,,,,,,bwaxelspringer
 own:haniel-family,owner_family,Haniel family (more than 720 members),,,,,,,,,,,,,,,bwhaniel
 own:schwarz-stiftung,owner_foundation,Dieter Schwarz foundations,,,,,,,,,,,,,,charitable,bschwarz
 own:schwarz-treuhand,owner_foundation,Schwarz Unternehmenstreuhand KG,,,,,,,,,,,,,,trustees,bschwarz
@@ -245,12 +245,12 @@ own:siepmann,owner_foundation,Siepmann-Stiftung (Albrecht/Heister),,,,,,,,,,,,,,
 own:rossmann-family,owner_family,Roßmann family,,,,,,,,,,,,,,,bwaurubis
 own:ck-hutchison,owner_fund,A.S. Watson (CK Hutchison),,,,,,,,,,,,,,region:hong-kong,bmk24
 own:otto-family,owner_family,Otto family (foundation),,,,,,,,,,,,,,,bmk24
-own:dm-owners,owner_family,"Owners of dm (Werner foundation, Lehmann)",,,,,,,,,,,,,,,bmk24
+own:dm-owners,owner_family,"Owners of dm (Werner foundation, second family)",,,,,,,,,,,,,,,bmk24
 own:epgc,owner_fund,EP Global Commerce,,,,,,,,,,,,,,region:czechia,bwmetro
 own:metro-old,owner_family,Meridian Foundation and Beisheim Holding,,,,,,,,,,,,,,,bwmetro
 own:jd,owner_fund,JD.com,,,,,,,,,,,,,,region:china,bwceconomy
 own:szvg,owner_fund,SZVG (cooperative of beet growers),,,,,,,,,,,,,,,bwsuedzucker
-own:dommermuth,owner_family,Ralph Dommermuth,,,,,,,,,,,,,,,bwunitedinternet
+own:dommermuth,owner_family,Founder of United Internet,,,,,,,,,,,,,,,bwunitedinternet
 own:possehl-stiftung,owner_foundation,Possehl Foundation,,,,,,,,,,,,,,charitable,bwpossehl
 own:uber,owner_fund,Uber,,,,,,,,,,,,,,region:usa,bwdeliveryhero
 own:blackrock,owner_fund,BlackRock,,,,,,,,,,,,,,region:usa,bwinfineon

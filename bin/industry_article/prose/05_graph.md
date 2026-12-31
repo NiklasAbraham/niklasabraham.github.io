@@ -24,7 +24,7 @@ The first view, **Network**, puts every group into a pale disc. The group sits n
 
 1. **Go up from a brand.** Open <a href="#graph-explorer" data-graph="org:audi">Audi</a> and follow the chips upwards. After Volkswagen and a holding with 41 employees you arrive at two families.
 2. **Take a foundation apart.** Open <a href="#graph-explorer" data-graph="org:robert-bosch">Robert Bosch</a> and compare the two percentages of each owner: one counts money, the other votes.
-3. **Find a path.** <a href="#graph-explorer" data-graph="org:lufthansa&gt;org:hapag-lloyd">Lufthansa to Hapag-Lloyd</a> takes two steps, through the holding of Klaus-Michael Kühne, who has large stakes in both.
+3. **Find a path.** <a href="#graph-explorer" data-graph="org:lufthansa&gt;org:hapag-lloyd">Lufthansa to Hapag-Lloyd</a> takes two steps, through the Kühne holding, which has large stakes in both.
 4. **Find a path that means little.** <a href="#graph-explorer" data-graph="org:robert-bosch&gt;org:rheinmetall">Bosch to Rheinmetall</a> takes four: a chip factory that Bosch and Infineon own shares in, then Infineon, then the fund company BlackRock with a few per cent of both listed groups. Nobody in that chain directs the next one.
 5. **Watch the goods.** Switch to <a href="#graph-explorer" data-graph="map">the map with the flows between states</a>. The arrows are lorry loads, and nearly all the wide ones join neighbours.
 

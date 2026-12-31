@@ -152,10 +152,10 @@ O='''
 porsche-piech|owner_family|Porsche and Piëch families|
 niedersachsen|owner_state|State of Lower Saxony|
 qatar|owner_state|State of Qatar (Qatar Holding, QIA)|
-quandt|owner_family|Stefan Quandt|
-klatten|owner_family|Susanne Klatten|
+quandt|owner_family|Quandt family (larger stake)|
+klatten|owner_family|Quandt family (second stake)|
 baic|owner_state|BAIC Group (Beijing, state-owned)|region:china
-li-shufu|owner_family|Li Shufu (Geely)|region:china
+li-shufu|owner_family|Founder of Geely|region:china
 kuwait|owner_fund|Kuwait Investment Authority|region:kuwait
 bosch-stiftung|owner_foundation|Robert Bosch Stiftung|charitable
 bosch-industrietreuhand|owner_foundation|Robert Bosch Industrietreuhand KG|trustees
@@ -169,7 +169,7 @@ forvia|owner_fund|Forvia|region:france; industrial parent
 stellantis|owner_fund|Stellantis|region:netherlands; industrial parent
 ford|owner_fund|Ford Motor Company|region:usa; industrial parent
 siemens-family|owner_family|Siemens family|
-plattner|owner_family|Hasso Plattner and foundation|
+plattner|owner_family|SAP founder and foundation|
 hopp|owner_foundation|Dietmar Hopp Foundation|
 merck-family|owner_family|Merck family (E. Merck KG)|
 henkel-family|owner_family|Henkel family (share-pooling agreement)|
@@ -178,7 +178,7 @@ max-herz-stiftung|owner_foundation|Max and Ingeburg Herz Foundation|
 rag-stiftung|owner_foundation|RAG-Stiftung|
 adnoc|owner_state|ADNOC / XRG (Abu Dhabi)|region:uae
 wacker|owner_family|Wacker family|
-merckle|owner_family|Ludwig Merckle|
+merckle|owner_family|Merckle family|
 kuehne|owner_foundation|Kühne Holding (Kühne Foundation since 2026)|region:switzerland
 acs|owner_fund|ACS|region:spain; industrial parent
 krupp-stiftung|owner_foundation|Alfried Krupp von Bohlen und Halbach Foundation|
@@ -244,7 +244,7 @@ lenovo|owner_fund|Lenovo|region:china; industrial parent
 bertelsmann-stiftung|owner_foundation|Bertelsmann Stiftung and other foundations|charitable
 mohn|owner_family|Mohn family|
 bvg|owner_foundation|Bertelsmann Verwaltungsgesellschaft (BVG)|bundles the votes
-springer-doepfner|owner_family|Friede Springer and Mathias Döpfner|
+springer-doepfner|owner_family|Heir and chief executive of Axel Springer|
 haniel-family|owner_family|Haniel family (more than 720 members)|
 schwarz-stiftung|owner_foundation|Dieter Schwarz foundations|charitable
 schwarz-treuhand|owner_foundation|Schwarz Unternehmenstreuhand KG|trustees
@@ -253,12 +253,12 @@ siepmann|owner_foundation|Siepmann-Stiftung (Albrecht/Heister)|
 rossmann-family|owner_family|Roßmann family|
 ck-hutchison|owner_fund|A.S. Watson (CK Hutchison)|region:hong-kong
 otto-family|owner_family|Otto family (foundation)|
-dm-owners|owner_family|Owners of dm (Werner foundation, Lehmann)|
+dm-owners|owner_family|Owners of dm (Werner foundation, second family)|
 epgc|owner_fund|EP Global Commerce|region:czechia
 metro-old|owner_family|Meridian Foundation and Beisheim Holding|
 jd|owner_fund|JD.com|region:china
 szvg|owner_fund|SZVG (cooperative of beet growers)|
-dommermuth|owner_family|Ralph Dommermuth|
+dommermuth|owner_family|Founder of United Internet|
 possehl-stiftung|owner_foundation|Possehl Foundation|charitable
 uber|owner_fund|Uber|region:usa
 blackrock|owner_fund|BlackRock|region:usa

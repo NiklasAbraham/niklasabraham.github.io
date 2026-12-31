@@ -27,3 +27,4 @@
 - {key: asch, short: "schema.org", pub: "schema.org", title: "subOrganization", date: "2026", url: "https://schema.org/subOrganization", status: opened}
 - {key: anace, short: "NACE", pub: "Eurostat", title: "Statistical classification of economic activities", date: "2026", url: "https://ec.europa.eu/eurostat/web/nace", status: opened}
 - {key: aown, short: "own count", pub: "This article", title: "Counts from the merged graph, bin/industry_article/10_build_graph.py and 12_top100.py", date: "2026-12-31", url: "https://niklas-abraham.de/assets/industry-article/graph.json", status: own}
+- {key: agwg, short: "GwG § 23", pub: "Bundesministerium der Justiz", title: "Money Laundering Act, section 23, inspection of the transparency register", date: "2026", url: "https://www.gesetze-im-internet.de/gwg_2017/__23.html", status: primary}
