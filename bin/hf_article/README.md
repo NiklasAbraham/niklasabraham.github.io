@@ -16,6 +16,7 @@ python3 bin/hf_article/assemble.py --publish   # _posts/2026-12-30-hugging-face-
 | `data/refs.yml` | The sources. `_data/hf_article/refs.yml` is written from it |
 | `assets/js/hf-figs.js` | 31 figures as interactive SVG or canvas; helpers in `window.HFX` |
 | `assets/js/hf-more.js` | 15 more figures: the whole Hub, the library change, the rhythm of the week |
+| `assets/js/hf-class.js`, `layout.mjs` | The class of 2026 (2 Jan 2027): staircase of the fifty releases, first ninety days, who serves them. `class_export.py` in ConceptsPlots writes `assets/hf-article/class2026.json`, then `node bin/hf_article/layout.mjs` places the circles (always run both); `dev/class_shots.py` tests both views |
 | `assets/js/hf-explorer.js` | The map of 30,000 models with search and history |
 | `build_data.py`, `build_more.py` | Write `assets/hf-article/{figs,explorer,more}.json` from the tables of the private ConceptsPlots repository (`700_outputs/210_hf_downloads/`, scripts in `100_code/300_hf_downloads/`). Needed only when the numbers change |
 | `_sass/_hf_article.scss`, `_includes/hf-ref.html`, `_includes/hf-refs.html` | Styles, source numbers |

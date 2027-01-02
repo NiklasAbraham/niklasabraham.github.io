@@ -6,14 +6,14 @@ date: 2026-12-30
 tags: [artificial-intelligence, open-models, data, software]
 image: /assets/blog-thumbs/hugging-face-downloads-2.webp
 categories: [long-read]
-read_time: 50 # figures sit in the text
+read_time: 55 # figures sit in the text
 ---
 <article class="da en mfa hfa" data-stations="off" data-rail="parts" data-brand="Hugging Face downloads" data-brand-sub="what is fetched, and by whom · a long read" data-contact="https://www.linkedin.com/in/niklas-abraham-05983b247">
 
 <p class="da-eyebrow">Blog · Long read · data, charts and an explorer</p>
 <h1 class="da-title">What the world downloads from Hugging Face</h1>
 <p class="da-lede">Three billion times a month somebody or something asks the largest public store of AI models for one of its files. The number is quoted as the pulse of open AI. This article follows it through 3.3 million models, half a year and ten weekends: what is fetched, what rose and fell in the second half of 2026, who made it, whether it is any good, and why a good part of the movement comes from the counter itself.</p>
-<p class="da-meta">Written by an AI, published by Niklas Abraham · 30 December 2026 · about 50 minutes · 47 figures, most of them to play with · 53 sources</p>
+<p class="da-meta">Written by an AI, published by Niklas Abraham · 30 December 2026, extended on 2 January 2027 · about 55 minutes · 50 figures, most of them to play with · 56 sources</p>
 
 <div class="da-note ai-note">
 <p><strong>This article was written by an AI.</strong> Niklas Abraham wanted to know what the download counts of open AI models really show and asked Claude (an AI model from Anthropic) to collect the data, analyse them, write and code this. The counts were computed from a public archive of the Hub and from its interface. Countries were assigned by the AI, mostly without checking each account. Where the text says that something is a reading or an estimate, it is one. There may be mistakes, so check what you rely on at the source. If you find one, <a href="https://www.linkedin.com/in/niklas-abraham-05983b247">message Niklas on LinkedIn</a>.</p>
@@ -53,33 +53,34 @@ read_time: 50 # figures sit in the text
 <li value="16"><a href="#still">The balance</a></li>
 <li value="17"><a href="#steps">Steps and slides</a></li>
 <li value="18"><a href="#new">New models</a></li>
-<li value="19"><a href="#fade">Fading</a></li>
+<li value="19"><a href="#class">The class of 2026</a></li>
+<li value="20"><a href="#fade">Fading</a></li>
 </ol>
 <span class="grp">Part V · Who is asking</span>
 <ol>
-<li value="20"><a href="#weekend">Weekends</a></li>
-<li value="21"><a href="#christmas">Christmas</a></li>
-<li value="22"><a href="#limits">Limits</a></li>
+<li value="21"><a href="#weekend">Weekends</a></li>
+<li value="22"><a href="#christmas">Christmas</a></li>
+<li value="23"><a href="#limits">Limits</a></li>
 </ol>
 <span class="grp">Part VI · How large</span>
 <ol>
-<li value="23"><a href="#size">Size</a></li>
-<li value="24"><a href="#machine">The machine</a></li>
+<li value="24"><a href="#size">Size</a></li>
+<li value="25"><a href="#machine">The machine</a></li>
 </ol>
 <span class="grp">Part VII · Where it comes from</span>
 <ol>
-<li value="25"><a href="#countries">Countries</a></li>
-<li value="26"><a href="#packers">The repackagers</a></li>
-<li value="27"><a href="#qwen4">One case</a></li>
+<li value="26"><a href="#countries">Countries</a></li>
+<li value="27"><a href="#packers">The repackagers</a></li>
+<li value="28"><a href="#qwen4">One case</a></li>
 </ol>
 <span class="grp">Part VIII · What the number is worth</span>
 <ol>
-<li value="28"><a href="#quality">Quality</a></li>
-<li value="29"><a href="#licences">Licences</a></li>
-<li value="30"><a href="#choose">Choosing</a></li>
-<li value="31"><a href="#remember">What to remember</a></li>
-<li value="32"><a href="#method">Method</a></li>
-<li value="33"><a href="#sources">Sources</a></li>
+<li value="29"><a href="#quality">Quality</a></li>
+<li value="30"><a href="#licences">Licences</a></li>
+<li value="31"><a href="#choose">Choosing</a></li>
+<li value="32"><a href="#remember">What to remember</a></li>
+<li value="33"><a href="#method">Method</a></li>
+<li value="34"><a href="#sources">Sources</a></li>
 </ol>
 </nav>
 
@@ -105,6 +106,10 @@ read_time: 50 # figures sit in the text
 <tr>
 <td>The most downloaded model is the best</td>
 <td>It is from 2021 and <a href="#defaults">stands in many programs as the default</a>. Newer ones of its kind <a href="#quality">find far more</a></td>
+</tr>
+<tr>
+<td>The hits of 2026 are Qwen3.5-9B and Gemma 4, the most downloaded releases of the year</td>
+<td>In the makers' own repositories, yes. <a href="#class">With all copies</a> Qwen3.8-27B leads by a wide margin, and Qwen4-35B, four weeks old, is third</td>
 </tr>
 <tr>
 <td>A model became a hit overnight</td>
@@ -351,8 +356,69 @@ read_time: 50 # figures sit in the text
 <p>The newest success spread faster than the earlier ones. Qwen4-35B, with all its copies, passed 114 million downloads within two weeks. Its predecessor Qwen3.8-27B needed seven weeks for that and the video model MiniMax-H3 more than thirteen. A part of this is the packaging: a model that other people repackage in twenty sizes is counted twenty times when somebody fetches the whole set.</p>
 <figure class="concept mf-card" id="fig-generations"><header><span class="concept-kind">interactive</span><span class="concept-title">The Qwen generations on top of each other</span></header><div class="mf-stage"><div class="viz" data-fig="generations"></div></div><figcaption>New downloads per day with all copies, one row per generation, same scale in every row.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>New generations do not replace the old ones at once. They are laid on top. In December the servers were still handing out six generations of Qwen side by side, and the older ones thinned out slowly.</p>
+<p class="da-bridge">So much for the spread in weeks. The year as a whole can be drawn as a staircase.</p>
+<h2 id="class" data-rail="The class of 2026"><span class="num">19</span>Fifty releases, two dates, and a ranking that turns over</h2>
+<p>Which of the open language models released in 2026 was downloaded most? The staircase below goes up by one step for each of the fifty leaders, on the day it came out. The area of a circle is the number of downloads from that day to 1 January 2027.{% include hf-ref.html k="hubstats" %}</p>
+<figure class="concept mf-card media-wide mf-wide" id="fig-class2026"><header><span class="concept-kind">interactive</span><span class="concept-title">The fifty most downloaded language models released in 2026</span></header><div class="mf-stage"><div class="viz" data-fig="class2026"></div></div><figcaption>One step per release, at its release day. Area of a circle: all downloads from the release to 1 January 2027; the two views have different scales. Point at a circle for both counts. The form follows a graphic by Maddy Arvapally for herogpu; its total for 27 December, 865.7 million, agrees with the 866.4 million counted here for that day, although a few of the smaller models differ.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
+<p>Counted the usual way, one repository of the maker for each release, the fifty have 872 million downloads. Half of them, 437 million, belong to eight models that came out on two days: four small Qwen models on 2 March{% include hf-ref.html k="qwenlog" %} and four Gemma models on 2 April.{% include hf-ref.html k="gemma4" %} The other 42 share the second half. The largest of the eight has about 31 billion parameters, so each can run, compressed, on one good graphics card. The 17 giants among the fifty, with more than 200 billion, hold a third of the places and 17% of the downloads.</p>
+<p>Then press the second button. It adds everything that was built from a model and names it: compressed versions, conversions, retrained ones, most of them made by others. The same fifty then have 3.1 billion downloads instead of 0.87. The fifty leaders by this count have 3.5 billion, and the order turns over:</p>
+<div class="mf-table"><table>
+<thead>
+<tr>
+<th>Model</th>
+<th>Maker's repository</th>
+<th>Rank</th>
+<th>With all copies</th>
+<th>Rank</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Qwen3.8-27B</td>
+<td>29 million</td>
+<td>8</td>
+<td>424 million</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Qwen3.6-35B</td>
+<td>40 million</td>
+<td>6</td>
+<td>293 million</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Qwen4-35B</td>
+<td>0.6 million</td>
+<td>not in the fifty</td>
+<td>234 million</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Qwen3.5-9B</td>
+<td>82 million</td>
+<td>1</td>
+<td>232 million</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Gemma 4 31B</td>
+<td>81 million</td>
+<td>2</td>
+<td>210 million</td>
+<td>7</td>
+</tr>
+</tbody>
+</table></div>
+<p>Qwen4-35B shows how much the usual count can miss. It was four weeks old on 1 January and already third, while its maker's own repository stands at rank 100. Ten of the fifty places change hands in this way. Alibaba gains most from it: its Qwen models have 44% of the downloads in the first view and 58% in the second, Google's share falls from 30 to 23%. Copies are counted generously, though: four in ten of these downloads go to repositories with GGUF in their name, the format in which every file counts. The truth about use lies somewhere between the two views, and nobody outside Hugging Face can say where.</p>
+<figure class="concept mf-card" id="fig-race90"><header><span class="concept-kind">interactive</span><span class="concept-title">The first ninety days</span></header><div class="mf-stage"><div class="viz" data-fig="race90"></div></div><figcaption>Coloured: downloads in the first ninety days after release. Grey: everything since, to 1 January 2027. The fifteen leaders among releases at least ninety days old. Read off a straight line between two days of the archive, so single values can be off by a few per cent.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
+<p>A sum since release also favours whoever came out early. Qwen3.5-9B had ten months to collect, Qwen3.8-27B less than five. If every model gets the same ninety days, the two large Gemma models lead among the makers' repositories, and Qwen3.5-9B is fourth. With copies Qwen3.8-27B is far ahead: 264 million in ninety days, almost three times as many as the next.</p>
+<figure class="concept mf-card" id="fig-fade30"><header><span class="concept-kind">interactive</span><span class="concept-title">Who serves the fifty</span></header><div class="mf-stage"><div class="viz" data-fig="fade30"></div></div><figcaption>The fifty releases of the first view. Downloads in the thirty days before each date, by where they went: the main repository of the eight leaders, that of the other 42, and all other versions. The dip in June is at least in part the fault in the counter.{% include hf-ref.html k="hubstats" %}{% include hf-ref.html k="june" %}</figcaption></figure>
+<p>The last figure asks when the downloads fell. The eight leaders had their best time in the summer, with 56 to 57 million in the thirty-day counts from mid-July to mid-August. In the thirty days to 1 January it was 21 million. The fifty models as a whole were fetched more than ever, 427 million times in those thirty days, but nine in ten of these requests no longer went to the maker's main repository. In April it was six in ten.</p>
+<p>All models uploaded in 2026, of every kind, drew 41% of the Hub's downloads in the last thirty days of the year. The rest went to older ones.</p>
+<div class="da-note mf-note"><span class="lbl">What counts as a release here</span><p>Models that chat or write, published in 2026 by the group that trained them. A base model and its instruction version count as one release. Left out are helpers that only speed up another model, models that only read documents, translate or answer medical questions, and retrainings by private persons. Ornith is trained on top of Qwen and Gemma, as its card says,{% include hf-ref.html k="ornith" %} and is kept as a release of its own. The release day is the one the maker names, or else the day on which the archive first lists the model and others begin to copy it, which can be off by a day or two. For a few models from January and February it comes from press reports or from the day the repository was made. Copies are credited to the model their uploader names.</p></div>
 <p class="da-bridge">What rises fast can fall fast, and that can be measured.</p>
-<h2 id="fade" data-rail="Fading"><span class="num">19</span>Half are past their best after a month</h2>
+<h2 id="fade" data-rail="Fading"><span class="num">20</span>Half are past their best after a month</h2>
 <figure class="concept mf-card" id="fig-survival"><header><span class="concept-kind">interactive</span><span class="concept-title">How fast models fade</span></header><div class="mf-stage"><div class="viz" data-fig="survival"></div></div><figcaption>Share of models that are still above half of their best thirty days, by weeks since the best. New: created between 17 July and 1 November 2026. Only models with at least 10,000 downloads a day at their best.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>Take all models that reached at least 10,000 downloads a day at their best and ask how long it took until they had lost half of that. For new models outside the format for home computers the median is four weeks, for new ones in that format seven, for models older than 2026 six. The last figure includes the change in counting. Because the Hub always adds up thirty days, the true interest fades faster still. A study of November 2026 with another method finds the same direction: the median model loses about 68% of the downloads of its first week within ten weeks.{% include hf-ref.html k="kaye" %}</p>
 <figure class="concept mf-card" id="fig-retention"><header><span class="concept-kind">interactive</span><span class="concept-title">How long the top 100 stays the top 100</span></header><div class="mf-stage"><div class="viz" data-fig="retention"></div></div><figcaption>Of the hundred most downloaded models of the month at the left, how many are still among the hundred in the month at the top?{% include hf-ref.html k="hubstats" %}</figcaption></figure>
@@ -360,7 +426,7 @@ read_time: 50 # figures sit in the text
 <p>MiniLM is still first. Below it most ranks have changed hands. The weight at the very top is shrinking as well: in July, 94 models made up half of all downloads, in December 161. The first alone fell from 8.5 to 4.8%.</p>
 <p class="da-bridge">So far a download was a number. The next part asks who, or what, sends it.</p>
 <p class="da-part">Part V<strong>Who is asking</strong></p>
-<h2 id="weekend" data-rail="Weekends"><span class="num">20</span>Offices close on Saturday, servers do not</h2>
+<h2 id="weekend" data-rail="Weekends"><span class="num">21</span>Offices close on Saturday, servers do not</h2>
 <p>Hugging Face can see where a request comes from. The public cannot. But the archive takes a picture of all counts every day, and the days of the week give something away. People go home on Friday, and the programs that they start at work fall silent with them. A server does not know what day it is. A private computer is busiest when its owner has time.</p>
 <figure class="concept mf-card" id="fig-calendar"><header><span class="concept-kind">interactive</span><span class="concept-title">Ten weeks, day by day</span></header><div class="mf-stage"><div class="viz" data-fig="calendar"></div></div><figcaption>Downloads of each day as a share of the mean of its week, 5 October to 20 December 2026. A day is the time between two pictures of the archive, taken at about 13:30 universal time and given to the day before, so its edges are blurred. Models with at least 30,000 downloads a month. The week of 23 November is missing, because the archive has no picture of the 26th.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>The tiny test models are the best sample of working life on the Hub. Software projects load them when a developer changes something and the automatic tests run.{% include hf-ref.html k="tftests" %} In a typical week they are fetched 35% less on a Saturday or Sunday than on a day between Tuesday and Thursday. Even machines keep office hours if people at work set them going.</p>
@@ -370,19 +436,19 @@ read_time: 50 # figures sit in the text
 <p>How large the dips are depends on how the pictures of the archive are matched to the days. If that match is off by a day, the dip of the test models shrinks by half or more. The order stays the same in every variant that was tried: test models at one end, pictures, videos and speech output at the other.</p>
 <p>The distance between the two yardsticks and the models is the point. Installing is something that happens during work. Fetching a model happens to a large part without anybody at work: in services that run all week, in containers that restart, and on private computers.</p>
 <p class="da-bridge">One pattern can be chance. Christmas offers a second test.</p>
-<h2 id="christmas" data-rail="Christmas"><span class="num">21</span>What is fetched when nobody works</h2>
+<h2 id="christmas" data-rail="Christmas"><span class="num">22</span>What is fetched when nobody works</h2>
 <p>From 24 to 29 December most offices in Europe and America stand still. The figure compares these six days with the same weekdays between 1 and 15 December and sets the result beside the weekend.</p>
 <figure class="concept mf-card" id="fig-home"><header><span class="concept-kind">interactive</span><span class="concept-title">Weekends and Christmas side by side</span></header><div class="mf-stage"><div class="viz" data-fig="home"></div></div><figcaption>To the right: less of a dip at the weekend. Upwards: more downloads from 24 to 29 December than on the same weekdays of 1 to 15 December. Area: downloads per day. One Christmas is one sample.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>All models together were fetched 5% less. The test models lost 29%, text-only chat models 18% and embedding models 14%. Models that make pictures gained 39%, those that make videos 47%, speech output 12%. The largest gains at Christmas belong to groups that do not dip at weekends. That is what private use would look like. The chat models in the format for home computers held their level, with 1% more, while all other formats together lost 6%.</p>
 <p>It is one Christmas and six days, and a new release can lift a whole group in the same week. The other holidays of the autumn show less. Around the American Thanksgiving the counts hardly moved. In the first week of October, when China has its longest holiday of the autumn, models of Chinese origin were fetched 8% more than in the two weeks after, but all models together rose by 9%. No holiday can be read from that, and nothing here shows in which country a model is used.</p>
 <p class="da-bridge">It would be tempting to turn this into three numbers.</p>
-<h2 id="limits" data-rail="Limits"><span class="num">22</span>Why there is no percentage here</h2>
+<h2 id="limits" data-rail="Limits"><span class="num">23</span>Why there is no percentage here</h2>
 <p>So much for machines, so much for offices, so much for homes: the data do not carry such a division. One ratio cannot be split into three unknown shares, and a model that is used in offices during the week and at home on Sunday looks exactly like a server that never sleeps. Where the line is drawn decides the answer. Between 12 and 30% of all downloads go to models that are clearly fetched more in midweek, and between 17 and 28% to models that are fetched more at the weekend, depending only on whether a difference of 5, 10 or 15% counts as clear.</p>
 <p>One thing was expected and not found, namely a model that is fetched as evenly as clockwork. If very many people asked independently of each other, the count of a large model would hardly change from one Wednesday to the next. Of 7,257 models with enough weeks not a single one is that even. The steadiest large one, a search model from Facebook called Contriever, still varies 63 times as much. Downloads come in bundles: one start fetches several files, and one company starts a thousand servers at once.</p>
 <p>And the counter has its own days off. For 3 December 70% of the counts stood still, chronos-2 among them. A day later it had gained 9.6 million at one stroke. A single day therefore proves nothing, which is why the weekends above are given as the median of ten weeks.</p>
 <p class="da-bridge">What can be said with more certainty is how large the fetched models are.</p>
 <p class="da-part">Part VI<strong>How large</strong></p>
-<h2 id="size" data-rail="Size"><span class="num">23</span>The usual download has grown fourfold</h2>
+<h2 id="size" data-rail="Size"><span class="num">24</span>The usual download has grown fourfold</h2>
 <p>The size of a model is given in <strong>parameters</strong>, the numbers it consists of. A small text encoder has 20 million, a chat model that runs on a good home computer 8 to 35 billion, the largest open ones have more than a thousand billion.</p>
 <p>In July half of all downloads went to models with up to 279 million parameters. In December that middle had moved to 1.2 billion. For language models alone it went from 8.3 to 26.4 billion. Models under one billion parameters still made up 49.5% of the downloads with a known size, after 64% in July. The size is known for 85% of all downloads.</p>
 <figure class="concept mf-card" id="fig-ridge"><header><span class="concept-kind">interactive</span><span class="concept-title">Downloads by model size, month by month</span></header><div class="mf-stage"><div class="viz" data-fig="ridge"></div></div><figcaption>Each column has its own scale; within a column the heights can be compared. Sizes are known for 85% of all downloads.{% include hf-ref.html k="hubstats" %}{% include hf-ref.html k="api" %}</figcaption></figure>
@@ -391,14 +457,14 @@ read_time: 50 # figures sit in the text
 <p>The job decides about the size. Whoever searches texts gets by with a few hundred million parameters at most. Whoever chats or makes videos mostly takes several billion or more.</p>
 <div class="da-note mf-note"><span class="lbl">Mixture of experts</span><p>Many new models are divided into experts, of which only a few work on each word. Qwen4-35B holds 35 billion parameters in experts and uses 3 billion of them at a time. A lookup table of 20 billion and a helper of 2 billion come on top. The file therefore holds 56.8 billion parameters, and all of it has to lie in memory or on a fast disk, although the computing for each word is that of a small model.{% include hf-ref.html k="qwen4" %} If only the active parameters are counted, the middle language-model download has 6 billion and not 26.</p></div>
 <p class="da-bridge">The larger the model, the more the machine under the desk decides.</p>
-<h2 id="machine" data-rail="The machine"><span class="num">24</span>What fits at home</h2>
+<h2 id="machine" data-rail="The machine"><span class="num">25</span>What fits at home</h2>
 <figure class="concept mf-card" id="fig-fit"><header><span class="concept-kind">interactive</span><span class="concept-title">Which machine holds the downloaded language models</span></header><div class="mf-stage"><div class="viz" data-fig="fit"></div></div><figcaption>Share of the downloads of language models in December by the smallest machine that holds the model. Assumed: the chosen compression, 10% extra memory and nothing moved to slower memory, whatever format was really downloaded. The one exception is Qwen4: its lookup table of 20 billion parameters needs no graphics memory according to its makers and is left out.{% include hf-ref.html k="qwen4" %}{% include hf-ref.html k="hubstats" %}{% include hf-ref.html k="api" %}</figcaption></figure>
 <p>Five in six downloads of a language model in December fit on a single graphics card with 24 gigabytes, if the model is compressed to about half a byte per parameter. About half of these need a card of that size, the others run on a laptop or a phone. The slider shows how fragile the statement is. At 0.65 bytes per parameter the share falls from 84 to 63%, because the most popular models of the season, with 35 billion parameters, just fit such a card at the first setting and just miss it at the second.</p>
 <figure class="concept mf-card" id="fig-context"><header><span class="concept-kind">interactive</span><span class="concept-title">The longest input a model accepts, by month of upload</span></header><div class="mf-stage"><div class="viz" data-fig="context"></div></div><figcaption>GGUF repositories among the 45,000 most downloaded models, by the longest input that they state, mean of three months. Counts repositories and not downloads.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>The other limit that people meet is how much text a model can take in at once. Two years ago 32,000 word pieces were usual, today it is 256,000. That is what the files state. It is not a promise that the answers are still good at that length.</p>
 <p class="da-bridge">Somebody has built all this. The question of where has two answers.</p>
 <p class="da-part">Part VII<strong>Where it comes from</strong></p>
-<h2 id="countries" data-rail="Countries"><span class="num">25</span>Uploaded here, built there</h2>
+<h2 id="countries" data-rail="Countries"><span class="num">26</span>Uploaded here, built there</h2>
 <p>A download can be given to a country in two honest ways. Either to the country of the account that put the file online, or to the country in which the original model was made. The two pictures have little in common.</p>
 <figure class="concept mf-card" id="fig-geo"><header><span class="concept-kind">interactive</span><span class="concept-title">Downloads by country</span></header><div class="mf-stage"><div class="viz" data-fig="geo"></div></div><figcaption>Share of the downloads of the 30,000 most downloaded models of each month. June is too low across the whole Hub, at least in part for a fault in the count.{% include hf-ref.html k="june" %} Unplaced: accounts that could not be given to a country.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>By uploader the share of China falls, by original it rises. By original the United States have 43% of all downloads and China 38%. About 8% cannot be placed, so the order of the two could still turn. For language models alone it could not: 65% go to models that began in China, 25% to American ones and 2% to European ones. A report that follows about 1,500 leading open language models dates the moment at which the Chinese ones overtook the American ones to the summer of 2025.{% include hf-ref.html k="atom" %}</p>
@@ -450,7 +516,7 @@ read_time: 50 # figures sit in the text
 </table></div>
 <div class="da-note mf-note"><span class="lbl">How the countries were assigned</span><p>By hand, by the AI that wrote this, from the profiles of the accounts and general knowledge. Most accounts were not checked one by one. The country is where a project began. 24% of the downloads by uploader stay without a country, most of them from individuals who repackage models and say nothing about themselves.</p></div>
 <p class="da-bridge">Between the maker and the user there is by now a trade of its own.</p>
-<h2 id="packers" data-rail="The repackagers"><span class="num">26</span>Three in five language models come second hand</h2>
+<h2 id="packers" data-rail="The repackagers"><span class="num">27</span>Three in five language models come second hand</h2>
 <p>A popular open model is less a finished product than a raw material. Within hours other people compress it to several sizes, translate it into other file formats, retrain it or take out its refusals, and put the result online under their own name.</p>
 <figure class="concept mf-card media-wide mf-wide" id="fig-flow"><header><span class="concept-kind">interactive</span><span class="concept-title">From family to uploader to format</span></header><div class="mf-stage"><div class="viz" data-fig="flow"></div></div><figcaption>Downloads of language models in December 2026, top 30,000. A tap on a name shows its way through the three columns.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <figure class="concept mf-card" id="fig-eco"><header><span class="concept-kind">interactive</span><span class="concept-title">Copies by third parties</span></header><div class="mf-stage"><div class="viz" data-fig="eco"></div></div><figcaption>Third party: neither the account of the maker nor an original. Refusals removed: words like "uncensored", "abliterated" or "heretic" in the name, so a lower bound.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
@@ -458,7 +524,7 @@ read_time: 50 # figures sit in the text
 <figure class="concept mf-card media-wide mf-wide" id="fig-own"><header><span class="concept-kind">interactive</span><span class="concept-title">Who serves a family, its maker or others</span></header><div class="mf-stage"><div class="viz" data-fig="own"></div></div><figcaption>December 2026, originals with ten million downloads or more, with their copies among the 78,000 models. The area of the circle grows with the number of repositories.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>Old models are mostly still fetched from their maker. New language models mostly come from somebody else. For the maker that means reach without a view of the users, and for the user a middleman whom nobody has checked.</p>
 <p class="da-bridge">What this looks like for a single model can be watched day by day.</p>
-<h2 id="qwen4" data-rail="One case"><span class="num">27</span>Three weeks in the life of a model</h2>
+<h2 id="qwen4" data-rail="One case"><span class="num">28</span>Three weeks in the life of a model</h2>
 <figure class="concept mf-card media-wide mf-wide" id="fig-copies"><header><span class="concept-kind">interactive</span><span class="concept-title">The copies of one model in its first three weeks</span></header><div class="mf-stage"><div class="viz" data-fig="copies"></div></div><figcaption>The 905 repositories among the 45,000 most downloaded that name Qwen4-35B-A3B as their base, by day of upload, downloads up to 25 December 2026. The buttons switch groups on and off.{% include hf-ref.html k="api" %}</figcaption></figure>
 <p>Two weeks after Qwen4-35B appeared, 2,275 repositories named it as their base, half of them with fewer than 450 downloads. The figure shows the 905 that had made it into the 45,000 most downloaded models by 25 December, each as a dot at the day on which it was uploaded.</p>
 <p>279 of the 905 have had the refusals removed. A model that has been trained to decline certain requests answers them again after this treatment. They drew 46 of the 135 million downloads of all these copies. Across the Hub, names that announce such a treatment, with words like "uncensored" or "abliterated", went from 2% to 17% of all language-model downloads since July. It is a lower bound, because not everybody writes it into the name.</p>
@@ -466,7 +532,7 @@ read_time: 50 # figures sit in the text
 <p>The file formats have shifted as well, in part because in GGUF and ComfyUI every file counts. The standard format for servers, safetensors, fell from 2.0 to 1.4 billion downloads a month, GGUF rose from 129 to 690 million, and the single files for the picture tool ComfyUI from 29 to 153 million. The old PyTorch files, which can execute code when they are opened, are on the way out, but 220 million downloads a month still go to repositories that offer nothing else.</p>
 <p class="da-bridge">Much used, much copied. That leaves the question of whether it is any good.</p>
 <p class="da-part">Part VIII<strong>What the number is worth</strong></p>
-<h2 id="quality" data-rail="Quality"><span class="num">28</span>The most downloaded are often not the best</h2>
+<h2 id="quality" data-rail="Quality"><span class="num">29</span>The most downloaded are often not the best</h2>
 <figure class="concept mf-card media-wide mf-wide" id="fig-quality"><header><span class="concept-kind">interactive</span><span class="concept-title">Search quality against downloads</span></header><div class="mf-stage"><div class="viz" data-fig="quality"></div></div><figcaption>27 embedding models. Quality is the mean of ten published BEIR tasks from the result files of the MTEB benchmark, all in English. Rank correlation -0.44, on a small and hand-picked set.{% include hf-ref.html k="mteb" %}{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>The figure compares 27 embedding models by a common test: finding the right passage in ten collections of English texts.{% include hf-ref.html k="mteb" %} If downloads were a sign of quality, the dots would climb from left to right. They fall. The connection is weak and the selection small and made by hand, but nothing in it speaks for the opposite.</p>
 <div class="mf-table"><table>
@@ -534,7 +600,7 @@ read_time: 50 # figures sit in the text
 <p>Except for the speech board, the search test and the value for CLIP, the scores come from the maker of the newer model, who has an interest in them. The old models keep some advantages. MiniLM is among the smallest and fastest of its kind, Whisper knows up to 99 languages, and chronos-2 can be trained further, which chronos-3 cannot yet.</p>
 <p>Three weaknesses do not show in any score. The first is <strong>silent cutting</strong>: all-MiniLM-L6-v2 reads the first 256 word pieces of a text, some of its relatives 128, and drops the rest without a message. Whoever searches long documents with it searches their beginnings. The second is <strong>code in the download</strong>: files that end in .bin, .pt or .pth can execute commands when they are opened. The third are <strong>copies that nobody has tested</strong>: two compressed files with the same name can differ in quality, and several publishers name neither a person nor a country.</p>
 <p class="da-bridge">Good or not, one more thing decides whether a model may be used at all.</p>
-<h2 id="licences" data-rail="Licences"><span class="num">29</span>Free to fetch is not free to use</h2>
+<h2 id="licences" data-rail="Licences"><span class="num">30</span>Free to fetch is not free to use</h2>
 <figure class="concept mf-card media-wide mf-wide" id="fig-lic"><header><span class="concept-kind">interactive</span><span class="concept-title">The licences of the 200 most downloaded models</span></header><div class="mf-stage"><div class="viz" data-fig="lic"></div></div><figcaption>In order of rank, from left to right and from top to bottom, December 2026. A reading aid and no legal advice.{% include hf-ref.html k="hubstats" %}{% include hf-ref.html k="api" %}</figcaption></figure>
 <p>Of the 200 most downloaded models 36 are not simply free to use: some may not be used commercially, some set conditions, some state no licence at all, and six exclude the European Union. The case with the widest reach is MiniMax-H3, the strongest climber among the video models and one of the ten most downloaded of all. Its licence excludes use in the European Union, the United Kingdom, South Korea and the United States, and that includes what the model produces.{% include hf-ref.html k="minimax" %} A company in Berlin or London that puts it into a product needs a separate agreement. The voice filter quail-voice-focus is another trap. It lies openly on the Hub, and its licence says that "Public availability or download alone grants no rights".{% include hf-ref.html k="aicoustics" %}</p>
 <p>On the Hub as a whole the most frequent licence is none.</p>
@@ -543,7 +609,7 @@ read_time: 50 # figures sit in the text
 <figure class="concept mf-card media-wide mf-wide" id="fig-likes"><header><span class="concept-kind">interactive</span><span class="concept-title">Likes against downloads</span></header><div class="mf-stage"><div class="viz" data-fig="likes"></div></div><figcaption>700 models with many downloads, December 2026. Medians: about 13,300 downloads per like for embeddings, 7,000 for GGUF, 6,500 for the rest.{% include hf-ref.html k="hubstats" %}</figcaption></figure>
 <p>A last comparison shows how far use and affection are apart. For each like that somebody has given, an embedding model has about 13,300 downloads a month, a GGUF file 7,000. Likes come from people who have an account and an opinion. Downloads come mostly from programs.</p>
 <p class="da-bridge">What to do with all this, in one table.</p>
-<h2 id="choose" data-rail="Choosing"><span class="num">30</span>Where to start instead</h2>
+<h2 id="choose" data-rail="Choosing"><span class="num">31</span>Where to start instead</h2>
 <p>Downloads show what is built into software and what others build on. They do not show what is good. For somebody with one graphics card of 24 gigabytes, these are places to start in December 2026.</p>
 <div class="mf-table"><table>
 <thead>
@@ -598,7 +664,7 @@ read_time: 50 # figures sit in the text
 </table></div>
 <p>Whoever runs a program that still searches with all-MiniLM-L6-v2 gains the most with the least work: change one setting and index the documents again.</p>
 <p class="da-bridge">What remains, in a few sentences.</p>
-<h2 id="remember" data-rail="What to remember"><span class="num">31</span>Reading the number with care</h2>
+<h2 id="remember" data-rail="What to remember"><span class="num">32</span>Reading the number with care</h2>
 <ul>
 <li><strong>A download is a request.</strong> It counts how often programs ask, and only loosely how many people use something. Compare models of the same kind and format, never a GGUF file with an embedding model.</li>
 <li><strong>A steady climb looks like people, a step like a switch.</strong> Before a jump is called a success, look at the days around it: was a rule changed, a default set, a server restarted?</li>
@@ -610,9 +676,10 @@ read_time: 50 # figures sit in the text
 <li><strong>High up is not the same as good or free.</strong> For search, reranking, speech and forecasting there is a better open model than the most downloaded one, and 36 of the top 200 come with a licence that forbids or restricts something, or with none.</li>
 </ul>
 <p class="da-bridge">How all this was counted, and what it cannot show.</p>
-<h2 id="method" data-rail="Method"><span class="num">32</span>How it was counted</h2>
+<h2 id="method" data-rail="Method"><span class="num">33</span>How it was counted</h2>
 <ul>
 <li><strong>Counts.</strong> A public archive stores the state of the whole Hub once a day.{% include hf-ref.html k="hubstats" %} The comparisons by month use the thirty-day counts of the 17th of each month from June to December 2026, for July of the 16th in some figures. The figures by week use 23 days, the chapters on days and weekends the daily files from October on. Counts for 25 December and some sizes come from the Hub itself.{% include hf-ref.html k="api" %}</li>
+<li><strong>The class of 2026</strong> uses the lifetime counts of 1 January 2027, added on 2 January, and the archive of 17 days from 1 April on. The first ninety days are read off a straight line between two of these days, or between the release and the first of them. A maker's compressed version that names no base was linked to its original by its name. Models that were deleted in the meantime are missing. The fault of June lies inside the series.</li>
 <li><strong>The list.</strong> Where the text speaks of 78,000 models, it means all that were among the 30,000 most downloaded in at least one month from June on. They hold 96 to 99% of all downloads. The chapters on the whole Hub use all 3.3 million.</li>
 <li><strong>Two measures.</strong> The Hub shows a sum over thirty days, which smooths every jump. Daily rates come from the growth of the lifetime count between two pictures. Over a month the two agree within about 4%.</li>
 <li><strong>Original and copy.</strong> The original is what the uploader names as the base. Where the field is empty, a copy counts as an original. For some large cases the link was added by hand, for example for MiniLM and the Whisper conversions.</li>
@@ -623,7 +690,7 @@ read_time: 50 # figures sit in the text
 <li><strong>Checks.</strong> The totals, shares and the main dates were calculated a second time by another way from the raw files. Several AI models worked on the analysis, the text and the figures, and one that had not written the text compared it with the data. No human expert has reviewed it.</li>
 </ul>
 
-<h2 id="sources" data-rail="Sources"><span class="num">33</span>Sources</h2>
+<h2 id="sources" data-rail="Sources"><span class="num">34</span>Sources</h2>
 
 <div class="da-note">
 <p><strong>How to read the tags.</strong> Each tag in the text leads to an entry here. <em>Data</em> means that the numbers were computed from these files, <em>primary</em> that the page of the maker or the project itself was read, and <em>opened</em> that an article was read. All charts were made for this article. The code of the page is in <code>bin/hf_article/</code> of the site’s repository.</p>
@@ -637,4 +704,5 @@ read_time: 50 # figures sit in the text
 <script defer src="{{ '/assets/js/da-guide.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script defer src="{{ '/assets/js/hf-figs.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ '/assets/hf-article/' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/hf-more.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ '/assets/hf-article/' | relative_url }}"></script>
+<script defer src="{{ '/assets/js/hf-class.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ '/assets/hf-article/' | relative_url }}"></script>
 <script defer src="{{ '/assets/js/hf-explorer.js' | relative_url }}?v={{ site.time | date: '%s' }}" data-base="{{ '/assets/hf-article/' | relative_url }}"></script>

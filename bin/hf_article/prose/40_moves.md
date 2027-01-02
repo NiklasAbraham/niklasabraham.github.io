@@ -55,6 +55,42 @@ The newest success spread faster than the earlier ones. Qwen4-35B, with all its 
 
 New generations do not replace the old ones at once. They are laid on top. In December the servers were still handing out six generations of Qwen side by side, and the older ones thinned out slowly.
 
+> So much for the spread in weeks. The year as a whole can be drawn as a staircase.
+
+## class | The class of 2026 | Fifty releases, two dates, and a ranking that turns over
+
+Which of the open language models released in 2026 was downloaded most? The staircase below goes up by one step for each of the fifty leaders, on the day it came out. The area of a circle is the number of downloads from that day to 1 January 2027. {r:hubstats}
+
+{{fig:class2026}}
+
+Counted the usual way, one repository of the maker for each release, the fifty have 872 million downloads. Half of them, 437 million, belong to eight models that came out on two days: four small Qwen models on 2 March {r:qwenlog} and four Gemma models on 2 April. {r:gemma4} The other 42 share the second half. The largest of the eight has about 31 billion parameters, so each can run, compressed, on one good graphics card. The 17 giants among the fifty, with more than 200 billion, hold a third of the places and 17% of the downloads.
+
+Then press the second button. It adds everything that was built from a model and names it: compressed versions, conversions, retrained ones, most of them made by others. The same fifty then have 3.1 billion downloads instead of 0.87. The fifty leaders by this count have 3.5 billion, and the order turns over:
+
+| Model | Maker's repository | Rank | With all copies | Rank |
+|---|---|---|---|---|
+| Qwen3.8-27B | 29 million | 8 | 424 million | 1 |
+| Qwen3.6-35B | 40 million | 6 | 293 million | 2 |
+| Qwen4-35B | 0.6 million | not in the fifty | 234 million | 3 |
+| Qwen3.5-9B | 82 million | 1 | 232 million | 4 |
+| Gemma 4 31B | 81 million | 2 | 210 million | 7 |
+
+Qwen4-35B shows how much the usual count can miss. It was four weeks old on 1 January and already third, while its maker's own repository stands at rank 100. Ten of the fifty places change hands in this way. Alibaba gains most from it: its Qwen models have 44% of the downloads in the first view and 58% in the second, Google's share falls from 30 to 23%. Copies are counted generously, though: four in ten of these downloads go to repositories with GGUF in their name, the format in which every file counts. The truth about use lies somewhere between the two views, and nobody outside Hugging Face can say where.
+
+{{fig:race90}}
+
+A sum since release also favours whoever came out early. Qwen3.5-9B had ten months to collect, Qwen3.8-27B less than five. If every model gets the same ninety days, the two large Gemma models lead among the makers' repositories, and Qwen3.5-9B is fourth. With copies Qwen3.8-27B is far ahead: 264 million in ninety days, almost three times as many as the next.
+
+{{fig:fade30}}
+
+The last figure asks when the downloads fell. The eight leaders had their best time in the summer, with 56 to 57 million in the thirty-day counts from mid-July to mid-August. In the thirty days to 1 January it was 21 million. The fifty models as a whole were fetched more than ever, 427 million times in those thirty days, but nine in ten of these requests no longer went to the maker's main repository. In April it was six in ten.
+
+All models uploaded in 2026, of every kind, drew 41% of the Hub's downloads in the last thirty days of the year. The rest went to older ones.
+
+!!! What counts as a release here
+Models that chat or write, published in 2026 by the group that trained them. A base model and its instruction version count as one release. Left out are helpers that only speed up another model, models that only read documents, translate or answer medical questions, and retrainings by private persons. Ornith is trained on top of Qwen and Gemma, as its card says, {r:ornith} and is kept as a release of its own. The release day is the one the maker names, or else the day on which the archive first lists the model and others begin to copy it, which can be off by a day or two. For a few models from January and February it comes from press reports or from the day the repository was made. Copies are credited to the model their uploader names.
+!!!
+
 > What rises fast can fall fast, and that can be measured.
 
 ## fade | Fading | Half are past their best after a month

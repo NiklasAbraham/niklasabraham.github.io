@@ -230,6 +230,27 @@
   url: https://github.com/autogluon/autogluon/releases
   date: read in December 2026
   status: primary
+- key: qwenlog
+  short: Qwen news
+  pub: Qwen, GitHub
+  title: Qwen3.8, news section of the project page with the release days of the Qwen3.5, Qwen3.6 and Qwen3.8 models
+  url: https://github.com/QwenLM/Qwen3.8
+  date: read on 2 January 2027
+  status: primary
+- key: gemma4
+  short: Gemma 4
+  pub: Google
+  title: 'Gemma 4: Byte for byte, the most capable open models'
+  url: https://blog.google/innovation-and-ai/technology/developers-tools/gemma-4/
+  date: 2 April 2026
+  status: primary
+- key: ornith
+  short: Ornith card
+  pub: Ornith, Hugging Face
+  title: Ornith-1.0-35B, model card
+  url: https://huggingface.co/ornith-ai/Ornith-1.0-35B
+  date: read on 2 January 2027
+  status: primary
 - key: kaye
   short: Kaye et al. 2026
   pub: Kaye, Smith and Thompson

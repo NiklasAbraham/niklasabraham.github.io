@@ -146,14 +146,16 @@ and tables (`mfa`, `mf-card`, `mf-table`).
 
 ## Hugging-Face-downloads post
 `_posts/2026-12-30-hugging-face-downloads.html` is generated: edit `bin/hf_article/prose/*`, `figures.yml` or `data/refs.yml` and run
-`python3 bin/hf_article/assemble.py --publish` (README there; draft and preview on a port with `dev/preview.sh`). The 47 figures are drawn in the browser by
-`assets/js/hf-figs.js`, `hf-more.js` and `hf-explorer.js` from `assets/hf-article/*.json`; `build_data.py` and `build_more.py` write those from the tables in the private
+`python3 bin/hf_article/assemble.py --publish` (README there; draft and preview on a port with `dev/preview.sh`). The 50 figures are drawn in the browser by
+`assets/js/hf-figs.js`, `hf-more.js`, `hf-class.js` (releases of 2026) and `hf-explorer.js` from `assets/hf-article/*.json`; `build_data.py` and `build_more.py` write those from the tables in the private
 ConceptsPlots repository (`700_outputs/210_hf_downloads/`). No 3D model: the subject is counts. A download is a counted request, never "a user"; a cause is named only where a
 release note, a source file or an employee says so. Utility classes of the site (`.blue`, `.note`) paint with `!important`: do not reuse such names in a figure.
 
-## The four posts of 31 Dec 2026: power plants, radio spectrum, German industry, German transport
-`_posts/2026-12-31-{power-plants,radio-spectrum,german-industry,german-transport}.md` are generated: edit `bin/{plants,radio,industry,transport}_article/prose/*.md` and run
-`python3 bin/longread/assemble.py <plants|radio|industry|transport> --publish` (`bin/longread/README.md`: preview, single figures, walk through all of them, traps). Figures are modules in
+## The posts of 31 Dec 2026: power plants, radio spectrum with the phone network, German transport
+`_posts/2026-12-31-{power-plants,radio-spectrum,german-transport}.md` are generated: edit `bin/{plants,radio,transport}_article/prose/*.md` and run
+`python3 bin/longread/assemble.py <plants|radio|transport> --publish` (`bin/longread/README.md`: preview, single figures, walk through all of them, traps). Figures are modules in
 `assets/js/lr/<x>/` on the small kit `assets/js/lr/kit.js`, style `_sass/_lr.scss`. Each post has a palette and a thumbnail of its own (Niklas, 31 Dec 2026: not the same colours
 and look in every new post; the simple clean style stays). Power plants and the electrical grid belong together and link both ways: check both when one changes.
-The industry graph names no living private persons ("the founding family"), and the defence map marks towns, never plants.
+The phone network and the masts are parts of the radio post, on Niklas's word of 1 Jan 2027; never split them off again. Figures as wide as the screen: `full="1"`.
+German industry was taken off the blog on 1 Jan 2027 on Niklas's word; do not publish it again. It is a report in Stuff now (private ConceptsPlots repository,
+`070_research/html_reports/550_german_industry/`, working files `070_research/research_notes/german_industry_2026/`).

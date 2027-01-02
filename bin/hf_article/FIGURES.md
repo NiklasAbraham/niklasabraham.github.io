@@ -8,7 +8,7 @@ chose something. The only object in space is the thumbnail.
 | I How it is counted | `requests` | What a "download" is, and why the same program start can count 0 or 20 |
 | II The whole Hub | `sky`, `tail`, `births`, `alltime`, `datasets`, `languages`, `speakers` | How large the Hub is, how much of it is used, what was fetched since the beginning |
 | III What is downloaded | `tasks`, `tree`, `defaults`, `who` | What the models do, and which program fetches them |
-| IV What moved | `fall`, `movers`, `phase`, `library`, `clients`, `explain`, `installs`, `lines`, `days`, `strip`, `vintage`, `race`, `generations`, `survival`, `retention` | What rose and fell, and how much of it is counting |
+| IV What moved | `fall`, `movers`, `phase`, `library`, `clients`, `explain`, `installs`, `lines`, `days`, `strip`, `vintage`, `race`, `class2026`, `race90`, `fade30`, `generations`, `survival`, `retention` | What rose and fell, and how much of it is counting |
 | V Who is asking | `calendar`, `weekend`, `home` | People or machines, read from weekdays and from Christmas |
 | VI Size | `ridge`, `taskband`, `fit`, `context`, `formats` | How large, for which machine |
 | VII Makers | `geo`, `shift`, `orgs`, `publishers`, `flow`, `eco`, `own`, `copies` | From where, by whom, and who only repackages |

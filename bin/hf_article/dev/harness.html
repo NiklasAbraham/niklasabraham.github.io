@@ -8,5 +8,5 @@ const [css, F] = await Promise.all(['/_sass/_hf_article.scss', '/bin/hf_article/
 const st = document.createElement('style'); st.textContent = css.replace(/^\s*\/\/.*$/gm, ''); document.head.append(st);
 const want = new URLSearchParams(location.search).get('f')?.split(',');
 document.getElementById('a').innerHTML = JSON.parse(F).filter((f) => !want || want.includes(f.k)).map((f) => `<figure class="${f.wide ? 'w' : ''}" id="fig-${f.k}"><header>${f.title}</header>${f.html || `<div class="viz" data-fig="${f.k}"></div>`}</figure>`).join('');
-for (const s of ['hf-figs.js', 'hf-more.js', 'hf-explorer.js']) { const e = document.createElement('script'); e.src = '/assets/js/' + s + '?' + Date.now(); e.async = false; document.body.append(e); }
+for (const s of ['hf-figs.js', 'hf-more.js', 'hf-class.js', 'hf-explorer.js']) { const e = document.createElement('script'); e.src = '/assets/js/' + s + '?' + Date.now(); e.async = false; document.body.append(e); }
 </script></html>
