@@ -1,0 +1,6 @@
+{%- comment -%} The notice about the visitor counter. Behaviour: assets/js/consent.js; what is counted: bin/counter/README.md and /datenschutz/. {%- endcomment -%}
+<div class="nab-consent" id="nab-consent" role="region" aria-label="Cookies and visitor counting" hidden>
+  <p><strong>This site counts its readers.</strong> The count runs on its own server, without advertising and without other companies. Page views are counted without a cookie. If you allow it, one cookie also shows me whether readers come back and how far they read. If you say no, you are not counted from then on. <a href="{{ site.privacy_path | relative_url }}#zaehlung">What is stored</a></p>
+  <div class="nab-consent-b"><button type="button" data-consent="no">No, don’t count me</button><button type="button" data-consent="yes">Allow the cookie</button></div>
+</div>
+<script defer src="{{ '/assets/js/consent.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

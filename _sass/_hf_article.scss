@@ -819,3 +819,6 @@ article.da.hfa,
     width: 38%;
   }
 }
+
+// Credit line of a figure whose idea is somebody else's (figures.yml, credit)
+.hfa .hf-credit { margin: 0; padding: 0.55rem 0.95rem; border-top: 1px solid var(--card-border); font-size: 0.88rem; line-height: 1.45; color: var(--text); font-weight: 600; a { color: #0b4fc0; text-decoration: underline; } }

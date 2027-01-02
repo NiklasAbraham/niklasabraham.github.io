@@ -21,7 +21,7 @@ The site's own look, always, **never the look of the source** (26 Oct 2026). A p
 | Ground | white and near-white cards `.concept.bx`, at text width, caption under the card |
 | Colours of a new post | since 31 Dec 2026 each new post has a palette of its own, and thumbnails should not all look alike (Niklas: "mix about a little bit more with the colors"); clean, light and simple stays. How: `_sass/_lr.scss` |
 | Ink, accents | navy `#04204b`, blue `#0b4fc0`, warm `#b4552f`, teal `#138374`; greys for context. One colour carries one meaning through the whole post |
-| Type | the site's fonts from `assets/`; nothing from a CDN, no embeds, no tracking (the privacy policy promises it) |
+| Type | the site's fonts from `assets/`; nothing from a CDN, no embeds, no tracking by others (the privacy policy promises it; the site counts its own visits, `bin/counter/README.md`) |
 | With drawn machines (steel, skiing) | plots and maps in the anatomy chart style (28 Dec 2026): navy-grey solids, one navy item, colour only for heat. `~/code/FigKit/SKILL.md`, "Charts beside anatomy figures" |
 | Without them | the blue, warm and teal cards above |
 | 3D models | light ground, matt materials, soft light, the palette above, true proportions, a person 1.75 m tall for scale, cut open with a clean straight cut |

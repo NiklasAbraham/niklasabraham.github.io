@@ -59,7 +59,9 @@ New generations do not replace the old ones at once. They are laid on top. In De
 
 ## class | The class of 2026 | Fifty releases, two dates, and a ranking that turns over
 
-Which of the open language models released in 2026 was downloaded most? The staircase below goes up by one step for each of the fifty leaders, on the day it came out. The area of a circle is the number of downloads from that day to 1 January 2027. {r:hubstats}
+Which of the open language models released in 2026 was downloaded most? Maddy Arvapally, founder of Herogpu, drew the answer as a staircase with a circle for each model. {r:herogpu} The idea and the form are theirs; the version below was drawn anew from our own count, and the second view, with all copies, was added here. The two counts agree: 865.7 million downloads for 27 December in the original, 866.4 million here for the same day, although a few of the smaller models differ.
+
+The staircase goes up by one step for each of the fifty leaders, on the day it came out. The area of a circle is the number of downloads from that day to 1 January 2027. {r:hubstats}
 
 {{fig:class2026}}
 

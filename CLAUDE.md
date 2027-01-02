@@ -33,7 +33,7 @@ which figure to choose, the five-question test every 3D or moving model has to p
 - End every section with a `{: .da-bridge}` paragraph that closes it and opens the next.
 - Set `read_time` in the front matter when inlined SVGs inflate the word count.
 - Data pipelines live in `bin/<post>/` with a README (see `bin/energy_article/`).
-- Privacy: everything self-hosted in `assets/vendor/`; no CDN, Google Fonts, embeds or tracking
+- Privacy: everything self-hosted in `assets/vendor/`; no CDN, Google Fonts, embeds or outside analytics; visits are counted by our own counter (`bin/counter/README.md`)
   (the privacy policy promises it). Credit data licences in the post (e.g. Energy-Charts CC BY 4.0).
 - Never put `|` inside `$$…$$` (kramdown reads a table); use `\lvert … \rvert`.
 

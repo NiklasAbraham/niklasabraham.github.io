@@ -1,0 +1,8 @@
+// The notice about the visitor counter (_includes/consent.html). Both answers look the same on purpose: a "no" must be as easy as a "yes".
+.nab-consent { position: fixed; z-index: 1080; left: 16px; bottom: 16px; width: min(430px, calc(100vw - 32px)); padding: 1rem 1.1rem; border: 1px solid #cfd8e6; border-radius: 12px; background: #fff; color: #04204b; box-shadow: 0 16px 40px -16px rgba(4, 32, 75, 0.45);
+  &[hidden] { display: none; }
+  p { margin: 0 0 0.8rem; font-size: 0.84rem; line-height: 1.5; color: #04204b; } a { color: #0b4fc0; text-decoration: underline; } }
+.nab-consent-b { display: flex; gap: 0.6rem;
+  button { flex: 1; min-height: 42px; padding: 0.4rem 0.6rem; border: 1px solid #04204b; border-radius: 8px; background: #fff; color: #04204b; font: inherit; font-size: 0.84rem; font-weight: 600; cursor: pointer; &:hover, &:focus-visible { background: #04204b; color: #fff; } } }
+@media (max-width: 600px) { .nab-consent { left: 8px; bottom: 8px; width: calc(100vw - 16px); padding: 0.8rem 0.9rem; p { font-size: 0.78rem; line-height: 1.42; margin-bottom: 0.6rem; } } }
+@media print { .nab-consent { display: none; } }

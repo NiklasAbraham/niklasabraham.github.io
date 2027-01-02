@@ -4,7 +4,10 @@ services:
       context: .
       dockerfile: Dockerfile
     restart: always
-    # Only nginx error messages end up here (access_log is off); keep them small
+    depends_on: [counter]
+    volumes:
+      - ${HOME}/.local/share/blog-counter/run:/run/counter
+    # Only nginx error messages end up here (page views go to the counter, not to a log); keep them small
     logging:
       driver: json-file
       options:
@@ -33,6 +36,40 @@ services:
       - "traefik.http.middlewares.personalsite-redirect-www.redirectregex.regex=^https://www\\.niklas-abraham\\.de(.*)"
       - "traefik.http.middlewares.personalsite-redirect-www.redirectregex.replacement=https://niklas-abraham.de$${1}"
       - "traefik.http.middlewares.personalsite-redirect-www.redirectregex.permanent=true"
+
+  # Who reads the site: bin/counter/README.md. Overview at https://counter.niklas-abraham.de behind the desk's login gate.
+  # Before the first start: mkdir -p ~/.local/share/blog-counter/{run,data}
+  counter:
+    build: bin/counter
+    restart: always
+    user: "1002:1002"
+    dns: [185.12.64.1, 185.12.64.2, 8.8.8.8]
+    volumes:
+      - ${HOME}/.local/share/blog-counter/run:/run/counter
+      - ${HOME}/.local/share/blog-counter/data:/data
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    cpus: "0.5"
+    mem_limit: 128m
+    pids_limit: 64
+    logging:
+      driver: json-file
+      options:
+        max-size: "1m"
+        max-file: "2"
+    networks:
+      - proxy
+    labels:
+      - "traefik.enable=true"
+      - "traefik.docker.network=proxy"
+      - "traefik.http.routers.blogcounter.rule=Host(`counter.niklas-abraham.de`)"
+      - "traefik.http.routers.blogcounter.entrypoints=websecure"
+      - "traefik.http.routers.blogcounter.tls=true"
+      - "traefik.http.routers.blogcounter.tls.certresolver=letsencrypt"
+      - "traefik.http.routers.blogcounter.middlewares=niklasos-auth@docker"
+      - "traefik.http.routers.blogcounter.observability.accesslogs=false"
+      - "traefik.http.services.blogcounter.loadbalancer.server.port=8080"
 
 networks:
   proxy:

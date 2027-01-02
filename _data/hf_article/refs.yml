@@ -230,6 +230,13 @@
   url: https://github.com/autogluon/autogluon/releases
   date: read in December 2026
   status: primary
+- key: herogpu
+  short: Arvapally 2026
+  pub: Maddy Arvapally, Herogpu
+  title: The 50 Most Downloaded Open-Weight LLMs of 2026, graphic shared on LinkedIn
+  url: https://www.linkedin.com/in/maddyarvapally/
+  date: counts up to 27 December 2026
+  status: opened
 - key: qwenlog
   short: Qwen news
   pub: Qwen, GitHub

@@ -22,7 +22,7 @@ md = lambda s: markdown.markdown(s, extensions=["tables", "sane_lists"])
 def card(k):
     f = F[k]; body = f.get("html") or f'<div class="viz" data-fig="{k}"></div>'
     return (f'<figure class="concept mf-card{" media-wide mf-wide" if f.get("wide") else ""}" id="fig-{k}"><header><span class="concept-kind">{f.get("kind", "interactive")}</span><span class="concept-title">{f["title"]}</span></header>'
-            f'<div class="mf-stage">{body}</div><figcaption>{md(f["cap"])[3:-4]}</figcaption></figure>')
+            f'<div class="mf-stage">{body}</div>{'<p class="hf-credit">' + f["credit"] + "</p>" if f.get("credit") else ""}<figcaption>{md(f["cap"])[3:-4]}</figcaption></figure>')
 raw = "\n".join(f.read_text() for f in sorted((H / "prose").glob("[1-9]*.md")))
 raw = re.sub(r"^!!! (.+?)\n(.*?)\n!!!$", lambda m: f'<div class="da-note mf-note"><span class="lbl">{m[1]}</span>{md(m[2])}</div>', raw, flags=re.S | re.M)
 for block in re.split(r"\n(?=%% |## |\{\{fig:|> )", "\n" + raw):

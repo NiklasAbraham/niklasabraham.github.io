@@ -6,7 +6,8 @@
         <a href="{{ site.impressum_path | relative_url }}">Impressum</a> ·
         {%- endif -%}
         {%- if site.privacy_path %}
-        <a href="{{ site.privacy_path | relative_url }}">Datenschutz</a>.
+        <a href="{{ site.privacy_path | relative_url }}">Datenschutz</a> ·
+        <a href="{{ site.privacy_path | relative_url }}#zaehlung" data-consent-open>Cookies</a>.
         {%- endif -%}
         {%- if site.last_updated -%}
         Last updated: {{ "now" | date: '%B %d, %Y' }}.
@@ -21,7 +22,8 @@
         <a href="{{ site.impressum_path | relative_url }}">Impressum</a> ·
         {%- endif -%}
         {%- if site.privacy_path %}
-        <a href="{{ site.privacy_path | relative_url }}">Datenschutz</a>.
+        <a href="{{ site.privacy_path | relative_url }}">Datenschutz</a> ·
+        <a href="{{ site.privacy_path | relative_url }}#zaehlung" data-consent-open>Cookies</a>.
         {%- endif -%}
         {%- if site.last_updated -%}
         Last updated: {{ "now" | date: '%B %d, %Y' }}.
