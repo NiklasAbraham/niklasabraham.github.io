@@ -580,6 +580,125 @@
   date: 2025-11
   url: https://www.heise.de/en/news/EU-Frequency-Group-Upper-6-GHz-Band-Needed-for-6G-WLAN-Loses-Out-11082164.html
   status: opened
+- key: m901
+  short: 3GPP TR 38.901
+  pub: ETSI, 3GPP
+  title: 'Study on channel model for frequencies from 0.5 to 100 GHz: rural macro cell and loss through buildings'
+  date: Release 16
+  url: https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/16.01.00_60/tr_138901v160100p.pdf
+  status: primary
+- key: nanet
+  short: Wikipedia, A-Netz
+  pub: Wikipedia (de)
+  title: A-Netz
+  date: read 2027-01
+  url: https://de.wikipedia.org/wiki/A-Netz
+  status: opened
+- key: ard2
+  short: Wikipedia, ARD 2
+  pub: Wikipedia (de)
+  title: ARD 2
+  date: read 2027-01
+  url: https://de.wikipedia.org/wiki/ARD_2
+  status: opened
+- key: tvch
+  short: TV channel table
+  pub: stjarnhimlen.se
+  title: International Television Frequencies/Channels (MHz)
+  date: read 2027-01
+  url: https://www.stjarnhimlen.se/tv/tv.html
+  status: opened
+- key: t700
+  short: heise, July 2019
+  pub: heise online
+  title: Bundesnetzagentur gibt 700-MHz-Band für Mobilfunk frei
+  date: 2019-07
+  url: https://heise.de/newsticker/meldung/Bundesnetzagentur-gibt-700-MHz-Band-fuer-Mobilfunk-frei-4464141.html
+  status: opened
+- key: ccnet
+  short: Wikipedia, C-Netz
+  pub: Wikipedia (de)
+  title: C-Netz
+  date: read 2026-12
+  url: https://de.wikipedia.org/wiki/C-Netz
+  status: opened
+- key: t450
+  short: Bundesnetzagentur, 450 MHz
+  pub: Bundesnetzagentur
+  title: Erfolgreiche Bewerbung der 450connect GmbH
+  date: '2021-03-09'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2021/20210309_450Mhz.html
+  status: opened
+- key: c3g
+  short: ComputerBase 2021
+  pub: ComputerBase
+  title: '3G-Abschaltung: Was Telekom, Vodafone und Telefónica heute Nacht ändern'
+  date: '2021-06-30'
+  url: https://www.computerbase.de/2021-06/3g-abschaltung-telekom-vodafone-telefonica/
+  status: opened
+- key: c2g
+  short: 2G switch-off
+  pub: Bundesnetzagentur
+  title: 2G-Abschaltung
+  date: read 2026-12
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/2GAbschaltung/artikel.html
+  status: primary
+- key: crwth
+  short: RWTH Aachen 2015
+  pub: RWTH Aachen, ComNets
+  title: 'VoIP performance of LTE networks: VoLTE versus OTT (PhD thesis, abstract)'
+  date: '2015'
+  url: https://www.comnets.rwth-aachen.de/publications/abstracts/1335.html
+  status: opened
+- key: cjb
+  short: Bundesnetzagentur 2026
+  pub: Bundesnetzagentur
+  title: Jahresbericht Telekommunikation 2025
+  date: '2026'
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf
+  status: primary
+- key: cemf
+  short: Site certificates 2025
+  pub: Bundesnetzagentur
+  title: Statistik zu standortbescheinigungspflichtigen Funkanlagenstandorten
+  date: '2025-01-01'
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/EMF/Standortbescheinigung/_functions/statistiken_table.html
+  status: primary
+- key: nband
+  short: Apple, bands by model
+  pub: Apple
+  title: 'iPhone: LTE and 5G bands by model and country'
+  date: read 2027-01
+  url: https://www.apple.com/de/iphone/LTE/
+  status: opened
+- key: n101
+  short: 3GPP TS 38.101-1
+  pub: ETSI, 3GPP
+  title: '5G NR: radio transmission and reception of the phone'
+  date: Release 18
+  url: https://www.etsi.org/deliver/etsi_ts/138100_138199/13810101/18.06.00_60/ts_13810101v180600p.pdf
+  status: primary
+- key: npow
+  short: Joshi et al. 2017
+  pub: IEEE Access
+  title: Output power levels of 4G user equipment and implications on realistic RF EMF exposure assessments
+  date: '2017'
+  url: https://doaj.org/article/baa32ffc884841d6b183cad126ceffba
+  status: snippet
+- key: nbars
+  short: Android source
+  pub: Android Open Source Project
+  title: 'CarrierConfigManager: default thresholds of the signal bars'
+  date: read 2027-01
+  url: https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/telephony/java/android/telephony/CarrierConfigManager.java
+  status: opened
+- key: nxu
+  short: Xu et al. 2020
+  pub: ACM SIGCOMM
+  title: 'Understanding operational 5G: a first measurement study on its coverage, performance and energy consumption'
+  date: '2020'
+  url: https://www.cs.princeton.edu/courses/archive/spring21/cos563/papers/5G_measurement.pdf
+  status: opened
 - key: c501
   short: 3GPP TS 33.501
   pub: ETSI, 3GPP
@@ -594,19 +713,19 @@
   date: Release 17
   url: https://www.etsi.org/deliver/etsi_ts/136300_136399/136304/17.00.00_60/ts_136304v170000p.pdf
   status: primary
+- key: n301
+  short: 3GPP TS 24.301
+  pub: ETSI, 3GPP
+  title: '4G: messages between phone and core, with the table of timers'
+  date: Release 17
+  url: https://www.etsi.org/deliver/etsi_ts/124300_124399/124301/17.06.00_60/ts_124301v170600p.pdf
+  status: primary
 - key: cook
   short: Ookla 2026 via ISPreview
   pub: ISPreview UK
   title: Ookla examine performance of 4G calling (VoLTE) and 5G voice (VoNR)
   date: 2026-10
   url: https://www.ispreview.co.uk/index.php/2026/10/ookla-examine-performance-of-4g-calling-volte-and-5g-voice-vonr-mobile-tech.html
-  status: opened
-- key: cvolte
-  short: Field study 2018
-  pub: arXiv 1810.02968
-  title: Performance evaluation of VoLTE based on field measurement data
-  date: '2018'
-  url: https://arxiv.org/pdf/1810.02968
   status: opened
 - key: cuitm
   short: UiTM field trial
@@ -615,13 +734,363 @@
   date: n.d.
   url: https://ir.uitm.edu.my/82397/1/82397.pdf
   status: snippet
-- key: cjb
-  short: Bundesnetzagentur 2026
-  pub: Bundesnetzagentur
-  title: Jahresbericht Telekommunikation 2025
-  date: '2026'
-  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf
+- key: cvolte
+  short: Field study 2018
+  pub: arXiv 1810.02968
+  title: Performance evaluation of VoLTE based on field measurement data
+  date: '2018'
+  url: https://arxiv.org/pdf/1810.02968
+  status: opened
+- key: namr
+  short: Wikipedia, AMR-WB
+  pub: Wikipedia
+  title: Adaptive Multi-Rate Wideband
+  date: read 2027-01
+  url: https://en.wikipedia.org/wiki/Adaptive_Multi-Rate_Wideband
+  status: opened
+- key: nevs
+  short: Wikipedia, EVS
+  pub: Wikipedia
+  title: Enhanced Voice Services
+  date: read 2027-01
+  url: https://en.wikipedia.org/wiki/Enhanced_Voice_Services
+  status: opened
+- key: n114
+  short: ITU-T G.114
+  pub: ITU
+  title: One-way transmission time
+  date: '2003'
+  url: https://www.itu.int/rec/T-REC-G.114
+  status: snippet
+- key: nmlow
+  short: Meta 2024
+  pub: Meta Engineering
+  title: 'MLow: Meta''s low bitrate audio codec'
+  date: '2024-06-13'
+  url: https://engineering.fb.com/2024/06/13/web/mlow-metas-low-bitrate-audio-codec/
+  status: opened
+- key: ncgn
+  short: Richter et al. 2016
+  pub: arXiv 1605.05606, ACM IMC
+  title: A multi-perspective analysis of carrier-grade NAT deployment
+  date: '2016'
+  url: https://arxiv.org/abs/1605.05606
+  status: snippet
+- key: nrfc
+  short: RFC 6928
+  pub: IETF
+  title: Increasing TCP's initial window
+  date: 2013-04
+  url: https://www.rfc-editor.org/rfc/rfc6928
   status: primary
+- key: nweb
+  short: HTTP Archive 2025
+  pub: HTTP Archive
+  title: Web Almanac 2025, page weight
+  date: '2025'
+  url: https://almanac.httparchive.org/en/2025/page-weight
+  status: opened
+- key: nfew
+  short: Telekom to the Bundestag
+  pub: Deutsche Telekom, statement for a hearing
+  title: Stellungnahme on the security of the networks
+  date: '2022'
+  url: https://www.bundestag.de/resource/blob/908164/8124058f9c68d93c9e7292baf133537b/Stellungnahme-Thomas-Tschersich-Deutsche-Telekom-data.pdf
+  status: primary
+- key: ntmo
+  short: Computerwoche 2009
+  pub: Computerwoche
+  title: Größte Panne im T-Mobile-Handynetz wird untersucht
+  date: '2009-04-22'
+  url: https://www.computerwoche.de/article/2604835/groesste-panne-im-t-mobile-handynetz-wird-untersucht.html
+  status: opened
+- key: nrog
+  short: Xona report via iPhone in Canada
+  pub: iPhone in Canada, quoting the report for the CRTC
+  title: 2022 Rogers outage took 14 hours to find the root cause
+  date: '2024-07-05'
+  url: https://www.iphoneincanada.ca/2024/07/05/2022-rogers-outage-14-hours-find-root-cause-crtc/
+  status: opened
+- key: nopt
+  short: Wikipedia, Optus outage
+  pub: Wikipedia
+  title: 2023 Optus outage
+  date: read 2027-01
+  url: https://en.wikipedia.org/wiki/2023_Optus_outage
+  status: opened
+- key: nacma
+  short: ACMA 2024
+  pub: Australian Communications and Media Authority
+  title: Optus pays $12 million penalty for Triple Zero outage
+  date: 2024-11
+  url: https://www.acma.gov.au/articles/2024-11/optus-pays-12-million-penalty-triple-zero-outage
+  status: snippet
+- key: nmnp
+  short: Wikipedia, number porting
+  pub: Wikipedia (de)
+  title: Rufnummernmitnahme
+  date: read 2027-01
+  url: https://de.wikipedia.org/wiki/Rufnummernmitnahme
+  status: opened
+- key: nport
+  short: Bundesnetzagentur, porting codes
+  pub: Bundesnetzagentur
+  title: Verzeichnis der Portierungskennungen
+  date: read 2027-01
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/Portierungskennungen/Verzeichnis.html
+  status: snippet
+- key: croam
+  short: European Commission
+  pub: European Commission
+  title: Roaming in the EU
+  date: read 2026-12
+  url: https://digital-strategy.ec.europa.eu/en/policies/roaming
+  status: primary
+- key: canb
+  short: Monitoring by operator 2026
+  pub: Bundesnetzagentur, Gigabit-Grundbuch
+  title: Flächenversorgung nach Mobilfunknetzbetreiber
+  date: June 2026
+  url: https://gigabitgrundbuch.bund.de/GIGA/DE/Downloads_Suche/aktuell/Auswertung_Bund_anbieterspezifisch.pdf?__blob=publicationFile&v=11
+  status: primary
+- key: nsmsw
+  short: Wikipedia, SMS
+  pub: Wikipedia (de)
+  title: Short Message Service
+  date: read 2027-01
+  url: https://de.wikipedia.org/wiki/Short_Message_Service
+  status: opened
+- key: nrcs
+  short: Apple 2026
+  pub: Apple Newsroom
+  title: End-to-end encrypted RCS messaging begins rolling out today in beta
+  date: '2026-05-11'
+  url: https://www.apple.com/newsroom/2026/05/end-to-end-encrypted-rcs-messaging-begins-rolling-out-today-in-beta/
+  status: snippet
+- key: na51
+  short: Wikipedia, A5/1
+  pub: Wikipedia
+  title: A5/1, the cipher of GSM, and how it was broken
+  date: read 2027-01
+  url: https://en.wikipedia.org/wiki/A5/1
+  status: opened
+- key: nimsiw
+  short: Wikipedia, IMSI catcher
+  pub: Wikipedia
+  title: IMSI-catcher
+  date: read 2027-01
+  url: https://en.wikipedia.org/wiki/IMSI-catcher
+  status: opened
+- key: nimsi
+  short: Bundestag, hib 528/2026
+  pub: Deutscher Bundestag
+  title: Silent SMS and IMSI catchers, second half of 2025
+  date: '2026'
+  url: https://www.bundestag.de/presse/hib/kurzmeldungen-1192706
+  status: opened
+- key: nblast
+  short: City of London Police 2026
+  pub: City of London Police
+  title: Man jailed for role in SMS blaster fraud operation
+  date: 2026-06
+  url: https://www.cityoflondon.police.uk/news/city-of-london/news/2026/june/man-jailed-for-role-in-sms-blaster-fraud-operation-following-city-of-london-police-investigation/
+  status: snippet
+- key: nblast2
+  short: Die Mobiliar
+  pub: Die Mobiliar
+  title: 'SMS-Blaster: false base stations that send phishing messages'
+  date: read 2027-01
+  url: https://www.mobiliar.ch/ratgeber/sms-blaster
+  status: snippet
+- key: nstore
+  short: Telekom, traffic data
+  pub: Deutsche Telekom
+  title: 'Verkehrsdaten: what is stored and for how long'
+  date: read 2027-01
+  url: https://www.telekom.com/de/ueber-uns/datenschutz-und-sicherheit/datenschutz/ihre-daten-bei-der-telekom/verkehrsdaten-telefon
+  status: opened
+- key: nnp
+  short: netzpolitik.org 2026
+  pub: netzpolitik.org
+  title: 'Bestandsdatenauskunft 2025: Behörden fragen öfter als jede Sekunde, wem eine Telefonnummer gehört'
+  date: '2026'
+  url: https://netzpolitik.org/2026/bestandsdatenauskunft-2025-behoerden-fragen-oefter-als-jede-sekunde-wem-eine-telefonnummer-gehoert/
+  status: opened
+- key: ntkue
+  short: Bundesamt für Justiz, TKÜ 2024
+  pub: Bundesamt für Justiz
+  title: Übersicht Telekommunikationsüberwachung (§ 100a StPO) für 2024
+  date: 2026-12 (corrected)
+  url: https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Uebersicht_TKUE_2024.pdf
+  status: primary
+- key: n100g
+  short: § 100g StPO
+  pub: Bundesministerium der Justiz
+  title: 'Strafprozeßordnung, § 100g: Erhebung von Verkehrsdaten'
+  date: read 2027-01
+  url: https://www.gesetze-im-internet.de/stpo/__100g.html
+  status: primary
+- key: nbgh
+  short: BGH 2024
+  pub: beck-aktuell, on BGH 2 StR 171/23
+  title: Funkzellenabfrage only for a listed serious offence
+  date: '2024-06-05'
+  url: https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-2str171-23-funkzellenabfrage-katalogtat-beweisverwertungsverbot-2024-06-05
+  status: snippet
+- key: nip
+  short: beck-aktuell 2026
+  pub: beck-aktuell
+  title: Bundestag passes the duty to store IP addresses
+  date: '2026-12-18'
+  url: https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/gesetz-vorratsdatenspeicherung-bundestag-pflicht-speicherung-ip-adressen-2026-12-18
+  status: opened
+- key: c211
+  short: 3GPP TS 36.211
+  pub: ETSI, 3GPP
+  title: 'LTE: physical channels and modulation'
+  date: Release 18
+  url: https://www.etsi.org/deliver/etsi_ts/136200_136299/136211/18.00.01_60/ts_136211v180001p.pdf
+  status: primary
+- key: c112
+  short: Stiftung Warentest 2009
+  pub: Stiftung Warentest
+  title: Notruf 112 künftig nur noch mit Sim-Karte
+  date: '2009-03-17'
+  url: https://www.test.de/Handy-Notruf-112-kuenftig-nur-noch-mit-Sim-Karte-1762892-0/
+  status: opened
+- key: caml
+  short: Wikipedia, AML
+  pub: Wikipedia (de)
+  title: Advanced Mobile Location
+  date: read 2026-12
+  url: https://de.wikipedia.org/wiki/Advanced_Mobile_Location
+  status: opened
+- key: ccb
+  short: BBK
+  pub: Bundesamt für Bevölkerungsschutz und Katastrophenhilfe
+  title: Cell Broadcast
+  date: read 2026-12
+  url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html
+  status: primary
+- key: csim
+  short: SIM profiles Q3 2026
+  pub: Bundesnetzagentur
+  title: Teilnehmerentwicklung im Mobilfunk
+  date: 2026-Q3
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/Mobilfunkteilnehmer/artikel.html
+  status: primary
+- key: n306
+  short: 3GPP TS 38.306
+  pub: ETSI, 3GPP
+  title: '5G NR: what a phone can do, with the formula for the highest data rate'
+  date: Release 18
+  url: https://www.etsi.org/deliver/etsi_ts/138300_138399/138306/18.01.00_60/ts_138306v180100p.pdf
+  status: primary
+- key: nookla
+  short: Ookla, first half of 2026
+  pub: Ookla, published by Deutsche Telekom
+  title: Speedtest Awards Germany, Q1 and Q2 2026
+  date: '2026'
+  url: https://www.telekom.de/ueber-das-unternehmen/auszeichnungen/ookla-speedtest-awards-schnellstes-mobilfunknetz-2026
+  status: opened
+- key: ntk
+  short: Telekom product sheet 2026
+  pub: Deutsche Telekom
+  title: Produktinformationsblatt MagentaMobil Data M Flex
+  date: '2026-05-12'
+  url: https://www.telekom.de/produktinformationsblatt/magentamobil-data-m-flex
+  status: primary
+- key: nvf
+  short: Vodafone product sheet 2026
+  pub: Vodafone
+  title: Produktinformationsblatt Vodafone Mobil XL
+  date: '2026-07-16'
+  url: https://www.vodafone.de/media/downloads/pdf/VF-Mobil-XL-Juli-2026.pdf
+  status: primary
+- key: nbbm
+  short: Breitbandmessung 2024/25
+  pub: Bundesnetzagentur
+  title: Breitbandmessung, annual report 2024/2025
+  date: '2026-06-18'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Mediathek/Berichte/2025/Breitbandmessung_Jahresbericht_2024_2025_EN.pdf
+  status: primary
+- key: nslice
+  short: Telekom 2025
+  pub: Deutsche Telekom
+  title: From 5G standalone to 5G Advanced
+  date: 2025-09
+  url: https://www.telekom.com/en/newsroom/latest-updates/news/2025/9/dt-as-an-innovation-leader-from-5g-standalone-to-5g-advanced
+  status: snippet
+- key: nsa
+  short: Ookla and Omdia 2026
+  pub: Ookla and Omdia
+  title: 5G SA and 5G Advanced, 2026 report
+  date: 2026-02
+  url: https://dplnews.com/wp-content/uploads/2026/02/ookla_omdia-5GSA_2026_a.pdf
+  status: opened
+- key: cemr
+  short: Ericsson, Nov 2026
+  pub: Ericsson
+  title: Ericsson Mobility Report November 2026, press release
+  date: '2026-11-30'
+  url: https://www.kosmo.com.my/2026/11/30/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing/
+  status: opened
+- key: n6g
+  short: ITU-R M.2160
+  pub: ITU
+  title: Framework and objectives for IMT-2030
+  date: 2023-11
+  url: https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2160-0-202311-I!!PDF-E.pdf
+  status: snippet
+- key: c6g
+  short: ComSoc 2026
+  pub: IEEE ComSoc Technology Blog
+  title: 3GPP approves timelines for Release 21
+  date: '2026-06-16'
+  url: https://techblog.comsoc.org/2026/06/16/3gpp-approves-timelines-for-release-21-which-will-specify-6g-ran-and-5g-advanced/
+  status: opened
+- key: nbos
+  short: ESUT 2021
+  pub: Europäische Sicherheit und Technik
+  title: Eine Million Teilnehmer im BOS-Digitalfunknetz
+  date: 2021-10
+  url: https://esut.de/2021/10/meldungen/30227/eine-million-teilnehmer-im-bos-digitalfunknetz/
+  status: opened
+- key: ncampus
+  short: Bundesnetzagentur, campus list
+  pub: Bundesnetzagentur
+  title: Holders of local licences at 3.7 to 3.8 GHz
+  date: 2025-11
+  url: https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/OffentlicheNetze/LokaleNetze/Zuteilungsinhaber3,7GHz.pdf
+  status: primary
+- key: n450
+  short: Critical Communications Review
+  pub: Critical Communications Review
+  title: 450connect achieves 1,000 radio sites
+  date: 2025-10
+  url: https://www.criticalcommunicationsreview.com/ccr/news/117198/450connect-achieves-1-000-radio-sites-reaching-90-national-coverage-to-strengthen-germany-s-critical-infrastructure-resilience
+  status: opened
+- key: nzdf
+  short: ZDFheute 2026
+  pub: ZDFheute
+  title: 'Bundesweiter Zugausfall: Jetzt erklärt die Bahn die Gründe'
+  date: 2026-06
+  url: https://www.zdfheute.de/panorama/fehler-bahnfunk-ausfall-bahn-100.html
+  status: opened
+- key: nbahn
+  short: Bundestag, hib 715/2026
+  pub: Deutscher Bundestag
+  title: Failure of the railway radio in June 2026
+  date: '2026'
+  url: https://www.bundestag.de/presse/hib/kurzmeldungen-1215536
+  status: opened
+- key: nvde
+  short: VDE 2026
+  pub: VDE
+  title: Modernisierung des Bahnfunks
+  date: '2026'
+  url: https://www.vde.com/de/presse/pressemitteilungen/modernisierung-des-bahnfunks
+  status: opened
 - key: c942
   short: 3GPP TR 36.942
   pub: ETSI, 3GPP
@@ -629,26 +1098,54 @@
   date: Release 15
   url: https://www.etsi.org/deliver/etsi_TR/136900_136999/136942/15.00.00_60/tr_136942v150000p.pdf
   status: primary
-- key: cbat
-  short: Bundestag 21/7682
-  pub: Deutscher Bundestag
-  title: Drucksache 21/7682 on emergency power for mobile networks
-  date: '2026'
-  url: https://dserver.bundestag.de/btd/21/076/2107682.pdf
-  status: primary
-- key: cbat2
-  short: inside digital, power cuts
-  pub: inside digital
-  title: 'Dein Handy im Notfall: Nach 30 Minuten Stromausfall ist Schluss'
-  date: '2026'
-  url: https://www.inside-digital.de/news/handy-im-notfall-nach-30-minuten-stromausfall
+- key: mtkmast
+  short: Telekom, kinds of mast
+  pub: Deutsche Telekom
+  title: Eine Reise zu den unterschiedlichen Mobilfunk-Masten
+  date: '2019-11-12'
+  url: https://www.telekom.com/de/newsroom/aktuelles/news/2019/11/eine-reise-zu-den-unterschiedlichen-mobilfunk-masten
   status: opened
+- key: mosm
+  short: OpenStreetMap, own count
+  pub: OpenStreetMap contributors, ODbL
+  title: Masts, towers and antennas in Germany, read through the Overpass API and counted with 35_osm.py
+  date: '2027-01-01'
+  url: https://www.openstreetmap.org/copyright
+  status: own
+- key: megg
+  short: Nordkurier 2019
+  pub: Nordkurier
+  title: Funksignale aus dem Eggesiner Gotteshaus
+  date: '2019-10-13'
+  url: https://www.nordkurier.de/regional/ueckermuende/funksignale-aus-dem-eggesiner-gotteshaus-1185695
+  status: opened
+- key: mleaky
+  short: Wikipedia, leaky feeder
+  pub: Wikipedia
+  title: Leaky feeder
+  date: read 2027-01
+  url: https://en.wikipedia.org/wiki/Leaky_feeder
+  status: opened
+- key: csrg
+  short: Signals Research via RCR 2025
+  pub: RCR Wireless
+  title: Massive MIMO radios benchmark in Seoul
+  date: 2025-04
+  url: https://rcrwireless.com/20250421/test-and-measurement/massive-mimo-radios-srg
+  status: snippet
 - key: ccell
   short: Wikipedia, cellular network
   pub: Wikipedia
   title: Cellular network
   date: read 2026-12
   url: https://en.wikipedia.org/wiki/Cellular_network
+  status: opened
+- key: memf
+  short: EMF map
+  pub: Bundesnetzagentur
+  title: 'EMF-Karte: every certified transmitter site with its safety distances'
+  date: read 2027-01
+  url: https://www.bundesnetzagentur.de/emf-karte
   status: opened
 - key: cizmf
   short: IZMF 2020
@@ -671,13 +1168,6 @@
   date: '2016'
   url: https://vbn.aau.dk/ws/files/232547880/Mobility_Performance_in_Slow_and_High_Speed_LTE_Real_Scenarios.pdf
   status: opened
-- key: c211
-  short: 3GPP TS 36.211
-  pub: ETSI, 3GPP
-  title: 'LTE: physical channels and modulation'
-  date: Release 18
-  url: https://www.etsi.org/deliver/etsi_ts/136200_136299/136211/18.00.01_60/ts_136211v180001p.pdf
-  status: primary
 - key: crb
   short: Tabany and Guy 2017
   pub: EURASIP Journal on Wireless Communications and Networking
@@ -692,13 +1182,6 @@
   date: Release 18
   url: https://www.etsi.org/deliver/etsi_ts/138200_138299/138211/18.02.00_60/ts_138211v180200p.pdf
   status: primary
-- key: crwth
-  short: RWTH Aachen 2015
-  pub: RWTH Aachen, ComNets
-  title: 'VoIP performance of LTE networks: VoLTE versus OTT (PhD thesis, abstract)'
-  date: '2015'
-  url: https://www.comnets.rwth-aachen.de/publications/abstracts/1335.html
-  status: opened
 - key: cbay
   short: Telekom, BayArena 2026
   pub: Deutsche Telekom
@@ -727,13 +1210,27 @@
   date: 2026-01
   url: https://www.inside-digital.de/news/vodafone-jubelt-noch-nie-dagewesen
   status: opened
-- key: csrg
-  short: Signals Research via RCR 2025
-  pub: RCR Wireless
-  title: Massive MIMO radios benchmark in Seoul
-  date: 2025-04
-  url: https://rcrwireless.com/20250421/test-and-measurement/massive-mimo-radios-srg
-  status: snippet
+- key: mokt
+  short: Telekom, Oktoberfest 2026
+  pub: Deutsche Telekom
+  title: Telekom macht Festgelände fit für Rekord-Wiesn
+  date: 2026-09
+  url: https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/09/oktoberfest-telekom-macht-festgelaende-fit-fuer-rekord-wiesn
+  status: opened
+- key: mokt3
+  short: O2, Oktoberfest 2026
+  pub: O2 Telefónica
+  title: 'Oktoberfest 2026: Wir bauen ein eigenes Mobilfunknetz für die Wiesn'
+  date: 2026-09
+  url: https://hilfe.o2online.de/o2-news-3/oktoberfest-2026-wir-bauen-ein-eigenes-mobilfunknetz-fuer-die-wiesn-673827
+  status: opened
+- key: mokt2
+  short: Telekom, Oct 2026
+  pub: Deutsche Telekom
+  title: 'Oktoberfest: Daten-Boom im Telekom-Netz'
+  date: 2026-10
+  url: https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/10/oktoberfest-daten-boom-im-telekomnetz
+  status: opened
 - key: cins
   short: inside digital 2026
   pub: inside digital
@@ -741,69 +1238,27 @@
   date: 2026-01
   url: https://www.inside-digital.de/news/neue-zahlen-decken-auf-so-lief-der-netzausbau-von-telekom-vodafone-o2-wirklich
   status: opened
-- key: croam
-  short: European Commission
-  pub: European Commission
-  title: Roaming in the EU
-  date: read 2026-12
-  url: https://digital-strategy.ec.europa.eu/en/policies/roaming
+- key: mdem
+  short: Copernicus DEM
+  pub: European Space Agency
+  title: Copernicus DEM GLO-30, heights of the surface on a grid of 30 m, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018
+  date: '2021'
+  url: https://registry.opendata.aws/copernicus-dem/
+  status: data
+- key: m526
+  short: ITU-R P.526
+  pub: ITU
+  title: 'Propagation by diffraction: knife edge and Bullington method'
+  date: '2019'
+  url: https://www.itu.int/rec/R-REC-P.526/en
   status: primary
-- key: canb
-  short: Monitoring by operator 2026
+- key: mnet
+  short: Coverage raster, June 2026
   pub: Bundesnetzagentur, Gigabit-Grundbuch
-  title: Flächenversorgung nach Mobilfunknetzbetreiber
-  date: June 2026
-  url: https://gigabitgrundbuch.bund.de/GIGA/DE/Downloads_Suche/aktuell/Auswertung_Bund_anbieterspezifisch.pdf?__blob=publicationFile&v=11
-  status: primary
-- key: c112
-  short: Stiftung Warentest 2009
-  pub: Stiftung Warentest
-  title: Notruf 112 künftig nur noch mit Sim-Karte
-  date: '2009-03-17'
-  url: https://www.test.de/Handy-Notruf-112-kuenftig-nur-noch-mit-Sim-Karte-1762892-0/
-  status: opened
-- key: caml
-  short: Wikipedia, AML
-  pub: Wikipedia (de)
-  title: Advanced Mobile Location
-  date: read 2026-12
-  url: https://de.wikipedia.org/wiki/Advanced_Mobile_Location
-  status: opened
-- key: ccb
-  short: BBK
-  pub: Bundesamt für Bevölkerungsschutz und Katastrophenhilfe
-  title: Cell Broadcast
-  date: read 2026-12
-  url: https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html
-  status: primary
-- key: cemr
-  short: Ericsson, Nov 2026
-  pub: Ericsson
-  title: Ericsson Mobility Report November 2026, press release
-  date: '2026-11-30'
-  url: https://www.kosmo.com.my/2026/11/30/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing/
-  status: opened
-- key: c6g
-  short: ComSoc 2026
-  pub: IEEE ComSoc Technology Blog
-  title: 3GPP approves timelines for Release 21
-  date: '2026-06-16'
-  url: https://techblog.comsoc.org/2026/06/16/3gpp-approves-timelines-for-release-21-which-will-specify-6g-ran-and-5g-advanced/
-  status: opened
-- key: c3g
-  short: ComputerBase 2021
-  pub: ComputerBase
-  title: '3G-Abschaltung: Was Telekom, Vodafone und Telefónica heute Nacht ändern'
-  date: '2021-06-30'
-  url: https://www.computerbase.de/2021-06/3g-abschaltung-telekom-vodafone-telefonica/
-  status: opened
-- key: c2g
-  short: 2G switch-off
-  pub: Bundesnetzagentur
-  title: 2G-Abschaltung
-  date: read 2026-12
-  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/2GAbschaltung/artikel.html
-  status: primary
+  title: Geodata of broadband mobile coverage, number of networks per square of 100 m
+  date: 2026-06
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/GIGA/DE/MobilfunkMonitoring/2606/202607_Geodaten_breitbandigeMobilfunkversorgung.zip
+  status: data
 - key: cmon
   short: Mobilfunk-Monitoring 2026
   pub: Bundesnetzagentur, Gigabit-Grundbuch
@@ -811,12 +1266,12 @@
   date: June 2026
   url: https://gigabitgrundbuch.bund.de/GIGA/DE/MobilfunkMonitoring/Downloads/start.html
   status: data
-- key: cemf
-  short: Site certificates 2025
+- key: mpar
+  short: Monitoring parameters 2024
   pub: Bundesnetzagentur
-  title: Statistik zu standortbescheinigungspflichtigen Funkanlagenstandorten
-  date: '2025-01-01'
-  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/EMF/Standortbescheinigung/_functions/statistiken_table.html
+  title: Parametervorgabe für das Mobilfunk-Monitoring
+  date: 2024-07
+  url: https://gigabitgrundbuch.bund.de/GIGA/DE/Downloads_Suche/archiv/2024/07/Parametervorgabe.pdf.pdf
   status: primary
 - key: cwhite
   short: BMDS study 2025
@@ -831,6 +1286,167 @@
   title: Erste Ergebnisse der zweiten bundesweiten Mobilfunkmesswoche
   date: '2026-07-09'
   url: https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260709_Messwoche.html
+  status: primary
+- key: mw20
+  short: Bundesnetzagentur, Oct 2020
+  pub: Bundesnetzagentur
+  title: First results of the Mobilfunk-Monitoring
+  date: '2020-10-29'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2020/20201029_MobilfunkMonitoring.html
+  status: opened
+- key: mw21
+  short: Bundesnetzagentur, Dec 2021
+  pub: Bundesnetzagentur
+  title: 5G reaches more than half of the area
+  date: '2021-12-09'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2021/20211209_5GMonitoring.html
+  status: opened
+- key: mw24
+  short: Bundesnetzagentur, March 2024
+  pub: Bundesnetzagentur
+  title: Mobile coverage in January 2024
+  date: '2024-03-14'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2024/20240314_MoFu.html
+  status: opened
+- key: mw24b
+  short: Bundesnetzagentur, Dec 2024
+  pub: Bundesnetzagentur
+  title: Mobile coverage in October 2024
+  date: '2024-12-05'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2024/20241205_Giga.html
+  status: opened
+- key: mw25b
+  short: Bundesnetzagentur, Dec 2025
+  pub: Bundesnetzagentur
+  title: 5G coverage in October 2025
+  date: '2025-12-15'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20251215_5G.html
+  status: opened
+- key: mobl21
+  short: Obligations of 2015
+  pub: Bundesnetzagentur
+  title: Operators meet the coverage obligation of 2015
+  date: '2021-11-29'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2021/20211129_Versorgungsauflage.html
+  status: opened
+- key: mobl23
+  short: Obligations of 2019
+  pub: Bundesnetzagentur
+  title: Reports of the operators on the obligations due at the end of 2022
+  date: '2023-01-13'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2023/20230113_Versorgungsauflage.html
+  status: opened
+- key: mobl25
+  short: Decision of 24 March 2025
+  pub: Bundesnetzagentur
+  title: Frequency rights extended by five years, with new coverage obligations
+  date: '2025-03-24'
+  url: https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250324_Frequenzen.html
+  status: opened
+- key: mmess
+  short: Measuring method 2025
+  pub: Bundesnetzagentur
+  title: Messverfahren Mobilfunk-Monitoring
+  date: '2025-07-02'
+  url: https://data.bundesnetzagentur.de/Bundesnetzagentur/GIGA/DE/MobilfunkMonitoring/Messkonzept/20250702_Messverfahren-Mobilfunk-Monitoring.pdf
+  status: primary
+- key: mdfmg
+  short: Deutsche Funkturm, leaflet
+  pub: Deutsche Funkturm
+  title: Dächer und Grundstücke für den Mobilfunkausbau gesucht
+  date: read 2027-01
+  url: https://www.dfmg.de/files/template/upload/pdf/D%C3%A4cher%20und%20Grundst%C3%BCcke%20f%C3%BCr%20den%20Mobilfunkausbau%20gesucht..pdf
+  status: opened
+- key: mrent
+  short: topagrar
+  pub: topagrar
+  title: Welche Vergütung für Mobilfunkstandort?
+  date: read 2027-01
+  url: https://www.topagrar.com/management-und-politik/news/leserfrage-welche-verguetung-fuer-mobilfunkstandort-9581753.html
+  status: opened
+- key: mimmo
+  short: Immowelt
+  pub: Immowelt
+  title: Rent for a mobile mast on one's own ground
+  date: read 2027-01
+  url: https://www.immowelt.de/ratgeber/news/wie-ein-mobilfunkmast-dein-haus-mit-finanzieren-kann
+  status: opened
+- key: mvatm
+  short: VATM 2023
+  pub: VATM, association of telecoms companies
+  title: Position on faster building of mobile networks
+  date: '2023-02-17'
+  url: https://www.vatm.de/wp-content/uploads/2023/02/2023-02-17_VATM-Position_Beschleunigung_Mobilfunkausbau.pdf
+  status: opened
+- key: mbitkom
+  short: Bitkom 2025
+  pub: Bitkom, association of digital companies
+  title: Umsetzungsmonitor Digitale Infrastruktur
+  date: 2025-11
+  url: https://www.bitkom.org/sites/main/files/2025-11/bitkom-umsetzungsmonitor-digitale-infrastruktur.pdf
+  status: opened
+- key: mbrh
+  short: Federal Court of Audit 2026
+  pub: Bundesrechnungshof, published by netzpolitik.org
+  title: Report on the federal programme for masts in white spots
+  date: '2026-08-20'
+  url: https://netzpolitik.org/wp-upload/2026/08/2026-08-20_BRH_Umsetzung-Mobilfunkfoerderung.pdf
+  status: primary
+- key: ebim
+  short: 26. BImSchV
+  pub: Federal law
+  title: Verordnung über elektromagnetische Felder, Anhang 1b
+  date: '2013'
+  url: https://www.gesetze-im-internet.de/bimschv_26/BJNR196600996.html
+  status: primary
+- key: mcert
+  short: Site certificate 018208
+  pub: Bundesnetzagentur
+  title: Standortbescheinigung, public data sheet of one site
+  date: '2025-10-02'
+  url: https://www.bundesnetzagentur.de/bnetzachart/Standort.vtl.aspx?fid=539407
+  status: primary
+- key: cbat
+  short: Bundestag 21/7682
+  pub: Deutscher Bundestag
+  title: Drucksache 21/7682 on emergency power for mobile networks
+  date: '2026'
+  url: https://dserver.bundestag.de/btd/21/076/2107682.pdf
+  status: primary
+- key: cbat2
+  short: inside digital, power cuts
+  pub: inside digital
+  title: 'Dein Handy im Notfall: Nach 30 Minuten Stromausfall ist Schluss'
+  date: '2026'
+  url: https://www.inside-digital.de/news/handy-im-notfall-nach-30-minuten-stromausfall
+  status: opened
+- key: mres26
+  short: Resilience paper 2026
+  pub: Bundesnetzagentur
+  title: Strategiepapier Resilienz, version 1.9
+  date: 2026-11
+  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Resilienz/Strategiepapier_Resilienz26.pdf
+  status: primary
+- key: mflood
+  short: Telekom, July 2021
+  pub: Deutsche Telekom
+  title: 'Hochwassergebiete: Im Einsatz für Menschen und Netze'
+  date: 2021-07
+  url: https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2021/07/hochwassergebiete-im-einsatz-fuer-menschen-und-netze
+  status: opened
+- key: mflood2
+  short: Vodafone, July 2021
+  pub: Vodafone
+  title: 'Fluthilfe: alles Wichtige im Newsticker'
+  date: 2021-07
+  url: https://www.vodafone.de/featured/digital-life/fluthilfe-updates-alles-wichtige-im-newsticker/
+  status: opened
+- key: mres22
+  short: Resilience paper 2022
+  pub: Bundesnetzagentur
+  title: Strategiepapier Resilienz der Telekommunikationsnetze
+  date: '2022'
+  url: https://www.bundestag.de/resource/blob/931104/7090e8f92cabac703f0ea9d53ea2b145/Strategiepapier-BNetzA.pdf
   status: primary
 - key: cdfmg
   short: KBRA 2026
@@ -881,6 +1497,76 @@
   date: '2025'
   url: https://www.wik.org/fileadmin/user_upload/Unternehmen/Veroeffentlichungen/Diskus/2025/WIK_Diskussionsbeitrag_Nr_545.pdf
   status: opened
+- key: mngmn
+  short: NGMN 2023
+  pub: NGMN Alliance
+  title: Network Energy Efficiency, phase 2
+  date: 2023-10
+  url: https://www.corrierecomunicazioni.it/wp-content/uploads/2023/10/NGMN_Network_Engergy_Efficiency_Phase2.pdf
+  status: primary
+- key: mwb
+  short: World Bank, ITU
+  pub: World Bank
+  title: Population, fixed telephone lines and mobile subscriptions per 100 people
+  date: '2026'
+  url: https://data.worldbank.org/indicator/IT.CEL.SETS.P2
+  status: data
+- key: mfr
+  short: ANFR, Sept 2026
+  pub: Agence nationale des fréquences
+  title: Observatoire des réseaux mobiles, 1 September 2026
+  date: 2026-09
+  url: https://www.anfr.fr/fileadmin/user_upload/CP_observatoire-septembre.pdf
+  status: primary
+- key: mus
+  short: WIA 2026
+  pub: Wireless Infrastructure Association
+  title: Wireless infrastructure by the numbers, end of 2025
+  date: '2026'
+  url: https://wia.org/?p=24099
+  status: opened
+- key: min
+  short: Government of India 2026
+  pub: Press Information Bureau
+  title: Number of mobile towers and base stations
+  date: 2026-11
+  url: https://pib.gov.in/PressReleasePage.aspx?PRID=2357372
+  status: primary
+- key: mjp
+  short: MCA 2025
+  pub: Business Network, on a study by MCA
+  title: Base stations of the four Japanese operators, March 2025
+  date: '2025'
+  url: https://businessnetwork.jp/article/32446/
+  status: opened
+- key: mkr
+  short: Korean open data
+  pub: data.go.kr
+  title: Licensed radio stations for mobile networks by year
+  date: '2026'
+  url: https://www.data.go.kr/data/15172976/fileData.do
+  status: data
+- key: mcn
+  short: People's Daily 2026
+  pub: People's Daily Online, on the Ministry of Industry
+  title: China's 5G base stations at the end of 2025
+  date: '2026-01-28'
+  url: https://en.people.cn/n3/2026/0128/c90000-20420169.html
+  status: opened
+- key: muk
+  short: Ofcom 2026
+  pub: Ofcom
+  title: Numbers of 4G and 5G masts in the United Kingdom, July 2025
+  date: 2026-03
+  url: https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/foi/2026/march/numbers-of-4g-and-5g-masts-in-the-united-kingdom.pdf
+  status: snippet
+- key: ccn
+  short: MIIT via TelecomTV
+  pub: TelecomTV
+  title: China's 5G scale is immense
+  date: 2026-01
+  url: https://www.telecomtv.com/content/5g/china-s-5g-scale-is-immense-54611/
+  status: opened
 - key: cgsma
   short: GSMA 2026
   pub: GSMA
@@ -888,19 +1574,19 @@
   date: 2026-02
   url: https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2026/02/The-Mobile-Economy-2026.pdf
   status: primary
-- key: csim
-  short: SIM profiles Q3 2026
-  pub: Bundesnetzagentur
-  title: Teilnehmerentwicklung im Mobilfunk
-  date: 2026-Q3
-  url: https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/Mobilfunkteilnehmer/artikel.html
-  status: primary
-- key: ccn
-  short: MIIT via TelecomTV
-  pub: TelecomTV
-  title: China's 5G scale is immense
-  date: 2026-01
-  url: https://www.telecomtv.com/content/5g/china-s-5g-scale-is-immense-54611/
+- key: mgb
+  short: Cable.co.uk 2023
+  pub: Cable.co.uk, table reprinted by Cellesim
+  title: Worldwide mobile data pricing 2023, price of 1 GB in 237 countries
+  date: '2023'
+  url: https://cellesim.com/en/mobile-data-prices-worldwide-2026
+  status: opened
+- key: mafr
+  short: GSMA Africa 2026
+  pub: GSMA
+  title: The Mobile Economy Africa 2026, press release
+  date: '2026-06-16'
+  url: https://www.gsma.com/newsroom/press-release/mobile-technologies-contributed-240-billion-to-africas-economy-in-2025-as-the-continent-enters-a-new-phase-of-digital-transformation/
   status: opened
 - key: Lesaorb
   short: ESA, orbits
@@ -1602,13 +2288,6 @@
   date: '2025'
   url: https://resources.telegeography.com/hubfs/Tim%20Stronge%20Written%20Congressional%20Testimony%20%7C%20TeleGeography.pdf
   status: primary
-- key: ealm
-  short: Web Almanac 2025
-  pub: HTTP Archive
-  title: Web Almanac 2025, page weight
-  date: '2025'
-  url: https://almanac.httparchive.org/en/2025/page-weight
-  status: primary
 - key: ebrob
   short: BfS brochure
   pub: Bundesamt für Strahlenschutz
@@ -1636,13 +2315,6 @@
   title: 'Smartphones and tablets: SAR values and precaution'
   date: 2026-11
   url: https://www.bfs.de/EN/topics/emf/mobile-communication/protection/smartphone-tablet/smartphone-tablet.html
-  status: primary
-- key: ebim
-  short: 26. BImSchV
-  pub: Federal law
-  title: Verordnung über elektromagnetische Felder, Anhang 1b
-  date: '2013'
-  url: https://www.gesetze-im-internet.de/bimschv_26/BJNR196600996.html
   status: primary
 - key: eiarc
   short: IARC 2011

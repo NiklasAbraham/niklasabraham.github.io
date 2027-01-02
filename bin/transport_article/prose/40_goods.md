@@ -18,9 +18,6 @@ Dividing one count by the other gives the average trip: 141 km by lorry in 2025,
 
 The heaviest group on German lorries is ores, stones and earth, mostly sand and gravel: 764 million of 2,804 million tonnes. Yet it makes only 26 of 277 billion tonne-kilometres, because gravel travels 34 km on average {% ref dtons dtkm down %}. It is so cheap that a longer trip would cost more than the stones. Food is the opposite: 311 million tonnes, but 49 billion tonne-kilometres, the largest group of all. The railway carries metals (49 million tonnes), oil products (45), ores and stones (47), and above all boxes whose content it does not record, 95 million tonnes and 43 % of its tonne-kilometres {% ref dtons dtkm %}.
 
-Which companies stand at the two ends of these trips, and what they trade with each other, is the subject of the sister article on [German industry](/blog/2026/german-industry/).
-{: .da-note}
-
 The numbers say what moves. The next section follows six things on their way.
 {: .da-bridge}
 

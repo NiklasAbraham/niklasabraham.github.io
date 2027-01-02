@@ -1,22 +1,22 @@
 #!/usr/bin/env python3
 """Renders one figure module with the real style: fig.py <x> <module[:export]> [--steps 0,3,6] [--w 1280,390] [--webkit] [--wait 1.2] [--js "code run after mount, el = stage"]
-Prints page errors, small text and overflow, and the path of one contact sheet. At most 4 at a time over all sessions (lock)."""
+Prints page errors, small text and overflow, and the path of one contact sheet. At most 2 at a time over all sessions (lock)."""
 import argparse, fcntl, functools, http.server, io, json, os, subprocess, sys, threading, time
 from pathlib import Path
 R = Path(__file__).resolve().parents[2]; PY = Path.home() / "code/MasterThesis/050_system/pyenv/py"
 if "LR_PY" not in os.environ: os.environ["LR_PY"] = "1"; os.execv(str(PY), [str(PY), *sys.argv])
 from PIL import Image
 from playwright.sync_api import sync_playwright
-a = argparse.ArgumentParser(); a.add_argument("x"); a.add_argument("mod"); a.add_argument("--steps", default=""); a.add_argument("--w", default="1280,390"); a.add_argument("--webkit", action="store_true"); a.add_argument("--wait", type=float, default=1.2); a.add_argument("--js", default=""); a = a.parse_args()
+a = argparse.ArgumentParser(); a.add_argument("x"); a.add_argument("mod"); a.add_argument("--steps", default=""); a.add_argument("--w", default="1280,390"); a.add_argument("--webkit", action="store_true"); a.add_argument("--raw", action="store_true", help="also keep every picture at its own size"); a.add_argument("--full", action="store_true", help="as wide as the screen"); a.add_argument("--wait", type=float, default=1.2); a.add_argument("--js", default=""); a = a.parse_args()
 t0 = time.time(); lock = None
 while not lock:
-    for i in range(4):
+    for i in range(2):
         f = open(f"/tmp/lr_fig_{i}.lock", "w")
         try: fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB); lock = f; break
         except OSError: f.close()
     else: time.sleep(0.5)
 PAGE = f"""<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><link rel=stylesheet href="/assets/vendor/fonts/inter/inter.css"><link rel=stylesheet href="/bin/longread/dev/main.css"><style>body{{margin:0;padding:12px;background:#fff}}article{{max-width:820px;margin:0 auto!important;padding:0!important}}</style>
-<body><article class="da en stl lr lr-{a.x}" data-lr-post="{a.x}"><figure class="lr-fig" id="f" data-lr="{a.mod}"><header><span class="lr-title">{a.mod}</span></header><div class="lr-stage" style="min-height:300px"></div><figcaption>caption</figcaption></figure></article><script type=module src="/assets/js/lr/lr.js?v={time.time()}"></script>"""
+<body><article class="da en stl lr lr-{a.x}" data-lr-post="{a.x}"><figure class="lr-fig{" lr-full" if a.full else ""}" id="f" data-lr="{a.mod}"><header><span class="lr-title">{a.mod}</span></header><div class="lr-stage" style="min-height:300px"></div><figcaption>caption</figcaption></figure></article><script type=module src="/assets/js/lr/lr.js?v={time.time()}"></script>"""
 class H(http.server.SimpleHTTPRequestHandler):
     def __init__(s, *k, **q): super().__init__(*k, directory=str(R), **q)
     def log_message(s, *k): pass
@@ -43,6 +43,8 @@ with sync_playwright() as p:
             if st: pg.evaluate("(k) => document.querySelector('.lr-stepper').lrGo(k)", int(st)); pg.wait_for_timeout(900)
             shots.append(Image.open(io.BytesIO(pg.locator("#f").screenshot())).convert("RGB"))
     b.close()
+if a.raw:
+    for i, im in enumerate(shots): q = Path.home() / f"code/NiklasOS/040_desk/shots/longread/{a.x}_{a.mod.replace(':', '_')}_{i}.png"; im.save(q); print(q, im.size)
 H0 = 900; row, x, y, W = [], 0, 0, 2000; pos = []; rh = 0; ims = []
 for im in shots:
     im = im if im.height <= 1500 else im.resize((round(im.width * 1500 / im.height), 1500)); z = min(1, 820 / im.width); im = im.resize((round(im.width * z), round(im.height * z)))

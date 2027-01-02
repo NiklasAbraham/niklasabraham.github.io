@@ -1,12 +1,13 @@
-// Shared look of the long reads of 31 December 2026 (plants, radio, industry, transport): one frame, each post its own colours.
+// Shared look of the long reads of 31 December 2026 (plants, radio, transport): one frame, each post its own colours.
 // Kit: assets/js/lr/kit.js (the same colours stand there). Rules: bin/longread/BRIEF.md
 article.da.lr { --i: #22303a; --a: #c4511d; --b: #1d7d8c; --d: #c99a2e; --mut: #5f6d76; --ln: #d9dedf; --sf: #f6f3ef; }
-body:has(article.lr-plants) { --i: #22303a; --a: #c4511d; --b: #1d7d8c; --d: #c99a2e; --mut: #5f6d76; --ln: #d9dedf; --sf: #f6f3ef; --global-theme-color: #b0440f; }
-body:has(article.lr-radio) { --i: #211d47; --a: #5a3fc8; --b: #d6457a; --d: #1f8f8a; --mut: #676483; --ln: #dddbea; --sf: #f5f4fb; --global-theme-color: #5a3fc8; }
-body:has(article.lr-industry) { --i: #12332b; --a: #0e7c5b; --b: #d08a14; --d: #3b6fb5; --mut: #5b7069; --ln: #d8e2de; --sf: #f2f7f4; --global-theme-color: #0c6b4f; }
-body:has(article.lr-transport) { --i: #2b2226; --a: #b3202c; --b: #2a6fa8; --d: #d9a21b; --mut: #726669; --ln: #e3dcdd; --sf: #f8f5f4; --global-theme-color: #a51b27; }
-article.da.lr.lr-radio, article.da.lr.lr-industry, article.da.lr.lr-transport { --i: inherit; --a: inherit; --b: inherit; --d: inherit; --mut: inherit; --ln: inherit; --sf: inherit; }
-body:has(article.lr) {
+// The page is marked by classes on <body> (front matter body_class) and never by body:has(…): with :has every change in a figure made the browser
+// work out the styles of the whole page again, 11 ms each time (measured 1 January 2027).
+body.lr-page-plants { --i: #22303a; --a: #c4511d; --b: #1d7d8c; --d: #c99a2e; --mut: #5f6d76; --ln: #d9dedf; --sf: #f6f3ef; --global-theme-color: #b0440f; }
+body.lr-page-radio { --i: #211d47; --a: #5a3fc8; --b: #d6457a; --d: #1f8f8a; --mut: #676483; --ln: #dddbea; --sf: #f5f4fb; --global-theme-color: #5a3fc8; }
+body.lr-page-transport { --i: #2b2226; --a: #b3202c; --b: #2a6fa8; --d: #d9a21b; --mut: #726669; --ln: #e3dcdd; --sf: #f8f5f4; --global-theme-color: #a51b27; }
+article.da.lr.lr-radio, article.da.lr.lr-transport { --i: inherit; --a: inherit; --b: inherit; --d: inherit; --mut: inherit; --ln: inherit; --sf: inherit; }
+body.lr-page {
   #da-rail { .rprog span { background: var(--a) !important; } nav a.on { background: var(--sf) !important; .tn { color: var(--a) !important; } } .on, .rpart, .open, button { color: var(--i) !important; } }
   .da-eyebrow { color: var(--a) !important; } sup.oil-ref a, ol.oil-refs .k { color: color-mix(in srgb, var(--a) 72%, var(--mut)) !important; }
   .da-part strong { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; letter-spacing: -0.02em; }
@@ -154,3 +155,36 @@ body:has(article.lr) {
 @media (prefers-reduced-motion:reduce){.iso-line[data-flow],.iso-dots circle[data-pulse]{animation:none}}
   .iso { --anatomy-page: #fff; --anatomy-card: #fff; --anatomy-text: var(--mut); --anatomy-strong: var(--i); --anatomy-muted: var(--mut); --anatomy-paper: #fff; --anatomy-face: #fff; --anatomy-top: #fff; --anatomy-shade-0: #dcdfe1; --anatomy-shade-1: #e5e8e9; --anatomy-shade-2: #eef0f1; --anatomy-shade-3: #f6f7f7; --anatomy-lit-top: #fff; --anatomy-lit-shade: #eef0f1; --anatomy-hi: var(--i); --anatomy-mid: var(--mut); --anatomy-lo: #a9b1b6; --anatomy-faint: #d3d8da; --anatomy-lit: var(--a); --anatomy-halo: #8a8a80; --anatomy-halo-opacity: 0.28; --anatomy-dot: var(--i); --anatomy-mono: 'JetBrains Mono', ui-monospace, monospace; }
 }
+
+/*FULL*/
+/* A figure as wide as the screen (full="1" in the figure line). Plain CSS, because draft.py copies this block into reports. */
+html.lr-clip, html.lr-clip body { overflow-x: clip; }
+.lr figure.lr-fig.lr-full { width: 100vw; max-width: none; margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); border-left: 0; border-right: 0; border-radius: 0; margin-top: 2.6rem; margin-bottom: 2.6rem; }
+.lr figure.lr-full > header, .lr figure.lr-full > figcaption { padding-left: max(1rem, calc(var(--lr-full, 100vw) / 2 - 380px)); padding-right: max(1rem, calc(var(--lr-full, 100vw) / 2 - 380px)); }
+.lr figure.lr-full > .lr-stage { padding: 1.3rem clamp(0.9rem, 2.2vw, 2.4rem) 1.2rem; }
+body.lr-wide #da-rail { transform: translateX(-100%); }
+body.lr-wide #da-railbtn { opacity: 0; pointer-events: none; }
+.sw-top { max-width: 780px; margin: 0 auto 1.1rem; }
+.lr .lr-stage .sw-say { margin: 0.75rem 0 0; font-size: 0.95rem; line-height: 1.5; min-height: 4.5em; color: var(--i); }
+.sw-strip { margin-bottom: 1.3rem; }
+.sw-row { display: block; margin: 0 0 0.85rem; }
+.sw-side .sw-row { display: grid; grid-template-columns: 190px minmax(0, 1fr); column-gap: 22px; align-items: end; }
+.lr .lr-stage .sw-head p { margin: 0; }
+.sw-head { display: flex; flex-wrap: wrap; gap: 0.1rem 0.7rem; align-items: baseline; margin-bottom: 0.35rem; font-size: 0.8rem; line-height: 1.35; color: var(--mut); }
+.sw-head b { font-size: 0.95rem; font-weight: 650; color: var(--i); }
+.sw-side .sw-head { display: block; margin: 0 0 19px; } .sw-side .sw-head b, .sw-side .sw-head span { display: block; }
+.sw-shelf svg, .sw-strip svg { max-width: none !important; overflow: visible; }
+.sw-use { cursor: pointer; } .sw-use:focus { outline: none; } .sw-use:focus-visible rect:first-of-type { stroke: var(--i); stroke-width: 2; }
+@media (hover: hover) { .sw-use:hover rect:first-of-type { stroke: var(--i); stroke-width: 1.5; } }
+.sw-card { max-width: 1100px; margin: 0.2rem auto 1.4rem; padding: 1rem 1.1rem 1.1rem; background: var(--sf); border-radius: 10px; }
+.sw-cardh { display: flex; justify-content: space-between; align-items: center; gap: 1rem; } .sw-cardh b { font-size: 1.15rem; font-weight: 650; color: var(--i); } .sw-cardh i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 9px; }
+.sw-card dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 0.7rem 1.5rem; margin: 0.8rem 0 0; } .sw-card dt { font-size: 0.78rem; font-weight: 500; color: var(--mut); } .sw-card dd { margin: 0.1rem 0 0; font-size: 0.9rem; line-height: 1.42; color: var(--i); }
+.lr .lr-stage .sw-note { margin: 0.8rem 0 0; font-size: 0.9rem; color: var(--i); } .lr .lr-stage .sw-src { margin: 0.6rem 0 0; font-size: 0.78rem; color: var(--mut); }
+.lr .lr-stage .sw-say b { font-weight: 650; color: var(--i); }
+.lr .lr-stage .sk-say { min-height: 1.6em; }
+.sk-dot { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 7px; }
+
+.sk .lr-slider span { white-space: nowrap; }
+.sk .lr-slider input { flex: 1 1 260px; max-width: 420px; }
+@media (max-width: 760px) { .lr .lr-stage .sk-say { min-height: 3em; } }
+/*END FULL*/

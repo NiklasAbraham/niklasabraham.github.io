@@ -4,15 +4,15 @@
 
 The air around you is full. A time signal from Mainflingen passes through your kitchen, together with some dozens of radio stations, the phones of the whole street, the position of an aircraft over your head and a whisper from satellites 20,000 km away. They do not collide because each has its own frequency. The list of who may use which one is a public document. In Germany it is called the *Frequenzplan*. Its edition of August 2026 divides everything from 0 kHz to 3,000 GHz into about 2,000 entries {% ref bfp %}. The number is my own count of the entries in the file.
 
-The figure below holds 83 of those uses, and on the right the things that follow after radio: warmth, light, X-rays. **The scale is logarithmic**: every step to the right multiplies the frequency by the same number. On an ordinary ruler with 1 cm for all of long, medium and short wave together, 5G at 3.6 GHz would sit more than a metre away and car radar at about 26 metres.
+The chart below holds 84 of those uses, and in the last row the things that follow after radio: warmth, light, X-rays. Each row is one stretch of the spectrum, and the crowded stretches have a row of their own. Choose your phone, a car, a home or an airliner to see which slices it lives on. **The scale is logarithmic**: every step to the right multiplies the frequency by the same number. On an ordinary ruler with 1 cm for all of long, medium and short wave together, 5G at 3.6 GHz would sit more than a metre away and car radar at about 26 metres.
 
-@@FIG id="x-spectrum" js="spectrum" kind="explorer" title="Everything on the air" h="720" caption="Choose a part of the spectrum, zoom, drag, and click a bar. Thin lines join the pieces of one use. Very narrow uses are drawn wider than they are, so that you can hit them. Frequencies are those of the German plan of August 2026 where it covers the use; reach, widths and rates are typical values, good to a factor of two or so. Sources stand under each entry."@@
+@@FIG id="x-spectrum" full="1" js="wall" kind="explorer" title="Everything on the air" h="1500" caption="Eight rows from 3 hertz to X-rays, each on a logarithmic axis. Blocks are as wide as the slice they stand for; the narrowest are drawn a little wider so that you can hit them. Thin lines join the pieces of one use. Tap a block for reach, width, sender and source. The wave at the top shows only that waves get shorter; it is not to scale. Frequencies are those of the German plan of August 2026 where it covers the use; reach, widths and rates are typical values, good to a factor of two or so."@@
 
 Five colours stand for five kinds of use. Violet is talk and data between people or machines with a licence. Red is broadcasting, from one to many. Green is what everybody may use without asking. Dark blue is navigation, radar and time. Grey is where nobody sends a message: astronomers listen, ovens heat, the sun shines.
 
 Two things stand out. The crowd is thickest between about 400 MHz and 6 GHz. And there is hardly a gap: a new service can only come when an old one moves.
-{: .da-bridge}
 
+{: .da-bridge}
 So let us walk along the axis once, from left to right.
 
 <h2 id="spectrum-families" data-rail="Ten families">Ten families of waves, one by one</h2>
@@ -102,8 +102,8 @@ At 26 GHz (24.25 to 27.5) the plan has 3,250 MHz ready for 5G {% ref bfp %}. Har
 The German plan ends at 3,000 GHz {% ref bfp %}. Above it nothing changes in kind. Your body glows at about 30 THz. The light in a glass fibre swings at about 200 THz, red light at 430 THz, blue at 670. The same rules hold, and so does the trade: far more room, far less ability to go round corners. The fibre solves this by leading the light in glass.
 
 One border does matter. From the ultraviolet on, a single packet of the wave carries enough energy to break a molecule. Radio, at whatever strength, cannot do that; it can only warm.
-{: .da-bridge}
 
+{: .da-bridge}
 Ten families, ten characters. Now it can be answered why each service lives where it lives.
 
 <h2 id="spectrum-why" data-rail="Why there?">Why do the bands lie where they lie?</h2>
@@ -120,8 +120,8 @@ Four things change when the frequency goes up. Two get worse, two get better.
 With these four you can almost guess the plan. A signal for every clock in the country needs reach and carries hardly any data, so it goes to the bottom. A phone must work in a cellar and fit in a pocket, so it wants 700 to 900 MHz. The same phone in a full stadium needs room, so it also gets 3.6 GHz. A car radar needs fine resolution and only 250 m of reach, so 77 GHz is ideal. Navigation from space needs clear air and a small antenna, so it lies near 1.5 GHz.
 
 History explains the rest. FM sits at 100 MHz because that was the frontier when it was introduced in Europe around 1950. Television had 470 to 862 MHz because the technology for it was ready in the 1960s, and it has been handing over land from the top ever since: 790 to 862 MHz to 4G, then 694 to 790 MHz to 5G.
-{: .da-bridge}
 
+{: .da-bridge}
 Physics says what is possible. Who gets it is decided by people.
 
 <h2 id="spectrum-who" data-rail="Who decides?">Who divides the air?</h2>
@@ -142,8 +142,8 @@ The third level is the state. In Germany the **Bundesnetzagentur** in Bonn write
 | Passive | Nobody may send | Radio astronomy at 1400 to 1427 MHz |
 
 Only the last but one makes headlines, because it costs billions.
-{: .da-bridge}
 
+{: .da-bridge}
 What does a megahertz cost, and who owns it?
 
 <h2 id="spectrum-money" data-rail="Blocks and billions">Who owns the mobile bands, and what did they pay?</h2>
@@ -167,8 +167,8 @@ The chart is a price list of physics and of mood. In 2010 a megahertz at 800 MHz
 In **March 2025** the agency broke with the habit. It did not sell the rights at 800, 1800 and 2600 MHz that ended in 2025, but extended them for five years to the end of 2030. In return the networks must cover 99.5 % of the area with 50 Mbit/s from 2030 and all federal roads with 100 Mbit/s from 2029 {% ref bext %}. Press reports put the fees at about 600 million euro {% ref bdpa %}. Telekom's annual report gives its own share as 200 million {% ref btel %}.
 
 The auction of 2019 is not finished either. A court found its rules unlawful. On 16 December 2026 the agency proposed to decide anew without a second auction. A final decision is planned for May 2027 {% ref bneu %}. Until then the blocks stay where they are.
-{: .da-bridge}
 
+{: .da-bridge}
 The most used frequencies of all, though, cost nothing.
 
 <h2 id="spectrum-free" data-rail="The free bands">The free bands: how can it work without an owner?</h2>
@@ -195,6 +195,6 @@ Three rules keep the peace. **Whisper:** little power means that your network en
 There is no protection in return. If the neighbour's baby monitor disturbs your film, no office will help. That is the bargain, and it has been a success. The 2.4 GHz band was given away because it was spoiled by ovens and machines, and nobody would have paid for it. It is only 83.5 MHz wide.
 
 One quarrel shows how much such land is worth today. Mobile networks want the strip from 6425 to 7125 MHz for 6G, the makers of routers want it for Wi-Fi, and both have good reasons. In November 2025 the EU's advisory group on spectrum recommended that mobile should come first from 6585 MHz upwards {% ref brspg %}. The binding decision is still to come.
-{: .da-bridge}
 
-That is the whole plan: a narrow strip of nature, cut by physics, treaties and money. Next we look at one box that uses it with great skill, the phone in your pocket.
+{: .da-bridge}
+That is the whole plan: a narrow strip of nature, cut by physics, treaties and money. Which of these slices are in your pocket?

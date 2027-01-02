@@ -7,6 +7,7 @@ tags: [energy, power plants, electricity, engineering, Germany, China]
 image: /assets/blog-thumbs/power-plants.webp
 categories: [long-read]
 read_time: 225
+body_class: lr-page lr-page-plants
 ---
 <article class="da en stl lr lr-plants" markdown="1" data-stations="off" data-rail="parts" data-lr-post="plants" data-brand="How power plants work" data-brand-sub="fire, atoms, wind, sun, water and the way to the socket · a long read" data-contact="https://www.linkedin.com/in/niklas-abraham-05983b247">
 

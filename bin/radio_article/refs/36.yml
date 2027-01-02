@@ -1,0 +1,4 @@
+- {key: t700, short: "heise, July 2019", pub: "heise online", title: "Bundesnetzagentur gibt 700-MHz-Band für Mobilfunk frei", date: "2019-07", url: "https://heise.de/newsticker/meldung/Bundesnetzagentur-gibt-700-MHz-Band-fuer-Mobilfunk-frei-4464141.html", status: opened}
+- {key: t450, short: "Bundesnetzagentur, 450 MHz", pub: "Bundesnetzagentur", title: "Erfolgreiche Bewerbung der 450connect GmbH", date: "2021-03-09", url: "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2021/20210309_450Mhz.html", status: opened}
+- {key: ard2, short: "Wikipedia, ARD 2", pub: "Wikipedia (de)", title: "ARD 2", date: "read 2027-01", url: "https://de.wikipedia.org/wiki/ARD_2", status: opened}
+- {key: tvch, short: "TV channel table", pub: "stjarnhimlen.se", title: "International Television Frequencies/Channels (MHz)", date: "read 2027-01", url: "https://www.stjarnhimlen.se/tv/tv.html", status: opened}

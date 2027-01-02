@@ -11,3 +11,4 @@ Gemfile.lock
 bin/diffusion_gallery/preview
 bin/*/cache
 bin/longread/dev
+bin

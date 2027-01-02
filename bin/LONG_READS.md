@@ -72,6 +72,19 @@ crowd of little people standing for a percentage, a clock that only changes the 
 Write the answers down **before** building, one row per model, in `bin/<post>/FIGURES.md`: figure, question, what the reader moves, what changes, source of the
 motion. A model without a row does not go into the post.
 
+**The figure a post lives from gets the whole screen** (Niklas, 1 January 2027, on the spectrum in the phone text: it "should be the main angle and needs a
+better visualization please make it full width in the screen in the blog"). Ask early which one thing the subject turns on, open the text with it, and draw it edge
+to edge: `full="1"` in the `@@FIG` line. One to three per post, everything else stays in the column. Name every block directly, give crowded ranges a row of their own instead
+of piling bars up, and turn the axis downwards on a phone.
+
+**A figure must not lag** (Niklas, 1 January 2027: "in the draft the figure is lagging make sure it gets fixed"). What caused it, measured:
+- **Never `body:has(…)` or `html:has(…)` in the styles.** With it every change in any figure made the browser work out the styles of the whole page, 10 ms each time. Mark the
+  page with classes instead: `body_class` in the front matter (`assemble.py` writes `lr-page lr-page-<x>`).
+- **Build once, then only change.** Draw the figure once per width. A slider or a drag changes heights, colours and text of what is there, at most once per frame.
+- **Measure text rarely.** In Safari setting the font of a canvas costs; keep one canvas per font and remember widths. Fill and measure a tooltip only when its words change.
+- **Long sums in slices.** A coarse picture at once, the fine one in pieces of under 10 ms.
+Test by dragging and pointing for two seconds in Chromium and `--webkit`; the middle frame has to stay near 17 ms. On a loaded machine compare old and new in turn.
+
 ## 6. Motion that is finished
 
 What went wrong with the ski boot: it stopped halfway out of the binding, its heel still held, and the button "Fall forward" never reached the force that opens it.

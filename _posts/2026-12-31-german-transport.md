@@ -7,6 +7,7 @@ tags: [Germany, railway, autobahn, logistics, infrastructure, engineering]
 image: /assets/blog-thumbs/german-transport.webp
 categories: [long-read]
 read_time: 195
+body_class: lr-page lr-page-transport
 ---
 <article class="da en stl lr lr-transport" markdown="1" data-stations="off" data-rail="parts" data-lr-post="transport" data-brand="Rails, roads and lorries" data-brand-sub="how Germany moves its goods · a long read" data-contact="https://www.linkedin.com/in/niklas-abraham-05983b247">
 
@@ -832,9 +833,6 @@ Dividing one count by the other gives the average trip: 141 km by lorry in 2025,
 <figure class="lr-fig" id="x-what" data-lr="goods:what" markdown="0"><header><span class="lr-title">What is on board</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:460px"></div><figcaption>Goods carried in 2025 by German lorries, railways and inland ships. Switch between tonnes and tonne-kilometres: gravel shrinks, food grows. Foreign lorries are not in this table. Containers whose content the railway does not know are listed as unknown. The rail figures come from the monthly survey of the larger rail firms, which gives 328 million tonnes for 2025 and leaves out the smaller ones. Source: Destatis, state of 9 November 2026.</figcaption></figure>
 The heaviest group on German lorries is ores, stones and earth, mostly sand and gravel: 764 million of 2,804 million tonnes. Yet it makes only 26 of 277 billion tonne-kilometres, because gravel travels 34 km on average<sup class="oil-ref tb-ref"><a href="#r-dtons" title="Beförderungsmengen nach Güterabteilungen und Verkehrsträgern 2025 (table)">[Destatis 2026b]</a></sup><sup class="oil-ref tb-ref"><a href="#r-dtkm" title="Beförderungsleistung nach Güterabteilungen und Verkehrsträgern 2025 (table)">[Destatis 2026c]</a></sup><sup class="oil-ref tb-ref"><a href="#r-down" title="Own calculation or estimate, with the assumptions named in the text">[Own calculation]</a></sup>. It is so cheap that a longer trip would cost more than the stones. Food is the opposite: 311 million tonnes, but 49 billion tonne-kilometres, the largest group of all. The railway carries metals (49 million tonnes), oil products (45), ores and stones (47), and above all boxes whose content it does not record, 95 million tonnes and 43 % of its tonne-kilometres<sup class="oil-ref tb-ref"><a href="#r-dtons" title="Beförderungsmengen nach Güterabteilungen und Verkehrsträgern 2025 (table)">[Destatis 2026b]</a></sup><sup class="oil-ref tb-ref"><a href="#r-dtkm" title="Beförderungsleistung nach Güterabteilungen und Verkehrsträgern 2025 (table)">[Destatis 2026c]</a></sup>.
 
-Which companies stand at the two ends of these trips, and what they trade with each other, is the subject of the sister article on [German industry](/blog/2026/german-industry/).
-{: .da-note}
-
 The numbers say what moves. The next section follows six things on their way.
 {: .da-bridge}
 
@@ -1275,7 +1273,7 @@ If you want to test one idea from this article yourself, look at the next freigh
 - **The models** (train graph, wear, costs, ship at Kaub) are simple calculations with the assumptions written under each figure. They show how things depend on each other, and they are no use for planning a real line or a real trip.
 - **The maps** are simplified from OpenStreetMap, which volunteers draw. Two tracks appear as one line, and points stand at the town.
 
-**Read on.** Who makes the goods, and who owns the companies, is in [the post on German industry](/blog/2026/german-industry/). Where the current in the overhead wire begins is in [the post on power plants](/blog/2026/power-plants/).
+**Read on.** Where the current in the overhead wire begins is in [the post on power plants](/blog/2026/power-plants/).
 
 <h2 id="sources" data-rail="Sources"><span class="num">54</span>Sources</h2>
 

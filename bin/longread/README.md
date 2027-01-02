@@ -1,7 +1,10 @@
 # Long reads from one kit (31 Dec 2026)
 
-Four posts share this folder, `assets/js/lr/` and `_sass/_lr.scss`: `power-plants` (x = plants), `radio-spectrum` (radio), `german-industry` (industry) and
-`german-transport` (transport). Each post has its own palette (set per post in `_sass/_lr.scss`), never the colours of another one.
+Three posts share this folder, `assets/js/lr/` and `_sass/_lr.scss`: `power-plants` (x = plants), `radio-spectrum` (radio) and
+`german-transport` (transport); `german-industry` was the fourth and left the blog on 1 January 2027. Each post has its own palette (set per post in `_sass/_lr.scss` and `kit.js`), never the colours of another one.
+
+The phone network belongs into the radio post (Niklas, 1 January 2027: "should be one report … one is just a subsection of the other"): parts `25_air.md`, `30_phone.md`, `35_masts.md`. It was a post of its own for
+an evening; `nginx.conf` forwards that address. `updated:` in `posts.yml` adds "extended …" to the byline.
 
 | Step | Command |
 |---|---|
@@ -12,8 +15,7 @@ Four posts share this folder, `assets/js/lr/` and `_sass/_lr.scss`: `power-plant
 | Publish | `python3 bin/longread/assemble.py <x> --publish` writes `_posts/` and `_data/<x>_article/refs.yml`; never edit those by hand |
 
 `BRIEF.md` is what every writer was told, `CHECK.md` what every fact checker was told, `posts.yml` holds titles and tags, `geo.py` makes the base maps,
-`css.sh` compiles the style without Jekyll. The graph of German industry is merged by `bin/industry_article/merge.sh` (format: `GRAPH.md`), then laid out by
-`05_layout.py`; run both after any change to a `graph/*.csv`.
+`css.sh` compiles the style without Jekyll.
 
 Traps: nginx serves `.mjs` as a download, so modules end in `.js` (found only on the live site); figures import one another without a version, so nginx sends
 `no-cache` for `/assets/js/lr/`; a section id must not be a word a library uses as a global (`exports` broke the page); a table line with two dollar signs becomes maths.

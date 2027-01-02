@@ -17,6 +17,7 @@ SRC = {
  'dcf': ['PTB, DCF77', 'https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-442/dissemination-of-legal-time/dcf77/dcf77-transmitting-facilities.html'],
  'lw': ['Wikipedia, Longwave', 'https://en.wikipedia.org/wiki/Longwave'],
  'mw': ['Wikipedia, Medium wave', 'https://en.wikipedia.org/wiki/Medium_wave'],
+ 'uwb': ['Wikipedia, Ultra-wideband', 'https://en.wikipedia.org/wiki/Ultra-wideband'],
  'nfc': ['Wikipedia, NFC', 'https://en.wikipedia.org/wiki/Near-field_communication'],
  'ft8': ['Wikipedia, FT8', 'https://en.wikipedia.org/wiki/FT8'],
  'sky': ['Wikipedia, Skywave', 'https://en.wikipedia.org/wiki/Skywave'],
@@ -130,6 +131,7 @@ b('w5','Wi-Fi 5 GHz','shf','free',[[5150*M,5350*M],[5470*M,5725*M]],'10 to 30 m 
 b('wxr','Weather radar','shf','nav',[[5600*M,5650*M]],'150 to 180 km','In sight, raindrops send an echo','Short pulses','About 1 MHz','German Weather Service: 17 sites cover the country','State','fp dwd','It shares these 50 MHz with Wi-Fi, which has to give way.')
 b('toll','Road toll and car to car','shf','nav',[[5795*M,5815*M],[5855*M,5925*M]],'10 m (toll) to 500 m (cars)','In sight','OFDM between cars','10 MHz channels','Toll gates; warnings between vehicles, traffic lights and trams','General permission','fp')
 b('w6','Wi-Fi 6 GHz','shf','free',[[5945*M,6425*M]],'5 to 20 m indoors','In sight; hardly through walls','OFDM, up to 4,096 states','Up to 320 MHz, several Gbit/s','Wi-Fi 6E and 7; 200 mW indoors only',FREE,'fp w7','For the band above, 6425 to 7125 MHz, Europe\'s advisers want mobile to come first from 6585 MHz up.')
+b('uwb','Ultra-wideband','shf','free',[[6240*M,6739*M],[7738*M,8237*M]],'A room to a few houses','In sight; short pulses, so the way is measured in time','Pulses of a billionth of a second','500 MHz wide; little data, exact timing','Phones that find a tag, car keys, doors',FREE,'fp uwb','Made for measuring distance: 30 cm are one billionth of a second. The two pieces are channels 5 and 9, the usual ones in phones.')
 b('link','Microwave links','shf','net',[[5925*M,8500*M],[17.7*G,19.7*G],[22*G,23.6*G],[37*G,39.5*G]],'1 to 60 km','A thin beam in sight; rain weakens it','Amplitude and phase steps, up to 4,096 states','7 to 224 MHz, up to some Gbit/s','Dishes on masts that tie mobile sites to the network','Licence per link','fp')
 b('xband','Military and earth-observing radar','shf','nav',[[8500*M,10*G]],'10 to 800 km','In sight, echo comes back','Pulses and sweeps','Up to 600 MHz','Armed forces, radar satellites, runway radar; wind farms use it to switch their lights','State','fp')
 b('tvsat','Satellite television','shf','cast',[[10.7*G,12.75*G]],'36,000 km from orbit','In sight of a fixed point in the south; heavy rain disturbs','Phase steps','27 to 36 MHz, near 40 Mbit/s','Astra at 19.2 degrees east and others, into a dish of 60 cm','Broadcast and satellite licence','fp ku')

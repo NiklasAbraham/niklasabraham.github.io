@@ -12,7 +12,7 @@
 
 **5. Sharing is the real invention.** Four methods return everywhere: different frequencies, different times, different codes, different places. Mobile networks have a conductor who hands out the turns. Wi-Fi has only good manners, and Bluetooth jumps out of the way.
 
-**6. A mobile network is mostly not mobile.** The air is the first stretch, up to the next mast. More capacity usually means more masts and smaller cells, because the same frequency can then be used more often. That is how a stadium works.
+**6. A mobile network is mostly not mobile.** The air is the first stretch, up to the next mast. More capacity usually means more masts and smaller cells, because the same frequency can then be used more often. That is how a stadium works. Behind the masts a few computers keep the list of who is where. A broken mast silences a village, a broken list silences a country.
 
 **7. A satellite cannot escape distance.** From 36,000 kilometres it sees about 40 per cent of the Earth, stands still in the sky and answers late. From 500 kilometres it answers quickly, but is gone after a few minutes, so that thousands are needed.
 
@@ -33,7 +33,11 @@
 Some of the numbers in this article are firm: the speed of light, the frequencies in the law, the size of a time slot. Others are not, and they should be read with care.
 
 - **Signal strength and range** depend on walls, weather, antennas and neighbours. The calculators here use free space or simple textbook rules. A real flat is worse, and never the same twice.
+- **The reach of each mobile band** is calculated with the same power per megahertz everywhere and no free view of the mast. Real 5G masts give the high band more power and aimed beams. The order of the bands is firm, the metres are not.
 - **The number of calls in a stadium** is an estimate for one operator with many sectors and the best conditions. The answer changes with the spectrum, the phones and the way people sit.
+- **The steps of a phone call** add up to a measured total. How the seconds divide between the single steps is my estimate.
+- **The map of the phone masts** shows what volunteers have drawn, about one certified place in five, and some regions far better than others. It is good for patterns and bad for counting.
+- **The mast planner** knows the hills and nothing of trees and houses. Checked against the real network it is right about the good places and much too kind to the bad ones.
 - **The simulated Wi-Fi and Bluetooth** follow the published rules in a simplified form. Real devices send transmissions of different length and adapt all the time.
 - **The times on the way to America** are typical values for each step. Only the total between Frankfurt and New York is measured, by one service, on one day.
 - **The map of the broadcasting sites** is a selection. It comes from tables that volunteers maintain, since the regulator's own data are not public. **The map of the sea cables** is far from complete, and its routes are approximate.

@@ -11,23 +11,14 @@ plants:
 radio:
   slug: radio-spectrum
   date: 2026-12-31
+  updated: 2027-01-01
   title: "Everything in the air: the radio spectrum, phone networks, Wi-Fi, GPS and satellites"
   h1: "Everything in the air"
-  description: "How radio works from the wave to the phone call: the whole spectrum band by band, how a voice becomes bits and a wave, how a mast serves thousands of people at once, how GPS finds a place, how satellite phones and Starlink work, and what Wi-Fi, Bluetooth, radio, television and radar do in between"
+  description: "How radio works from the wave to the phone call: the whole spectrum band by band, how a voice becomes bits and a wave, which slices your phone lives on and who paid for them, what happens in the network during a call, where the masts stand and how one serves thousands of people at once, how GPS finds a place, how satellite phones and Starlink work, and what Wi-Fi, Bluetooth, radio, television and radar do in between"
   tags: [radio, mobile networks, satellites, GPS, Wi-Fi, physics]
   brand: "Everything in the air"
   sub: "the spectrum, phones, Wi-Fi, GPS and satellites · a long read"
   eyebrow: "the whole spectrum, step-by-step figures and models"
-industry:
-  slug: german-industry
-  date: 2026-12-31
-  title: "Germany's industry as one graph: who owns, makes, founds and trades"
-  h1: "Germany's industry as one graph"
-  description: "The German economy as a knowledge graph: groups, their owners and families, subsidiaries and plants, twenty years of start-ups, and the flows of goods between the states. With the whole graph to explore, maps and the open data behind it"
-  tags: [Germany, industry, companies, startups, knowledge graph, data]
-  brand: "Germany's industry as one graph"
-  sub: "owners, plants, start-ups and trade · a long read"
-  eyebrow: "a knowledge graph to explore, maps and data"
 transport:
   slug: german-transport
   date: 2026-12-31

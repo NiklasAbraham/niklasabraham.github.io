@@ -1,4 +1,4 @@
-// Part 20 of the radio post: explorer of the whole spectrum (default), walk, mobile, auction, why. Data: assets/radio-article/bands.json, mobile.json, auctions.json
+// Part 20 of the radio post: walk, mobile, auction, why. The chart of the whole spectrum is wall.js. Data: assets/radio-article/bands.json, mobile.json, auctions.json
 const C0 = 299792458, L = Math.log10;
 const sig = (v, n = 4) => +v.toPrecision(n);
 export const hz = (f, n = 7) => (f >= 1e18 ? sig(f / 1e18, Math.min(n, 4)) + ' EHz' : f >= 1e15 ? sig(f / 1e15, Math.min(n, 4)) + ' PHz' : f >= 1e12 ? sig(f / 1e12, Math.min(n, 4)) + ' THz' : f >= 1e9 ? sig(f / 1e9, n) + ' GHz' : f >= 1e6 ? sig(f / 1e6, n) + ' MHz' : f >= 1e3 ? sig(f / 1e3, n) + ' kHz' : sig(f, n) + ' Hz');
@@ -6,62 +6,6 @@ const len = (m) => (m >= 1e3 ? sig(m / 1e3, 3).toLocaleString('en-GB') + ' km' :
 const range = ([a, b]) => { const A = hz(a).split(' '), B = hz(b).split(' '); return A[1] === B[1] ? `${A[0]} to ${B[0]} ${B[1]}` : `${hz(a)} to ${hz(b)}`; };
 const CATS = [['net', 'Talk and networks'], ['cast', 'Broadcast'], ['free', 'Free for everybody'], ['nav', 'Navigation, radar, time'], ['sci', 'Listening, heat, light']];
 const colours = (c, K) => ({ net: c.a, cast: c.b, free: c.d, nav: c.ink, sci: K.mix(c.mut, '#ffffff', 0.35) });
-
-export default async function (el, K) {
-  const { c, s, h, txt } = K, D = await K.json('bands.json'), col = colours(c, K), by = Object.fromEntries(D.bands.map((b) => [b.id, b]));
-  const ALL = [L(3), L(3e19)], view = [...ALL]; let sel = 'fm', W = 0, show = new Set(CATS.map((q) => q[0])), fam = 'all', raf = 0;
-  const famSeg = h('div', { class: 'lr-seg', style: { flexWrap: 'wrap' }, role: 'group', 'aria-label': 'Part of the spectrum' });
-  const btn = (id, l) => h('button', { type: 'button', 'data-f': id, onclick: () => goFam(id) }, l);
-  famSeg.append(btn('all', 'Everything'), btn('radio', 'All radio'), ...D.fam.map((f) => btn(f.id, f.r)));
-  const box = h('div', { style: { position: 'relative', margin: '10px 0 0' } }), card = h('div', { 'aria-live': 'polite', style: { borderTop: `1px solid ${c.line}`, marginTop: '10px', paddingTop: '12px' } });
-  const cats = K.chips(CATS.map(([k, l]) => [k, l, col[k]]), (S) => { show = S; draw(); });
-  const pick = K.select([...D.bands].map((b) => [b.id, `${hz(b.f[0][0], 4)}  ${b.n}`]), (v) => choose(v, true), { label: 'Find a use', value: sel });
-  pick.style.maxWidth = '100%';
-  const zoomBy = (k, m = (view[0] + view[1]) / 2) => { const a = m - (m - view[0]) * k, b = m + (view[1] - m) * k; to(a, b); setFam(''); };
-  el.append(famSeg, box, K.row(K.button('Zoom in', () => zoomBy(0.55)), K.button('Zoom out', () => zoomBy(1.8)), K.button('Move left', () => shift(-0.35)), K.button('Move right', () => shift(0.35))), cats, K.row(h('span', {}, 'Find a use'), pick), card);
-  function setFam(id) { fam = id; [...famSeg.children].forEach((b) => { b.classList.toggle('on', b.dataset.f === id); b.setAttribute('aria-pressed', b.dataset.f === id); }); }
-  const shift = (q) => { const w = view[1] - view[0]; to(view[0] + q * w, view[1] + q * w); setFam(''); };
-  function clamp(a, b) { let w = Math.min(ALL[1] - ALL[0], Math.max(0.004, b - a)), m = (a + b) / 2; a = m - w / 2; b = m + w / 2; if (a < ALL[0]) { a = ALL[0]; b = a + w; } if (b > ALL[1]) { b = ALL[1]; a = b - w; } return [a, b]; }
-  function to(a, b, slow = true) { [a, b] = clamp(a, b); cancelAnimationFrame(raf); const p = [...view]; if (!slow || K.still()) { view[0] = a; view[1] = b; draw(); return; } const t0 = performance.now(), st = (t) => { const q = Math.min(1, (t - t0) / 420), e = q * q * (3 - 2 * q); view[0] = p[0] + (a - p[0]) * e; view[1] = p[1] + (b - p[1]) * e; draw(); if (q < 1) raf = requestAnimationFrame(st); }; raf = requestAnimationFrame(st); }
-  function goFam(id, slow) { setFam(id); if (id === 'all') return to(...ALL, slow); if (id === 'radio') return to(L(3), L(3e11), slow); const f = D.fam.find((x) => x.id === id).f; to(L(f[0]) - 0.02, L(f[1]) + 0.02, slow); const x = by[sel]; if (x.fam !== id) choose((D.bands.find((q) => q.fam === id && q.star) || D.bands.find((q) => q.fam === id)).id); }
-  function choose(id, jump) { sel = id; const b = by[id]; pick.value = id; if (jump) { goFam(b.fam); } detail(); draw(); }
-  function ticks() { const a = view[0], b = view[1], w = b - a, o = []; const px = W / w; if (w > 0.9) { const st = px < 26 ? 3 : px < 60 ? 2 : 1; for (let e = Math.ceil(a / st) * st; e <= b; e += st) o.push(10 ** e); if (px > 230) for (let e = Math.floor(a); e <= b; e++) for (const m of [2, 5]) { const v = m * 10 ** e; if (L(v) >= a && L(v) <= b) o.push(v); } } else o.push(...K.nice(10 ** a, 10 ** b, Math.max(3, W / 130)).filter((v) => L(v) >= a && L(v) <= b)); return o; }
-  function draw() {
-    if (!W) return; const x = (f) => ((L(f) - view[0]) / (view[1] - view[0])) * W, narrow = W < 560, LH = narrow ? 23 : 22, fs = narrow ? 11.5 : 12.5, max = narrow ? 15 : 19, top = 26;
-    const vis = D.bands.filter((b) => show.has(b.cat) && b.f.some(([p, q]) => x(q) > 0 && x(p) < W)).sort((p, q) => p.f[0][0] - q.f[0][0]);
-    const place = (lab) => { const lanes = [], out = []; for (const b of vis) { const seg = b.f.map(([p, q]) => [x(p), Math.max(x(p) + 5, x(q))]).filter(([p, q]) => q > 0 && p < W).map(([p, q]) => [Math.max(0, p), Math.min(W, q)]), l = lab(b), tw = l ? b.s.length * fs * 0.56 + 8 : 0, a = seg[0][0], z = seg[seg.length - 1][1], inside = seg.length === 1 && z - a > tw + 6, left = !inside && z + tw > W, gi = left && a - tw < 0 ? seg.findIndex((q, j) => seg[j + 1] && seg[j + 1][0] - q[1] > tw + 8) : -1, gap = gi >= 0 ? seg[gi][1] + 6 : 0, a1 = left && l && !gap ? a - tw : a, z1 = inside || left ? z : z + tw; let k = lanes.findIndex((e) => e < a1 - 3); if (k < 0) { k = lanes.length; lanes.push(-1e9); } lanes[k] = z1; out.push({ b, seg, l, k, inside, left: left && !gap, gap, a, z }); } return { out, n: lanes.length }; };
-    let P = place(() => true); if (P.n > max) P = place((b) => b.star || b.id === sel); if (P.n > max + 6) P = place((b) => b.id === sel);
-    const n = Math.max(P.n, narrow ? 9 : 10), H = top + n * LH + 46, B = top + n * LH + 4, sv = s('svg', { viewBox: `0 0 ${W} ${H}`, width: '100%', style: 'display:block;touch-action:pan-y;user-select:none', role: 'img', 'aria-label': 'Radio spectrum on a logarithmic axis, with every use as a bar' });
-    D.fam.forEach((f, i) => { const a = Math.max(0, x(f.f[0])), b = Math.min(W, x(f.f[1])); if (b <= a) return; const nm = ['ELF-VLF', 'LF', 'MF', 'HF', 'VHF', 'UHF', 'UHF', 'SHF', 'EHF', 'light'][i], long = f.n; sv.append(s('rect', { x: a, y: 0, width: b - a, height: B, fill: i % 2 ? c.soft : c.paper })); if (b - a > 26) sv.append(txt((a + b) / 2, 12, b - a > long.length * 7.4 ? long : nm, { a: 'middle', size: fs, w: 600, c: c.mut })); });
-    let lastT = -99; ticks().sort((p, q) => p - q).forEach((f) => { const p = x(f); sv.append(s('line', { x1: p, x2: p, y1: 22, y2: B, stroke: c.line, 'stroke-width': 1 })); const t = hz(f, 6), tw = t.length * 3.6; if (p - tw < lastT + 5 || p - tw < 0 || p + tw > W) return; lastT = p + tw; sv.append(txt(p, B + 13, t, { a: 'middle', size: 12, c: c.ink }), txt(p, B + 31, len(C0 / f), { a: 'middle', size: 11.5, c: c.mut })); });
-    P.out.forEach((o) => { const y = top + o.k * LH, on = o.b.id === sel, cc = col[o.b.cat],  g = s('g', { style: 'cursor:pointer', tabindex: 0, role: 'button', 'aria-label': o.b.n, onclick: () => choose(o.b.id), onkeydown: (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(o.b.id); } } }), tw = o.l && !o.gap ? o.b.s.length * fs * 0.56 + 8 : 0;
-      g.append(s('rect', { x: o.left && o.l ? o.a - tw : o.a - 2, y: y - 1, width: o.z - o.a + tw + 4, height: LH, fill: on ? K.mix(cc, '#ffffff', 0.84) : 'transparent', rx: 4 }));
-      if (o.seg.length > 1) g.append(s('line', { x1: o.a, x2: o.z, y1: y + LH / 2 - 1, y2: y + LH / 2 - 1, stroke: cc, 'stroke-width': 1, 'stroke-opacity': 0.5 }));
-      o.seg.forEach(([p, q]) => g.append(s('rect', { x: p, y: y + 2, width: q - p, height: LH - 6, rx: 2.5, fill: cc, stroke: on ? c.ink : 'none', 'stroke-width': 1.6 })));
-      if (o.l) g.append(o.gap ? txt(o.gap, y + LH / 2 - 0.5, o.b.s, { size: fs, w: on ? 700 : 500, halo: true }) : o.inside ? txt(o.a + 6, y + LH / 2 - 0.5, o.b.s, { size: fs, w: 600, c: o.b.cat === 'sci' ? c.ink : '#ffffff' }) : txt(o.left ? o.a - 5 : o.z + 5, y + LH / 2 - 0.5, o.b.s, { size: fs, w: on ? 700 : 500, a: o.left ? 'end' : 'start' }));
-      else K.tip(g, o.b.n + '\n' + range(o.b.f[0])); sv.append(g); });
-    box.style.minHeight = H + 'px'; box.replaceChildren(sv); hook(sv);
-  }
-  // drag to pan, pinch or ctrl+wheel to zoom; listeners sit on the box so that redraws do not lose them
-  let hooked = false; const ps = new Map(); let d0 = 0, moved = 0;
-  function hook() { if (hooked) return; hooked = true;
-    const at = (e) => view[0] + ((e.clientX - box.getBoundingClientRect().left) / W) * (view[1] - view[0]);
-    box.addEventListener('wheel', (e) => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); const m = at(e), k = Math.exp(Math.max(-0.3, Math.min(0.3, e.deltaY * 0.01))); to(m - (m - view[0]) * k, m + (view[1] - m) * k, false); setFam(''); }, { passive: false });
-    box.addEventListener('pointerdown', (e) => { ps.set(e.pointerId, e.clientX); moved = 0; d0 = 0; });
-    addEventListener('pointermove', (e) => { if (!ps.has(e.pointerId)) return; const p = ps.get(e.pointerId), dx = e.clientX - p; if (ps.size === 2) { ps.set(e.pointerId, e.clientX); const [a, b] = [...ps.values()], d = Math.abs(a - b); if (d0 > 10 && d > 10) { const m = view[0] + (((a + b) / 2 - box.getBoundingClientRect().left) / W) * (view[1] - view[0]), k = d0 / d; to(m - (m - view[0]) * k, m + (view[1] - m) * k, false); } d0 = d; moved = 9; return; } moved += Math.abs(dx); if (moved < 5) return; ps.set(e.pointerId, e.clientX); const q = (-dx / W) * (view[1] - view[0]); to(view[0] + q, view[1] + q, false); setFam(''); });
-    for (const ev of ['pointerup', 'pointercancel']) addEventListener(ev, (e) => { ps.delete(e.pointerId); d0 = 0; });
-    box.addEventListener('click', (e) => { if (moved > 6) { e.stopPropagation(); e.preventDefault(); } }, true);
-  }
-  function detail() {
-    const b = by[sel], i = D.bands.indexOf(b), lo = b.f[0][0], hi = b.f[b.f.length - 1][1], wl = hi / lo < 1.06 ? len(C0 / Math.sqrt(lo * hi)) : `${len(C0 / lo)} to ${len(C0 / hi)}`;
-    const rows = [['Frequencies', b.f.map((q) => (q[1] / q[0] < 1.03 && q[1] - q[0] < 2e3 ? hz((q[0] + q[1]) / 2, 5) : range(q))).join(' · ')], ['Wavelength', wl], ['Reach', b.reach], ['How it travels', b.path], ['How the message is put on', b.code], ['Width and data rate', b.bw], ['Who sends', b.who], ['Permission', b.lic]];
-    card.replaceChildren(h('div', { style: { display: 'flex', gap: '10px', alignItems: 'baseline', justifyContent: 'space-between', flexWrap: 'wrap' } }, h('b', { style: { fontSize: '19px', color: c.ink } }, h('i', { style: { display: 'inline-block', width: '12px', height: '12px', borderRadius: '3px', background: col[b.cat], marginRight: '8px' } }), b.n), h('span', { style: { display: 'flex', gap: '6px' } }, K.button('Previous', () => choose(D.bands[(i - 1 + D.bands.length) % D.bands.length].id, true)), K.button('Next', () => choose(D.bands[(i + 1) % D.bands.length].id, true)))),
-      h('dl', { style: { display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))', gap: '10px 22px', margin: '12px 0 0' } }, rows.map(([t, d]) => h('div', {}, h('dt', { style: { fontSize: '12.5px', color: c.mut, fontWeight: 500 } }, t), h('dd', { style: { margin: '1px 0 0', fontSize: '14.5px', lineHeight: 1.4, color: c.ink } }, d)))),
-      b.note ? h('p', { style: { margin: '12px 0 0', fontSize: '14.5px', color: c.ink, background: c.soft, padding: '8px 12px', borderRadius: '6px' } }, b.note) : null || '',
-      b.src.length ? h('p', { style: { margin: '10px 0 0', fontSize: '12.5px', color: c.mut } }, 'Source: ', b.src.map((q, j) => [j ? ', ' : '', h('a', { href: D.src[q][1], target: '_blank', rel: 'noopener' }, D.src[q][0])])) : '');
-  }
-  setFam('all'); detail(); K.fit(box, (w) => { const first = !W; W = w; if (first && w < 560) { goFam('vhf', false); } else draw(); });
-}
 
 // ten steps, one per family: the way to the receiver, the size of the antenna, and who lives there
 export async function walk(el, K) {

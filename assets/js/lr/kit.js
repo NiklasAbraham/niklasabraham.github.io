@@ -1,9 +1,8 @@
-// The kit of the long reads of 31 December 2026 (plants, radio, industry, transport). No dependencies. Rules: bin/longread/BRIEF.md
+// The kit of the long reads of 31 December 2026 (plants, radio, transport). No dependencies. Rules: bin/longread/BRIEF.md
 // lr.js mounts every <figure data-lr="module[:export]">: it calls the export with (stage element, K).
 const POST = {
   plants: { ink: '#22303a', a: '#c4511d', b: '#1d7d8c', d: '#c99a2e', mut: '#5f6d76', line: '#d9dedf', soft: '#f6f3ef', paper: '#ffffff' },
   radio: { ink: '#211d47', a: '#5a3fc8', b: '#d6457a', d: '#1f8f8a', mut: '#676483', line: '#dddbea', soft: '#f5f4fb', paper: '#ffffff' },
-  industry: { ink: '#12332b', a: '#0e7c5b', b: '#d08a14', d: '#3b6fb5', mut: '#5b7069', line: '#d8e2de', soft: '#f2f7f4', paper: '#ffffff' },
   transport: { ink: '#2b2226', a: '#b3202c', b: '#2a6fa8', d: '#d9a21b', mut: '#726669', line: '#e3dcdd', soft: '#f8f5f4', paper: '#ffffff' },
 };
 const SVG = 'http://www.w3.org/2000/svg', SANS = "Inter,'Hanken Grotesk',system-ui,sans-serif", MONO = "'JetBrains Mono',ui-monospace,Menlo,monospace";
@@ -20,8 +19,10 @@ const heat = (T) => { let i = 1; while (i < RAMP.length - 1 && RAMP[i][0] < T) i
 const nice = (a, b, n = 5) => { const r = (b - a) / n || 1, p = 10 ** Math.floor(Math.log10(r)), q = [1, 2, 2.5, 5, 10].map((m) => m * p).find((v) => v >= r * 0.999), o = []; for (let v = Math.ceil(a / q - 1e-9) * q; v <= b + q * 1e-6; v += q) o.push(+v.toPrecision(12)); return o; };
 export const fmt = (v, d) => v.toLocaleString('en-GB', d === undefined ? { maximumFractionDigits: Math.abs(v) < 10 ? 2 : Math.abs(v) < 100 ? 1 : 0 } : { minimumFractionDigits: d, maximumFractionDigits: d });
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-let tipBox;
-const showTip = (ev, t) => { if (!tipBox) { tipBox = h('div', { class: 'lr-tip' }); document.body.append(tipBox); } tipBox.replaceChildren(...String(t).split('\n').map((x, i) => h(i ? 'div' : 'b', {}, x))); tipBox.hidden = false; const r = tipBox.getBoundingClientRect(); tipBox.style.left = Math.max(8, Math.min(innerWidth - r.width - 8, ev.clientX + 12)) + 'px'; tipBox.style.top = Math.max(8, ev.clientY - r.height - 12) + 'px'; };
+let tipBox, tipText = '', tipW = 0, tipH = 0, tipAt = 0, tipEv;
+// The box is filled and measured only when its words change; moving it is a transform, once per frame.
+const placeTip = () => { tipAt = 0; if (!tipBox || tipBox.hidden) return; tipBox.style.transform = `translate(${Math.max(8, Math.min(innerWidth - tipW - 8, tipEv.clientX + 12))}px,${Math.max(8, tipEv.clientY - tipH - 12)}px)`; };
+const showTip = (ev, t) => { tipEv = ev; t = String(t); if (!tipBox) { tipBox = h('div', { class: 'lr-tip', style: 'left:0;top:0' }); document.body.append(tipBox); } if (t !== tipText || tipBox.hidden) { tipText = t; tipBox.replaceChildren(...t.split('\n').map((x, i) => h(i ? 'div' : 'b', {}, x))); tipBox.hidden = false; const r = tipBox.getBoundingClientRect(); tipW = r.width; tipH = r.height; } tipAt ||= requestAnimationFrame(placeTip); };
 const hideTip = () => { if (tipBox) tipBox.hidden = true; };
 /** Tooltip on a node: text (first line bold) or a function giving it. */
 export const tip = (n, t) => { const f = (e) => showTip(e, typeof t === 'function' ? t(e) : t); n.addEventListener('pointermove', f); n.addEventListener('pointerdown', f); n.addEventListener('pointerleave', hideTip); return n; };

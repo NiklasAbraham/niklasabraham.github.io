@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Joins bin/<x>_article/prose/*.md into the post (x = plants, radio, industry, transport). Edit the prose, never the post.
+"""Joins bin/<x>_article/prose/*.md into the post (x = plants, radio, transport). Edit the prose, never the post.
   assemble.py <x>              draft: bin/<x>_article/cache/post.md      assemble.py <x> --publish   -> _posts/ and _data/<x>_article/refs.yml
   assemble.py <x> --only 20    checks these parts alone"""
 import html, re, sys, yaml
@@ -38,7 +38,7 @@ def fig(m):
         st = ""
     if i in ids and i: err.append("double id " + i)
     ids.add(i); stage = f'<div class="lr-stage"' + (f' style="min-height:{a.get("h", "420")}px"' if lr else "") + f">{st}</div>"
-    return f'<figure class="lr-fig" id="{i}"{lr} markdown="0"><header><span class="lr-title">{a.get("title", "")}</span><span class="lr-kind">{a.get("kind", "")}</span></header>{stage}<figcaption>{a.get("caption", "")}</figcaption></figure>'
+    return f'<figure class="lr-fig{" lr-full" if a.get("full") else ""}" id="{i}"{lr} markdown="0"><header><span class="lr-title">{a.get("title", "")}</span><span class="lr-kind">{a.get("kind", "")}</span></header>{stage}<figcaption>{a.get("caption", "")}</figcaption></figure>'
 for ln in re.findall(r"^@@(?:FIG|IMG).*$", body, re.M):
     if not ln.rstrip().endswith("@@"): err.append("figure line without closing @@ or broken over lines: " + ln[:70])
 body = re.sub(r"^@@(FIG|IMG) (.*?)@@\s*$", fig, body, flags=re.M)
@@ -82,6 +82,7 @@ b, s2 = len(re.findall(r"da-bridge", body)), n
 if b < n - 3: warn.append(f"{n} sections, {b} bridges")
 for m in re.findall(r"\$\$.+?\$\$", body, re.S): ("|" in m) and err.append("| inside a formula: " + m[:50])
 if re.search(r"(?<!\$)\$(?!\$)[^$\n]{1,40}(?<!\$)\$(?!\$)", re.sub(r"\$\$.+?\$\$", "", body, flags=re.S)): warn.append("single $ … $ is not rendered as maths")
+D = lambda d: f"{d.day} {d:%B %Y}"; day = D(C['date']) + (f", extended {D(C['updated'])}" if 'updated' in C else "")
 q = lambda s: '"' + s.replace('"', "'") + '"'
 out = f"""---
 layout: default
@@ -92,13 +93,14 @@ tags: [{', '.join(C['tags'])}]
 image: /assets/blog-thumbs/{C['slug']}.webp
 categories: [long-read]
 read_time: {read}
+body_class: lr-page lr-page-{x}
 ---
 <article class="da en stl lr lr-{x}" markdown="1" data-stations="off" data-rail="parts" data-lr-post="{x}" data-brand="{C['brand']}" data-brand-sub="{C['sub']}" data-contact="https://www.linkedin.com/in/niklas-abraham-05983b247">
 
 <p class="da-eyebrow">Blog · Long read · {C['eyebrow']}</p>
 <h1 class="da-title">{C['h1']}</h1>
 <p class="da-lede" markdown="1">{lede}</p>
-<p class="da-meta">Written by an AI, published by Niklas Abraham · 31 December 2026 · about {read} minutes · {figs} figures, {inter} of them to play with · {len(used)} sources</p>
+<p class="da-meta">Written by an AI, published by Niklas Abraham · {day} · about {read} minutes · {figs} figures, {inter} of them to play with · {len(used)} sources</p>
 
 <div class="da-note ai-note" markdown="1">
 **This article was written by an AI.** Claude, an AI model from Anthropic, did the research, the writing and the code, and Niklas Abraham published it. Statements carry a tag that leads to their source. The drawings and simulators are simplified models, and the text says so where it matters. There may be mistakes, so check what you rely on at the source. If you find one, [message Niklas on LinkedIn](https://www.linkedin.com/in/niklas-abraham-05983b247).

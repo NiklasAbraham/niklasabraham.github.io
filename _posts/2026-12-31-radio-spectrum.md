@@ -1,27 +1,28 @@
 ---
 layout: default
 title: "Everything in the air: the radio spectrum, phone networks, Wi-Fi, GPS and satellites"
-description: "How radio works from the wave to the phone call: the whole spectrum band by band, how a voice becomes bits and a wave, how a mast serves thousands of people at once, how GPS finds a place, how satellite phones and Starlink work, and what Wi-Fi, Bluetooth, radio, television and radar do in between"
+description: "How radio works from the wave to the phone call: the whole spectrum band by band, how a voice becomes bits and a wave, which slices your phone lives on and who paid for them, what happens in the network during a call, where the masts stand and how one serves thousands of people at once, how GPS finds a place, how satellite phones and Starlink work, and what Wi-Fi, Bluetooth, radio, television and radar do in between"
 date: 2026-12-31
 tags: [radio, mobile networks, satellites, GPS, Wi-Fi, physics]
 image: /assets/blog-thumbs/radio-spectrum.webp
 categories: [long-read]
-read_time: 190
+read_time: 285
+body_class: lr-page lr-page-radio
 ---
 <article class="da en stl lr lr-radio" markdown="1" data-stations="off" data-rail="parts" data-lr-post="radio" data-brand="Everything in the air" data-brand-sub="the spectrum, phones, Wi-Fi, GPS and satellites · a long read" data-contact="https://www.linkedin.com/in/niklas-abraham-05983b247">
 
 <p class="da-eyebrow">Blog · Long read · the whole spectrum, step-by-step figures and models</p>
 <h1 class="da-title">Everything in the air</h1>
-<p class="da-lede" markdown="1">The room you are sitting in is full of messages. Radio stations, the calls of the neighbours, the position signals of satellites, a weather radar, the headphones of somebody on the other side of the wall: all of it passes through you at this moment, at the speed of light and without a sound. A wire of the right length can catch any of it. How a piece of metal makes a wave and how a voice gets onto it, who owns which part of the air, what a phone does between the tap on the green button and the first hello, how tens of thousands of people can call at once from one stadium, how a satellite tells you where you are, how Starlink works, why Wi-Fi gets slow in the evening, why a bank card needs no battery, how a web page crosses the ocean, and what all of this does to the body.</p>
-<p class="da-meta">Written by an AI, published by Niklas Abraham · 31 December 2026 · about 190 minutes · 39 figures, 39 of them to play with · 239 sources</p>
+<p class="da-lede" markdown="1">The room you are sitting in is full of messages. Radio stations, the calls of the neighbours, the position signals of satellites, a weather radar, the headphones of somebody on the other side of the wall: all of it passes through you at this moment, at the speed of light and without a sound. A wire of the right length can catch any of it. How a piece of metal makes a wave and how a voice gets onto it, who owns which part of the air, what a phone does between the tap on the green button and the first hello, where the masts stand and why some valleys have none, how tens of thousands of people can call at once from one stadium, how a satellite tells you where you are, how Starlink works, why Wi-Fi gets slow in the evening, why a bank card needs no battery, how a web page crosses the ocean, and what all of this does to the body.</p>
+<p class="da-meta">Written by an AI, published by Niklas Abraham · 31 December 2026, extended 1 January 2027 · about 285 minutes · 68 figures, 68 of them to play with · 335 sources</p>
 
 <div class="da-note ai-note" markdown="1">
 **This article was written by an AI.** Claude, an AI model from Anthropic, did the research, the writing and the code, and Niklas Abraham published it. Statements carry a tag that leads to their source. The drawings and simulators are simplified models, and the text says so where it matters. There may be mistakes, so check what you rely on at the source. If you find one, [message Niklas on LinkedIn](https://www.linkedin.com/in/niklas-abraham-05983b247).
 </div>
 
-**The question.** How does all this work without wires, and why do the messages not get mixed up? Everything here rests on one single process: an electric charge is shaken in one place, and a little later another charge shakes in another place. A radio station, a mobile phone, a satellite, a car key and a glass fibre differ only in how fast they shake, how strongly, and by which rules they take turns. This article starts with the wave and assumes no knowledge of physics. Then it goes through the air from the lowest frequency to the highest, follows a phone call step by step, climbs up to the satellites, and comes back to the living room, the car and the floor of the sea. Each part can be read on its own.
+**The question.** How does all this work without wires, and why do the messages not get mixed up? Everything here rests on one single process: an electric charge is shaken in one place, and a little later another charge shakes in another place. A radio station, a mobile phone, a satellite, a car key and a glass fibre differ only in how fast they shake, how strongly, and by which rules they take turns. This article starts with the wave and assumes no knowledge of physics. Then it goes through the air from the lowest frequency to the highest, looks at the small share your phone lives on, follows a call through the network and up the mast, climbs on to the satellites, and comes back to the living room, the car and the floor of the sea. Each part can be read on its own.
 
-**The short version.** A changing current in an antenna sends out a wave, and a second antenna turns a tiny piece of it back into a current. What reaches a phone is often less than a millionth of a millionth of a watt, and it is enough. Low frequencies go far and carry little, high ones carry a great deal and stop at the next wall. This one rule explains why a navy talks to its submarines at 23 kilohertz, why FM radio lives at 100 megahertz, and why the fastest mobile bands need many masts. The air has to be shared, so states divide it up and sometimes sell it: in the year 2000 the German state took 50.8 billion euro for a few slices. Inside such a slice computers divide time and frequency into small tiles and deal them out a thousand times a second. The country is cut into cells, and the same frequencies are used again in the next cell but one or even in the next. In a stadium the cells are only as large as a block of seats, and so one operator can carry about 38,000 calls at a time. The mobile network is wireless only for the first stretch, from the phone to the mast. Behind it come glass fibre and computers. Satellites are masts at a great height. On 23 December 2026 there were 17,472 active ones, nearly two thirds of them Starlinks. Those for navigation send nothing but the time and their orbit, and the phone works out its place from the differences, with Einstein's corrections included. At home, Wi-Fi replaces the last few metres of cable, and everybody on the same channel has to take turns. Nearly everything that goes from one continent to another does so as light, through cables as thick as a garden hose. A message from Frankfurt to New York and back takes 86 thousandths of a second, and most of that is simply distance. Radio waves can warm the body. The limits are set well below the point where this begins to matter, and decades of studies have not established any other harm, though not every question is closed.
+**The short version.** A changing current in an antenna sends out a wave, and a second antenna turns a tiny piece of it back into a current. What reaches a phone is often less than a millionth of a millionth of a watt, and it is enough. Low frequencies go far and carry little, high ones carry a great deal and stop at the next wall. This one rule explains why a navy talks to its submarines at 23 kilohertz, why FM radio lives at 100 megahertz, and why the fastest mobile bands need many masts. The air has to be shared, so states divide it up and sometimes sell it: in the year 2000 the German state took 50.8 billion euro for a few slices. Your phone uses about sixteen slices, and all mobile networks together have 940 megahertz, a third of one per cent of the radio spectrum. So they use them again and again. Inside a slice computers divide time and frequency into small tiles and deal them out a thousand times a second. The country is cut into cells, and the same frequencies are used again in the next cell but one or even in the next. In a stadium the cells are only as large as a block of seats, and so one operator can carry about 38,000 calls at a time. The mobile network is wireless only for the first stretch, from the phone to the mast. Behind it come glass fibre and a handful of computer centres that know where every phone is. When those fail, a whole country goes silent, as Canada and Australia found out in 2022 and 2023. Germany has more than 73,000 certified places with antennas. In June 2026, 1.7 per cent of its area had neither 4G nor 5G from anybody, mostly forest behind a hill. Satellites are masts at a great height. On 23 December 2026 there were 17,472 active ones, nearly two thirds of them Starlinks. Those for navigation send nothing but the time and their orbit, and the phone works out its place from the differences, with Einstein's corrections included. At home, Wi-Fi replaces the last few metres of cable, and everybody on the same channel has to take turns. Nearly everything that goes from one continent to another does so as light, through cables as thick as a garden hose. A message from Frankfurt to New York and back takes 86 thousandths of a second, and most of that is simply distance. Radio waves can warm the body. The limits are set well below the point where this begins to matter, and decades of studies have not established any other harm, though not every question is closed.
 
 <nav class="da-toc tb-toc" markdown="0">
 <span class="lbl">Contents</span>
@@ -47,50 +48,73 @@ read_time: 190
 <li value="15"><a href="#spectrum-money">Who owns the mobile bands, and what did they pay?</a></li>
 <li value="16"><a href="#spectrum-free">The free bands: how can it work without an owner?</a></li>
 </ol>
-<span class="grp">Part III · The phone network</span>
+<span class="grp">Part III · Your phone's share of the air</span>
 <ol>
-<li value="17"><a href="#phone">What a phone does when you switch it on</a></li>
-<li value="18"><a href="#call">What happens when you press call</a></li>
-<li value="19"><a href="#tower">What is on the mast</a></li>
-<li value="20"><a href="#cell">Why the country is cut into cells</a></li>
-<li value="21"><a href="#crowd">How can 70,000 people call at once?</a></li>
-<li value="22"><a href="#core">The core, and how the network finds you</a></li>
-<li value="23"><a href="#generations">From 1G to 6G</a></li>
-<li value="24"><a href="#towers-map">Where the masts are, and where they are missing</a></li>
-<li value="25"><a href="#owners">Who owns the masts, who builds the radios</a></li>
-<li value="26"><a href="#world">Energy, and the rest of the world</a></li>
+<li value="17"><a href="#air">Where in the spectrum does your phone live?</a></li>
+<li value="18"><a href="#air-land">Why does a phone need eight bands?</a></li>
+<li value="19"><a href="#air-time">Who had to leave, so that you can phone?</a></li>
+<li value="20"><a href="#air-again">How can 940 megahertz be enough for a whole country?</a></li>
 </ol>
-<span class="grp">Part IV · From space</span>
+<span class="grp">Part IV · The phone network</span>
 <ol>
-<li value="27"><a href="#orbits">Why satellites stay up, and how high</a></li>
-<li value="28"><a href="#satellites-count">How many satellites there are</a></li>
-<li value="29"><a href="#satellite-link">What the distance costs: time and strength</a></li>
-<li value="30"><a href="#gps">How a phone finds out where it is</a></li>
-<li value="31"><a href="#gps-noise">Finding a signal below the noise</a></li>
-<li value="32"><a href="#gps-errors">Einstein, the upper air, and other errors</a></li>
-<li value="33"><a href="#phone-position">Shortcuts in the phone, and trouble in the Baltic</a></li>
-<li value="34"><a href="#satphone">Satellite phones: a mobile network with the masts in orbit</a></li>
-<li value="35"><a href="#starlink">Starlink: internet from a flat dish</a></li>
-<li value="36"><a href="#starlink-rivals">The others: Amazon, OneWeb, Europe, China</a></li>
-<li value="37"><a href="#direct">Straight to an ordinary phone</a></li>
-<li value="38"><a href="#satellite-tv">Satellite television: one spot in the sky</a></li>
-<li value="39"><a href="#ground-stations">Weather, time, and the stations on the ground</a></li>
+<li value="21"><a href="#phone">What is inside the phone that makes it a radio?</a></li>
+<li value="22"><a href="#switch-on">What a phone does when you switch it on</a></li>
+<li value="23"><a href="#call">What happens when you press call</a></li>
+<li value="24"><a href="#voice-data">How your voice travels as data</a></li>
+<li value="25"><a href="#mobile-web">How a web page reaches the phone</a></li>
+<li value="26"><a href="#core">The core: a few computers that know everybody</a></li>
+<li value="27"><a href="#number">How a number finds a person</a></li>
+<li value="28"><a href="#messages">SMS, RCS and the messengers</a></li>
+<li value="29"><a href="#listening">Who can listen, and who knows where you are?</a></li>
+<li value="30"><a href="#generations">From car phones to 6G</a></li>
+<li value="31"><a href="#other-networks">The networks beside the public ones</a></li>
 </ol>
-<span class="grp">Part V · At home, in the car, on the air, and under the sea</span>
+<span class="grp">Part V · The masts</span>
 <ol>
-<li value="40"><a href="#wifi">Wi-Fi: a cable replaced by air</a></li>
-<li value="41"><a href="#bluetooth">Bluetooth: 1,600 jumps a second</a></li>
-<li value="42"><a href="#nfc">Paying with a card that has no battery</a></li>
-<li value="43"><a href="#broadcast">One mast, a million listeners</a></li>
-<li value="44"><a href="#radar">Radar: listening to your own echo</a></li>
-<li value="45"><a href="#cables">How a web page crosses an ocean</a></li>
-<li value="46"><a href="#health">Is it dangerous?</a></li>
+<li value="32"><a href="#tower">What is on the mast</a></li>
+<li value="33"><a href="#kinds">Where an antenna can stand</a></li>
+<li value="34"><a href="#beam">Why the panel is tall, and how it aims</a></li>
+<li value="35"><a href="#cell">Why the country is cut into cells</a></li>
+<li value="36"><a href="#crowd">How can 70,000 people call at once?</a></li>
+<li value="37"><a href="#towers-map">Where are the phone masts?</a></li>
+<li value="38"><a href="#valley">Why your valley has nothing</a></li>
+<li value="39"><a href="#gaps">What is missing, and who has to fix it</a></li>
+<li value="40"><a href="#build">How a mast gets built, and why it takes two years</a></li>
+<li value="41"><a href="#blackout">What happens when the power fails?</a></li>
+<li value="42"><a href="#owners">Who owns the masts, who builds the radios, who pays for the power</a></li>
+<li value="43"><a href="#world">Masts around the world</a></li>
 </ol>
-<span class="grp">Part VI · The whole picture</span>
+<span class="grp">Part VI · From space</span>
 <ol>
-<li value="47"><a href="#remember">What to remember</a></li>
-<li value="48"><a href="#unsure">What is uncertain</a></li>
-<li value="49"><a href="#sources">Sources</a></li>
+<li value="44"><a href="#orbits">Why satellites stay up, and how high</a></li>
+<li value="45"><a href="#satellites-count">How many satellites there are</a></li>
+<li value="46"><a href="#satellite-link">What the distance costs: time and strength</a></li>
+<li value="47"><a href="#gps">How a phone finds out where it is</a></li>
+<li value="48"><a href="#gps-noise">Finding a signal below the noise</a></li>
+<li value="49"><a href="#gps-errors">Einstein, the upper air, and other errors</a></li>
+<li value="50"><a href="#phone-position">Shortcuts in the phone, and trouble in the Baltic</a></li>
+<li value="51"><a href="#satphone">Satellite phones: a mobile network with the masts in orbit</a></li>
+<li value="52"><a href="#starlink">Starlink: internet from a flat dish</a></li>
+<li value="53"><a href="#starlink-rivals">The others: Amazon, OneWeb, Europe, China</a></li>
+<li value="54"><a href="#direct">Straight to an ordinary phone</a></li>
+<li value="55"><a href="#satellite-tv">Satellite television: one spot in the sky</a></li>
+<li value="56"><a href="#ground-stations">Weather, time, and the stations on the ground</a></li>
+</ol>
+<span class="grp">Part VII · At home, in the car, on the air, and under the sea</span>
+<ol>
+<li value="57"><a href="#wifi">Wi-Fi: a cable replaced by air</a></li>
+<li value="58"><a href="#bluetooth">Bluetooth: 1,600 jumps a second</a></li>
+<li value="59"><a href="#nfc">Paying with a card that has no battery</a></li>
+<li value="60"><a href="#broadcast">One mast, a million listeners</a></li>
+<li value="61"><a href="#radar">Radar: listening to your own echo</a></li>
+<li value="62"><a href="#cables">How a web page crosses an ocean</a></li>
+<li value="63"><a href="#health">Is it dangerous?</a></li>
+</ol>
+<span class="grp">Part VIII · The whole picture</span>
+<ol>
+<li value="64"><a href="#remember">What to remember</a></li>
+<li value="65"><a href="#unsure">What is uncertain</a></li>
+<li value="66"><a href="#sources">Sources</a></li>
 </ol>
 </nav>
 
@@ -359,14 +383,14 @@ These are all the parts a wireless system is made of. Everything that follows pu
 
 The air around you is full. A time signal from Mainflingen passes through your kitchen, together with some dozens of radio stations, the phones of the whole street, the position of an aircraft over your head and a whisper from satellites 20,000 km away. They do not collide because each has its own frequency. The list of who may use which one is a public document. In Germany it is called the *Frequenzplan*. Its edition of August 2026 divides everything from 0 kHz to 3,000 GHz into about 2,000 entries<sup class="oil-ref tb-ref"><a href="#r-bfp" title="Frequenzplan gemäß § 90 TKG, August 2026">[Frequenzplan 2026]</a></sup>. The number is my own count of the entries in the file.
 
-The figure below holds 83 of those uses, and on the right the things that follow after radio: warmth, light, X-rays. **The scale is logarithmic**: every step to the right multiplies the frequency by the same number. On an ordinary ruler with 1 cm for all of long, medium and short wave together, 5G at 3.6 GHz would sit more than a metre away and car radar at about 26 metres.
+The chart below holds 84 of those uses, and in the last row the things that follow after radio: warmth, light, X-rays. Each row is one stretch of the spectrum, and the crowded stretches have a row of their own. Choose your phone, a car, a home or an airliner to see which slices it lives on. **The scale is logarithmic**: every step to the right multiplies the frequency by the same number. On an ordinary ruler with 1 cm for all of long, medium and short wave together, 5G at 3.6 GHz would sit more than a metre away and car radar at about 26 metres.
 
-<figure class="lr-fig" id="x-spectrum" data-lr="spectrum" markdown="0"><header><span class="lr-title">Everything on the air</span><span class="lr-kind">explorer</span></header><div class="lr-stage" style="min-height:720px"></div><figcaption>Choose a part of the spectrum, zoom, drag, and click a bar. Thin lines join the pieces of one use. Very narrow uses are drawn wider than they are, so that you can hit them. Frequencies are those of the German plan of August 2026 where it covers the use; reach, widths and rates are typical values, good to a factor of two or so. Sources stand under each entry.</figcaption></figure>
+<figure class="lr-fig lr-full" id="x-spectrum" data-lr="wall" markdown="0"><header><span class="lr-title">Everything on the air</span><span class="lr-kind">explorer</span></header><div class="lr-stage" style="min-height:1500px"></div><figcaption>Eight rows from 3 hertz to X-rays, each on a logarithmic axis. Blocks are as wide as the slice they stand for; the narrowest are drawn a little wider so that you can hit them. Thin lines join the pieces of one use. Tap a block for reach, width, sender and source. The wave at the top shows only that waves get shorter; it is not to scale. Frequencies are those of the German plan of August 2026 where it covers the use; reach, widths and rates are typical values, good to a factor of two or so.</figcaption></figure>
 Five colours stand for five kinds of use. Violet is talk and data between people or machines with a licence. Red is broadcasting, from one to many. Green is what everybody may use without asking. Dark blue is navigation, radar and time. Grey is where nobody sends a message: astronomers listen, ovens heat, the sun shines.
 
 Two things stand out. The crowd is thickest between about 400 MHz and 6 GHz. And there is hardly a gap: a new service can only come when an old one moves.
-{: .da-bridge}
 
+{: .da-bridge}
 So let us walk along the axis once, from left to right.
 
 <h2 id="spectrum-families" data-rail="Ten families"><span class="num">12</span>Ten families of waves, one by one</h2>
@@ -455,8 +479,8 @@ At 26 GHz (24.25 to 27.5) the plan has 3,250 MHz ready for 5G<sup class="oil-ref
 The German plan ends at 3,000 GHz<sup class="oil-ref tb-ref"><a href="#r-bfp" title="Frequenzplan gemäß § 90 TKG, August 2026">[Frequenzplan 2026]</a></sup>. Above it nothing changes in kind. Your body glows at about 30 THz. The light in a glass fibre swings at about 200 THz, red light at 430 THz, blue at 670. The same rules hold, and so does the trade: far more room, far less ability to go round corners. The fibre solves this by leading the light in glass.
 
 One border does matter. From the ultraviolet on, a single packet of the wave carries enough energy to break a molecule. Radio, at whatever strength, cannot do that; it can only warm.
-{: .da-bridge}
 
+{: .da-bridge}
 Ten families, ten characters. Now it can be answered why each service lives where it lives.
 
 <h2 id="spectrum-why" data-rail="Why there?"><span class="num">13</span>Why do the bands lie where they lie?</h2>
@@ -472,8 +496,8 @@ Four things change when the frequency goes up. Two get worse, two get better.
 With these four you can almost guess the plan. A signal for every clock in the country needs reach and carries hardly any data, so it goes to the bottom. A phone must work in a cellar and fit in a pocket, so it wants 700 to 900 MHz. The same phone in a full stadium needs room, so it also gets 3.6 GHz. A car radar needs fine resolution and only 250 m of reach, so 77 GHz is ideal. Navigation from space needs clear air and a small antenna, so it lies near 1.5 GHz.
 
 History explains the rest. FM sits at 100 MHz because that was the frontier when it was introduced in Europe around 1950. Television had 470 to 862 MHz because the technology for it was ready in the 1960s, and it has been handing over land from the top ever since: 790 to 862 MHz to 4G, then 694 to 790 MHz to 5G.
-{: .da-bridge}
 
+{: .da-bridge}
 Physics says what is possible. Who gets it is decided by people.
 
 <h2 id="spectrum-who" data-rail="Who decides?"><span class="num">14</span>Who divides the air?</h2>
@@ -494,8 +518,8 @@ The third level is the state. In Germany the **Bundesnetzagentur** in Bonn write
 | Passive | Nobody may send | Radio astronomy at 1400 to 1427 MHz |
 
 Only the last but one makes headlines, because it costs billions.
-{: .da-bridge}
 
+{: .da-bridge}
 What does a megahertz cost, and who owns it?
 
 <h2 id="spectrum-money" data-rail="Blocks and billions"><span class="num">15</span>Who owns the mobile bands, and what did they pay?</h2>
@@ -517,8 +541,8 @@ The chart is a price list of physics and of mood. In 2010 a megahertz at 800 MHz
 In **March 2025** the agency broke with the habit. It did not sell the rights at 800, 1800 and 2600 MHz that ended in 2025, but extended them for five years to the end of 2030. In return the networks must cover 99.5 % of the area with 50 Mbit/s from 2030 and all federal roads with 100 Mbit/s from 2029<sup class="oil-ref tb-ref"><a href="#r-bext" title="Bundesnetzagentur extends mobile spectrum subject to conditions">[Bundesnetzagentur 2025]</a></sup>. Press reports put the fees at about 600 million euro<sup class="oil-ref tb-ref"><a href="#r-bdpa" title="Deutschlands Handynetze sollen besser werden">[Der Standard 2025]</a></sup>. Telekom's annual report gives its own share as 200 million<sup class="oil-ref tb-ref"><a href="#r-btel" title="Annual Report 2025: major regulatory decisions">[Telekom 2025]</a></sup>.
 
 The auction of 2019 is not finished either. A court found its rules unlawful. On 16 December 2026 the agency proposed to decide anew without a second auction. A final decision is planned for May 2027<sup class="oil-ref tb-ref"><a href="#r-bneu" title="Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz">[Bundesnetzagentur 2026]</a></sup>. Until then the blocks stay where they are.
-{: .da-bridge}
 
+{: .da-bridge}
 The most used frequencies of all, though, cost nothing.
 
 <h2 id="spectrum-free" data-rail="The free bands"><span class="num">16</span>The free bands: how can it work without an owner?</h2>
@@ -545,84 +569,465 @@ Three rules keep the peace. **Whisper:** little power means that your network en
 There is no protection in return. If the neighbour's baby monitor disturbs your film, no office will help. That is the bargain, and it has been a success. The 2.4 GHz band was given away because it was spoiled by ovens and machines, and nobody would have paid for it. It is only 83.5 MHz wide.
 
 One quarrel shows how much such land is worth today. Mobile networks want the strip from 6425 to 7125 MHz for 6G, the makers of routers want it for Wi-Fi, and both have good reasons. In November 2025 the EU's advisory group on spectrum recommended that mobile should come first from 6585 MHz upwards<sup class="oil-ref tb-ref"><a href="#r-brspg" title="EU Frequency Group: Upper 6 GHz Band Needed for 6G, WLAN Loses Out">[heise, RSPG]</a></sup>. The binding decision is still to come.
+
 {: .da-bridge}
+That is the whole plan: a narrow strip of nature, cut by physics, treaties and money. Which of these slices are in your pocket?
 
-That is the whole plan: a narrow strip of nature, cut by physics, treaties and money. Next we look at one box that uses it with great skill, the phone in your pocket.
+<p class="da-part">Part III<strong>Your phone's share of the air</strong></p>
 
-<p class="da-part">Part III<strong>The phone network</strong></p>
+<h2 id="air" data-rail="Where your phone lives"><span class="num">17</span>Where in the spectrum does your phone live?</h2>
 
-<h2 id="phone" data-rail="The phone wakes"><span class="num">17</span>What a phone does when you switch it on</h2>
+Your phone is about sixteen radios behind one sheet of glass, and each listens to a different slice. Here are the four rows of the [large chart](#spectrum) in which they lie. What is pale belongs to somebody else.
 
-A mobile phone is a small radio that can both listen and speak. Alone it reaches a few kilometres at best, less in a town. It can call Australia because the radio path is only the first and the last step. Somewhere near you stands a mast, and from the mast onwards the call runs through cables. The **phone network** is these masts, the cables between them, and the computers that know where every phone is.
+<figure class="lr-fig lr-full" id="air-wall" data-lr="wall:phone" markdown="0"><header><span class="lr-title">The sixteen slices your phone uses</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:620px"></div><figcaption>Four of the eight rows of the large chart, with the uses of a phone in full colour. Blocks are as wide as the slice they stand for, on a logarithmic axis; the narrowest are drawn a little wider so that you can hit them. Tap a block for reach, width, sender and source. Frequencies from the German plan of August 2026, reach and data rates are typical values, good to a factor of two or so.</figcaption></figure>
+Three things stand out.
 
-When you switch the phone on, it knows nothing about where it is. It works through a fixed list.
+**The phone lives in a narrow neighbourhood.** Apart from the chip for paying, everything it does by radio lies between 700 megahertz and 8.3 gigahertz. Further left the antenna would not fit: a simple one is a quarter of a wave long, 75 centimetres for FM radio and 10 for 700 megahertz. And there is little room, since all of long, medium and short wave together is 30 megahertz wide, a tenth of the 5G band. Further right the next wall ends the call.
 
-1. **It listens.** It tunes through the frequencies it knows, one after another. Every mast repeats a short, known signal many times a second, like a lighthouse. The phone looks for the strongest one.
-2. **It reads the notice board.** On the same frequency the mast broadcasts which operator it belongs to, which cell this is, and when and how a phone may answer.
-3. **It asks its SIM card who it is.** The **SIM** (subscriber identity module) is a tiny computer on a chip. It holds a subscriber number and a secret key. An **eSIM** is the same thing soldered into the phone, with the content loaded over the internet in place of a plastic card.
-4. **It registers.** It sends its number to the network. In a full 5G network the personal part of the number is encrypted first, so that a listener on the air cannot read it<sup class="oil-ref tb-ref"><a href="#r-c501" title="Security architecture and procedures for the 5G system">[3GPP TS 33.501]</a></sup>.
-5. **Both sides prove who they are.** The network sends a random number. The SIM mixes it with its secret key by a fixed recipe and sends back the result. The network, which holds a copy of the key, does the same sum and compares. The key itself never travels through the air. In the same exchange the network proves that it is genuine, and both sides derive fresh keys to encrypt what follows.
-6. **It is entered in the book.** The core of the network notes the group of cells in which this phone was last seen.
+**It is crowded.** Television, aircraft, police, satellites, radar and the neighbour's router sit wall to wall with the phone. There is hardly a gap in the plan, so a new network can only move in where an old one moves out.
+
+**The share of the mobile networks is small.** The eight bands from 700 to 3,600 megahertz add up to the 940 megahertz of the four German networks<sup class="oil-ref tb-ref"><a href="#r-bueb" title="Drahtloser Netzzugang in den Bereichen von 700 MHz bis 3,8 GHz (overview, 29 January 2026)">[Bundesnetzagentur, blocks]</a></sup>, about 0.3 per cent of the radio spectrum. Every call, every film in the train and every map in the whole country has to pass through them.
+
+| Slice | What your phone does there | How far | Whose it is |
+|---|---|---|---|
+| 13.56 MHz | pays, opens doors, reads passports | 10 centimetres at most | free for everybody |
+| 700 to 960 MHz, three bands | reaches a mast from the country, and from deep inside a house | kilometres | auctioned |
+| 1,164 to 1,610 MHz, two bands | listens to navigation satellites, never answers | 20,000 kilometres, one way | kept free for navigation |
+| 1,452 to 2,690 MHz, four bands | most of the calls and data in towns | a few hundred metres to two kilometres | auctioned |
+| 2,400 MHz | Wi-Fi, headphones, watch | a flat | free for everybody |
+| 3,400 to 3,700 MHz | 5G with a lot of room | a few streets | auctioned |
+| 5,150 to 6,425 MHz | fast Wi-Fi | a room or two | free for everybody |
+| 6,240 to 8,240 MHz | measures the way to a lost key or a car | a few dozen metres | free for everybody |
+
+The frequencies are those of the German plan<sup class="oil-ref tb-ref"><a href="#r-bfp" title="Frequenzplan gemäß § 90 TKG, August 2026">[Frequenzplan 2026]</a></sup>.
+
+{: .da-bridge}
+Eight bands for one job look like seven too many. They are not.
+
+<h2 id="air-land" data-rail="Far or roomy"><span class="num">18</span>Why does a phone need eight bands?</h2>
+
+Because no band is good at both things that count. A low band carries far and through walls, and is narrow. A high band has a lot of room, and stops early. The next figure puts the two together. Every block is a piece of spectrum that belongs to one company. **Its width is the megahertz it holds, its height is how far it reaches.** The dashed line is you. What stays above the line arrives, what ends below it does not.
+
+<figure class="lr-fig lr-full" id="air-skyline" data-lr="skyline" markdown="0"><header><span class="lr-title">Tall reaches far, wide holds much</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:760px"></div><figcaption>All 940 MHz of the four German networks on a true scale, with the neighbours below. Pale halves carry the way from the phone to the mast. Choose the place, pull the line or the slider. Reach: the distance at which, outdoors in town, three places out of four still get the level the regulator asks for (indoors and in the country the spread is wider, and it is nearer two out of three), with the path loss of 3GPP TR 38.901 without a free view of the mast, 40 watts on 10 MHz, masts of 25 m in town and 35 m in the country, and the same power per megahertz in every band. Real masts give 3,600 MHz aimed beams and more power, which wins back part of the difference. Blocks: Bundesnetzagentur, 29 January 2026. Own calculation.</figcaption></figure>
+Start in town, outside. In this calculation 700 megahertz reaches 1.9 kilometres and 3,600 megahertz 800 metres<sup class="oil-ref tb-ref"><a href="#r-m901" title="Study on channel model for frequencies from 0.5 to 100 GHz: rural macro cell and loss through buildings">[3GPP TR 38.901]</a></sup><sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Now go behind a window of coated glass, the kind in every new building. The thin layer of metal that keeps the heat in also keeps the radio out. It costs the low band 18 decibels and the high one 27, which leaves 650 metres against 160. Twenty metres further into the building it is 360 against 90.
+
+Distance hides how much that is, because a mast covers an area. Outside, 3,600 megahertz needs about 5 times as many masts as 700 to cover the same town. For people behind coated glass it needs 16 times as many<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+Then look at the widths. At 700 megahertz each of three companies has 10 megahertz in each direction. At 3,600 Telekom and Vodafone have 90 each. Room is speed, so the fast band is the high one. A network therefore comes in layers: a few tall masts carry the low bands as a floor under the whole country, and many low sites carry the high bands where the people are. Your phone climbs up and down these layers all day without telling you.
+
+The figure also explains a company. 1&1 holds 90 megahertz, and none of it is below 1,900. Stand behind coated glass 500 metres from the mast, and nothing of it arrives. So ten megahertz at the bottom are worth more than ten at the top, and [the auctions](#spectrum-money) showed it.
+
+{: .da-bridge}
+None of this land was empty when the phone came. Somebody had to leave.
+
+<h2 id="air-time" data-rail="Who had to leave"><span class="num">19</span>Who had to leave, so that you can phone?</h2>
+
+The first car phones of 1958 sat between 156 and 174 megahertz<sup class="oil-ref tb-ref"><a href="#r-nanet" title="A-Netz">[Wikipedia, A-Netz]</a></sup>. Every later network moved higher, where there was more room and where the technology had just become cheap enough. Read the chart from left to right. A bar is a slice of spectrum, as thick as its share, and its colour says who lived there.
+
+<figure class="lr-fig lr-full" id="air-tenants" data-lr="tenants" markdown="0"><header><span class="lr-title">Sixty-nine years of moving house</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:640px"></div><figcaption>Mobile bands in Germany and the television band beside them, on a logarithmic axis, so that equal thickness means an equal ratio. Pale parts lie in the future and end with the present rights. Point at a bar for details. Bands shared by several technologies are drawn as one. Sources: Wikipedia on the A-, B-, C- and E-Netz, Bundesnetzagentur, heise. The year television took up the UHF band is that of the second programme, 1961.</figcaption></figure>
+**Television paid most of the bill.** It had everything from 470 to 862 megahertz, on frequencies it began to use for its second programme in 1961<sup class="oil-ref tb-ref"><a href="#r-ard2" title="ARD 2">[Wikipedia, ARD 2]</a></sup><sup class="oil-ref tb-ref"><a href="#r-tvch" title="International Television Frequencies/Channels (MHz)">[TV channel table]</a></sup>. Digital television needs much less room for the same programmes, and so it gave up the top twice: 790 to 862 went to 4G in the auction of 2010<sup class="oil-ref tb-ref"><a href="#r-b10" title="Frequenzvergabeverfahren 2010, with the results of all 224 rounds">[Auction 2010]</a></sup>, and 694 to 790 was sold in 2015<sup class="oil-ref tb-ref"><a href="#r-b15" title="Mobiles Breitband, Projekt 2016: result of round 181">[Auction 2015]</a></sup> and free from July 2019<sup class="oil-ref tb-ref"><a href="#r-t700" title="Bundesnetzagentur gibt 700-MHz-Band für Mobilfunk frei">[heise, July 2019]</a></sup>. What is left ends at 694.
+
+**An old phone band now runs the power grid.** The C-Netz at 450 megahertz was switched off at the end of 2000<sup class="oil-ref tb-ref"><a href="#r-ccnet" title="C-Netz">[Wikipedia, C-Netz]</a></sup>. In March 2021 the regulator gave the band to a company of the energy and water suppliers<sup class="oil-ref tb-ref"><a href="#r-t450" title="Erfolgreiche Bewerbung der 450connect GmbH">[Bundesnetzagentur, 450 MHz]</a></sup>. A wave this long reaches far into cellars, where the meters hang.
+
+**The phone also takes from itself.** The 2,100 megahertz of the costly auction of 2000 carried 3G until 2021<sup class="oil-ref tb-ref"><a href="#r-c3g" title="3G-Abschaltung: Was Telekom, Vodafone und Telefónica heute Nacht ändern">[ComputerBase 2021]</a></sup>. Today the same slice carries 4G and 5G. When 2G ends, planned for 2028<sup class="oil-ref tb-ref"><a href="#r-c2g" title="2G-Abschaltung">[2G switch-off]</a></sup>, its part of 900 and 1,800 goes the same way.
+
+The next move is the quarrel over the strip at 6 gigahertz from [the free bands](#spectrum-free).
+
+{: .da-bridge}
+More spectrum is slow, costly and nearly used up. The real trick is another one.
+
+<h2 id="air-again" data-rail="Using it again"><span class="num">20</span>How can 940 megahertz be enough for a whole country?</h2>
+
+They would not be, if each were used once. Imagine a single giant mast for all of Germany, with every megahertz of all four networks. One megahertz in each direction carries about 45 calls<sup class="oil-ref tb-ref"><a href="#r-crwth" title="VoIP performance of LTE networks: VoLTE versus OTT (PhD thesis, abstract)">[RWTH Aachen 2015]</a></sup>, so the giant could hold some 20,000 at a time. On an average moment 250,000 are going on<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup><sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. And calls are the small part. Of all the data that moves through the mobile networks they are less than one per cent<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+So the same slices have to be used again and again, at the same moment, a few streets apart. Nearly everything in the next two parts serves that one purpose. There are four ways to do it.
+
+- **Smaller cells.** A mast is kept weak on purpose, so that the next one can use the same frequencies. Twice as many masts carry about twice as much. This is why there are more than 73,000 places with antennas in Germany<sup class="oil-ref tb-ref"><a href="#r-cemf" title="Statistik zu standortbescheinigungspflichtigen Funkanlagenstandorten">[Site certificates 2025]</a></sup>, and why [the country is cut into cells](#cell).
+- **Smaller tiles.** Time and frequency are cut into tiles that are dealt out anew a thousand times a second. In the gaps of your sentence somebody else gets the air. You can watch it in [the stadium](#crowd).
+- **More bits in every swing.** Near the mast one change of the wave can carry ten bits, at the edge of the cell only two or so. How that works is in the section on [symbols](#symbols).
+- **Beams.** A panel of many small antennas sends to two people at the same moment on the same frequency, each in their own beam. This is [the newest of the four](#beam).
+
+The network behind the masts has the opposite task. It has to make sure that you notice nothing of all this: that a call survives the move from one cell to the next, and that a message finds the one cell out of many thousands in which you happen to be.
+
+{: .da-bridge}
+That is the plan of the whole machine. Now follow one call through it, starting in your hand.
+
+<p class="da-part">Part IV<strong>The phone network</strong></p>
+
+<h2 id="phone" data-rail="The phone as a radio"><span class="num">21</span>What is inside the phone that makes it a radio?</h2>
+
+A mobile phone is a small radio that can both listen and speak. Alone it reaches ten kilometres at best, and a few hundred metres in a town. It can call Australia because the radio path is only the first and the last step. Somewhere near you stands a mast, and from the mast onwards the call runs through cables. The **phone network** is these masts, the cables between them, and the computers that know where every phone is.
+
+The first stretch, from the phone to the mast, is the only one that uses the scarce air. Everything behind it is there to keep that stretch short and busy. This part follows a call and a web page from your thumb through every box on the way. It begins in your hand. The figure opens the phone and follows a signal inwards, from the metal frame to the chip, and out again.
+
+<figure class="lr-fig" id="radio-inside" data-lr="n_inside" markdown="0"><header><span class="lr-title">From the frame to the chip, and back out</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:470px"></div><figcaption>Eight steps. The first seven follow a signal from the mast into the phone, the last one goes the other way. A scheme with the parts in the order the signal meets them; a real phone has several such chains side by side. Sources: 3GPP TS 38.101-1 for the powers, Apple for the number of bands.</figcaption></figure>
+The part that surprises most people is the row of **filters**. The air around a phone is full of other transmitters, and the phone itself shouts while it listens. A filter is a tiny piece of crystal that lets one band through and blocks the rest. Every band needs its own. An iPhone 17 sold in Germany knows 23 bands of 5G<sup class="oil-ref tb-ref"><a href="#r-nband" title="iPhone: LTE and 5G bands by model and country">[Apple, bands by model]</a></sup>, because the same phone has to work in Tokyo and Toronto, where other blocks of the spectrum are in use.
+
+The **modem** is the chip that turns waves into bits and back, with the methods from [the part on symbols](#symbols). It takes most of the decisions you never see.
+
+**Which band?** The mast sends out a list with an order of preference, and the phone follows it. Near the mast that is usually a fast, high band. Behind thick walls it is a low one that [passes through better](#air-land). A modern phone uses several bands at the same time and adds them up.
+
+**How loud?** An ordinary phone may send with at most 0.2 watts, on some bands with 0.4<sup class="oil-ref tb-ref"><a href="#r-n101" title="5G NR: radio transmission and reception of the phone">[3GPP TS 38.101-1]</a></sup>. It almost never does. While it sends, the mast keeps telling it "a little louder" or "a little softer", so that every phone in the cell arrives about equally strong. On a channel of up to 20 megahertz the standard demands that a phone can turn itself down to a ten-millionth of a watt, a factor of two million below its maximum<sup class="oil-ref tb-ref"><a href="#r-n101" title="5G NR: radio transmission and reception of the phone">[3GPP TS 38.101-1]</a></sup><sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. A study in Sweden took the power of about 7,000 4G devices from the records of 41 base stations. Averaged over time, 95 per cent of the values lay below 2.2 per cent of the maximum in the country and below 1 per cent elsewhere<sup class="oil-ref tb-ref"><a href="#r-npow" title="Output power levels of 4G user equipment and implications on realistic RF EMF exposure assessments">[Joshi et al. 2017]</a></sup>. That is a few thousandths of a watt. The phone is loudest where the signal is worst, which matters for the battery and for the question [whether it is dangerous](#health).
+
+### What the bars show
+
+The bars show one thing: how strongly the mast's fixed test signal arrives. It is measured in [dBm](#decibels), where every 10 less means a tenth of the power. Each maker sets the steps itself. In the Android source code the last bar for 4G appears at −98 dBm and the first at −128, and operators may change these values<sup class="oil-ref tb-ref"><a href="#r-nbars" title="CarrierConfigManager: default thresholds of the signal bars">[Android source]</a></sup>. Between the two lies a factor of a thousand.
+
+So the bars say nothing about how many others want the same air, how much noise there is, or whether the cable behind the mast works. That is why you can have full bars and no internet. Try the three examples first, then walk away from the mast.
+
+<figure class="lr-fig" id="radio-bars" data-lr="n_bars" markdown="0"><header><span class="lr-title">Bars, sending power, speed</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:520px"></div><figcaption>Distance to the mast, place, and the number of others downloading in the same cell. The bars follow the Android defaults for 4G. Path loss at 2 GHz after the planning model of 3GPP TR 36.942, 38 dB per tenfold distance; 18 dB for walls and 38 for a cellar are assumed, and real streets scatter by 10 dB and more. Own calculation.</figcaption></figure>
+Two lessons sit in this model. In the second example the bars are full and the speed is 3 megabits a second, because sixty others share the cell. And the sending power climbs long before the bars tell you anything: at half a kilometre outdoors the phone needs 15 thousandths of a watt, at one kilometre its full 0.2<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+### What eats the battery
+
+The radio is one of the thirstiest parts of a phone. In a measurement with four everyday apps on an early 5G phone it took 55 per cent of the energy, more than the screen at full brightness with 31. With 4G its share was between 24 and 50 per cent<sup class="oil-ref tb-ref"><a href="#r-nxu" title="Understanding operational 5G: a first measurement study on its coverage, performance and energy consumption">[Xu et al. 2020]</a></sup>. That was a phone of 2020 with a separate 5G chip, and newer ones do better. The large saving is always the same: switch the radio off between two messages. After the last packet it stays awake for some seconds in case more comes. An app that sends a tiny message every minute therefore costs far more than its few bytes suggest.
+
+{: .da-bridge}
+Before a phone may send anything of yours, it has to find a network and be let in.
+
+<h2 id="switch-on" data-rail="Switching on"><span class="num">22</span>What a phone does when you switch it on</h2>
+
+When you switch the phone on, it knows nothing about where it is. Within a few seconds it has found a mast, proved who it is, checked that the network is genuine, and received a temporary name and an address. Go through the ten steps. The three cards below the picture show who knows what after each of them.
+
+<figure class="lr-fig" id="radio-on" data-lr="n_on" markdown="0"><header><span class="lr-title">Switching on, message by message</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:690px"></div><figcaption>Ten steps in a full 5G network. The large text says in plain words what is sent, the small print gives its real name in the standard. The question and answer are real in kind and invented in value. Sources: 3GPP TS 33.501 for the security steps, TS 38.211 for the signals.</figcaption></figure>
+The heart of it is the exchange of question and answer. The **SIM** (subscriber identity module) is a tiny computer on a chip. It holds a subscriber number and a secret key. An **eSIM** is the same thing soldered into the phone, with the content loaded over the internet in place of a plastic card. Only one other place in the world has a copy of the key, the register of your operator. The network sends a random number, the SIM mixes it with its key by a fixed recipe, and the network compares the result with its own. The key never travels, so there is nothing to steal on the way<sup class="oil-ref tb-ref"><a href="#r-c501" title="Security architecture and procedures for the 5G system">[3GPP TS 33.501]</a></sup>. The wave part shows [how such a cipher works](#errors).
 
 Then the phone does the most important thing for its battery: it goes to sleep. In this **idle** state it holds no connection. It wakes for a moment at agreed times to hear whether somebody wants it. The interval is broadcast by the mast<sup class="oil-ref tb-ref"><a href="#r-c304" title="LTE: procedures of the phone in idle mode">[3GPP TS 36.304]</a></sup>. A common choice is 1.28 seconds, so the radio is off almost all the time.
 
 The network therefore does not know exactly which mast you are near. It knows the group, often dozens of cells, called a **tracking area**. When you leave the group, the phone reports once. When a call comes in, the network has all cells of the group call out the phone's temporary number. This is **paging**, the same as an announcement in a railway station: everybody hears it, one person gets up.
 
-It is a bargain between two costs. Were the area a single cell, a phone in a train would have to report at every mast. Were it the whole country, every call would be announced on every mast.
+How large should such an area be? Try it. Each red dot on the way is a report that wakes the phone and costs battery.
+
+<figure class="lr-fig" id="radio-area" data-lr="n_area" markdown="0"><header><span class="lr-title">How often to report, how widely to call</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:410px"></div><figcaption>A phone travels through a country of cells. Choose how many cells form one area. Red dots: the phone crosses into a new area and reports. Every few seconds a call comes in and the whole area lights up. Cells are drawn as hexagons; real areas have crooked borders and often overlap. Own drawing, counts are of this trip.</figcaption></figure>
+It is a bargain between two costs. With areas of one cell this trip needs 28 reports on a wide screen. With areas of 61 cells it needs 4, and every call is announced from 61 masts. Real networks soften the bargain: they first call out in the cell where the phone was last seen, and only then in the whole area. A phone that lies still reports too, in 4G every 54 minutes unless the network sets another time<sup class="oil-ref tb-ref"><a href="#r-n301" title="4G: messages between phone and core, with the table of timers">[3GPP TS 24.301]</a></sup>. It is a sign of life.
+
+### "The person you have called is not available"
+
+That sentence comes in two speeds, and the difference tells you something. When you switch a phone off properly, it says goodbye, and the core notes it<sup class="oil-ref tb-ref"><a href="#r-n301" title="4G: messages between phone and core, with the table of timers">[3GPP TS 24.301]</a></sup>. The next caller hears the announcement at once. When the battery dies or the phone disappears into a tunnel, it says nothing. The network still believes it is there, calls it out several times and waits. Only then comes the announcement or the mailbox. After 58 minutes without a sign of life it stops calling the phone, unless the operator has set another time<sup class="oil-ref tb-ref"><a href="#r-n301" title="4G: messages between phone and core, with the table of timers">[3GPP TS 24.301]</a></sup>, and from then on the answer comes quickly again.
 
 {: .da-bridge}
 A sleeping phone that can be woken is all the network needs, so now you can press the green button.
 
-<h2 id="call" data-rail="One call"><span class="num">18</span>What happens when you press call</h2>
+<h2 id="call" data-rail="One call"><span class="num">23</span>What happens when you press call</h2>
 
-Between the tap and the ringing tone lie one to four seconds. In a worldwide comparison published in October 2026 the median was 1.87 seconds for calls over 4G<sup class="oil-ref tb-ref"><a href="#r-cook" title="Ookla examine performance of 4G calling (VoLTE) and 5G voice (VoNR)">[Ookla 2026 via ISPreview]</a></sup>. In that time two phones, two masts and several computer centres have to agree. The walk-through follows one call between two sleeping phones.
+Between the tap and the ringing tone lie one to four seconds. In a worldwide comparison published in October 2026 the median was 1.87 seconds for calls over 4G. Where a phone first has to drop back to an old network, it was 4.48, and one call in twenty took more than ten<sup class="oil-ref tb-ref"><a href="#r-cook" title="Ookla examine performance of 4G calling (VoLTE) and 5G voice (VoNR)">[Ookla 2026 via ISPreview]</a></sup>. In that time two phones, two masts and several computer centres have to agree. The walk-through follows one call between two sleeping phones. Below the picture stand the messages that are really sent.
 
-<figure class="lr-fig" id="radio-call" data-lr="call" markdown="0"><header><span class="lr-title">One call, from thumb to ear</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:420px"></div><figcaption>Go through the steps and watch the clock. The total of 3.7 seconds for two sleeping phones is a field measurement (UiTM); the split into single steps is my own estimate, fitted to the four measured cases below. The drawing is a scheme, not to scale.</figcaption></figure>
-Three things in it are worth a second look.
-
+<figure class="lr-fig" id="radio-call" data-lr="call" markdown="0"><header><span class="lr-title">One call, from thumb to ear</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:600px"></div><figcaption>Go through the steps and watch the clock. The messages are in plain words, with their real names beside them. The total of 3.7 seconds for two sleeping phones is a field measurement (UiTM); the split into single steps is my own estimate, fitted to the four measured cases below. The order is a usual one and differs in detail between networks. Sources: 3GPP, RFC 3261.</figcaption></figure>
 **The phone has to ask for permission to speak.** Nobody may transmit whenever they like, or all would drown each other. The first message is a short burst at a moment meant for everybody. If two phones pick the same burst, both fail and try again after a random pause. This will matter in the stadium.
 
-**Voice is data.** In 4G and 5G there is no line held open for a call. Your voice is cut into pieces of 20 thousandths of a second. Each is squeezed to a few hundred bits: at a usual quality of 12.65 kilobits per second, a finished packet with its labels is 424 bits<sup class="oil-ref tb-ref"><a href="#r-cvolte" title="Performance evaluation of VoLTE based on field measurement data">[Field study 2018]</a></sup>. Fifty such packets a second go each way. The system is called **VoLTE**, voice over LTE, and in 5G **VoNR**. The computers that find the other person, set up the call and end it are the **IMS** (IP multimedia subsystem). Think of it as the exchange with the plugs, rewritten as software.
+**The call set-up is a conversation in text.** The messages with the name SIP look much like an e-mail: a line that says INVITE, a sender, a recipient, a list of speech coders. The computers that pass them on, find the other person and end the call are the **IMS** (IP multimedia subsystem). Think of it as the exchange with the plugs, rewritten as software. The number 180 for "it is ringing" and 200 for "picked up" come from the same family as the 404 of a missing web page.
 
-**Voice has right of way.** The network marks these packets, so that they pass before a video. This is the main difference from a call in WhatsApp, which travels as ordinary data and queues with everything else.
+Waking up costs more than the distance. A field trial measured all four cases<sup class="oil-ref tb-ref"><a href="#r-cuitm" title="VoLTE call setup time in connected and idle state">[UiTM field trial]</a></sup>:
 
-Waking up costs more than the distance. The field trial measured all four cases<sup class="oil-ref tb-ref"><a href="#r-cuitm" title="VoLTE call setup time in connected and idle state">[UiTM field trial]</a></sup>:
-
-<figure class="lr-fig" id="radio-setup" data-lr="charts30:setup" markdown="0"><header><span class="lr-title">Sleeping phones make a call slower</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:420px"></div><figcaption>Time from the first call message to the ringing tone, in seconds, over 4G. One field trial, so take the pattern and not the exact values. Source: UiTM.</figcaption></figure>
+<figure class="lr-fig" id="radio-setup" data-lr="charts30:setup" markdown="0"><header><span class="lr-title">Sleeping phones make a call slower</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:200px"></div><figcaption>Time from the first call message to the ringing tone, in seconds, over 4G. One field trial, so take the pattern and not the exact values. Source: UiTM.</figcaption></figure>
 Light in glass covers about 200 kilometres in a thousandth of a second. From Hamburg to Munich, roughly 800 kilometres of cable, the signal needs 4 milliseconds<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. So the wait is spent on waking, asking and agreeing.
 
-### A message and a web page
+{: .da-bridge}
+The line is open, and you say hello. What sets out is no longer sound.
 
-A **text message** (SMS) is much simpler. It has room for 160 characters and slips into the same signalling channel that is used for paging and call set-up. It goes to a message centre, which stores it. If the other phone is off, the centre waits and tries later. A message in WhatsApp or Signal is ordinary internet data instead, sent to a server of that company. Germans sent 2.9 billion SMS in 2025, down from 7.8 billion in 2021<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>.
+<h2 id="voice-data" data-rail="Voice in packets"><span class="num">24</span>How your voice travels as data</h2>
 
-A **web page** begins like a call: the phone wakes and gets a connection. Then it asks a name server for the address of the site, opens an encrypted link and requests the page. Each of these is a question and an answer, a **round trip**, of perhaps 30 to 50 milliseconds over 4G. A page of 2 megabytes is 16 million bits. At 50 megabits a second it takes 0.3 seconds<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. A page often feels slow because of the many round trips, even when the bits flow fast.
+In 4G and 5G there is no wire or frequency held open for your call. Your voice becomes [a row of numbers](#digital), and the row is cut into slices of 20 thousandths of a second. Each slice travels alone, with an address on it. Fifty set out every second in each direction. The system is called **VoLTE**, voice over LTE, and in 5G **VoNR**, voice over new radio.
+
+Before a slice leaves, the [codec](#digital) makes it small: it sends a description of your mouth and throat in place of the sound, and the other phone builds a voice from it. Speech recorded with 16,000 samples a second at 16 bits is 256 kilobits a second<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. A common codec sends 12.65, a twentieth. A slice with its labels is then 424 bits<sup class="oil-ref tb-ref"><a href="#r-cvolte" title="Performance evaluation of VoLTE based on field measurement data">[Field study 2018]</a></sup>, as much as 53 letters of text.
+
+The codec also decides how a call sounds:
+
+| Name on the phone | Codec | Tones carried | Sounds like |
+|---|---|---|---|
+| ordinary call, 2G and old landline | narrowband | 300 to 3,400 Hz<sup class="oil-ref tb-ref"><a href="#r-namr" title="Adaptive Multi-Rate Wideband">[Wikipedia, AMR-WB]</a></sup> | the telephone voice, s and f hard to tell apart |
+| HD voice | AMR-WB | 50 to 7,000 Hz<sup class="oil-ref tb-ref"><a href="#r-namr" title="Adaptive Multi-Rate Wideband">[Wikipedia, AMR-WB]</a></sup> | a voice in the room |
+| HD voice+ | EVS | up to 20,000 Hz<sup class="oil-ref tb-ref"><a href="#r-nevs" title="Enhanced Voice Services">[Wikipedia, EVS]</a></sup> | music survives too |
+
+The two phones agree on the best one both know, and every network on the way must carry it. One old exchange in between, and the call falls back to the old telephone voice.
+
+### The waiting room
+
+Slices set out evenly and arrive unevenly. One waits for a free tile of air, the next is sent twice because the first try failed. If the phone played each slice the moment it came, speech would stutter. So it lets them wait a little and plays them in an even beat. This waiting room is called the **jitter buffer**. A slice that arrives after its turn is thrown away.
+
+<figure class="lr-fig" id="radio-voice-packets" data-lr="n_voice" markdown="0"><header><span class="lr-title">Even out, uneven in</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:400px"></div><figcaption>Each block is 20 thousandths of a second of speech. Press the three examples, then set how uneven the way is and how long the phone waits. Red blocks came too late, and where they belong the speech has a hole. Losses counted over 4,000 slices with random extra delay; 40 ms for the way and 60 ms for the work in the phones are assumed. Own calculation.</figcaption></figure>
+Here lies the trade you hear in every bad call. On the poor Wi-Fi of the second example a short wait loses 19 per cent of the slices. Three times the wait brings the loss below 1 per cent, and the delay from mouth to ear grows from 140 to 220 milliseconds<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Much longer, and you both start to talk at once. The telephone standard calls a delay from mouth to ear below 150 milliseconds hardly noticeable and asks networks to stay below 400<sup class="oil-ref tb-ref"><a href="#r-n114" title="One-way transmission time">[ITU-T G.114]</a></sup>. Good codecs hide a single missing slice by stretching the last one. Three in a row they cannot hide.
+
+### The network's call and the app's call
+
+A call in WhatsApp, FaceTime or Signal works the same way, with slices, codec and waiting room. Meta's own codec still works at 6 kilobits a second when the connection is bad<sup class="oil-ref tb-ref"><a href="#r-nmlow" title="MLow: Meta&#x27;s low bitrate audio codec">[Meta 2024]</a></sup>. Two things differ. The network marks slices of its own calls, so that they pass before a video. An app call is ordinary data and queues with everything else. On the other hand an app does not need the other network to play along, and the sound can be better than an old call.
+
+Germans have moved. In 2025 they spent 387 billion minutes in app calls, sound and video together, more than twice as much as on mobile and landline calls<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>.
+
+<figure class="lr-fig" id="radio-talk" data-lr="n_charts:talk" markdown="0"><header><span class="lr-title">Where Germans talk</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:330px"></div><figcaption>Billion minutes a year in Germany, 2023 to 2025. App calls are estimates by the regulator from the providers' reports. Source: Bundesnetzagentur, Jahresbericht Telekommunikation 2025.</figcaption></figure>
+{: .da-bridge}
+Speech is now data like any other. A web page is data too, and it takes a longer road.
+
+<h2 id="mobile-web" data-rail="The web on a phone"><span class="num">25</span>How a web page reaches the phone</h2>
+
+The internet was built for computers that stay where they are. Each has an address, and the address says where it hangs on the net. A phone in a train breaks this rule: it may change the mast every half minute. The mobile network solves it with a trick, the **tunnel**. Every packet from and to your phone is put whole into a second packet, addressed from the mast to one fixed computer in the core, the **gateway**. When you change the mast, only the outer address changes. To the rest of the internet you seem to sit at the gateway, all day long.
+
+<figure class="lr-fig" id="radio-data" data-lr="n_data" markdown="0"><header><span class="lr-title">One request, wrapped and unwrapped</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:600px"></div><figcaption>Eleven steps from the tap to the picture. The nested frames show what is wrapped around your request at each place, and who can read which layer. Addresses are from the ranges reserved for examples. Sources: 3GPP for the tunnel, own drawing.</figcaption></figure>
+Three stops need a word.
+
+**The name server.** Computers find each other by numbers. The phone first asks a directory which number belongs to the name you typed. This is the **DNS**, the domain name system. Its answer is remembered for a while, so the question is not asked every time.
+
+**The shared address.** There are about 4.3 billion addresses of the old kind, fewer than people on earth. The gateway therefore gives your phone a private address that is valid only inside, and lets thousands of customers go out under one public one. It keeps a table of who asked what, so that each answer finds its phone. A study of 2016 found this at more than 90 per cent of mobile operators<sup class="oil-ref tb-ref"><a href="#r-ncgn" title="A multi-perspective analysis of carrier-grade NAT deployment">[Richter et al. 2016]</a></sup>. Addresses of the new kind, IPv6, are plentiful, and most phones now carry both.
+
+**The exit.** Packets leave the operator's network at a few large nodes where many networks meet. Your request may travel from Passau to Frankfurt and back to reach a server in Passau. At the speed of light in glass this costs only a few milliseconds. From there on [cables carry it](#cables), even across oceans.
+
+### Why a page feels slow
+
+A page is a conversation. Name, hello, keys, request: each is a question and an answer, a **round trip**, and nothing can start before the last is finished. Then the server begins cautiously. It sends about ten packets and waits for the receipt before it doubles the amount<sup class="oil-ref tb-ref"><a href="#r-nrfc" title="Increasing TCP&#x27;s initial window">[RFC 6928]</a></sup>. The mobile version of a typical home page weighed 2.4 megabytes in July 2025, almost three times as much as ten years before<sup class="oil-ref tb-ref"><a href="#r-nweb" title="Web Almanac 2025, page weight">[HTTP Archive 2025]</a></sup>.
+
+<figure class="lr-fig" id="radio-page" data-lr="n_page" markdown="0"><header><span class="lr-title">Waiting for answers, waiting for bits</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:430px"></div><figcaption>Loading a page of 2.36 megabytes. Red is waiting for answers, violet the bits themselves. Start values: 71 Mbit/s, the median measured at Vodafone in the first half of 2026 (Ookla), and a round trip of 40 ms. Simplified: one connection, two rounds in which the page discovers further files. Sources: HTTP Archive, RFC 6928; own calculation.</figcaption></figure>
+With the start values the page takes 0.7 seconds, and 59 per cent of it is waiting for answers. Twice the speed saves 0.09 seconds. Half the round trip saves 0.21<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. This is why a new network with a shorter delay can feel quicker than one with a larger number in the advertisement. Let the phone sleep first, and more than half a second comes on top, the same waking as before a call.
 
 {: .da-bridge}
-In all of these the phone talked to one thing only: the grey box and the panels on the nearest roof.
+Call and page have both passed through "the core". It is time to open that box.
 
-<h2 id="tower" data-rail="The mast"><span class="num">19</span>What is on the mast</h2>
+<h2 id="core" data-rail="The core"><span class="num">26</span>The core: a few computers that know everybody</h2>
 
-People say "tower", but in towns most sites are roofs. Either way the parts are the same. The drawing takes one apart from the top down.
+Behind the tens of thousands of masts sit a handful of computer centres, the **core network**. Telekom told the Bundestag that the parts of its core are concentrated at few sites<sup class="oil-ref tb-ref"><a href="#r-nfew" title="Stellungnahme on the security of the networks">[Telekom to the Bundestag]</a></sup>. Operators keep the places to themselves. As a rule each job is done at two or more of them, so that one can burn down without the country falling silent.
 
-<figure class="lr-fig" id="radio-mast" data-lr="mast" markdown="0"><header><span class="lr-title">A mobile mast, part by part</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:560px"></div><figcaption>Next goes from part to part: the lit part is the one the text is about. Shapes follow common lattice masts with three sectors; the mast is shortened, the parts at the top are drawn larger than life so that they can be seen.</figcaption></figure>
-The numbers behind it are smaller than most people expect. The standard model for planning a 4G cell assumes 20 watts for a narrow channel and 40 watts for a channel of 10 to 20 megahertz, from an antenna 30 metres above the ground in town and 45 in the country<sup class="oil-ref tb-ref"><a href="#r-c942" title="LTE: radio frequency system scenarios">[3GPP TR 36.942]</a></sup>. With two or four transmitters per sector, 40 to 80 watts per channel are common. That is an old light bulb. It is enough because the antenna is a mirror. It squeezes the power into a flat beam, about 32 times stronger in its main direction than if it went out evenly (15 decibels<sup class="oil-ref tb-ref"><a href="#r-c942" title="LTE: radio frequency system scenarios">[3GPP TR 36.942]</a></sup>). In that beam it looks like a source of 1,300 watts<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. From the side or below there is little.
+Choose an event and see which computers take part. Click a box to read what it knows, and what stops when it fails.
 
-A small part of the input leaves the antenna as radio. The rest becomes heat in the amplifiers, the computers and the cooling.
+<figure class="lr-fig" id="radio-core" data-lr="n_core" markdown="0"><header><span class="lr-title">Who does what in the core</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:560px"></div><figcaption>Five everyday events and the boxes that handle them. The small print gives the names used in 4G and 5G. Simplified: a real core has several dozen kinds of programs. Source: 3GPP; own drawing.</figcaption></figure>
+- **The register** knows who is a customer, with which key and contract, and which gatekeeper looks after the phone at the moment.
+- **The gatekeeper** checks the SIM, keeps the list of areas, pages sleeping phones and follows you from mast to mast.
+- **The gateway** is the other end of the tunnel. All data passes here, and here it is counted.
+- **The rule book** holds what your contract allows: how much data, what speed afterwards, what goes first.
+- **The dispatcher** chooses a gateway for you and turns the tunnel to the new mast when you move.
+- **The exchange** is the IMS, for calls. The **message centre** does the same for SMS.
+
+How bad a failure is depends on the box. If a mast fails, a village notices. If the register fails, phones that are already connected go on for a while, and everybody who is switched on, comes out of a tunnel or wants to call stands before a closed door.
+
+### Three days when the core failed
+
+| Where and when | What broke | How long | How many |
+|---|---|---|---|
+| T-Mobile Germany, 21 April 2009 | two of three register computers, through a software error<sup class="oil-ref tb-ref"><a href="#r-ntmo" title="Größte Panne im T-Mobile-Handynetz wird untersucht">[Computerwoche 2009]</a></sup> | from about 16:00; restarted around 19:00, complete some hours later | an unknown share of nearly 40 million customers |
+| Rogers, Canada, 8 July 2022 | during an upgrade a filter was deleted, and a flood of route information overran the core routers<sup class="oil-ref tb-ref"><a href="#r-nrog" title="2022 Rogers outage took 14 hours to find the root cause">[Xona report via iPhone in Canada]</a></sup> | about 26 hours | more than 12 million customers, mobile, landline, internet |
+| Optus, Australia, 8 November 2023 | about 90 routers received more route updates than a safety limit allowed and cut themselves off<sup class="oil-ref tb-ref"><a href="#r-nopt" title="2023 Optus outage">[Wikipedia, Optus outage]</a></sup> | about 12 hours | more than 10 million people, 400,000 businesses; 2,145 people could not get through to the emergency number<sup class="oil-ref tb-ref"><a href="#r-nacma" title="Optus pays $12 million penalty for Triple Zero outage">[ACMA 2024]</a></sup> |
+
+The three have a pattern. No cable was cut and no mast fell. An error in software or settings hit many central computers at the same moment, so the spares failed with the rest. At Rogers the technicians' own access ran over the network that was down. Some had to be given SIM cards of competitors, and it took 14 hours to find the cause<sup class="oil-ref tb-ref"><a href="#r-nrog" title="2022 Rogers outage took 14 hours to find the root cause">[Xona report via iPhone in Canada]</a></sup>. At Optus more than 100 devices at 14 sites had to be brought back, and for some of them somebody had to go there<sup class="oil-ref tb-ref"><a href="#r-nopt" title="2023 Optus outage">[Wikipedia, Optus outage]</a></sup>.
+
+{: .da-bridge}
+The register has one more task, and it is the one that makes a phone number work at all.
+
+<h2 id="number" data-rail="Number and roaming"><span class="num">27</span>How a number finds a person</h2>
+
+A landline number is a kind of street address. 089 is Munich, the next digits once stood for an exchange in a district, and the last ones for a pair of wires. A mobile number names no place. It names an entry in a register, and the register knows where the phone is today. Follow a call to somebody on holiday.
+
+<figure class="lr-fig" id="radio-number" data-lr="n_number" markdown="0"><header><span class="lr-title">Anna calls Ben, and Ben is in Lisbon</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:520px"></div><figcaption>Nine steps from the dialled digits to a phone abroad. The number is one of those that the regulator keeps free for films and examples, so it belongs to nobody. Simplified: one transit network is left out. Sources: Bundesnetzagentur for the porting codes, 3GPP for the questions to the register.</figcaption></figure>
+The digits are read from the left. +49 is Germany. 171 was given to one operator long ago, and until 2002 that settled it. Since then German customers can take their number with them<sup class="oil-ref tb-ref"><a href="#r-nmnp" title="Rufnummernmitnahme">[Wikipedia, number porting]</a></sup>. So the prefix no longer tells you the network. The operators keep a common list of moved numbers, each with a code for its present network, and every exchange asks its copy before it sends a call on its way<sup class="oil-ref tb-ref"><a href="#r-nport" title="Verzeichnis der Portierungskennungen">[Bundesnetzagentur, porting codes]</a></sup>. That is step four.
+
+A call to a landline ends differently. The gateway passes it to the landline network, which today also carries speech as packets, down to the router in the hall. A call to another country passes one or more carriers in between, companies whose only business is to connect networks.
+
+### Roaming
+
+**Roaming** is the same register used across borders. Abroad, a foreign mast hears your phone and sees from the SIM number which operator you belong to. It asks your home network whether it knows you and will pay. The proof with the secret key runs back to your home register, so the foreign network never sees the key.
+
+Your internet traffic usually takes the long way home. The foreign network carries it through a tunnel to the gateway in your own country, and only there does it meet the internet. This is why German web pages and your bank app behave abroad as they do at home, and why a phone in Thailand feels slow: each round trip crosses half the planet twice. Customers of German operators used 458 million gigabytes abroad in 2025<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>. In the EU roaming costs customers no extra since 2017 within fair-use limits, and the rules were extended in 2022<sup class="oil-ref tb-ref"><a href="#r-croam" title="Roaming in the EU">[European Commission]</a></sup>.
+
+It also works inside one country. The youngest German operator, 1&1, covered 3.0 per cent of the area with its own 4G masts in June 2026<sup class="oil-ref tb-ref"><a href="#r-canb" title="Flächenversorgung nach Mobilfunknetzbetreiber">[Monitoring by operator 2026]</a></sup>. Elsewhere its customers are guests in another network.
+
+{: .da-bridge}
+A call needs both people at the same moment. Most of what we send each other does not.
+
+<h2 id="messages" data-rail="Messages"><span class="num">28</span>SMS, RCS and the messengers</h2>
+
+The **SMS** is an idea of the 1980s: use the channel that carries paging and call set-up for a few words, whenever it is free. That channel has room for 140 bytes at a time. With 7 bits per letter this makes 160 characters<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Add one emoji or a Chinese character, and the message switches to 16 bits per sign, which leaves 70<sup class="oil-ref tb-ref"><a href="#r-nsmsw" title="Short Message Service">[Wikipedia, SMS]</a></sup>. Longer texts are cut and glued together again.
+
+It goes to a message centre, which stores it. If the other phone is off, the centre waits and tries later. No internet is needed, and a number is enough. This is why banks and parcel services still use it, although it is the least private message there is: every operator on the way can read it.
+
+A message in **WhatsApp**, **Signal** or **iMessage** is ordinary internet data, sent to a server of that company. Your phone does not hold a line to each of them. One connection to Apple or Google stays open for all apps, and through it comes a tap on the shoulder: there is something for you at this server. Only then does the app wake and fetch it. The text is locked from phone to phone, **end to end**, so that the company's server passes on a sealed envelope. In most services it can still see who writes to whom and when.
+
+**RCS** is the attempt of the operators and Google to turn the SMS into a messenger, with pictures, receipts and groups, in the phone's own message app. Between an iPhone and an Android phone it was long readable on the way. Since May 2026 Apple and Google have been testing encryption from end to end between them, where both operators support it<sup class="oil-ref tb-ref"><a href="#r-nrcs" title="End-to-end encrypted RCS messaging begins rolling out today in beta">[Apple 2026]</a></sup>.
+
+The habits have changed fast. After 2012 the number of SMS in Germany fell by more than a third in one year, to about 38 billion<sup class="oil-ref tb-ref"><a href="#r-nsmsw" title="Short Message Service">[Wikipedia, SMS]</a></sup>. In 2025 it was 2.9 billion. Messengers carried 914 billion<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>, about 315 for every SMS<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+{: .da-bridge}
+Every step so far has left a trace in somebody's computer. Who may look?
+
+<h2 id="listening" data-rail="Who can listen"><span class="num">29</span>Who can listen, and who knows where you are?</h2>
+
+Two questions are often mixed up. One is about the **content**, what you say or write. The other is about the **traffic data**: who, when, how long, from which cell. The content is well protected today. The traffic data cannot be hidden from the network, because the network needs it to work.
+
+| On this stretch | Is it locked? | Who could still read the content |
+|---|---|---|
+| Phone to mast | yes; for the ciphers of 4G and 5G no practical break is known | somebody on the air sees only noise |
+| Mast to core | the standard offers a cipher and leaves its use to the operator<sup class="oil-ref tb-ref"><a href="#r-c501" title="Security architecture and procedures for the 5G system">[3GPP TS 33.501]</a></sup> | the operator |
+| In the core | ordinary calls and SMS are open here | the operator, and the police with a court order |
+| Messenger with end-to-end encryption, web page with a lock | locked through all of this | the other person or the web site; the operator sees only with whom you exchange data |
+
+### The gap in 2G
+
+The second generation has two faults that cannot be repaired. Its first cipher was broken by researchers in the 2000s<sup class="oil-ref tb-ref"><a href="#r-na51" title="A5/1, the cipher of GSM, and how it was broken">[Wikipedia, A5/1]</a></sup>. And only the phone has to prove itself, the network does not<sup class="oil-ref tb-ref"><a href="#r-nimsiw" title="IMSI-catcher">[Wikipedia, IMSI catcher]</a></sup>. So a box that pretends to be a mast can make phones nearby register with it, if they accept 2G.
+
+Police own such boxes, called **IMSI catchers** after the subscriber number they collect. They serve to find a phone whose number is unknown or to locate a known one. The German federal police used them 15 times in the second half of 2025<sup class="oil-ref tb-ref"><a href="#r-nimsi" title="Silent SMS and IMSI catchers, second half of 2025">[Bundestag, hib 528/2026]</a></sup>. Criminals use a cousin, the **SMS blaster**. It sits in a car, draws phones in the street into 2G and sends each a false message from the "bank". No operator sees these messages, so no spam filter stops them. A man was jailed in London for it in June 2026<sup class="oil-ref tb-ref"><a href="#r-nblast" title="Man jailed for role in SMS blaster fraud operation">[City of London Police 2026]</a></sup>, and Switzerland had its first case in 2025<sup class="oil-ref tb-ref"><a href="#r-nblast2" title="SMS-Blaster: false base stations that send phishing messages">[Die Mobiliar]</a></sup>. What helps is simple: newer Android phones have a switch that forbids 2G, and a text that asks for a code or a password is false, whatever name stands above it.
+
+### What is stored, and what the police may ask
+
+Telekom says that it keeps time, length, number and, for mobile calls, the cell, for up to 80 days where the bill needs it and for at most 7 days with a flat rate that lists no single calls. It stores no content<sup class="oil-ref tb-ref"><a href="#r-nstore" title="Verkehrsdaten: what is stored and for how long">[Telekom, traffic data]</a></sup>. In Germany the authorities can ask three very different things.
+
+**Whose number is this?** An automatic system answers for 135 authorities, without a judge. It was used about 35 million times in 2025, twice as often as five years before<sup class="oil-ref tb-ref"><a href="#r-nnp" title="Bestandsdatenauskunft 2025: Behörden fragen öfter als jede Sekunde, wem eine Telefonnummer gehört">[netzpolitik.org 2026]</a></sup>.
+
+**What was said?** Listening in as a rule needs a judge and always a suspicion of a serious offence. In 2024 there were 13,780 first orders in 5,538 cases<sup class="oil-ref tb-ref"><a href="#r-ntkue" title="Übersicht Telekommunikationsüberwachung (§ 100a StPO) für 2024">[Bundesamt für Justiz, TKÜ 2024]</a></sup>.
+
+**Who was there?** In a **cell query** (Funkzellenabfrage) the operator hands over every number that was active in one cell in a certain time, for instance around a burglary. Almost all of them belong to people who have nothing to do with it. A judge must agree<sup class="oil-ref tb-ref"><a href="#r-n100g" title="Strafprozeßordnung, § 100g: Erhebung von Verkehrsdaten">[§ 100g StPO]</a></sup>. In January 2024 the Federal Court of Justice narrowed it to especially serious offences<sup class="oil-ref tb-ref"><a href="#r-nbgh" title="Funkzellenabfrage only for a listed serious offence">[BGH 2024]</a></sup>.
+
+<figure class="lr-fig" id="radio-cell-queries" data-lr="n_charts:cells" markdown="0"><header><span class="lr-title">Cell queries ordered by courts</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:300px"></div><figcaption>First orders a year in Germany under section 100g (3) of the code of criminal procedure. The statistics count orders and not the people in the cell, whose number nobody publishes. Source: Bundesamt für Justiz, tables for 2019 to 2024.</figcaption></figure>
+On 18 December 2026 the Bundestag passed a law that opens the cell query to more offences again and obliges internet providers to keep for three months who had which address<sup class="oil-ref tb-ref"><a href="#r-nip" title="Bundestag passes the duty to store IP addresses">[beck-aktuell 2026]</a></sup>. On a mobile network the address alone names nobody, because thousands share it at the same moment. The line in the gateway's table would be needed as well. At the turn of the year the duty had not begun.
+
+### How exactly the network knows where you are
+
+In rising order of precision:
+
+1. **The area.** For a sleeping phone the network knows only the group of cells. The police can send a **silent SMS**, which the phone answers without showing it. Then the cell is known. The federal police sent 6,605 in half a year<sup class="oil-ref tb-ref"><a href="#r-nimsi" title="Silent SMS and IMSI catchers, second half of 2025">[Bundestag, hib 528/2026]</a></sup>.
+2. **The cell.** The network knows which sector serves an active phone. That is a wedge of some hundred metres in town and several kilometres in the country.
+3. **The echo time.** Phones further away must send slightly earlier, so that all bursts arrive in step. The mast tells each phone how much. In 4G one step is 0.52 microseconds there and back, which is 78 metres<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup><sup class="oil-ref tb-ref"><a href="#r-c211" title="LTE: physical channels and modulation">[3GPP TS 36.211]</a></sup>.
+4. **Several masts.** With distances to three masts one can work out a point.
+5. **The phone itself.** [Satellite navigation](#gps) and the [names of nearby Wi-Fi networks](#phone-position) give a few metres. The network does not see this unless the phone sends it. Apps do see it, if you allow them.
+
+### 112, and the warning that needs no number
+
+An **emergency call** gets priority and may use any network that can be received, including those of other operators. In Germany a SIM card must be in the phone, a rule since 2009<sup class="oil-ref tb-ref"><a href="#r-c112" title="Notruf 112 künftig nur noch mit Sim-Karte">[Stiftung Warentest 2009]</a></sup>. On a call to 112, modern phones switch on their positioning and send the result by a hidden text message. The system is called AML. Since 2024 all 234 German control centres can use it<sup class="oil-ref tb-ref"><a href="#r-caml" title="Advanced Mobile Location">[Wikipedia, AML]</a></sup>. It does not work when the call goes through a foreign network because your own is missing there<sup class="oil-ref tb-ref"><a href="#r-caml" title="Advanced Mobile Location">[Wikipedia, AML]</a></sup>.
+
+**Cell broadcast** turns the principle round. One mast sends one message, and every phone in the cell shows it, as with a radio station. No list of numbers is needed, nobody learns who received it, and a crowded cell does not slow it down. Germany introduced it on 23 February 2023<sup class="oil-ref tb-ref"><a href="#r-ccb" title="Cell Broadcast">[BBK]</a></sup>.
+
+{: .da-bridge}
+The gap in 2G was closed by building a new network. That has happened about every ten years.
+
+<h2 id="generations" data-rail="1G to 6G"><span class="num">30</span>From car phones to 6G</h2>
+
+The first German mobile network, the **A-Netz** of 1958, had operators who connected each call by hand, and a transmitter that sat in the boot of the car. At its peak in 1971 it had 10,784 customers. It was so crowded that in 1972 the post office raised the monthly fee from 65 to 270 marks to keep people out<sup class="oil-ref tb-ref"><a href="#r-nanet" title="A-Netz">[Wikipedia, A-Netz]</a></sup>. At the end of 2025 people in Germany used 106 million SIM cards<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>, more than one each. Registered were twice as many, 214 million<sup class="oil-ref tb-ref"><a href="#r-csim" title="Teilnehmerentwicklung im Mobilfunk">[SIM profiles Q3 2026]</a></sup>. Of the others 86 million sat in machines<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>, and some 22 million were not used at all<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+<figure class="lr-fig" id="radio-subscribers" data-lr="n_charts:subscribers" markdown="0"><header><span class="lr-title">From ten thousand to a hundred million</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:420px"></div><figcaption>The first scale shows the early years, the ordinary one the rush around 2000 and the gap since 2010 between all registered cards and those in use without machines. Before 2010 only registered cards were counted. For the B-Netz of 1972 to 1994 there are no yearly numbers here. Sources: World Bank with data of the ITU (1985 to 2001, and cards in use since 2010); Bundesnetzagentur (registered cards, 2002 to 2025); Wikipedia for the A-Netz.</figcaption></figure>
+A **generation** is a set of rules for how phone and mast speak. They are written by the **3GPP**, a body in which the makers and operators of the whole world sit. A new one needs new phones and new equipment, so the old one runs alongside for years.
+
+<figure class="lr-fig" id="radio-generations" data-lr="charts30:generations" markdown="0"><header><span class="lr-title">What each generation changed</span><span class="lr-kind">compare</span></header><div class="lr-stage" style="min-height:330px"></div><figcaption>Choose a generation. The bar shows the width of one channel on a logarithmic scale, the bandwidth on which everything else rests. Start and end are for Germany. Sources: C-Netz, D-Netz and LTE articles in Wikipedia; 3GPP; Bundesnetzagentur; ComputerBase.</figcaption></figure>
+### Where a gigabit comes from
+
+"Up to 1.7 gigabits a second" can be worked out by hand, from a few numbers in the standard<sup class="oil-ref tb-ref"><a href="#r-n306" title="5G NR: what a phone can do, with the formula for the highest data rate">[3GPP TS 38.306]</a></sup>. A 5G channel of 100 megahertz at 3.6 gigahertz holds 273 tiles side by side, each with 12 narrow lanes, and every lane carries 28,000 [symbols](#symbols) a second. That makes 92 million symbols. Each carries 8 bits if the signal is excellent. Four **layers**, separate streams from several antennas, multiply it by four. Then come the deductions: repair bits, the network's own signals, and the quarter of the time in which the phones are allowed to speak.
+
+<figure class="lr-fig" id="radio-gigabit" data-lr="n_calc" markdown="0"><header><span class="lr-title">The sum behind the brochure</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:440px"></div><figcaption>Start with the brochure, then choose an ordinary day. Every line multiplies the one above. 273 tiles and the 14 per cent for the network's own signals are from the standard; three quarters of the time for the downlink is an assumption that fits common settings at 3.6 GHz. Sources: 3GPP TS 38.306 and 38.101-1; own calculation.</figcaption></figure>
+On the ordinary day of this model, with two layers, a good signal and six people sharing, 85 megabits a second are left, 5 per cent of the brochure<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Every factor in the brochure is possible, and they almost never meet.
+
+What do people measure? In the first half of 2026 the middle value of all Speedtest results on phones was 263 megabits a second at Telekom, 71 at Vodafone, 53 at O2 and 48 at 1&1<sup class="oil-ref tb-ref"><a href="#r-nookla" title="Speedtest Awards Germany, Q1 and Q2 2026">[Ookla, first half of 2026]</a></sup>. The large contracts of Telekom and Vodafone state an estimated maximum of 300<sup class="oil-ref tb-ref"><a href="#r-ntk" title="Produktinformationsblatt MagentaMobil Data M Flex">[Telekom product sheet 2026]</a></sup><sup class="oil-ref tb-ref"><a href="#r-nvf" title="Produktinformationsblatt Vodafone Mobil XL">[Vodafone product sheet 2026]</a></sup>.
+
+<figure class="lr-fig" id="radio-speeds" data-lr="n_charts:speeds" markdown="0"><header><span class="lr-title">Promised and measured</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:300px"></div><figcaption>Median download speed in megabits a second, first half of 2026, 3.6 million tests in all. The top bar, at 300, is the estimated maximum in the product sheets of large contracts at Telekom and Vodafone. Only people who start a test are counted, and cheaper contracts are often limited. Sources: Ookla, Telekom, Vodafone.</figcaption></figure>
+The regulator runs its own test and is cautious with it. In the year to September 2025 it counted 766,838 valid mobile measurements. It publishes no middle value, because people who measure are no fair sample<sup class="oil-ref tb-ref"><a href="#r-nbbm" title="Breitbandmessung, annual report 2024/2025">[Breitbandmessung 2024/25]</a></sup>. It does say that 5G gave clearly higher speeds than 4G, and that a landline answers faster than both.
+
+### What 5G is, and what it still owes
+
+**5G** is often a mixture. Most sites called 5G share their frequencies with 4G (82 per cent of 5G-capable base stations at the end of 2025), and many still lean on the 4G core<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>. **Standalone** means that the core is 5G too. Only then do the promised short delays and reserved lanes, called **slices**, become possible. A slice is a part of the network with its own guarantees. Telekom uses one for gamers and one for live television pictures<sup class="oil-ref tb-ref"><a href="#r-nslice" title="From 5G standalone to 5G Advanced">[Telekom 2025]</a></sup>.
+
+The gain in delay is small so far. In German tests at the end of 2025 the median round trip was 33 milliseconds with the new core and 37 without. Only 2.8 per cent of Europe's 5G tests ran on a standalone network at all, against 29.9 per cent in North America<sup class="oil-ref tb-ref"><a href="#r-nsa" title="5G SA and 5G Advanced, 2026 report">[Ookla and Omdia 2026]</a></sup>. Worldwide almost 100 of 390 operators with 5G had launched it by November 2026<sup class="oil-ref tb-ref"><a href="#r-cemr" title="Ericsson Mobility Report November 2026, press release">[Ericsson, Nov 2026]</a></sup>.
+
+**6G** is being written now. The ITU, the UN body for radio, gave it a list of 15 abilities in 2023. Among them are peak rates of 50 to 200 gigabits a second as examples, and two that are new in kind: the network should notice objects by their echoes, as [a radar](#radar) does, and have room for computing<sup class="oil-ref tb-ref"><a href="#r-n6g" title="Framework and objectives for IMT-2030">[ITU-R M.2160]</a></sup>. The first set of specifications is due at the end of 2028<sup class="oil-ref tb-ref"><a href="#r-c6g" title="3GPP approves timelines for Release 21">[ComSoc 2026]</a></sup>, and first networks are expected around 2030. Ericsson, which wants to sell them, forecasts 590 million 6G subscriptions by the end of 2032<sup class="oil-ref tb-ref"><a href="#r-cemr" title="Ericsson Mobility Report November 2026, press release">[Ericsson, Nov 2026]</a></sup>.
+
+### Why old networks are switched off
+
+Frequencies used by an old network are missing in the new one. Telekom and Vodafone ended **3G** on 30 June 2021, O2 by the end of that year<sup class="oil-ref tb-ref"><a href="#r-c3g" title="3G-Abschaltung: Was Telekom, Vodafone und Telefónica heute Nacht ändern">[ComputerBase 2021]</a></sup>. Hardly anybody noticed, because 4G was already better.
+
+**2G** is harder. It is older, but it is the network of last resort and of machines. Telekom plans to end it on 30 June 2028, Vodafone by the end of September 2028, with critical machines served until the end of 2030, and O2 by the end of 2028<sup class="oil-ref tb-ref"><a href="#r-c2g" title="2G-Abschaltung">[2G switch-off]</a></sup>. Affected are:
+
+- old mobile phones, and some newer ones that can use 4G for data but not for calls,
+- emergency phones in lifts, alarm systems, older meters,
+- **eCall**, the automatic emergency call built into cars, where it uses 2G or 3G. It will fall silent. The car remains legal and passes its inspection<sup class="oil-ref tb-ref"><a href="#r-c2g" title="2G-Abschaltung">[2G switch-off]</a></sup>.
+
+{: .da-bridge}
+Lifts and cars are a reminder that people are no longer the only ones on the air.
+
+<h2 id="other-networks" data-rail="Other networks"><span class="num">31</span>The networks beside the public ones</h2>
+
+**Machines** have been joining the network faster than people. At the end of 2025 there were 86.1 million SIM cards in German networks that belong to cars, meters, card terminals and sensors, after 62.8 million two years before<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>. Two small relatives of 4G were made for them. **NB-IoT** uses a channel only one tile wide<sup class="oil-ref tb-ref"><a href="#r-c211" title="LTE: physical channels and modulation">[3GPP TS 36.211]</a></sup> and repeats each message many times, so that a water meter in a cellar gets through with a battery that lasts for years. **LTE-M** is somewhat faster and can move from mast to mast, which suits a parcel tracker.
+
+Some users build a network of their own, because the public one is too crowded or too fragile for them.
+
+| Network | For whom | Size | Why it is separate |
+|---|---|---|---|
+| BOS digital radio (TETRA) | police, fire brigades, ambulances | more than 5,000 base stations, 99.2 per cent of the area<sup class="oil-ref tb-ref"><a href="#r-bhib" title="Antwort auf Große Anfrage (digital radio of the security services)">[Bundestag 2026]</a></sup>; over a million devices in 2021<sup class="oil-ref tb-ref"><a href="#r-nbos" title="Eine Million Teilnehmer im BOS-Digitalfunknetz">[ESUT 2021]</a></sup> | calls to a whole group at the press of a button, phones that reach each other without a mast |
+| GSM-R | railway | along the tracks | the driver, the signal box and the train control speak over it |
+| Campus networks (5G) | factories, airports, universities, clinics | 484 licences at 3.7 to 3.8 GHz by November 2025<sup class="oil-ref tb-ref"><a href="#r-ncampus" title="Holders of local licences at 3.7 to 3.8 GHz">[Bundesnetzagentur, campus list]</a></sup> | guaranteed air for robots and vehicles, data stays on the site |
+| 450 MHz network | electricity, gas and water suppliers | 1,000 sites, about 90 per cent of the area in October 2025<sup class="oil-ref tb-ref"><a href="#r-n450" title="450connect achieves 1,000 radio sites">[Critical Communications Review]</a></sup> | runs 72 hours without mains power, so it can help to bring the power back |
+
+The railway's network shows what hangs on such a thing. In the night of 23 to 24 June 2026 GSM-R failed, and train traffic in the whole country was stopped for about two hours<sup class="oil-ref tb-ref"><a href="#r-nzdf" title="Bundesweiter Zugausfall: Jetzt erklärt die Bahn die Gründe">[ZDFheute 2026]</a></sup>. 2,586 trains were affected<sup class="oil-ref tb-ref"><a href="#r-nbahn" title="Failure of the railway radio in June 2026">[Bundestag, hib 715/2026]</a></sup>. A switch had been replaced, a software error followed, and the twin system that should have taken over did not do so by itself<sup class="oil-ref tb-ref"><a href="#r-nvde" title="Modernisierung des Bahnfunks">[VDE 2026]</a></sup>. It is the same pattern as in the three failures of the core. GSM-R is a child of 2G. Its successor, FRMCS, is built on 5G. Test lines started in 2026, the main corridors are planned for 2028 to 2032 and the whole country by 2035<sup class="oil-ref tb-ref"><a href="#r-nvde" title="Modernisierung des Bahnfunks">[VDE 2026]</a></sup>.
+
+{: .da-bridge}
+Public or private, all these networks end in the same piece of equipment, a pole with antennas on it. The next part takes one apart.
+
+<p class="da-part">Part V<strong>The masts</strong></p>
+
+<h2 id="tower" data-rail="The mast"><span class="num">32</span>What is on the mast</h2>
+
+A mast is how a network uses the same slice of spectrum once more. Everything on it serves that purpose: the height, the tilt, the three directions, the modest power. People say "tower", but in towns most sites are roofs. Either way the parts are the same. The drawing takes one apart from the top down.
+
+<figure class="lr-fig" id="radio-mast" data-lr="mast" markdown="0"><header><span class="lr-title">A mobile mast, part by part</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:560px"></div><figcaption>Next goes from part to part: the lit part is the one the text is about. Shapes follow common lattice masts with three sectors; the mast is shortened, the parts at the top are drawn larger than life so that they can be seen. Source: own drawing.</figcaption></figure>
+Follow the signal of your phone. It arrives at one of the tall panels with perhaps a millionth of a millionth of a watt. A **radio unit** behind the panel strengthens it and turns it into numbers. The numbers run down the mast through a glass fibre to the **baseband unit**, a computer in the cabinet, which removes the echoes and repairs the errors. What is left goes on through the ground to the core. The answer takes the same way back and leaves the panel as a wave again.
+
+The power behind that wave is smaller than most people expect. The standard model for planning a 4G cell assumes 20 watts for a narrow channel and 40 watts for a channel of 10 to 20 megahertz, from an antenna 30 metres above the ground in town and 45 in the country<sup class="oil-ref tb-ref"><a href="#r-c942" title="LTE: radio frequency system scenarios">[3GPP TR 36.942]</a></sup>. With two or four transmitters per sector, 40 to 80 watts per channel are common. That is an old light bulb. It is enough because the antenna is a mirror. It squeezes the power into a flat beam, about 32 times stronger in its main direction than if it went out evenly (15 decibels<sup class="oil-ref tb-ref"><a href="#r-c942" title="LTE: radio frequency system scenarios">[3GPP TR 36.942]</a></sup>). In that beam it looks like a source of 1,300 watts<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. From the side or below there is little.
+
+Only a small part of the electricity leaves the antenna as radio. The rest becomes heat in the amplifiers, the computers and the cooling.
 
 **The way back** from the mast to the network is called **backhaul**. At the end of 2025 about 60 per cent of antenna sites in Germany were on glass fibre and about 41 per cent on a microwave link, the round drum on many masts. Some have both, so the sum is above 100<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>.
 
-**If the power fails**, the battery takes over. In Germany many sites have a buffer of only about 30 minutes<sup class="oil-ref tb-ref"><a href="#r-cbat" title="Drucksache 21/7682 on emergency power for mobile networks">[Bundestag 21/7682]</a></sup><sup class="oil-ref tb-ref"><a href="#r-cbat2" title="Dein Handy im Notfall: Nach 30 Minuten Stromausfall ist Schluss">[inside digital, power cuts]</a></sup>. After the Berlin power cut of January 2026 an expert commission asked for 72 hours. The federal government has declined to prescribe it<sup class="oil-ref tb-ref"><a href="#r-cbat2" title="Dein Handy im Notfall: Nach 30 Minuten Stromausfall ist Schluss">[inside digital, power cuts]</a></sup>.
+{: .da-bridge}
+The drawing shows a steel mast in a field. Most antennas in towns hang somewhere else.
+
+<h2 id="kinds" data-rail="Kinds of mast"><span class="num">33</span>Where an antenna can stand</h2>
+
+An antenna wants one thing, a free view over the roofs and trees around it. How it gets up there matters little to the phone. So the network uses whatever is high already, and builds only where nothing is.
+
+<figure class="lr-fig" id="radio-kinds" data-lr="m_kinds" markdown="0"><header><span class="lr-title">Eight ways to get an antenna up, at one scale</span><span class="lr-kind">compare</span></header><div class="lr-stage" style="min-height:400px"></div><figcaption>Choose a kind. Lattice mast, pole and roof are drawn at the middle height of the phone masts mapped on OpenStreetMap; the other five are examples of their kind, without a count behind them. Source: OpenStreetMap contributors (ODbL), own count, 1 January 2027; Deutsche Telekom; own drawing.</figcaption></figure>
+About half of Telekom's masts are steel lattice, the other half concrete<sup class="oil-ref tb-ref"><a href="#r-mtkmast" title="Eine Reise zu den unterschiedlichen Mobilfunk-Masten">[Telekom, kinds of mast]</a></sup>. The concrete is spun in a round mould until it is dense, a German technique more than a hundred years old. Both send equally well. The lorry decides: concrete comes in long, heavy pieces that need a good road, steel bars can be carried up a forest track<sup class="oil-ref tb-ref"><a href="#r-mtkmast" title="Eine Reise zu den unterschiedlichen Mobilfunk-Masten">[Telekom, kinds of mast]</a></sup>. Simple steel tubes are used only for small masts of about ten metres, because they sway<sup class="oil-ref tb-ref"><a href="#r-mtkmast" title="Eine Reise zu den unterschiedlichen Mobilfunk-Masten">[Telekom, kinds of mast]</a></sup>.
+
+Telekom says that most of its masts are 30 to 40 metres high<sup class="oil-ref tb-ref"><a href="#r-mtkmast" title="Eine Reise zu den unterschiedlichen Mobilfunk-Masten">[Telekom, kinds of mast]</a></sup>. My count on OpenStreetMap agrees roughly. For 3,880 phone masts somebody has entered a height. The middle value is 40 metres, and eight out of ten lie between 15 and 63<sup class="oil-ref tb-ref"><a href="#r-mosm" title="Masts, towers and antennas in Germany, read through the Overpass API and counted with 35_osm.py">[OpenStreetMap, own count]</a></sup>. Higher is better in the country and worse in town. A high antenna is heard far away, and in town the next mast, a few streets on, uses the same frequencies.
+
+Some antennas are hidden. In Eggesin, a small town near the Polish border, one sits in the church tower behind wooden slats<sup class="oil-ref tb-ref"><a href="#r-megg" title="Funksignale aus dem Eggesiner Gotteshaus">[Nordkurier 2019]</a></sup>. Wood lets most of the signal through, metal would stop it. In tunnels no antenna sees far, so a cable does the work. It has slots in its metal skin and leaks a little signal along its whole length<sup class="oil-ref tb-ref"><a href="#r-mleaky" title="Leaky feeder">[Wikipedia, leaky feeder]</a></sup>.
+
+Sharing is normal as well. On about half of the masts of Telekom's tower company the antennas of competitors hang beside those of Telekom<sup class="oil-ref tb-ref"><a href="#r-mtkmast" title="Eine Reise zu den unterschiedlichen Mobilfunk-Masten">[Telekom, kinds of mast]</a></sup>. Each has its own panels, radio units and computers. Only the steel, the power line and the fence are common.
 
 {: .da-bridge}
-A transmitter this weak covers a small patch, and that is on purpose.
+On every one of them hangs the same tall, narrow box. Its shape has a reason.
 
-<h2 id="cell" data-rail="Cells"><span class="num">20</span>Why the country is cut into cells</h2>
+<h2 id="beam" data-rail="Aiming the signal"><span class="num">34</span>Why the panel is tall, and how it aims</h2>
 
-Suppose Germany had one giant mast in the middle. Its frequencies could be used once. With room for a thousand calls, a thousand people in the whole country could talk. That was the state of the art until the 1970s.
+Open the grey box and you find no single antenna. You find a column of small ones, one above the other, each about half a wavelength from the next. At 800 megahertz half a wavelength is 19 centimetres, and in practice the gap is somewhat larger. Eight of them make a panel of about two and a half metres<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+All of them send the same signal at the same instant. Straight ahead the eight waves arrive in step and add up. Above and below, each has a slightly different way to go, they fall out of step, and most of the signal cancels. So a **tall** column makes a **flat** beam. The rule: an antenna that is large in one direction makes a beam that is narrow in that direction. The box is narrow from side to side because the beam should be wide from side to side, to cover a third of the circle.
+
+A flat beam that leaves a mast horizontally passes over everybody's head and ends in the next cell. Therefore it is pointed down by a few degrees, the **tilt**.
+
+<figure class="lr-fig" id="radio-tilt" data-lr="m_array:tilt" markdown="0"><header><span class="lr-title">A few degrees decide where the cell ends</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:480px"></div><figcaption>Side view. Upper part: the beam of a column of small antennas. Lower part: the strength on the ground, for every distance from the mast, in decibels. Change the tilt and the number of rows and watch the edge of the cell. Calculated for 800 MHz, rows 0.8 wavelengths apart, and the usual loss over open country. Source: own calculation.</figcaption></figure>
+From a mast of 30 metres, a beam tilted by 6 degrees meets the ground at 270 metres, one of 3 degrees at 540 and one of 2 degrees at 820<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. A single degree moves the edge of a cell by hundreds of metres. In modern panels nobody has to climb for it: small motors change the delays between the rows, and the beam bends down while the box hangs still.
+
+### Sixty-four small transmitters
+
+An ordinary panel makes one wide beam and leaves it where it is. Everybody in the sector gets the same. For 5G on the fast bands the idea was taken further. The panel is a field of many small transmitters, for example 64, and each can be given its own delay, in every thousandth of a second anew. The section on [sharing the air](#share-air) showed that such a row makes a beam. Here you can aim it.
+
+<figure class="lr-fig" id="radio-array" data-lr="m_array" markdown="0"><header><span class="lr-title">Aim the beam, then serve two people at once</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:560px"></div><figcaption>View from above. The pink bars show how long each small transmitter waits. Move the phone, add transmitters, then switch to two phones. The pattern is calculated for antennas half a wavelength apart at 3.6 GHz. In the second view each transmitter sends a mixture, chosen so that either phone gets its own signal and nothing of the other. Echoes are left out. Source: own calculation.</figcaption></figure>
+The delays are tiny. For a phone 25 degrees to the side, each of eight transmitters waits 59 picoseconds longer than its neighbour<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. In that time light covers less than two centimetres. The eight waves arrive in step, and the signal is eight times stronger than if the same power had left through a single one. With 64 it is 64 times.
+
+The second view is the real gain. The panel sends to two people **at the same moment on the same frequency**. Each transmitter sends the sum of two signals with different delays. The sums are chosen so that the signal for A cancels where B stands, and the other way round. A piece of air that could carry one video now carries two. This is called **massive MIMO**, and good panels do it with many people at once. In a benchmark in a live 5G network in Seoul, panels with 64 transmitters beat those with 32 by a clear margin, and the gain grew with the load<sup class="oil-ref tb-ref"><a href="#r-csrg" title="Massive MIMO radios benchmark in Seoul">[Signals Research via RCR 2025]</a></sup>.
+
+Push the two phones close together and the trick fails. The beams merge, and to keep them apart the panel has to waste most of its power. People who stand side by side have to take turns.
+
+How does the panel know where you are? It does not need to. Your phone sends a short known pattern, every small antenna receives it a little earlier or later, and the panel answers with the same differences in reverse. This works best where both directions use the same frequency and take turns, as they do on the 5G band at 3.6 gigahertz.
+
+{: .da-bridge}
+Beams divide the air within one cell. The larger gain comes from having many cells.
+
+<h2 id="cell" data-rail="Cells"><span class="num">35</span>Why the country is cut into cells</h2>
+
+One strong mast for a large area can use its frequencies only once, like the [giant mast](#air-again) from before. That was the state of the art until the 1970s.
 
 The way out was written down at Bell Labs in December 1947<sup class="oil-ref tb-ref"><a href="#r-ccell" title="Cellular network">[Wikipedia, cellular network]</a></sup>. Use many weak masts. Each serves a small patch, a **cell**. Far enough away the signal has faded and the same frequency can be used again for somebody else. Capacity then depends on the number of masts, and that can grow.
 
-Plans draw cells as **hexagons**, because hexagons tile a surface without gaps and come close to circles. Real cells look like ink blots. A hill, a river or a row of houses pushes the border by hundreds of metres. One mast usually makes three cells, since its three antennas each cover a third of the circle, 120 degrees<sup class="oil-ref tb-ref"><a href="#r-cizmf" title="Mobilfunk: Infrastruktur und Technik">[IZMF 2020]</a></sup>.
+Plans draw cells as **hexagons**, because hexagons tile a surface without gaps and come close to circles. Real cells look like ink blots. The map shows how far apart the drawing and the town are.
+
+<figure class="lr-fig" id="radio-town" data-lr="m_town" markdown="0"><header><span class="lr-title">Two towns cut up by their masts</span><span class="lr-kind">map</span></header><div class="lr-stage" style="min-height:620px"></div><figcaption>Every dot is a place with phone antennas that volunteers have mapped. The lines lie halfway between neighbours, so each patch is the ground closer to this place than to any other. The textbook view puts the same number of places on a regular grid. All operators together; hills, houses and sectors are left out. Hamburg is mapped well, Tübingen only in part. Source: OpenStreetMap contributors (ODbL), own calculation, 1 January 2027.</figcaption></figure>
+In the middle of Hamburg I count 306 places on 84 square kilometres<sup class="oil-ref tb-ref"><a href="#r-mosm" title="Masts, towers and antennas in Germany, read through the Overpass API and counted with 35_osm.py">[OpenStreetMap, own count]</a></sup>. Half of them have a neighbour within 208 metres. The smallest patch is about one hectare, a football pitch and a half, and the largest 260. The middle one has 18. The antennas crowd where people crowd, around the station and the shopping streets, and thin out along the river and the parks. Three networks share these places, so one operator's cells are larger than the patches.
+
+Tübingen looks emptier than it is. Volunteers have entered only eight places in the picture. The regulator's own map, the [EMF map](https://www.bundesnetzagentur.de/emf-karte), shows more<sup class="oil-ref tb-ref"><a href="#r-memf" title="EMF-Karte: every certified transmitter site with its safety distances">[EMF map]</a></sup>. I come back to this gap [below](#towers-map).
+
+Even this map flatters. A hill, a river or a row of houses pushes the real border by hundreds of metres. And one mast usually makes three cells, since its three antennas each cover a third of the circle, 120 degrees<sup class="oil-ref tb-ref"><a href="#r-cizmf" title="Mobilfunk: Infrastruktur und Technik">[IZMF 2020]</a></sup>.
 
 Early networks gave neighbouring cells different frequencies, like a map on which no two neighbours share a colour. In 4G and 5G every cell uses all frequencies. The price is noise at the borders, and it takes a lot of computing to live with it.
 
@@ -644,7 +1049,7 @@ The margin looks like hesitation. Without it, a phone on the border would jump b
 {: .da-bridge}
 Handover explains why you can move. The next question is how so many can talk at once.
 
-<h2 id="crowd" data-rail="A full stadium"><span class="num">21</span>How can 70,000 people call at once?</h2>
+<h2 id="crowd" data-rail="A full stadium"><span class="num">36</span>How can 70,000 people call at once?</h2>
 
 All phones in a cell share the same air. They do not disturb each other because the network cuts frequency and time into small tiles and gives each tile to one phone.
 
@@ -669,71 +1074,33 @@ In normal life far fewer people call. A planning exercise at the Swedish univers
 
 **Pictures fill the air.** A call needs around 20 kilobits a second. Uploading a video at 5 megabits a second takes as much as 250 calls<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. After a goal, thousands do it in the same minute. Voice goes first, but messages and pictures wait.
 
-**Everybody knocks at the same second.** Before a phone is given a tile it must send that first short burst. A cell offers 64 different ones at a time<sup class="oil-ref tb-ref"><a href="#r-c211" title="LTE: physical channels and modulation">[3GPP TS 36.211]</a></sup>. With, say, 100 such moments a second that is 6,400 slots. If phones choose at random, at most 37 per cent can be used without collision, about 2,350 a second<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. When 8,000 people under one antenna press call together, most collide, try again, and collide again. The queue at the door is full while the hall is half empty.
+**Everybody knocks at the same second.** Before a phone is given a tile it must send a first short burst. A cell offers 64 different ones at a time<sup class="oil-ref tb-ref"><a href="#r-c211" title="LTE: physical channels and modulation">[3GPP TS 36.211]</a></sup>. With, say, 100 such moments a second that is 6,400 slots. If phones choose at random, at most 37 per cent can be used without collision, about 2,350 a second<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. When 8,000 people under one antenna press call together, most collide, try again, and collide again. The queue at the door is full while the hall is half empty.
 
 **New Year's Eve** joins both. Between midnight and one o'clock Telekom counted almost 20 times as many calls as usual for that hour. In the whole night there were twelve million, against five million on a normal night<sup class="oil-ref tb-ref"><a href="#r-csil" title="Silvesterbilanz: Mehr Daten und viele Telefonate">[Telekom, New Year 2026]</a></sup>. That hour alone works out at about 1,600 calls a second<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. O2 saw 21,000 gigabytes of uploads in the quarter of an hour before midnight and 55,000 in the one after<sup class="oil-ref tb-ref"><a href="#r-csilv" title="Vodafone jubelt: Noch nie dagewesen">[inside digital, New Year]</a></sup>. The networks bear it far better than they did in the days of the SMS.
 
-### More room without more frequencies
+### What operators do before a big event
 
-The strongest tool is **massive MIMO** (many inputs, many outputs). The antenna panel holds many small transmitters, for example 64. By delaying the signal of each a little, the waves add up in one direction and cancel in others. The panel forms narrow beams and points several at different people at the same time, on the same tiles. In a benchmark in a live 5G network in Seoul, panels with 64 transmitters beat those with 32 by a clear margin, and the gain grew with the load<sup class="oil-ref tb-ref"><a href="#r-csrg" title="Massive MIMO radios benchmark in Seoul">[Signals Research via RCR 2025]</a></sup>. The other tools are the old ones: more megahertz, and more, smaller cells. For one-off events operators bring masts on trucks: Telekom set up 191 mobile sites at 98 events in 2025<sup class="oil-ref tb-ref"><a href="#r-cins" title="So lief der Netzausbau von Telekom, Vodafone und O2 wirklich">[inside digital 2026]</a></sup>.
+They build a small town's network and take it down again. The Munich Oktoberfest of 2026 is well documented. For 16 days Telekom added 14 sites to the ones around the ground, four inside the beer tents and ten on the open ground. It used an extra band at 1,500 megahertz there for the first time, laid two lines of 10 gigabits a second, and kept a crew on the spot in a container<sup class="oil-ref tb-ref"><a href="#r-mokt" title="Telekom macht Festgelände fit für Rekord-Wiesn">[Telekom, Oktoberfest 2026]</a></sup>. O2 put up 21 extra sites with 51 pieces of radio equipment, some of it inside street lamps<sup class="oil-ref tb-ref"><a href="#r-mokt3" title="Oktoberfest 2026: Wir bauen ein eigenes Mobilfunknetz für die Wiesn">[O2, Oktoberfest 2026]</a></sup>.
 
-{: .da-bridge}
-The antennas divide the air. What they hand over still has to find its way to one phone among billions.
+The reason is in the traffic. Telekom's network alone carried 449,000 gigabytes from the festival, half as much again as the year before, and more than half of it over 5G<sup class="oil-ref tb-ref"><a href="#r-mokt2" title="Oktoberfest: Daten-Boom im Telekom-Netz">[Telekom, Oct 2026]</a></sup>. No beam and no clever scheduler makes up for that. It needs more sectors, each serving fewer people.
 
-<h2 id="core" data-rail="The core"><span class="num">22</span>The core, and how the network finds you</h2>
-
-Behind the masts sit a handful of computer centres, the **core network**. It has four jobs.
-
-- **The register.** Who is a customer, with which key and which contract, and in which tracking area each phone was last seen.
-- **The gatekeeper.** It checks the SIM and follows the phone from cell to cell.
-- **The gateway.** All data passes here to and from the internet.
-- **The exchange.** The IMS from the call above, for voice.
-
-**Roaming** is the same register used across borders. Abroad, a foreign mast hears your phone and sees from the SIM number which operator you belong to. It asks your home network whether it knows you and will pay. The proof with the secret key runs back to your home register, so the foreign network never sees the key. In the EU roaming costs customers no extra since 2017 within fair-use limits, and the rules were extended in 2022<sup class="oil-ref tb-ref"><a href="#r-croam" title="Roaming in the EU">[European Commission]</a></sup>. Inside Germany the youngest operator, 1&1, uses the same mechanism: its own masts covered 3.0 per cent of the area with 4G in June 2026<sup class="oil-ref tb-ref"><a href="#r-canb" title="Flächenversorgung nach Mobilfunknetzbetreiber">[Monitoring by operator 2026]</a></sup>, and its customers use another network elsewhere.
-
-### How the network knows where you are
-
-In rising order of precision:
-
-1. **The cell.** The network knows which sector serves an active phone. That is a wedge of some hundred metres in town and several kilometres in the country.
-2. **The echo time.** Phones further away must send slightly earlier, so that all bursts arrive in step. The mast tells each phone how much. In 4G one step is 0.52 microseconds there and back, which is 78 metres<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup><sup class="oil-ref tb-ref"><a href="#r-c211" title="LTE: physical channels and modulation">[3GPP TS 36.211]</a></sup>.
-3. **Several masts.** With distances to three masts one can work out a point.
-4. **The phone itself.** Satellite navigation and the names of nearby Wi-Fi networks give a few metres. The network does not see this unless the phone sends it.
-
-### 112, and the warning that needs no number
-
-An **emergency call** gets priority and may use any network that can be received, including those of other operators. In Germany a SIM card must be in the phone, a rule since 2009<sup class="oil-ref tb-ref"><a href="#r-c112" title="Notruf 112 künftig nur noch mit Sim-Karte">[Stiftung Warentest 2009]</a></sup>. On a call to 112, modern phones switch on their positioning and send the result by a hidden text message. The system is called AML. Since 2024 all 234 German control centres can use it<sup class="oil-ref tb-ref"><a href="#r-caml" title="Advanced Mobile Location">[Wikipedia, AML]</a></sup>. It does not work when the call goes through a foreign network because your own is missing there<sup class="oil-ref tb-ref"><a href="#r-caml" title="Advanced Mobile Location">[Wikipedia, AML]</a></sup>.
-
-**Cell broadcast** turns the principle round. One mast sends one message, and every phone in the cell shows it, as with a radio station. No list of numbers is needed, nobody learns who received it, and a crowded cell does not slow it down. Germany introduced it on 23 February 2023<sup class="oil-ref tb-ref"><a href="#r-ccb" title="Cell Broadcast">[BBK]</a></sup>.
+Most events are smaller, and for them the mast comes on wheels. Telekom set up 191 mobile sites at 98 events in 2025<sup class="oil-ref tb-ref"><a href="#r-cins" title="So lief der Netzausbau von Telekom, Vodafone und O2 wirklich">[inside digital 2026]</a></sup>.
 
 {: .da-bridge}
-All this has been rebuilt from scratch about every ten years, and each time the number before the G went up.
+After two weeks the festival ground is an empty field again. Where do the antennas stand on ordinary days?
 
-<h2 id="generations" data-rail="1G to 6G"><span class="num">23</span>From 1G to 6G</h2>
+<h2 id="towers-map" data-rail="Germany's masts"><span class="num">37</span>Where are the phone masts?</h2>
 
-A **generation** is a set of rules for how phone and mast speak. A new one needs new phones and new equipment, so the old one runs alongside for years.
+There is an official answer and an open one. The official one is the regulator's [EMF map](https://www.bundesnetzagentur.de/emf-karte). Every transmitter site with a certificate is on it, with the height of each antenna, its direction and its safety distance<sup class="oil-ref tb-ref"><a href="#r-memf" title="EMF-Karte: every certified transmitter site with its safety distances">[EMF map]</a></sup>. If you want to know what stands on the roof across your street, look there. It is made for looking up single places, one at a time.
 
-<figure class="lr-fig" id="radio-generations" data-lr="charts30:generations" markdown="0"><header><span class="lr-title">What each generation changed</span><span class="lr-kind">compare</span></header><div class="lr-stage" style="min-height:330px"></div><figcaption>Choose a generation. The bar shows the width of one channel on a logarithmic scale, the bandwidth on which everything else rests. Start and end are for Germany. Sources: C-Netz, D-Netz and LTE articles in Wikipedia; 3GPP; Bundesnetzagentur; ComputerBase.</figcaption></figure>
-**5G** is often a mixture. Most sites called 5G share their frequencies with 4G (82 per cent of 5G-capable base stations at the end of 2025), and many still lean on the 4G core<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>. **Standalone** means that the core is 5G too. Only then do the promised short delays and reserved lanes, called slices, become possible. Worldwide almost 100 of 390 operators with 5G had launched it by November 2026<sup class="oil-ref tb-ref"><a href="#r-cemr" title="Ericsson Mobility Report November 2026, press release">[Ericsson, Nov 2026]</a></sup>.
+The open answer is OpenStreetMap, the map that volunteers draw. I took every mast, tower and antenna in Germany from it on 1 January 2027, and merged what stands within 15 metres of each other<sup class="oil-ref tb-ref"><a href="#r-mosm" title="Masts, towers and antennas in Germany, read through the Overpass API and counted with 35_osm.py">[OpenStreetMap, own count]</a></sup>.
 
-**6G** is being written now. The first set of specifications is due at the end of 2028<sup class="oil-ref tb-ref"><a href="#r-c6g" title="3GPP approves timelines for Release 21">[ComSoc 2026]</a></sup>, and first networks are expected around 2030. Ericsson, which wants to sell them, forecasts 590 million 6G subscriptions by the end of 2032<sup class="oil-ref tb-ref"><a href="#r-cemr" title="Ericsson Mobility Report November 2026, press release">[Ericsson, Nov 2026]</a></sup>.
+<figure class="lr-fig" id="radio-masts-map" data-lr="m_map" markdown="0"><header><span class="lr-title">14,862 mapped phone masts, and the squares where a network is missing</span><span class="lr-kind">map</span></header><div class="lr-stage" style="min-height:720px"></div><figcaption>Zoom in, or jump to a place, and tap a dot for its height and kind. Masts: places that volunteers have marked as used for mobile phones, far from all that exist; the chips also show 17,100 radio masts whose use nobody has entered. Missing networks: number of the three large networks with 4G or 5G in each square, end of June 2026, as reported by the operators; the darkest squares have none. Grey lines are motorways. Sources: OpenStreetMap contributors (ODbL), own count, 1 January 2027; © Bundesnetzagentur, Mobilfunk-Monitoring; outlines © BKG, dl-de/by-2-0.</figcaption></figure>
+**What the map does not know.** It shows 14,862 places marked as phone masts. The regulator had certified 73,095 places at the start of 2025<sup class="oil-ref tb-ref"><a href="#r-cemf" title="Statistik zu standortbescheinigungspflichtigen Funkanlagenstandorten">[Site certificates 2025]</a></sup>. So volunteers have marked about one in five, at best<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Another 17,100 radio masts are drawn without a word about their use. Many of them will carry phone antennas, others belong to the police, the railway or radio amateurs.
 
-### Why old networks are switched off
+The gaps lie in the mapping. Hamburg has 750 marked places. Berlin, with more land and twice the people, has 225. No network is built like that, so Hamburg must have the busier mappers. Roofs are missed most, because nobody sees them from the street: of the marked places, 11,114 are masts or towers of their own (or of no recorded kind) and only 3,748 stand on a roof, a chimney or another building<sup class="oil-ref tb-ref"><a href="#r-mosm" title="Masts, towers and antennas in Germany, read through the Overpass API and counted with 35_osm.py">[OpenStreetMap, own count]</a></sup>. So the map is good for patterns and bad for counting. One pattern stands out when you zoom in: strings of dots along the motorways. Every fifth mapped mast stands within a kilometre of one, on 7 per cent of the country's ground<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
 
-Frequencies used by an old network are missing in the new one. Telekom and Vodafone ended **3G** on 30 June 2021, O2 by the end of that year<sup class="oil-ref tb-ref"><a href="#r-c3g" title="3G-Abschaltung: Was Telekom, Vodafone und Telefónica heute Nacht ändern">[ComputerBase 2021]</a></sup>. Hardly anybody noticed, because 4G was already better.
-
-**2G** is harder. It is older, but it is the network of last resort and of machines. Telekom plans to end it on 30 June 2028, Vodafone by the end of September 2028, with critical machines served until the end of 2030, and O2 by the end of 2028<sup class="oil-ref tb-ref"><a href="#r-c2g" title="2G-Abschaltung">[2G switch-off]</a></sup>. Affected are:
-
-- old mobile phones, and some newer ones that can use 4G for data but not for calls,
-- emergency phones in lifts, alarm systems, older meters,
-- **eCall**, the automatic emergency call built into cars, where it uses 2G or 3G. It will fall silent. The car remains legal and passes its inspection<sup class="oil-ref tb-ref"><a href="#r-c2g" title="2G-Abschaltung">[2G switch-off]</a></sup>.
-
-{: .da-bridge}
-In June 2026 2G still reached 99.8 per cent of Germany's area, more than 4G with 97.8<sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>. The last two per cent are the point of the next section.
-
-<h2 id="towers-map" data-rail="Germany's masts"><span class="num">24</span>Where the masts are, and where they are missing</h2>
-
-How many masts does Germany have? It depends on what is counted, and the official numbers differ for good reasons.
+How many masts are there, then? It depends on what is counted, and the official numbers differ for good reasons.
 
 | What is counted | Number | Date |
 |---|---:|---|
@@ -742,22 +1109,143 @@ How many masts does Germany have? It depends on what is counted, and the officia
 | Base stations, one per site and generation<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup> | 238,820 | end of 2025 |
 | Small cells, places<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup> | 3,464 | end of 2025 |
 
-<figure class="lr-fig" id="radio-stations" data-lr="charts30:stations" markdown="0"><header><span class="lr-title">Base stations in Germany by generation</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:420px"></div><figcaption>Number at the end of each year. A site with 2G, 4G and 5G counts three times. Source: Bundesnetzagentur, Jahresbericht Telekommunikation 2025.</figcaption></figure>
-By operator, in their own numbers for the end of 2025: Telekom 36,450 sites, O2 29,000, Vodafone more than 27,000, 1&1 around 2,000<sup class="oil-ref tb-ref"><a href="#r-cins" title="So lief der Netzausbau von Telekom, Vodafone und O2 wirklich">[inside digital 2026]</a></sup>. The regulator publishes each certified site on a public map, the EMF database, with the safety distance for every antenna.
+Spread evenly, the certified places would give one for every five square kilometres and one for every 1,140 people<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
 
-The map below shows what they achieve. The regulator asks operators for the signal strength in every square of 100 by 100 metres, outdoors, 1.5 metres above ground<sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>. A **white spot** has neither 4G nor 5G from anybody. A **grey spot** has it from at least one but not from all three.
+<figure class="lr-fig" id="radio-stations" data-lr="charts30:stations" markdown="0"><header><span class="lr-title">Base stations in Germany by generation</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:420px"></div><figcaption>Number at the end of each year. A site with 2G, 4G and 5G counts three times. Source: Bundesnetzagentur, Jahresbericht Telekommunikation 2025.</figcaption></figure>
+By operator, in their own numbers for the end of 2025: Telekom 36,450 sites, O2 29,000, Vodafone more than 27,000, 1&1 around 2,000<sup class="oil-ref tb-ref"><a href="#r-cins" title="So lief der Netzausbau von Telekom, Vodafone und O2 wirklich">[inside digital 2026]</a></sup>.
+
+{: .da-bridge}
+Switch the map to the missing networks. The dark squares sit in hills and forests. The next figure shows why.
+
+<h2 id="valley" data-rail="Why your valley has nothing"><span class="num">38</span>Why your valley has nothing</h2>
+
+A mast reaches as far as it can see, and a little further. What it cannot see, it reaches badly. Below is real ground: 17 by 13 kilometres of the Swabian Alb south of Reutlingen, a high plain cut by deep valleys, with heights from 352 to 867 metres<sup class="oil-ref tb-ref"><a href="#r-mdem" title="Copernicus DEM GLO-30, heights of the surface on a grid of 30 m, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018">[Copernicus DEM]</a></sup>. One mast of 30 metres stands on the plain. The phone is in Honau, in the valley, 1.3 kilometres away.
+
+<figure class="lr-fig" id="radio-plan" data-lr="m_plan" markdown="0"><header><span class="lr-title">Put up a mast and see what it reaches</span><span class="lr-kind">try it</span></header><div class="lr-stage" style="min-height:760px"></div><figcaption>Drag the mast and the phone. The cut below the map runs from the best mast to the phone. Fill the map lets the computer add masts until about 95 per cent of the ground has a signal. The second view shows the real network. Assumed: 40 W on 10 MHz, 15 dB gain from the antenna, a phone 1.5 m above ground that needs −109 dBm, with 4 dB in reserve. Left out: trees, houses, reflections, the weak way back from the phone, and disturbance by other cells. Sources: Copernicus DEM © DLR and Airbus, provided by the European Union and ESA; formulas of 3GPP and ITU; © Bundesnetzagentur, June 2026; OpenStreetMap contributors (ODbL); own calculation.</figcaption></figure>
+With this one mast, 41 of 231 square kilometres have a signal, less than a fifth of the map<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Honau has none, although the mast is close enough to walk to.
+
+Two things weaken the signal. The first is **distance**. In open country the standard model takes away 103 decibels over the 1.3 kilometres<sup class="oil-ref tb-ref"><a href="#r-m901" title="Study on channel model for frequencies from 0.5 to 100 GHz: rural macro cell and loss through buildings">[3GPP TR 38.901]</a></sup>. That alone would be harmless. The second is the **hill**. Where the edge of the plain cuts off the view, the wave has to bend down over it. Physics allows this, at a price. The price depends on how far the edge sticks up into the line of sight, measured in the units of the wavelength. Engineers write it as one number, $$v$$, and the loss in decibels is<sup class="oil-ref tb-ref"><a href="#r-m526" title="Propagation by diffraction: knife edge and Bullington method">[ITU-R P.526]</a></sup>
+
+$$J = 6.9 + 20 \log_{10}\left(\sqrt{(v-0.1)^2+1} + v - 0.1\right)$$
+
+For the path to Honau $$v$$ is 20, and the formula gives 39 decibels. The method adds another 10, because real country is rougher than a single edge. Together the hill takes 49 decibels, so a hundred-thousandth of the signal is left<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. The phone would need 13 decibels more than it gets.
+
+Now try three things.
+
+**Change the band.** Low frequencies have long waves, lose less on the way and bend more easily. With masts of 30 metres, covering 95 per cent of this ground takes 8 masts at 700 megahertz, 12 at 1,800 and 16 at 3,600<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. This is why the low bands are called coverage bands.
+
+**Go indoors.** Modern windows are coated with a thin layer of metal that keeps the heat in, and radio out. For such a house the standard loss is 18 decibels at 700 megahertz and 27 at 3,600<sup class="oil-ref tb-ref"><a href="#r-m901" title="Study on channel model for frequencies from 0.5 to 100 GHz: rural macro cell and loss through buildings">[3GPP TR 38.901]</a></sup>. To serve people in such houses everywhere on the map, 17 masts are needed at 700 megahertz and 27 at 1,800. At 3,600 even 60 do not reach the 95 per cent<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+**Raise the mast.** From 30 to 50 metres saves one to three masts out of sixteen, no more. Better to put a second mast into the valley. That is the button "Mast where the phone is", and it is what really happens: a place behind a hill needs a mast of its own, even if it is a single village.
+
+### How good is this calculation?
+
+I tested it against the real network. OpenStreetMap shows eleven phone masts in this frame. I let all eleven send at 700 megahertz, from 30 metres where no height is entered, and compared the result with the regulator's map. Where the regulator lists three networks, my sum finds a signal on 91 per cent of the ground. Where it lists none, my sum still finds one on 42 per cent<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. So it gets the good places right and is far too kind to the bad ones. Most ground without a signal in Germany is forest (next section), and trees are missing from my sum. Operators calculate with trees, houses and the true power of every antenna, and then drive out to measure.
+
+The real network fills the frame better than one would think from my numbers. In 2.4 per cent of the squares there is no 4G or 5G at all, in 81.2 per cent all three networks are there<sup class="oil-ref tb-ref"><a href="#r-mnet" title="Geodata of broadband mobile coverage, number of networks per square of 100 m">[Coverage raster, June 2026]</a></sup>.
+
+{: .da-bridge}
+One valley is a sum. The whole country is a list of obligations, and somebody has to check them.
+
+<h2 id="gaps" data-rail="The missing signal"><span class="num">39</span>What is missing, and who has to fix it</h2>
+
+The regulator asks operators for the signal strength in every square of 100 by 100 metres, outdoors, 1.5 metres above ground<sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>. A square counts as served if the operator's computer expects at least −109 dBm there<sup class="oil-ref tb-ref"><a href="#r-mpar" title="Parametervorgabe für das Mobilfunk-Monitoring">[Monitoring parameters 2024]</a></sup>. That is 13 millionths of a billionth of a watt, and it is enough for about 2 megabits a second. A **white spot** has neither 4G nor 5G from anybody. A **grey spot** has it from at least one but not from all three.
 
 <figure class="lr-fig" id="radio-coverage" data-lr="cover" markdown="0"><header><span class="lr-title">Mobile coverage in the 400 German districts</span><span class="lr-kind">map</span></header><div class="lr-stage" style="min-height:640px"></div><figcaption>Share of each district's area, June 2026. Choose what to show, point at a district for its numbers. The data are reported by the operators for outdoors, and indoors it is worse. Sources: Bundesnetzagentur, Mobilfunk-Monitoring; outlines © BKG 2026, dl-de/by-2-0, simplified.</figcaption></figure>
 In June 2026, 1.7 per cent of Germany's area was white, 12.6 per cent grey, and 0.2 per cent had no network at all, not even for a call<sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>. Counted by households the white share is 0.04 per cent. The worst district is Berchtesgadener Land with 21.2 per cent, followed by Garmisch-Partenkirchen with 14.0. In 66 districts there is no white square at all<sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>.
 
-The reasons are visible on the map. A federal study in 2025 found that 83 per cent of the white area is forest, against 29 per cent of the country<sup class="oil-ref tb-ref"><a href="#r-cwhite" title="Studie weiße Flecken 2025">[BMDS study 2025]</a></sup>. Mountains throw radio shadows, nature reserves limit building, and few customers pay for a mast with a long power line. "95 per cent of the population" can therefore be true while your valley has nothing.
+A federal study in 2025 found that 83 per cent of the white area is forest, against 29 per cent of the country<sup class="oil-ref tb-ref"><a href="#r-cwhite" title="Studie weiße Flecken 2025">[BMDS study 2025]</a></sup>. Mountains throw radio shadows, nature reserves limit building, and few customers pay for a mast with a long power line. "95 per cent of the population" can therefore be true while your valley has nothing.
 
 Between operators the gap is wide. Telekom's 5G reached 89.9 per cent of the area, O2's 80.2 and Vodafone's 77.2<sup class="oil-ref tb-ref"><a href="#r-canb" title="Flächenversorgung nach Mobilfunknetzbetreiber">[Monitoring by operator 2026]</a></sup>. As a check, 60,000 volunteers measured with an app for a week in the summer of 2026. Fewer than one in a hundred of nearly 20 million points had no signal<sup class="oil-ref tb-ref"><a href="#r-cweek" title="Erste Ergebnisse der zweiten bundesweiten Mobilfunkmesswoche">[Measuring week 2026]</a></sup>. Volunteers measure where people go, so this says little about the forest.
 
-{: .da-bridge}
-Somebody owns all this steel, and it is seldom the name on your bill.
+### Seven years of closing gaps
 
-<h2 id="owners" data-rail="Owners and makers"><span class="num">25</span>Who owns the masts, who builds the radios</h2>
+<figure class="lr-fig" id="radio-history" data-lr="m_charts:history" markdown="0"><header><span class="lr-title">The gaps shrank fast, then slowly</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:300px"></div><figcaption>Share of Germany's area, outdoors, reported by the operators. The figure for January 2024 is rounded in the source, so the small step up after it means nothing; The value for January 2025 is from a federal study. Sources: Bundesnetzagentur, press releases of 2021 to 2025 and Mobilfunk-Monitoring, June 2026; Federal Ministry for Digital, study of white spots, 2025.</figcaption></figure>
+Before 2020 nobody had a proper map. A federal study put 4G at 90 per cent of the area in 2019. The first official survey, in October 2020, found 96.5 per cent, and 0.3 per cent of the country without any network<sup class="oil-ref tb-ref"><a href="#r-mw20" title="First results of the Mobilfunk-Monitoring">[Bundesnetzagentur, Oct 2020]</a></sup>. The rules of counting were widened in 2021, so the years before and after cannot be compared exactly<sup class="oil-ref tb-ref"><a href="#r-mpar" title="Parametervorgabe für das Mobilfunk-Monitoring">[Monitoring parameters 2024]</a></sup>.
+
+A year later 3.9 per cent was white<sup class="oil-ref tb-ref"><a href="#r-mw21" title="5G reaches more than half of the area">[Bundesnetzagentur, Dec 2021]</a></sup>. By January 2024 it was about 2<sup class="oil-ref tb-ref"><a href="#r-mw24" title="Mobile coverage in January 2024">[Bundesnetzagentur, March 2024]</a></sup>, and by June 2026 it was 1.74<sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>. The first half of the gap closed in little more than two years. Since then it has moved by a few tenths. What is left is the expensive rest. 5G went the other way and raced from 53 per cent of the area to 96 in less than five years<sup class="oil-ref tb-ref"><a href="#r-mw21" title="5G reaches more than half of the area">[Bundesnetzagentur, Dec 2021]</a></sup><sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>, largely because it was switched on at masts that already stood. The steps between are in the chart<sup class="oil-ref tb-ref"><a href="#r-mw24b" title="Mobile coverage in October 2024">[Bundesnetzagentur, Dec 2024]</a></sup><sup class="oil-ref tb-ref"><a href="#r-cwhite" title="Studie weiße Flecken 2025">[BMDS study 2025]</a></sup><sup class="oil-ref tb-ref"><a href="#r-mw25b" title="5G coverage in October 2025">[Bundesnetzagentur, Dec 2025]</a></sup>.
+
+### What operators have promised
+
+Operators do not own their frequencies. They hold them for some years, and the state attaches conditions. This is the list so far.
+
+| By | What has to be reached | Set in |
+|---|---|---|
+| start of 2020 | 98 % of households with 50 Mbit/s per sector, motorways and fast railway lines<sup class="oil-ref tb-ref"><a href="#r-mobl21" title="Operators meet the coverage obligation of 2015">[Obligations of 2015]</a></sup> | auction of 2015 |
+| end of 2022 | 98 % of households in every state, all motorways, the main federal roads and railways with 100 Mbit/s; 1,000 5G stations and 500 stations in white spots<sup class="oil-ref tb-ref"><a href="#r-mobl23" title="Reports of the operators on the obligations due at the end of 2022">[Obligations of 2019]</a></sup> | auction of 2019 |
+| end of 2024 | the other federal roads with 100 Mbit/s; state roads, seaports, main waterways and other railways with 50<sup class="oil-ref tb-ref"><a href="#r-mobl23" title="Reports of the operators on the obligations due at the end of 2022">[Obligations of 2019]</a></sup> | auction of 2019 |
+| 2029 | 99 % of households in thinly settled municipalities and all federal roads with 100 Mbit/s; state roads and inland waterways with 50<sup class="oil-ref tb-ref"><a href="#r-mobl25" title="Frequency rights extended by five years, with new coverage obligations">[Decision of 24 March 2025]</a></sup> | extension of 2025 |
+| 2030 | 99.5 % of the area and all district roads with 50 Mbit/s<sup class="oil-ref tb-ref"><a href="#r-mobl25" title="Frequency rights extended by five years, with new coverage obligations">[Decision of 24 March 2025]</a></sup> | extension of 2025 |
+
+The first deadline was missed. The regulator threatened penalties, and by November 2021 all three had caught up<sup class="oil-ref tb-ref"><a href="#r-mobl21" title="Operators meet the coverage obligation of 2015">[Obligations of 2015]</a></sup>. At the next one the operators reported the roads as almost complete, with holes above all in tunnels<sup class="oil-ref tb-ref"><a href="#r-mobl23" title="Reports of the operators on the obligations due at the end of 2022">[Obligations of 2019]</a></sup>. The last line of the table is the new idea. Until now obligations counted households and roads. From 2030 they count **ground**, and then a wooded slope weighs as much as a market square. In June 2026 the best single network had 4G on 92.6 per cent of the ground, and all together on 97.8<sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>.
+
+### Roads and railways
+
+<figure class="lr-fig" id="radio-ways" data-lr="m_charts:roads" markdown="0"><header><span class="lr-title">Where a traveller loses the network</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:380px"></div><figcaption>Share of the length, or of the area in the last row, that each operator reports as not served outdoors, June 2026. Inside a car or train it is worse. Source: Bundesnetzagentur, Mobilfunk-Monitoring, June 2026; own subtraction from 100.</figcaption></figure>
+Motorways are nearly closed, down to a quarter of a per cent without 4G. On federal roads and along railways about 2 per cent is missing in each network, and on small roads 5 to 7<sup class="oil-ref tb-ref"><a href="#r-cmon" title="Auswertung Mobilfunk-Monitoring, table down to municipalities">[Mobilfunk-Monitoring 2026]</a></sup>. On a drive of 50 kilometres over district roads that is about three kilometres without 4G, and they are the same three every day.
+
+These are the operators' own calculations. To check them, the regulator sends out cars. Eight phones sit in a holder inside the car, four for calls and four for data<sup class="oil-ref tb-ref"><a href="#r-mmess" title="Messverfahren Mobilfunk-Monitoring">[Measuring method 2025]</a></sup>. A phone call is held for four minutes, a download for 30 seconds. At 120 kilometres an hour that is one kilometre of road, so a short hole can hide in an average. The phones are inside the car on purpose, because that is where people use them.
+
+{: .da-bridge}
+Most holes that remain need a new mast. That takes longer than one would think.
+
+<h2 id="build" data-rail="Building a mast"><span class="num">40</span>How a mast gets built, and why it takes two years</h2>
+
+The steel stands within days. The papers take the rest.
+
+<figure class="lr-fig" id="radio-build" data-lr="m_build" markdown="0"><header><span class="lr-title">From a circle on the map to the first call</span><span class="lr-kind">step by step</span></header><div class="lr-stage" style="min-height:600px"></div><figcaption>Next goes from step to step. An invented hill with an ordinary lattice mast of 40 metres. Steps after the German tower company's own description; sizes of trees and machines only roughly to scale. Sources: Deutsche Funkturm; Deutsche Telekom; own drawing.</figcaption></figure>
+It begins with a **search circle**. The planners see a hole in the coverage and draw a circle round it. The mast must stand inside. The law says that the municipality is asked early, and it may propose places<sup class="oil-ref tb-ref"><a href="#r-mdfmg" title="Dächer und Grundstücke für den Mobilfunkausbau gesucht">[Deutsche Funkturm, leaflet]</a></sup>. Then somebody has to say yes: a farmer, a parish, the owner of a tall house. Deutsche Funkturm asks for about 150 square metres of ground and a power line for 8 kilowatts, or 10 square metres on a roof and 3 kilowatts<sup class="oil-ref tb-ref"><a href="#r-mdfmg" title="Dächer und Grundstücke für den Mobilfunkausbau gesucht">[Deutsche Funkturm, leaflet]</a></sup>.
+
+**What does the owner get?** There is no official list. A farmers' magazine advises not to sign for less than 3,000 euros a year and reports that offers are often 2,000 or below<sup class="oil-ref tb-ref"><a href="#r-mrent" title="Welche Vergütung für Mobilfunkstandort?">[topagrar]</a></sup>. A property portal calls 3,000 to 10,000 realistic, depending on the place<sup class="oil-ref tb-ref"><a href="#r-mimmo" title="Rent for a mobile mast on one&#x27;s own ground">[Immowelt]</a></sup>. Contracts run mostly for about 15 years<sup class="oil-ref tb-ref"><a href="#r-mtkmast" title="Eine Reise zu den unterschiedlichen Mobilfunk-Masten">[Telekom, kinds of mast]</a></sup>.
+
+**How long does it take?**
+
+| Step | Time |
+|---|---|
+| Radio planning and choosing the place | 3 to 12 months<sup class="oil-ref tb-ref"><a href="#r-mdfmg" title="Dächer und Grundstücke für den Mobilfunkausbau gesucht">[Deutsche Funkturm, leaflet]</a></sup> |
+| Building permit | about 12 months in many cases<sup class="oil-ref tb-ref"><a href="#r-mvatm" title="Position on faster building of mobile networks">[VATM 2023]</a></sup>; up to 14, depending on the state<sup class="oil-ref tb-ref"><a href="#r-mbitkom" title="Umsetzungsmonitor Digitale Infrastruktur">[Bitkom 2025]</a></sup> |
+| Building, from the empty plot | about three months, the mast itself a few days<sup class="oil-ref tb-ref"><a href="#r-mtkmast" title="Eine Reise zu den unterschiedlichen Mobilfunk-Masten">[Telekom, kinds of mast]</a></sup> |
+| From search to switch-on | often two years and more<sup class="oil-ref tb-ref"><a href="#r-mvatm" title="Position on faster building of mobile networks">[VATM 2023]</a></sup> |
+
+These numbers come from the industry, which wants faster permits. The federal government's own programme tells the same story, and worse. It pays for masts where no operator would build. It began in June 2021 and had approved 267 by the end of 2024, most of them in the last year. In May 2026 five were on the air, and for 225 no digger had arrived<sup class="oil-ref tb-ref"><a href="#r-mbrh" title="Report on the federal programme for masts in white spots">[Federal Court of Audit 2026]</a></sup>. None was finished within the 14 months that the rules allow. The building permits alone took six and a half months on average. The programme's own list of reasons names objections from municipalities, owners who change their mind, nature protection and objections from the armed forces<sup class="oil-ref tb-ref"><a href="#r-mbrh" title="Report on the federal programme for masts in white spots">[Federal Court of Audit 2026]</a></sup>.
+
+**What does it cost?** The 267 approved masts cost 301 million euros, seven years of operation included. That is 1.1 million each, with a range from 370,000 to 3.8 million<sup class="oil-ref tb-ref"><a href="#r-mbrh" title="Report on the federal programme for masts in white spots">[Federal Court of Audit 2026]</a></sup><sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. These are the hard places, far from power and fibre, so the average is no price for an ordinary mast. I found no official figure for one. In the meantime the operators closed most of the gap by themselves. The auditors now ask why more than 250 masts should be paid for to reach the last 0.02 per cent of households<sup class="oil-ref tb-ref"><a href="#r-mbrh" title="Report on the federal programme for masts in white spots">[Federal Court of Audit 2026]</a></sup>.
+
+### The certificate, and what arrives at your window
+
+Before a site with more than 10 watts of effective power may send, it needs a **site certificate**<sup class="oil-ref tb-ref"><a href="#r-csmall" title="Elektromagnetische Felder: site certificate and small cells">[Bundesnetzagentur EMF]</a></sup>. The regulator takes all transmitters on the mast, old and new, assumes that all send at full power, and works out how far away a person has to stay. Inside that distance nobody may be able to stand. On a mast that is easy, since the air in front of the antennas is empty. On a roof it can mean a locked door.
+
+You can do the sum. Take one antenna with one channel, an effective power of 1,265 watts in its beam. The field at a distance $$d$$ is
+
+$$E = \frac{\sqrt{30 \cdot P}}{d} = \frac{195}{d}\ \text{volts per metre}$$
+
+with $$d$$ in metres. At 800 megahertz the German limit is 38.9 volts per metre<sup class="oil-ref tb-ref"><a href="#r-ebim" title="Verordnung über elektromagnetische Felder, Anhang 1b">[26. BImSchV]</a></sup>. So the safety distance is 195 / 38.9 = **5 metres**, straight ahead of the antenna<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. A real certificate from October 2025, chosen because it is small, has three antennas at a height of 10.3 metres. Its distance is 6.87 metres in the beam and 1.04 metres above and below<sup class="oil-ref tb-ref"><a href="#r-mcert" title="Standortbescheinigung, public data sheet of one site">[Site certificate 018208]</a></sup>.
+
+And at your window, 200 metres away, right in the beam? 195 / 200 is about 1 volt per metre, or 2.5 thousandths of a watt on a square metre. The limit is about 4 watts, 1,600 times as much<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. With ten such channels on the mast it would still be 160 times. Directly under the mast it is usually less than at 200 metres, because the beam passes overhead. What this means for the body is the subject of the section on [whether it is dangerous](#health).
+
+{: .da-bridge}
+The mast is on the air. It now depends on a cable in the ground.
+
+<h2 id="blackout" data-rail="When the power fails"><span class="num">41</span>What happens when the power fails?</h2>
+
+For a moment, nothing. Batteries take over. In Germany many sites have enough for only about 30 minutes<sup class="oil-ref tb-ref"><a href="#r-cbat" title="Drucksache 21/7682 on emergency power for mobile networks">[Bundestag 21/7682]</a></sup><sup class="oil-ref tb-ref"><a href="#r-cbat2" title="Dein Handy im Notfall: Nach 30 Minuten Stromausfall ist Schluss">[inside digital, power cuts]</a></sup>. That fits the usual fault: in 2024 the average customer was without power for 11.7 minutes in the whole year<sup class="oil-ref tb-ref"><a href="#r-mres26" title="Strategiepapier Resilienz, version 1.9">[Resilience paper 2026]</a></sup>.
+
+Long failures are rare, and then the network goes at the moment when everybody needs it. In January 2026 a fire on a cable bridge in Berlin cut off about 45,000 households, and it took about 100 hours until the last had electricity again<sup class="oil-ref tb-ref"><a href="#r-mres26" title="Strategiepapier Resilienz, version 1.9">[Resilience paper 2026]</a></sup>. Afterwards an expert commission asked for 72 hours of reserve. The federal government has declined to prescribe it<sup class="oil-ref tb-ref"><a href="#r-cbat2" title="Dein Handy im Notfall: Nach 30 Minuten Stromausfall ist Schluss">[inside digital, power cuts]</a></sup>. The sum explains the reluctance. A site draws about 5.5 kilowatts ([below](#owners)). Half an hour needs 2.75 kilowatt-hours, a box of batteries. 72 hours need almost 400, as much as five or six electric cars hold, at tens of thousands of places<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+A diesel generator would do it, as long as somebody brings it and keeps filling the tank.
+
+### The flood of July 2021
+
+In a flood nobody can bring anything. In the night to 15 July 2021 the rivers Ahr and Erft destroyed whole villages. 300 of Telekom's mobile sites went silent at once. 160 came back quickly. 133 were hit harder, and what they lacked was mostly power, and a road to get there<sup class="oil-ref tb-ref"><a href="#r-mflood" title="Hochwassergebiete: Im Einsatz für Menschen und Netze">[Telekom, July 2021]</a></sup>. Vodafone reported a station that stood two metres under water<sup class="oil-ref tb-ref"><a href="#r-mflood2" title="Fluthilfe: alles Wichtige im Newsticker">[Vodafone, July 2021]</a></sup>.
+
+What helped was radio itself. Streets and bridges had been torn away together with the cables in them<sup class="oil-ref tb-ref"><a href="#r-mflood" title="Hochwassergebiete: Im Einsatz für Menschen und Netze">[Telekom, July 2021]</a></sup>. Where a site could not be repaired, the technicians set up a mobile one and linked it by microwave to the next place that still worked. The regulator allowed such provisional links at short notice<sup class="oil-ref tb-ref"><a href="#r-mres22" title="Strategiepapier Resilienz der Telekommunikationsnetze">[Resilience paper 2022]</a></sup>. By 21 July over 90 per cent of Telekom's sites in the region were back<sup class="oil-ref tb-ref"><a href="#r-mflood" title="Hochwassergebiete: Im Einsatz für Menschen und Netze">[Telekom, July 2021]</a></sup>. Vodafone had 80 per cent of its sites running again on 19 July, and on the 27th about 99 per cent of its customers in the area had reception<sup class="oil-ref tb-ref"><a href="#r-mflood2" title="Fluthilfe: alles Wichtige im Newsticker">[Vodafone, July 2021]</a></sup>.
+
+The regulator has drawn lessons, and updated them in November 2026<sup class="oil-ref tb-ref"><a href="#r-mres26" title="Strategiepapier Resilienz, version 1.9">[Resilience paper 2026]</a></sup>. After a flood it is hard to bring fuel or generators even to sites that are still whole. One idea in the paper is a **skeleton network**: pick out those existing masts that are enough for basic service, give them the better reserves and start them first. Another is to let every phone use any network that still works. For emergency calls this is the law already. Both are proposals, nothing has been decided.
+
+{: .da-bridge}
+Batteries, steel and cables belong to somebody. It is seldom the name on your bill.
+
+<h2 id="owners" data-rail="Owners, makers, energy"><span class="num">42</span>Who owns the masts, who builds the radios, who pays for the power</h2>
 
 Operators have sold or spun off most of their masts to **tower companies**. These rent out space, and one mast with three tenants earns three rents.
 
@@ -771,16 +1259,28 @@ The radios come from very few makers. By revenue the order in 2025 was **Huawei,
 
 In Germany Huawei is said to be on about 58 per cent of the sites, an estimate by the consultancy Strand<sup class="oil-ref tb-ref"><a href="#r-chw" title="Not banning Huawei just got hard for Germany to explain">[Light Reading]</a></sup>. The government and the operators agreed in 2024 that Chinese parts leave the core by the end of 2026 and critical functions of the radio network by the end of 2029<sup class="oil-ref tb-ref"><a href="#r-chw2" title="German 5G networks: no more critical components from Huawei by 2029">[heise 2024]</a></sup>. The worry is less about listening in, since the traffic is encrypted, than about dependence: whoever maintains the software could switch it off.
 
+### Two or three kettles that never switch off
+
+The German radio networks use an estimated 4 to 5 terawatt-hours of electricity a year, just under one per cent of the country's consumption<sup class="oil-ref tb-ref"><a href="#r-cwik" title="Energy use of mobile networks in Germany">[WIK 2025]</a></sup>. Divided by 93,395 antenna sites, that is about 48,000 kilowatt-hours each, as much as 14 households with 3,500<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Every site draws 5.5 kilowatts on average, whether or not anybody calls. Where do they go?
+
+<figure class="lr-fig" id="radio-energy" data-lr="m_charts:energy" markdown="0"><header><span class="lr-title">Where the watts of a site go</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:330px"></div><figcaption>Shares named by the operators' alliance NGMN, applied to the German average of 5,500 watts. Cooling is the upper end of their range; sites with equipment in the open air need far less. Sources: NGMN, Network Energy Efficiency, 2023; WIK 2025; own calculation.</figcaption></figure>
+The largest share goes into the radio units with their amplifiers, and up to as much again into cooling the site<sup class="oil-ref tb-ref"><a href="#r-mngmn" title="Network Energy Efficiency, phase 2">[NGMN 2023]</a></sup>. The computers need little. That is why new radio units hang at the top of the mast in the wind, where no fan has to run, and why newer stations put their amplifiers to sleep for fractions of a millisecond when there is nothing to send.
+
+A site that draws nearly the same power empty or full gets more efficient with every gigabyte. The worldwide average was about 0.12 kilowatt-hours per gigabyte in 2024, down from 0.24 in 2020<sup class="oil-ref tb-ref"><a href="#r-cwik" title="Energy use of mobile networks in Germany">[WIK 2025]</a></sup>.
+
 {: .da-bridge}
-These radios also have to be fed, day and night.
+So much for Germany. How does it compare?
 
-<h2 id="world" data-rail="Energy and the world"><span class="num">26</span>Energy, and the rest of the world</h2>
+<h2 id="world" data-rail="The world"><span class="num">43</span>Masts around the world</h2>
 
-The German radio networks use an estimated 4 to 5 terawatt-hours of electricity a year, just under one per cent of the country's consumption<sup class="oil-ref tb-ref"><a href="#r-cwik" title="Energy use of mobile networks in Germany">[WIK 2025]</a></sup>. Divided by 93,395 antenna sites, that is about 48,000 kilowatt-hours each, as much as 14 households with 3,500<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Every site draws 5.5 kilowatts on average, two or three kettles that never switch off, whether or not anybody calls.
+Every country counts its masts, and no two count the same thing. I have sorted the numbers into three groups and divided by the population<sup class="oil-ref tb-ref"><a href="#r-mwb" title="Population, fixed telephone lines and mobile subscriptions per 100 people">[World Bank, ITU]</a></sup>. Beside Germany's they come from France<sup class="oil-ref tb-ref"><a href="#r-mfr" title="Observatoire des réseaux mobiles, 1 September 2026">[ANFR, Sept 2026]</a></sup>, the United States<sup class="oil-ref tb-ref"><a href="#r-mus" title="Wireless infrastructure by the numbers, end of 2025">[WIA 2026]</a></sup>, India<sup class="oil-ref tb-ref"><a href="#r-min" title="Number of mobile towers and base stations">[Government of India 2026]</a></sup>, Japan<sup class="oil-ref tb-ref"><a href="#r-mjp" title="Base stations of the four Japanese operators, March 2025">[MCA 2025]</a></sup>, South Korea<sup class="oil-ref tb-ref"><a href="#r-mkr" title="Licensed radio stations for mobile networks by year">[Korean open data]</a></sup>, China<sup class="oil-ref tb-ref"><a href="#r-mcn" title="China&#x27;s 5G base stations at the end of 2025">[People&#x27;s Daily 2026]</a></sup> and Britain<sup class="oil-ref tb-ref"><a href="#r-muk" title="Numbers of 4G and 5G masts in the United Kingdom, July 2025">[Ofcom 2026]</a></sup>.
 
-That is why the energy per gigabyte falls as traffic grows: a worldwide average of about 0.12 kilowatt-hours in 2024, down from 0.24 in 2020<sup class="oil-ref tb-ref"><a href="#r-cwik" title="Energy use of mobile networks in Germany">[WIK 2025]</a></sup>. Newer base stations put amplifiers to sleep for fractions of a millisecond when there is nothing to send.
+<figure class="lr-fig" id="radio-world" data-lr="m_charts:world" markdown="0"><header><span class="lr-title">Places, stations, 5G: three ways to count</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:400px"></div><figcaption>Per 10,000 people. The note under the bars says what each country counts. Sources: ANFR, Bundesnetzagentur, WIA, Government of India, data.go.kr, MCA, Chinese Ministry of Industry, Ofcom (read in a search result only); population 2025, World Bank; own division.</figcaption></figure>
+In **places** the four countries lie close together, between six and eleven for every 10,000 people. In **stations** they lie far apart, and much of that is bookkeeping. South Korea licenses every single station, so 1.6 million of them serve 52 million people. Germany counts one per site and generation.
 
-Germany's traffic was 10.9 billion gigabytes in 2025. Of all that, voice is less than one per cent: about 250,000 calls at 24 kilobits per second make 6 gigabits a second, while the average data stream is 2,750<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup><sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>. The telephone network has become a data network on which one can also telephone.
+**China** builds on another scale. It had 4.83 million 5G base stations at the end of November 2025, 37 per cent of all its base stations, and 579,000 more than eleven months earlier<sup class="oil-ref tb-ref"><a href="#r-ccn" title="China&#x27;s 5G scale is immense">[MIIT via TelecomTV]</a></sup>. In eleven months China added more than eight times what Germany has. Per person the gap is smaller: about 34 per 10,000 people in China and 8 in Germany<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>.
+
+**India** runs 863,000 towers and 3.4 million base stations, a third fewer places per person than Germany.
 
 | | Germany | World |
 |---|---|---|
@@ -789,16 +1289,39 @@ Germany's traffic was 10.9 billion gigabytes in 2025. Of all that, voice is less
 | 5G | 67,272 base stations, end of 2025<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup> | over 3.4 billion subscriptions, autumn 2026<sup class="oil-ref tb-ref"><a href="#r-cemr" title="Ericsson Mobility Report November 2026, press release">[Ericsson, Nov 2026]</a></sup> |
 | Data per month | 8.4 GB per SIM, 2025<sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup> | 25 GB per smartphone, 2026<sup class="oil-ref tb-ref"><a href="#r-cemr" title="Ericsson Mobility Report November 2026, press release">[Ericsson, Nov 2026]</a></sup> |
 
-Registered SIM profiles in Germany are far more numerous, 230.9 million in the third quarter of 2026<sup class="oil-ref tb-ref"><a href="#r-csim" title="Teilnehmerentwicklung im Mobilfunk">[SIM profiles Q3 2026]</a></sup>. That figure includes cars, meters and other machines.
+Registered SIM profiles in Germany are far more numerous, 230.9 million in the third quarter of 2026<sup class="oil-ref tb-ref"><a href="#r-csim" title="Teilnehmerentwicklung im Mobilfunk">[SIM profiles Q3 2026]</a></sup>. That figure includes cars, meters and other machines. Of the 10.9 billion gigabytes that Germany moved in 2025, voice was less than one per cent: about 250,000 calls at 24 kilobits per second make 6 gigabits a second, while the average data stream is 2,750<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup><sup class="oil-ref tb-ref"><a href="#r-cjb" title="Jahresbericht Telekommunikation 2025">[Bundesnetzagentur 2026]</a></sup>. The telephone network has become a data network on which one can also telephone.
 
-**China** builds on another scale. It had 4.83 million 5G base stations at the end of November 2025, 37 per cent of all its base stations, and 579,000 more than eleven months earlier<sup class="oil-ref tb-ref"><a href="#r-ccn" title="China&#x27;s 5G scale is immense">[MIIT via TelecomTV]</a></sup>. In eleven months China added more than eight times what Germany has. Per person the gap is smaller: about 34 per 10,000 people in China and 8 in Germany<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Even that comparison is rough, since the countries do not count a station in quite the same way.
+### What a gigabyte costs
+
+The last large comparison is from 2023. The website Cable.co.uk took tariffs in 237 countries and worked out the price of one gigabyte<sup class="oil-ref tb-ref"><a href="#r-mgb" title="Worldwide mobile data pricing 2023, price of 1 GB in 237 countries">[Cable.co.uk 2023]</a></sup>.
+
+| Country | 1 GB, 2023 |
+|---|---:|
+| Israel, the cheapest | $0.02 |
+| Italy | $0.09 |
+| France | $0.20 |
+| United Kingdom | $0.62 |
+| Germany | $2.14 |
+| World average | $2.59 |
+| Japan | $3.48 |
+| United States | $6.00 |
+| Zimbabwe, the dearest | $43.75 |
+
+Read it with care. The number is the middle of all tariffs on offer, including bad ones that few people buy, and large contracts are much cheaper per gigabyte.
+
+### How Africa skipped the landline
+
+<figure class="lr-fig" id="radio-skip" data-lr="m_charts:skip" markdown="0"><header><span class="lr-title">One per cent had a landline, and then came the mast</span><span class="lr-kind">chart</span></header><div class="lr-stage" style="min-height:400px"></div><figcaption>Lines per 100 people. Africa* is Africa south of the Sahara. Mobile lines are SIM cards, and many people have two, so 96 lines do not mean 96 people. Source: World Bank, from data of the ITU, 1990 to 2025.</figcaption></figure>
+A landline needs a wire to every house. South of the Sahara that network was never built. At its peak, in 2009, there were 1.6 lines for every 100 people, against more than 60 in Germany<sup class="oil-ref tb-ref"><a href="#r-mwb" title="Population, fixed telephone lines and mobile subscriptions per 100 people">[World Bank, ITU]</a></sup>. Then came the mast, which reaches a whole valley without a single wire. Mobile lines went from 2 per 100 people in 2000 to 44 in 2010 and 96 in 2025<sup class="oil-ref tb-ref"><a href="#r-mwb" title="Population, fixed telephone lines and mobile subscriptions per 100 people">[World Bank, ITU]</a></sup>. Most of a continent went straight to the next technology.
+
+The network is there now, and something else is missing. In the whole of Africa 9 per cent of the people live where no mast offers internet. Another 63 per cent live within reach of one and do not use it<sup class="oil-ref tb-ref"><a href="#r-mafr" title="The Mobile Economy Africa 2026, press release">[GSMA Africa 2026]</a></sup>. The industry names the price of phones first, then skills<sup class="oil-ref tb-ref"><a href="#r-mafr" title="The Mobile Economy Africa 2026, press release">[GSMA Africa 2026]</a></sup>.
 
 {: .da-bridge}
-A mast speaks to each phone separately and has to know roughly where it is. The oldest use of radio works without any of this: one transmitter, and everybody who cares to listen.
+Nine per cent in Africa, and the wooded slope behind your village: some places will never get a mast. For them the antenna has to go higher than any steel can carry it.
 
-<p class="da-part">Part IV<strong>From space</strong></p>
+<p class="da-part">Part VI<strong>From space</strong></p>
 
-<h2 id="orbits" data-rail="Orbits"><span class="num">27</span>Why satellites stay up, and how high</h2>
+<h2 id="orbits" data-rail="Orbits"><span class="num">44</span>Why satellites stay up, and how high</h2>
 
 A mast is useful because it is high: from the top, the radio wave clears the houses and the hills. A satellite is the same idea taken to the end. It is a mast without a tower, and it raises one question at once. What holds it up?
 
@@ -828,7 +1351,7 @@ Height is a trade. From 475 km a satellite sees at most 3.5 % of the Earth's su
 {: .da-bridge}
 So height decides how many satellites are needed. The next question is how many are up there now.
 
-<h2 id="satellites-count" data-rail="How many"><span class="num">28</span>How many satellites there are</h2>
+<h2 id="satellites-count" data-rail="How many"><span class="num">45</span>How many satellites there are</h2>
 
 The astronomer Jonathan McDowell keeps one of the most careful public lists. On 23 December 2026 it had **17,472 active satellites**, and 11,146 of them were Starlinks: nearly two out of three belong to one company<sup class="oil-ref tb-ref"><a href="#r-Lmcd" title="Satellite and debris population">[McDowell, 23 Dec 2026]</a></sup>. The debris office of the European Space Agency gave about 15,700 functioning satellites on 17 November 2026<sup class="oil-ref tb-ref"><a href="#r-Lsdup" title="Space environment statistics">[ESA debris office, Nov 2026]</a></sup>. The two counts differ in date and in what they call active, so treat both as good estimates.
 
@@ -842,7 +1365,7 @@ All this has a cost. Besides the satellites there are spent rocket stages and fr
 {: .da-bridge}
 Thousands of satellites at three heights: what does the height do to a radio signal on its way?
 
-<h2 id="satellite-link" data-rail="Delay and strength"><span class="num">29</span>What the distance costs: time and strength</h2>
+<h2 id="satellite-link" data-rail="Delay and strength"><span class="num">46</span>What the distance costs: time and strength</h2>
 
 Radio waves travel at the speed of light, 299,792 km per second. That is fast enough for the whole planet to feel small, and slow enough to notice in space. A signal to a geostationary satellite needs 119 ms. A telephone call goes up and down to reach the other person, and the answer goes up and down again: four trips, 477 ms, nearly half a second before you hear a reply<sup class="oil-ref tb-ref"><a href="#r-Lcalc" title="Speeds, periods, delays, footprints, signal strengths and heights computed from textbook formulas and the CelesTrak elements (bin/radio_article/40_orbits.py)">[own calculation]</a></sup>. People start to talk over each other. For a satellite at 475 km the same four trips take about 6 ms.
 
@@ -854,7 +1377,7 @@ There are two ways to win the strength back: a bigger antenna or a slower messag
 {: .da-bridge}
 That trick is worth understanding slowly, because a billion phones do it every day.
 
-<h2 id="gps" data-rail="Satellite navigation"><span class="num">30</span>How a phone finds out where it is</h2>
+<h2 id="gps" data-rail="Satellite navigation"><span class="num">47</span>How a phone finds out where it is</h2>
 
 GPS stands for Global Positioning System. It belongs to the United States and is run by its Space Force. The first thing to know is what it does **not** do: no satellite knows about your phone. The satellites only send. Your phone only listens and calculates. A billion people can use the system at once and none of them loads it, just as a lighthouse does not mind how many ships look at it.
 
@@ -878,7 +1401,7 @@ All GPS satellites send on the same frequency at the same time. The phone tells 
 {: .da-bridge}
 There is a catch. When this signal arrives at the ground, it is weaker than the noise in the receiver itself.
 
-<h2 id="gps-noise" data-rail="Out of the noise"><span class="num">31</span>Finding a signal below the noise</h2>
+<h2 id="gps-noise" data-rail="Out of the noise"><span class="num">48</span>Finding a signal below the noise</h2>
 
 The specification promises about −158.5 dBW at the ground<sup class="oil-ref tb-ref"><a href="#r-Lisg" title="IS-GPS-200N: Navstar GPS space segment and navigation user interfaces">[IS-GPS-200N]</a></sup>. In plain figures that is 0.00000000000000014 watts. Every warm object, the receiver included, gives off radio noise, and in the 2 MHz that the code needs, noise at room temperature is about 57 times stronger<sup class="oil-ref tb-ref"><a href="#r-Lcalc" title="Speeds, periods, delays, footprints, signal strengths and heights computed from textbook formulas and the CelesTrak elements (bin/radio_article/40_orbits.py)">[own calculation]</a></sup>. On a screen you would see only noise.
 
@@ -892,7 +1415,7 @@ The adding-up is the price. The weaker the signal, the longer the sum must run. 
 {: .da-bridge}
 The peak gives a distance. To make it a good distance, somebody has to correct the errors, and one of them comes from Einstein.
 
-<h2 id="gps-errors" data-rail="Errors and corrections"><span class="num">32</span>Einstein, the upper air, and other errors</h2>
+<h2 id="gps-errors" data-rail="Errors and corrections"><span class="num">49</span>Einstein, the upper air, and other errors</h2>
 
 **The clocks run differently in space.** General relativity says that clocks run faster where gravity is weaker: up there, about 46 microseconds a day. Special relativity says that moving clocks run slower: at 3.9 km/s, about 7 microseconds a day<sup class="oil-ref tb-ref"><a href="#r-Lash" title="Relativity in the Global Positioning System">[Ashby 2003]</a></sup><sup class="oil-ref tb-ref"><a href="#r-Lcalc" title="Speeds, periods, delays, footprints, signal strengths and heights computed from textbook formulas and the CelesTrak elements (bin/radio_article/40_orbits.py)">[own calculation]</a></sup>. Together the satellite clock gains **about 38 microseconds a day**. It sounds like nothing. Times the speed of light it is 11.6 km of distance error after one day<sup class="oil-ref tb-ref"><a href="#r-Lcalc" title="Speeds, periods, delays, footprints, signal strengths and heights computed from textbook formulas and the CelesTrak elements (bin/radio_article/40_orbits.py)">[own calculation]</a></sup>. So the clocks are built to tick slightly wrong: the frequency is set to 10.22999999543 MHz so that it looks like 10.23 MHz from the ground<sup class="oil-ref tb-ref"><a href="#r-Lisg" title="IS-GPS-200N: Navstar GPS space segment and navigation user interfaces">[IS-GPS-200N]</a></sup>.
 
@@ -926,7 +1449,7 @@ Do not read the last row as a ranking. A promise is a worst case and a measureme
 {: .da-bridge}
 If the message is so slow and the signal so weak, why does your phone show the right street after two seconds, even indoors?
 
-<h2 id="phone-position" data-rail="Phones and jamming"><span class="num">33</span>Shortcuts in the phone, and trouble in the Baltic</h2>
+<h2 id="phone-position" data-rail="Phones and jamming"><span class="num">50</span>Shortcuts in the phone, and trouble in the Baltic</h2>
 
 **Assisted GPS.** A receiver that knows nothing must first collect the orbit data at 50 bits per second. The complete almanac takes 12.5 minutes<sup class="oil-ref tb-ref"><a href="#r-Lagps" title="Assisted GNSS">[Assisted GNSS]</a></sup>. Your phone fetches the same data over the mobile network in a moment. It also knows roughly where it is and what time it is, so it knows which satellites to look for. Only the listening itself is left to do.
 
@@ -943,7 +1466,7 @@ Airliners do not fall out of the sky when this happens. They have inertial senso
 {: .da-bridge}
 So far the satellite talked and the ground listened. The next step is to talk back.
 
-<h2 id="satphone" data-rail="Satellite phones"><span class="num">34</span>Satellite phones: a mobile network with the masts in orbit</h2>
+<h2 id="satphone" data-rail="Satellite phones"><span class="num">51</span>Satellite phones: a mobile network with the masts in orbit</h2>
 
 Mobile masts stand where people live. Most of the Earth's surface, the oceans above all, has no signal. Satellite phones were made for ships, deserts, mountains and disasters. There are two schools, and they follow directly from the heights.
 
@@ -956,7 +1479,7 @@ Mobile masts stand where people live. Most of the Earth's surface, the oceans ab
 {: .da-bridge}
 All of these carry voice and short messages. Carrying the whole internet takes much more bandwidth, and thousands of satellites.
 
-<h2 id="starlink" data-rail="Starlink"><span class="num">35</span>Starlink: internet from a flat dish</h2>
+<h2 id="starlink" data-rail="Starlink"><span class="num">52</span>Starlink: internet from a flat dish</h2>
 
 Satellite internet is older than Starlink. It came from geostationary satellites, it worked, and it was sluggish: every click waited half a second and more. SpaceX, the American rocket company, took the other road: fly low, and pay for it with numbers. In October 2026 it reported **13.6 million consumer subscribers in 174 countries or markets** and about 11,100 satellites<sup class="oil-ref tb-ref"><a href="#r-Lbb" title="Starlink reaches 13.6 million subscribers globally">[Broadband Breakfast, Oct 2026]</a></sup>.
 
@@ -982,7 +1505,7 @@ The next generation should widen the pipe. Each V3 satellite is said to handle a
 {: .da-bridge}
 One company owns two thirds of all satellites. Others would like to change that.
 
-<h2 id="starlink-rivals" data-rail="The others"><span class="num">36</span>The others: Amazon, OneWeb, Europe, China</h2>
+<h2 id="starlink-rivals" data-rail="The others"><span class="num">53</span>The others: Amazon, OneWeb, Europe, China</h2>
 
 | Network | Behind it | At working height, 28 Dec 2026<sup class="oil-ref tb-ref"><a href="#r-Lcon" title="Enormous (mega) satellite constellations">[McDowell, 28 Dec 2026]</a></sup> | Planned | Note |
 |---|---|---|---|---|
@@ -1000,7 +1523,7 @@ Europe is building **IRIS²**, mainly for governments, rescue services and armed
 {: .da-bridge}
 All of these need a dish or a special terminal. The most ambitious idea is to leave that out.
 
-<h2 id="direct" data-rail="Straight to the phone"><span class="num">37</span>Straight to an ordinary phone</h2>
+<h2 id="direct" data-rail="Straight to the phone"><span class="num">54</span>Straight to an ordinary phone</h2>
 
 Why is this hard? Your phone sends with at most **0.2 watts**<sup class="oil-ref tb-ref"><a href="#r-Lhack" title="How modern smartphones talk to satellites">[Hackaday, Nov 2026]</a></sup>, a hundredth of a small light bulb, from an antenna the size of a finger that radiates in all directions. It was built for a mast a few kilometres away. The satellite is some 360 km away even when it is straight overhead. Compared with a mast at 2 km that is 180 times the distance, and so 32,400 times less signal<sup class="oil-ref tb-ref"><a href="#r-Lcalc" title="Speeds, periods, delays, footprints, signal strengths and heights computed from textbook formulas and the CelesTrak elements (bin/radio_article/40_orbits.py)">[own calculation]</a></sup>. Three problems follow.
 
@@ -1022,7 +1545,7 @@ None of these replaces a mast. They fill the white patches on the map. For that 
 {: .da-bridge}
 From the newest use of satellites, back to the one that has hung on the house wall since 1989.
 
-<h2 id="satellite-tv" data-rail="Satellite TV"><span class="num">38</span>Satellite television: one spot in the sky</h2>
+<h2 id="satellite-tv" data-rail="Satellite TV"><span class="num">55</span>Satellite television: one spot in the sky</h2>
 
 In the German-speaking countries almost every dish looks at the same point: **19.2° east**, above the equator over Central Africa. There stand the Astra satellites of the Luxembourg company SES. In Germany 15.46 million households got their television by satellite in 2025, 43.7 % of all TV households, more than by cable (35.2 %)<sup class="oil-ref tb-ref"><a href="#r-Ltv" title="Astra TV-Monitor 2025, press release">[Astra TV-Monitor 2025]</a></sup>.
 
@@ -1039,7 +1562,7 @@ Heavy rain swallows part of a 12 GHz wave. In a thunderstorm the picture stutter
 {: .da-bridge}
 Television, position, internet: there is one more group up there, and at the other end of all of them stands a dish on the ground.
 
-<h2 id="ground-stations" data-rail="Weather, time, ground"><span class="num">39</span>Weather, time, and the stations on the ground</h2>
+<h2 id="ground-stations" data-rail="Weather, time, ground"><span class="num">56</span>Weather, time, and the stations on the ground</h2>
 
 **Weather.** The cloud film in the evening news comes from geostationary satellites. Europe's are called **Meteosat**. From their fixed place they see the same half of the Earth all the time, so single pictures become a film. The newest generation started with Meteosat-12, launched in December 2022 and in main service since 2025. Its sister MTG-S1 followed in July 2025<sup class="oil-ref tb-ref"><a href="#r-Lmet" title="Meteosat">[Meteosat]</a></sup>. Others fly low over the poles, closer and with sharper eyes, and see each place only a few times a day. The pictures travel to the ground by radio like everything else. The centre is EUMETSAT in Darmstadt<sup class="oil-ref tb-ref"><a href="#r-Leum" title="Ground segment">[EUMETSAT, ground]</a></sup>.
 
@@ -1062,9 +1585,9 @@ So a satellite is never alone. It is the high point of a path that begins and en
 {: .da-bridge}
 A network of masts, a network in orbit and a net of glass fibre: they are parts of one system, and the phone in your pocket changes between them without asking.
 
-<p class="da-part">Part V<strong>At home, in the car, on the air, and under the sea</strong></p>
+<p class="da-part">Part VII<strong>At home, in the car, on the air, and under the sea</strong></p>
 
-<h2 id="wifi" data-rail="Wi-Fi"><span class="num">40</span>Wi-Fi: a cable replaced by air</h2>
+<h2 id="wifi" data-rail="Wi-Fi"><span class="num">57</span>Wi-Fi: a cable replaced by air</h2>
 
 The word Wi-Fi is often used as if it meant the internet. It means something much smaller. **Wi-Fi is the last few metres.** It replaces the cable between a device and a small box in the flat, and at that box its job ends. The internet begins behind the box, on a wire or a glass fibre. This explains a common puzzle: a phone can show full Wi-Fi bars and still load nothing. The bars describe the air between phone and box. They know nothing about the line in the wall.
 
@@ -1126,7 +1649,7 @@ A word on safety. Everybody in range can receive the waves, so the content is en
 {: .da-bridge}
 Wi-Fi is made for a lot of data over a room or two. Much of what surrounds us needs the opposite: a little data, over an arm's length, from a battery the size of a coin.
 
-<h2 id="bluetooth" data-rail="Bluetooth"><span class="num">41</span>Bluetooth: 1,600 jumps a second</h2>
+<h2 id="bluetooth" data-rail="Bluetooth"><span class="num">58</span>Bluetooth: 1,600 jumps a second</h2>
 
 Headphones, a mouse, a watch, a hearing aid, a car's loudspeaker: they all use **Bluetooth**, and they use it in the 2.4 GHz band, the most crowded one. Wi-Fi copes with the crowd by listening and waiting. Bluetooth copes by never staying anywhere.
 
@@ -1147,7 +1670,7 @@ One more old acquaintance: the cordless phone at home uses **DECT**, a small mob
 {: .da-bridge}
 All these devices carry a battery, however small. The next one has none at all, and still computes, answers and signs.
 
-<h2 id="nfc" data-rail="Paying, keys"><span class="num">42</span>Paying with a card that has no battery</h2>
+<h2 id="nfc" data-rail="Paying, keys"><span class="num">59</span>Paying with a card that has no battery</h2>
 
 Hold a bank card against the terminal, and after about half a second it beeps. In June 2026 about 92 per cent of all payments with the German girocard were made this way, by card, phone or watch, against 88 per cent a year earlier<sup class="oil-ref tb-ref"><a href="#r-egiro" title="girocard, figures for the first half of 2026">[girocard 2026]</a></sup>. In that half second a computer inside the card has started, held a conversation, done cryptography, and gone out again. The card has no battery. **The terminal supplies the power through the air.**
 
@@ -1172,7 +1695,7 @@ The cure is to **measure the distance instead of guessing it from the strength**
 {: .da-bridge}
 From four centimetres to a hundred kilometres: the oldest use of radio is still the one with the most powerful transmitters.
 
-<h2 id="broadcast" data-rail="Radio, TV"><span class="num">43</span>One mast, a million listeners</h2>
+<h2 id="broadcast" data-rail="Radio, TV"><span class="num">60</span>One mast, a million listeners</h2>
 
 A mobile mast talks to each phone separately. A broadcasting mast talks to nobody in particular. It says one thing, loudly, and whoever has an antenna can listen. **A million listeners cost the station no more power than one.** No receipt, no registration, no list of who is there. For news in a power cut, that is still an unmatched property.
 
@@ -1220,7 +1743,7 @@ The map shows two answers to one question: how do you get above the horizon? The
 {: .da-bridge}
 In all of these someone speaks and someone else listens. In the next case the same antenna does both, and what it listens for is its own echo.
 
-<h2 id="radar" data-rail="Radar"><span class="num">44</span>Radar: listening to your own echo</h2>
+<h2 id="radar" data-rail="Radar"><span class="num">61</span>Radar: listening to your own echo</h2>
 
 Shout at a cliff, count the seconds until the echo, and you know how far away it is. Radar does this with radio waves. It sends a very short pulse, falls silent, and listens.
 
@@ -1249,7 +1772,7 @@ Here two of our threads meet. The weather radar works in the upper part of the 5
 {: .da-bridge}
 So much for what travels through the air. The greater part of the data in the world does it only for the first few metres.
 
-<h2 id="cables" data-rail="Cables"><span class="num">45</span>How a web page crosses an ocean</h2>
+<h2 id="cables" data-rail="Cables"><span class="num">62</span>How a web page crosses an ocean</h2>
 
 You are on the sofa and open a page that lies on a computer in the United States. What happens now is often imagined as a satellite and a beam. In fact the message touches the air once, for five metres. The rest is copper and glass.
 
@@ -1279,11 +1802,11 @@ In September 2026, 607 cable systems were in service and another 102 were planne
 
 About 200 times a year, roughly four times a week, one of them breaks<sup class="oil-ref tb-ref"><a href="#r-etg" title="Submarine cable frequently asked questions">[TeleGeography FAQ 2026]</a></sup><sup class="oil-ref tb-ref"><a href="#r-etgs" title="Submarine cables: share of data, faults, repair">[TeleGeography, testimony]</a></sup>. Two thirds of the faults come from fishing gear and dragged anchors. Sharks, the favourite of the newspapers, caused none between 2007 and 2014<sup class="oil-ref tb-ref"><a href="#r-etg" title="Submarine cable frequently asked questions">[TeleGeography FAQ 2026]</a></sup>. Usually nobody notices, because the traffic takes another cable, until a ship has fished the ends out of the water and joined them. Where a country hangs on one or two cables, people do notice.
 
-And the page itself? The median home page on a phone weighed 2.6 megabytes in 2025<sup class="oil-ref tb-ref"><a href="#r-ealm" title="Web Almanac 2025, page weight">[Web Almanac 2025]</a></sup>. That is about 1,700 packets, each of which finds its own way. Many large sites have copies in Frankfurt, and then the steps under the ocean fall away and the answer is there in a few hundredths of a second. The sea cable has been used all the same: earlier, once, for everybody.
+And the page itself? The median home page on a phone weighed 2.6 megabytes in 2025<sup class="oil-ref tb-ref"><a href="#r-nweb" title="Web Almanac 2025, page weight">[HTTP Archive 2025]</a></sup>. That is about 1,700 packets, each of which finds its own way. Many large sites have copies in Frankfurt, and then the steps under the ocean fall away and the answer is there in a few hundredths of a second. The sea cable has been used all the same: earlier, once, for everybody.
 {: .da-bridge}
 That is the whole journey. One question remains, which many people ask first: what do all these waves do to us?
 
-<h2 id="health" data-rail="Is it harmful?"><span class="num">46</span>Is it dangerous?</h2>
+<h2 id="health" data-rail="Is it harmful?"><span class="num">63</span>Is it dangerous?</h2>
 
 Two things are easy to confuse. **Ionising radiation**, such as X-rays, hits so hard that a single packet of it can knock an electron out of a molecule, and so damage the genetic material. Radio waves cannot do that, however strong they are. A single packet of energy at 5 GHz is about half a million times too weak<sup class="oil-ref tb-ref"><a href="#r-aown" title="Simple formulas named in the text, with the inputs given there">[own calculation]</a></sup>. Turning up the power means more packets, and never harder ones. What radio waves can do in the body is the thing a microwave oven does: **they make water molecules and ions move, and that is heat.**
 
@@ -1317,9 +1840,9 @@ Science cannot prove that something has no effect at all. It can only search eve
 {: .da-bridge}
 The known danger is heat, and it is far away. That leaves the whole picture to be put together once more.
 
-<p class="da-part">Part VI<strong>The whole picture</strong></p>
+<p class="da-part">Part VIII<strong>The whole picture</strong></p>
 
-<h2 id="remember" data-rail="What to remember"><span class="num">47</span>What to remember</h2>
+<h2 id="remember" data-rail="What to remember"><span class="num">64</span>What to remember</h2>
 
 **1. It is always the same wave.** Long wave, FM, Wi-Fi, 5G, satellite television and the light in a glass fibre are one thing at different speeds of swinging. Three hundred divided by the frequency in megahertz gives the wavelength in metres, and the length of the wave decides what it can do.
 
@@ -1331,7 +1854,7 @@ The known danger is heat, and it is far away. That leaves the whole picture to b
 
 **5. Sharing is the real invention.** Four methods return everywhere: different frequencies, different times, different codes, different places. Mobile networks have a conductor who hands out the turns. Wi-Fi has only good manners, and Bluetooth jumps out of the way.
 
-**6. A mobile network is mostly not mobile.** The air is the first stretch, up to the next mast. More capacity usually means more masts and smaller cells, because the same frequency can then be used more often. That is how a stadium works.
+**6. A mobile network is mostly not mobile.** The air is the first stretch, up to the next mast. More capacity usually means more masts and smaller cells, because the same frequency can then be used more often. That is how a stadium works. Behind the masts a few computers keep the list of who is where. A broken mast silences a village, a broken list silences a country.
 
 **7. A satellite cannot escape distance.** From 36,000 kilometres it sees about 40 per cent of the Earth, stands still in the sky and answers late. From 500 kilometres it answers quickly, but is gone after a few minutes, so that thousands are needed.
 
@@ -1347,12 +1870,16 @@ The known danger is heat, and it is far away. That leaves the whole picture to b
 | Frankfurt to New York and back, by glass | 86 thousandths of a second |
 | up to a satellite at 36,000 kilometres and down again | a quarter of a second |
 
-<h2 id="unsure" data-rail="What is uncertain"><span class="num">48</span>What is uncertain</h2>
+<h2 id="unsure" data-rail="What is uncertain"><span class="num">65</span>What is uncertain</h2>
 
 Some of the numbers in this article are firm: the speed of light, the frequencies in the law, the size of a time slot. Others are not, and they should be read with care.
 
 - **Signal strength and range** depend on walls, weather, antennas and neighbours. The calculators here use free space or simple textbook rules. A real flat is worse, and never the same twice.
+- **The reach of each mobile band** is calculated with the same power per megahertz everywhere and no free view of the mast. Real 5G masts give the high band more power and aimed beams. The order of the bands is firm, the metres are not.
 - **The number of calls in a stadium** is an estimate for one operator with many sectors and the best conditions. The answer changes with the spectrum, the phones and the way people sit.
+- **The steps of a phone call** add up to a measured total. How the seconds divide between the single steps is my estimate.
+- **The map of the phone masts** shows what volunteers have drawn, about one certified place in five, and some regions far better than others. It is good for patterns and bad for counting.
+- **The mast planner** knows the hills and nothing of trees and houses. Checked against the real network it is right about the good places and much too kind to the bad ones.
 - **The simulated Wi-Fi and Bluetooth** follow the published rules in a simplified form. Real devices send transmissions of different length and adapt all the time.
 - **The times on the way to America** are typical values for each step. Only the total between Frankfurt and New York is measured, by one service, on one day.
 - **The map of the broadcasting sites** is a selection. It comes from tables that volunteers maintain, since the regulator's own data are not public. **The map of the sea cables** is far from complete, and its routes are approximate.
@@ -1368,7 +1895,7 @@ The source tags in the text lead to the list below. It says for each source whet
 {: .da-bridge}
 If you want to try one thing after reading: switch on an old radio at night, turn the knob on medium wave slowly, and count the countries.
 
-<h2 id="sources" data-rail="Sources"><span class="num">49</span>Sources</h2>
+<h2 id="sources" data-rail="Sources"><span class="num">66</span>Sources</h2>
 
 A small tag after a statement names its source, and a click leads to the entry here. Status: primary (the original was opened), opened (a report about it was opened), snippet (only the excerpt in a search result), data (computed from this data set), own (my own calculation, explained beside the statement). Statements without a tag are common knowledge or simple arithmetic. Outlines of countries and states: Natural Earth, public domain.
 
@@ -1376,16 +1903,25 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-ebim"><span class="k">[26. BImSchV]</span> Federal law, <a href="https://www.gesetze-im-internet.de/bimschv_26/BJNR196600996.html" rel="noopener">Verordnung über elektromagnetische Felder, Anhang 1b</a>, 2013.<span class="st primary">primary</span></li>
 <li id="r-c2g"><span class="k">[2G switch-off]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/2GAbschaltung/artikel.html" rel="noopener">2G-Abschaltung</a>, read 2026-12.<span class="st primary">primary</span></li>
 <li id="r-c942"><span class="k">[3GPP TR 36.942]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_TR/136900_136999/136942/15.00.00_60/tr_136942v150000p.pdf" rel="noopener">LTE: radio frequency system scenarios</a>, Release 15.<span class="st primary">primary</span></li>
+<li id="r-m901"><span class="k">[3GPP TR 38.901]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_tr/138900_138999/138901/16.01.00_60/tr_138901v160100p.pdf" rel="noopener">Study on channel model for frequencies from 0.5 to 100 GHz: rural macro cell and loss through buildings</a>, Release 16.<span class="st primary">primary</span></li>
+<li id="r-n301"><span class="k">[3GPP TS 24.301]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_ts/124300_124399/124301/17.06.00_60/ts_124301v170600p.pdf" rel="noopener">4G: messages between phone and core, with the table of timers</a>, Release 17.<span class="st primary">primary</span></li>
 <li id="r-c501"><span class="k">[3GPP TS 33.501]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_ts/133500_133599/133501/17.05.00_60/ts_133501v170500p.pdf" rel="noopener">Security architecture and procedures for the 5G system</a>, Release 17.<span class="st primary">primary</span></li>
 <li id="r-c211"><span class="k">[3GPP TS 36.211]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_ts/136200_136299/136211/18.00.01_60/ts_136211v180001p.pdf" rel="noopener">LTE: physical channels and modulation</a>, Release 18.<span class="st primary">primary</span></li>
 <li id="r-c304"><span class="k">[3GPP TS 36.304]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_ts/136300_136399/136304/17.00.00_60/ts_136304v170000p.pdf" rel="noopener">LTE: procedures of the phone in idle mode</a>, Release 17.<span class="st primary">primary</span></li>
+<li id="r-n101"><span class="k">[3GPP TS 38.101-1]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_ts/138100_138199/13810101/18.06.00_60/ts_13810101v180600p.pdf" rel="noopener">5G NR: radio transmission and reception of the phone</a>, Release 18.<span class="st primary">primary</span></li>
 <li id="r-anr"><span class="k">[3GPP TS 38.211]</span> 3GPP, <a href="https://www.3gpp.org/ftp/specs/PDF/2026-09/Rel-19/38_series/38211-j50.pdf" rel="noopener">NR: Physical channels and modulation, Release 19</a>, 2026-09.<span class="st primary">primary</span></li>
 <li id="r-c38"><span class="k">[3GPP TS 38.211]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_ts/138200_138299/138211/18.02.00_60/ts_138211v180200p.pdf" rel="noopener">5G NR: physical channels and modulation</a>, Release 18.<span class="st primary">primary</span></li>
+<li id="r-n306"><span class="k">[3GPP TS 38.306]</span> ETSI, 3GPP, <a href="https://www.etsi.org/deliver/etsi_ts/138300_138399/138306/18.01.00_60/ts_138306v180100p.pdf" rel="noopener">5G NR: what a phone can do, with the formula for the highest data rate</a>, Release 18.<span class="st primary">primary</span></li>
 <li id="r-cho"><span class="k">[Aalborg University]</span> Aalborg University and Nokia Bell Labs, <a href="https://vbn.aau.dk/ws/files/232547880/Mobility_Performance_in_Slow_and_High_Speed_LTE_Real_Scenarios.pdf" rel="noopener">Mobility performance in slow and high speed LTE real scenarios</a>, 2016.<span class="st opened">opened</span></li>
 <li id="r-eabi"><span class="k">[ABI Research 2026]</span> ABI Research, <a href="https://www.abiresearch.com/market-research/insight/7788568-wi-fi-8-presents-both-lucrative-opportunit?hsLang=en" rel="noopener">Wi-Fi 8 presents both lucrative opportunities and challenges</a>, 2026.<span class="st opened">opened</span></li>
+<li id="r-nacma"><span class="k">[ACMA 2024]</span> Australian Communications and Media Authority, <a href="https://www.acma.gov.au/articles/2024-11/optus-pays-12-million-penalty-triple-zero-outage" rel="noopener">Optus pays $12 million penalty for Triple Zero outage</a>, 2024-11.<span class="st snippet">snippet</span></li>
 <li id="r-eadac"><span class="k">[ADAC, keyless]</span> ADAC, <a href="https://www.adac.de/rund-ums-fahrzeug/ausstattung-technik-zubehoer/assistenzsysteme/keyless/" rel="noopener">Keyless-Test: which cars can be opened with range extenders</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-Lleo"><span class="k">[Amazon, Dec 2026]</span> Amazon, <a href="https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates" rel="noopener">Amazon Leo mission updates: more than 450 satellites in orbit</a>, 2026-12-19.<span class="st primary">primary</span></li>
 <li id="r-catc"><span class="k">[American Tower 2025]</span> American Tower Corporation, <a href="https://www.lobbyregister.bundestag.de/media/be/10/772672/American-Tower-Corporation-2025-AnnualReport.pdf" rel="noopener">Annual report 2025 (Form 10-K)</a>, 2026.<span class="st primary">primary</span></li>
+<li id="r-nbars"><span class="k">[Android source]</span> Android Open Source Project, <a href="https://android.googlesource.com/platform/frameworks/base/+/refs/heads/main/telephony/java/android/telephony/CarrierConfigManager.java" rel="noopener">CarrierConfigManager: default thresholds of the signal bars</a>, read 2027-01.<span class="st opened">opened</span></li>
+<li id="r-mfr"><span class="k">[ANFR, Sept 2026]</span> Agence nationale des fréquences, <a href="https://www.anfr.fr/fileadmin/user_upload/CP_observatoire-septembre.pdf" rel="noopener">Observatoire des réseaux mobiles, 1 September 2026</a>, 2026-09.<span class="st primary">primary</span></li>
+<li id="r-nrcs"><span class="k">[Apple 2026]</span> Apple Newsroom, <a href="https://www.apple.com/newsroom/2026/05/end-to-end-encrypted-rcs-messaging-begins-rolling-out-today-in-beta/" rel="noopener">End-to-end encrypted RCS messaging begins rolling out today in beta</a>, 2026-05-11.<span class="st snippet">snippet</span></li>
+<li id="r-nband"><span class="k">[Apple, bands by model]</span> Apple, <a href="https://www.apple.com/de/iphone/LTE/" rel="noopener">iPhone: LTE and 5G bands by model and country</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-Lsos"><span class="k">[Apple, Emergency SOS]</span> Apple, <a href="https://support.apple.com/en-us/101573" rel="noopener">Use Emergency SOS via satellite on your iPhone</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-Lapl"><span class="k">[Apple, location]</span> Apple, <a href="https://support.apple.com/en-us/102515" rel="noopener">Location Services and privacy</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-awall"><span class="k">[arXiv 2203.03813]</span> arXiv, <a href="https://arxiv.org/pdf/2203.03813" rel="noopener">Dense Urban Outdoor-Indoor Coverage from 3.5 to 28 GHz (uses the 3GPP model for losses in building materials)</a>, 2022-03.<span class="st opened">opened</span></li>
@@ -1397,35 +1933,60 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-b15"><span class="k">[Auction 2015]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Breitband/MobilesBreitband/Frequenzauktion/Z_Auktion2016.html" rel="noopener">Mobiles Breitband, Projekt 2016: result of round 181</a>, 2015-06.<span class="st primary">primary</span></li>
 <li id="r-b19"><span class="k">[Auction 2019]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/_tools/_alt/FrequenzXml/Auktion2019_XML/497.html" rel="noopener">Frequenzauktion 2019: result of round 497</a>, 2019-06.<span class="st primary">primary</span></li>
 <li id="r-ccb"><span class="k">[BBK]</span> Bundesamt für Bevölkerungsschutz und Katastrophenhilfe, <a href="https://www.bbk.bund.de/DE/Warnung-Vorsorge/Warnung-in-Deutschland/So-werden-Sie-gewarnt/Cell-Broadcast/cell-broadcast_node.html" rel="noopener">Cell Broadcast</a>, read 2026-12.<span class="st primary">primary</span></li>
+<li id="r-nip"><span class="k">[beck-aktuell 2026]</span> beck-aktuell, <a href="https://www.beck-aktuell.de/heute-im-recht/rechtspolitik-gesetzgebung/gesetz-vorratsdatenspeicherung-bundestag-pflicht-speicherung-ip-adressen-2026-12-18" rel="noopener">Bundestag passes the duty to store IP addresses</a>, 2026-12-18.<span class="st opened">opened</span></li>
 <li id="r-Lbds"><span class="k">[BeiDou standard 3.0]</span> China Satellite Navigation Office, <a href="http://en.beidou.gov.cn/SYSTEMS/Officialdocument/202110/P020211014595952404052.pdf" rel="noopener">BeiDou Navigation Satellite System Open Service Performance Standard, version 3.0</a>, 2021-05.<span class="st primary">primary</span></li>
 <li id="r-ebfsd"><span class="k">[BfS 2026, effects]</span> Bundesamt für Strahlenschutz, <a href="https://www.bfs.de/DE/themen/emf/hff/wirkung/hff-diskutiert/hff-diskutiert.html" rel="noopener">Hochfrequente Felder: diskutierte Wirkungen</a>, 2026-11.<span class="st primary">primary</span></li>
 <li id="r-ebfss"><span class="k">[BfS 2026, phones]</span> Bundesamt für Strahlenschutz, <a href="https://www.bfs.de/EN/topics/emf/mobile-communication/protection/smartphone-tablet/smartphone-tablet.html" rel="noopener">Smartphones and tablets: SAR values and precaution</a>, 2026-11.<span class="st primary">primary</span></li>
 <li id="r-esar"><span class="k">[BfS 2026, SAR list]</span> Bundesamt für Strahlenschutz, press release, <a href="https://idw-online.de/de/news881225" rel="noopener">Handy-Kauf geplant? BfS-Datenbank listet strahlungsarme Modelle auf</a>, 2026-11.<span class="st primary">primary</span></li>
 <li id="r-ebfsw"><span class="k">[BfS 2026, wireless]</span> Bundesamt für Strahlenschutz, <a href="https://www.bfs.de/EN/topics/emf/hff/sources/cordless/cordless.html" rel="noopener">Wireless technologies: DECT, WLAN and Bluetooth, transmit powers and assessment</a>, 2026-11.<span class="st primary">primary</span></li>
 <li id="r-ebrob"><span class="k">[BfS brochure]</span> Bundesamt für Strahlenschutz, <a href="https://archiv.bge.de/archiv/www.asse.bund.de/SharedDocs/Downloads/BfS/DE/broschueren/emf/stth-mobilfunke808.pdf" rel="noopener">Strahlung und Strahlenschutz: Mobilfunk, brochure on heating and SAR</a>, 2008.<span class="st snippet">snippet</span></li>
+<li id="r-nbgh"><span class="k">[BGH 2024]</span> beck-aktuell, on BGH 2 StR 171/23, <a href="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-2str171-23-funkzellenabfrage-katalogtat-beweisverwertungsverbot-2024-06-05" rel="noopener">Funkzellenabfrage only for a listed serious offence</a>, 2024-06-05.<span class="st snippet">snippet</span></li>
+<li id="r-mbitkom"><span class="k">[Bitkom 2025]</span> Bitkom, association of digital companies, <a href="https://www.bitkom.org/sites/main/files/2025-11/bitkom-umsetzungsmonitor-digitale-infrastruktur.pdf" rel="noopener">Umsetzungsmonitor Digitale Infrastruktur</a>, 2025-11.<span class="st opened">opened</span></li>
 <li id="r-cwhite"><span class="k">[BMDS study 2025]</span> Bundesministerium für Digitales und Staatsmodernisierung, <a href="https://bmds.bund.de/fileadmin/BMDS/Dokumente/Publikationen/251020_Studie_wei%C3%9Fe_Flecken_2025_barrierefrei-final.pdf" rel="noopener">Studie weiße Flecken 2025</a>, 2025-10.<span class="st primary">primary</span></li>
 <li id="r-ebna"><span class="k">[BNetzA 2026]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260605_TK_JB.html" rel="noopener">Jahresbericht Telekommunikation 2025, press release</a>, 2026-06.<span class="st primary">primary</span></li>
 <li id="r-eham"><span class="k">[BNetzA, amateur radio]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/SpezielleAnwendungen/Amateurfunk/start.html" rel="noopener">Amateurfunk</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-ebosf"><span class="k">[BNetzA, BOS radio]</span> Bundesnetzagentur, <a href="https://bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Frequenzen/Firmennetze/BOS-Funk/start.html" rel="noopener">Funkanwendungen für Behörden und Organisationen mit Sicherheitsaufgaben</a>, 2026.<span class="st primary">primary</span></li>
+<li id="r-nbbm"><span class="k">[Breitbandmessung 2024/25]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Mediathek/Berichte/2025/Breitbandmessung_Jahresbericht_2024_2025_EN.pdf" rel="noopener">Breitbandmessung, annual report 2024/2025</a>, 2026-06-18.<span class="st primary">primary</span></li>
 <li id="r-Lbb"><span class="k">[Broadband Breakfast, Oct 2026]</span> Broadband Breakfast, <a href="https://broadbandbreakfast.com/starlink-reaches-13-6-million-subscribers-globally-as-spacex-revenue-jumps-161/" rel="noopener">Starlink reaches 13.6 million subscribers globally</a>, 2026-10-20.<span class="st opened">opened</span></li>
+<li id="r-ntkue"><span class="k">[Bundesamt für Justiz, TKÜ 2024]</span> Bundesamt für Justiz, <a href="https://www.bundesjustizamt.de/SharedDocs/Downloads/DE/Justizstatistiken/Uebersicht_TKUE_2024.pdf" rel="noopener">Übersicht Telekommunikationsüberwachung (§ 100a StPO) für 2024</a>, 2026-12 (corrected).<span class="st primary">primary</span></li>
 <li id="r-bext"><span class="k">[Bundesnetzagentur 2025]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/EN/2025/20250324_frequenzen.html" rel="noopener">Bundesnetzagentur extends mobile spectrum subject to conditions</a>, 2025-03-24.<span class="st primary">primary</span></li>
 <li id="r-bneu"><span class="k">[Bundesnetzagentur 2026]</span> Bundesnetzagentur, <a href="https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html" rel="noopener">Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz</a>, 2026-12-16.<span class="st primary">primary</span></li>
 <li id="r-cjb"><span class="k">[Bundesnetzagentur 2026]</span> Bundesnetzagentur, <a href="https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Mediathek/Jahresberichte/JB2025TK.pdf" rel="noopener">Jahresbericht Telekommunikation 2025</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-csmall"><span class="k">[Bundesnetzagentur EMF]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/DE/Vportal/TK/Funktechnik/EMF/start.html" rel="noopener">Elektromagnetische Felder: site certificate and small cells</a>, read 2026-12.<span class="st primary">primary</span></li>
+<li id="r-t450"><span class="k">[Bundesnetzagentur, 450 MHz]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2021/20210309_450Mhz.html" rel="noopener">Erfolgreiche Bewerbung der 450connect GmbH</a>, 2021-03-09.<span class="st opened">opened</span></li>
 <li id="r-bueb"><span class="k">[Bundesnetzagentur, blocks]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/OffentlicheNetze/Mobilfunk/DrahtloserNetzzugang/UebersichtFrequenzbereiche.pdf?__blob=publicationFile&amp;v=3" rel="noopener">Drahtloser Netzzugang in den Bereichen von 700 MHz bis 3,8 GHz (overview, 29 January 2026)</a>, 2026-01.<span class="st primary">primary</span></li>
+<li id="r-ncampus"><span class="k">[Bundesnetzagentur, campus list]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/OffentlicheNetze/LokaleNetze/Zuteilungsinhaber3,7GHz.pdf" rel="noopener">Holders of local licences at 3.7 to 3.8 GHz</a>, 2025-11.<span class="st primary">primary</span></li>
+<li id="r-mw21"><span class="k">[Bundesnetzagentur, Dec 2021]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2021/20211209_5GMonitoring.html" rel="noopener">5G reaches more than half of the area</a>, 2021-12-09.<span class="st opened">opened</span></li>
+<li id="r-mw24b"><span class="k">[Bundesnetzagentur, Dec 2024]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2024/20241205_Giga.html" rel="noopener">Mobile coverage in October 2024</a>, 2024-12-05.<span class="st opened">opened</span></li>
+<li id="r-mw25b"><span class="k">[Bundesnetzagentur, Dec 2025]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20251215_5G.html" rel="noopener">5G coverage in October 2025</a>, 2025-12-15.<span class="st opened">opened</span></li>
+<li id="r-mw24"><span class="k">[Bundesnetzagentur, March 2024]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2024/20240314_MoFu.html" rel="noopener">Mobile coverage in January 2024</a>, 2024-03-14.<span class="st opened">opened</span></li>
+<li id="r-mw20"><span class="k">[Bundesnetzagentur, Oct 2020]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2020/20201029_MobilfunkMonitoring.html" rel="noopener">First results of the Mobilfunk-Monitoring</a>, 2020-10-29.<span class="st opened">opened</span></li>
+<li id="r-nport"><span class="k">[Bundesnetzagentur, porting codes]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Nummerierung/Portierungskennungen/Verzeichnis.html" rel="noopener">Verzeichnis der Portierungskennungen</a>, read 2027-01.<span class="st snippet">snippet</span></li>
 <li id="r-bhib"><span class="k">[Bundestag 2026]</span> Deutscher Bundestag, hib 264/2026, <a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1161366" rel="noopener">Antwort auf Große Anfrage (digital radio of the security services)</a>, 2026-03-31.<span class="st opened">opened</span></li>
 <li id="r-cbat"><span class="k">[Bundestag 21/7682]</span> Deutscher Bundestag, <a href="https://dserver.bundestag.de/btd/21/076/2107682.pdf" rel="noopener">Drucksache 21/7682 on emergency power for mobile networks</a>, 2026.<span class="st primary">primary</span></li>
+<li id="r-nimsi"><span class="k">[Bundestag, hib 528/2026]</span> Deutscher Bundestag, <a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1192706" rel="noopener">Silent SMS and IMSI catchers, second half of 2025</a>, 2026.<span class="st opened">opened</span></li>
+<li id="r-nbahn"><span class="k">[Bundestag, hib 715/2026]</span> Deutscher Bundestag, <a href="https://www.bundestag.de/presse/hib/kurzmeldungen-1215536" rel="noopener">Failure of the railway radio in June 2026</a>, 2026.<span class="st opened">opened</span></li>
+<li id="r-mgb"><span class="k">[Cable.co.uk 2023]</span> Cable.co.uk, table reprinted by Cellesim, <a href="https://cellesim.com/en/mobile-data-prices-worldwide-2026" rel="noopener">Worldwide mobile data pricing 2023, price of 1 GB in 237 countries</a>, 2023.<span class="st opened">opened</span></li>
+<li id="r-nblast"><span class="k">[City of London Police 2026]</span> City of London Police, <a href="https://www.cityoflondon.police.uk/news/city-of-london/news/2026/june/man-jailed-for-role-in-sms-blaster-fraud-operation-following-city-of-london-police-investigation/" rel="noopener">Man jailed for role in SMS blaster fraud operation</a>, 2026-06.<span class="st snippet">snippet</span></li>
 <li id="r-c3g"><span class="k">[ComputerBase 2021]</span> ComputerBase, <a href="https://www.computerbase.de/2021-06/3g-abschaltung-telekom-vodafone-telefonica/" rel="noopener">3G-Abschaltung: Was Telekom, Vodafone und Telefónica heute Nacht ändern</a>, 2021-06-30.<span class="st opened">opened</span></li>
+<li id="r-ntmo"><span class="k">[Computerwoche 2009]</span> Computerwoche, <a href="https://www.computerwoche.de/article/2604835/groesste-panne-im-t-mobile-handynetz-wird-untersucht.html" rel="noopener">Größte Panne im T-Mobile-Handynetz wird untersucht</a>, 2009-04-22.<span class="st opened">opened</span></li>
 <li id="r-c6g"><span class="k">[ComSoc 2026]</span> IEEE ComSoc Technology Blog, <a href="https://techblog.comsoc.org/2026/06/16/3gpp-approves-timelines-for-release-21-which-will-specify-6g-ran-and-5g-advanced/" rel="noopener">3GPP approves timelines for Release 21</a>, 2026-06-16.<span class="st opened">opened</span></li>
+<li id="r-mdem"><span class="k">[Copernicus DEM]</span> European Space Agency, <a href="https://registry.opendata.aws/copernicus-dem/" rel="noopener">Copernicus DEM GLO-30, heights of the surface on a grid of 30 m, © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018</a>, 2021.<span class="st data">data</span></li>
+<li id="r-mnet"><span class="k">[Coverage raster, June 2026]</span> Bundesnetzagentur, Gigabit-Grundbuch, <a href="https://data.bundesnetzagentur.de/Bundesnetzagentur/GIGA/DE/MobilfunkMonitoring/2606/202607_Geodaten_breitbandigeMobilfunkversorgung.zip" rel="noopener">Geodata of broadband mobile coverage, number of networks per square of 100 m</a>, 2026-06.<span class="st data">data</span></li>
+<li id="r-n450"><span class="k">[Critical Communications Review]</span> Critical Communications Review, <a href="https://www.criticalcommunicationsreview.com/ccr/news/117198/450connect-achieves-1-000-radio-sites-reaching-90-national-coverage-to-strengthen-germany-s-critical-infrastructure-resilience" rel="noopener">450connect achieves 1,000 radio sites</a>, 2025-10.<span class="st opened">opened</span></li>
 <li id="r-edcn"><span class="k">[DE-CIX, July 2026]</span> DE-CIX, <a href="https://www.de-cix.net/en/about-de-cix/media/press-releases/world-cup-drives-global-de-cix-internet-traffic-to-a-new-record-high" rel="noopener">World Cup drives DE-CIX traffic to a new record high</a>, 2026-07.<span class="st primary">primary</span></li>
+<li id="r-mobl25"><span class="k">[Decision of 24 March 2025]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2025/20250324_Frequenzen.html" rel="noopener">Frequency rights extended by five years, with new coverage obligations</a>, 2025-03-24.<span class="st opened">opened</span></li>
 <li id="r-bdpa"><span class="k">[Der Standard 2025]</span> Der Standard / dpa, <a href="https://www.derstandard.at/story/3000000262707/deutschlands-handynetze-sollen-besser-werden" rel="noopener">Deutschlands Handynetze sollen besser werden</a>, 2025-03-24.<span class="st snippet">snippet</span></li>
+<li id="r-mdfmg"><span class="k">[Deutsche Funkturm, leaflet]</span> Deutsche Funkturm, <a href="https://www.dfmg.de/files/template/upload/pdf/D%C3%A4cher%20und%20Grundst%C3%BCcke%20f%C3%BCr%20den%20Mobilfunkausbau%20gesucht..pdf" rel="noopener">Dächer und Grundstücke für den Mobilfunkausbau gesucht</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-Ltel"><span class="k">[Deutsche Telekom, March 2026]</span> Deutsche Telekom, <a href="https://www.telekom.com/en/newsroom/latest-updates/media-information/2026/3/telekom-and-starlink-close-whitespots-across-europe" rel="noopener">Telekom closes the last whitespots in Europe with Starlink satellite-to-mobile</a>, 2026-03-02.<span class="st primary">primary</span></li>
+<li id="r-nblast2"><span class="k">[Die Mobiliar]</span> Die Mobiliar, <a href="https://www.mobiliar.ch/ratgeber/sms-blaster" rel="noopener">SMS-Blaster: false base stations that send phishing messages</a>, read 2027-01.<span class="st snippet">snippet</span></li>
 <li id="r-Ldvb"><span class="k">[DVB-S2]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/DVB-S2" rel="noopener">DVB-S2</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-bdvb"><span class="k">[dvb-t2hd.de]</span> Projektbüro DVB-T2 HD, <a href="https://www.dvb-t2hd.de/programmangebot" rel="noopener">Programmangebot</a>, read 2026-12.<span class="st opened">opened</span></li>
 <li id="r-edwd"><span class="k">[DWD 2021]</span> Deutscher Wetterdienst, on wetterdienst.de, <a href="https://www.wetterdienst.de/Deutschlandwetter/Thema_des_Tages/4668/der-deutsche-radarverbund-teil-2" rel="noopener">Der deutsche Radarverbund, parts 1 and 2</a>, 2021-08.<span class="st opened">opened</span></li>
 <li id="r-edwdp"><span class="k">[DWD, radar products]</span> Deutscher Wetterdienst, <a href="https://www.dwd.de/DE/leistungen/radarprodukte/radarprodukte.html" rel="noopener">Radarprodukte: scan strategy and range</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-Leasa"><span class="k">[EASA]</span> European Union Aviation Safety Agency, <a href="https://www.easa.europa.eu/en/domains/air-operations/global-navigation-satellite-system-outages-and-alterations" rel="noopener">Global navigation satellite system outages and alterations</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-b00"><span class="k">[ECB 2000]</span> European Central Bank, <a href="https://www.ecb.europa.eu/pub/pdf/other/mb200009_focus01.en.pdf" rel="noopener">Monthly Bulletin September 2000: receipts from the UMTS auctions</a>, 2000-09.<span class="st snippet">snippet</span></li>
+<li id="r-memf"><span class="k">[EMF map]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/emf-karte" rel="noopener">EMF-Karte: every certified transmitter site with its safety distances</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-abeam"><span class="k">[Ericsson]</span> Ericsson, <a href="https://www.ericsson.com/en/reports-and-papers/white-papers/advanced-antenna-systems-for-5g-networks" rel="noopener">Advanced antenna systems for 5G networks (white paper)</a>, read 2026-12.<span class="st opened">opened</span></li>
 <li id="r-cemr"><span class="k">[Ericsson, Nov 2026]</span> Ericsson, <a href="https://www.kosmo.com.my/2026/11/30/ericsson-mobility-report-november-2026-the-green-shoots-of-genai-traffic-are-growing/" rel="noopener">Ericsson Mobility Report November 2026, press release</a>, 2026-11-30.<span class="st opened">opened</span></li>
 <li id="r-Lsdup"><span class="k">[ESA debris office, Nov 2026]</span> ESA Space Debris Office, <a href="https://sdup.esoc.esa.int/discosweb/statistics/" rel="noopener">Space environment statistics</a>, 2026-11-17.<span class="st opened">opened</span></li>
@@ -1437,6 +1998,7 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-Lsig"><span class="k">[ESA Navipedia, signals]</span> ESA Navipedia, <a href="https://gssc.esa.int/navipedia/index.php/GPS_Signal_Plan" rel="noopener">GPS signal plan</a>, 2011.<span class="st opened">opened</span></li>
 <li id="r-Lhas"><span class="k">[ESA, Galileo HAS]</span> ESA, <a href="https://www.esa.int/Applications/Satellite_navigation/New_Galileo_service_set_to_deliver_20_cm_accuracy" rel="noopener">New Galileo service set to deliver 20 cm accuracy</a>, 2023-01.<span class="st opened">opened</span></li>
 <li id="r-Lesaorb"><span class="k">[ESA, orbits]</span> ESA, <a href="https://www.esa.int/Enabling_Support/Space_Transportation/Types_of_orbits" rel="noopener">Types of orbits</a>, 2020-03.<span class="st opened">opened</span></li>
+<li id="r-nbos"><span class="k">[ESUT 2021]</span> Europäische Sicherheit und Technik, <a href="https://esut.de/2021/10/meldungen/30227/eine-million-teilnehmer-im-bos-digitalfunknetz/" rel="noopener">Eine Million Teilnehmer im BOS-Digitalfunknetz</a>, 2021-10.<span class="st opened">opened</span></li>
 <li id="r-agsm"><span class="k">[ETSI GSM 05.05]</span> ETSI, <a href="https://www.etsi.org/deliver/etsi_gts/05/0505/05.00.00_60/gsmts_0505v050000p.pdf" rel="noopener">GSM 05.05 version 5.0.0: Radio transmission and reception</a>, 1996.<span class="st primary">primary</span></li>
 <li id="r-acoding"><span class="k">[ETSI TS 145 003]</span> ETSI, <a href="https://www.etsi.org/deliver/etsi_ts/145000_145099/145003/17.00.00_60/ts_145003v170000p.pdf" rel="noopener">GSM/EDGE channel coding</a>, 2022.<span class="st primary">primary</span></li>
 <li id="r-acodec"><span class="k">[ETSI TS 146 010]</span> ETSI, <a href="https://www.etsi.org/deliver/etsi_ts/146000_146099/146010/17.00.00_60/ts_146010v170000p.pdf" rel="noopener">GSM full rate speech transcoding</a>, 2022.<span class="st primary">primary</span></li>
@@ -1446,6 +2008,7 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-Liris"><span class="k">[EUSPA, Aug 2026]</span> EU Agency for the Space Programme, <a href="https://www.euspa.europa.eu/newsroom-events/news/commission-accelerates-iris2-deployment-enhanced-security-and-expanded" rel="noopener">Commission accelerates IRIS² deployment with enhanced security and expanded satellites network</a>, 2026-08.<span class="st primary">primary</span></li>
 <li id="r-Lpan"><span class="k">[FAA, Galileo Q2 2024]</span> US Federal Aviation Administration, <a href="https://www.nstb.tc.faa.gov/reports/2024_Q2_Galileo_PAN_v1.0.pdf" rel="noopener">Galileo performance analysis report, April to June 2024</a>, 2024.<span class="st primary">primary</span></li>
 <li id="r-Lfcc"><span class="k">[FCC order, June 2026]</span> US Federal Communications Commission, <a href="https://docs.fcc.gov/public/attachments/DA-26-553A1.txt" rel="noopener">Order DA 26-553: Amazon Leo deployment milestones</a>, 2026-06-05.<span class="st primary">primary</span></li>
+<li id="r-mbrh"><span class="k">[Federal Court of Audit 2026]</span> Bundesrechnungshof, published by netzpolitik.org, <a href="https://netzpolitik.org/wp-upload/2026/08/2026-08-20_BRH_Umsetzung-Mobilfunkfoerderung.pdf" rel="noopener">Report on the federal programme for masts in white spots</a>, 2026-08-20.<span class="st primary">primary</span></li>
 <li id="r-cvolte"><span class="k">[Field study 2018]</span> arXiv 1810.02968, <a href="https://arxiv.org/pdf/1810.02968" rel="noopener">Performance evaluation of VoLTE based on field measurement data</a>, 2018.<span class="st opened">opened</span></li>
 <li id="r-bfp"><span class="k">[Frequenzplan 2026]</span> Bundesnetzagentur, <a href="https://data.bundesnetzagentur.de/Bundesnetzagentur/SharedDocs/Downloads/DE/Sachgebiete/Telekommunikation/Unternehmen_Institutionen/Frequenzen/202608_Frequenzplan.pdf" rel="noopener">Frequenzplan gemäß § 90 TKG, August 2026</a>, 2026-08.<span class="st primary">primary</span></li>
 <li id="r-efuj"><span class="k">[Fujitsu]</span> Fujitsu Scientific &amp; Technical Journal 35-1, <a href="https://www.fujitsu.com/global/documents/about/resources/publications/fstj/archives/vol35-1/paper05.pdf" rel="noopener">Undersea repeaters: span and power feed</a>, 1999.<span class="st snippet">snippet</span></li>
@@ -1453,18 +2016,23 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-Last"><span class="k">[GCN, Aug 2026]</span> GCN, <a href="https://gcn.com/ast-spacemobile-puts-bluebird-satellites-orbit/20493/" rel="noopener">AST SpaceMobile puts 3 more BlueBird satellites in orbit</a>, 2026-08.<span class="st opened">opened</span></li>
 <li id="r-egiro"><span class="k">[girocard 2026]</span> EURO Kartensysteme, <a href="https://www.girocard.eu/wp-content/uploads/Pressemitteilung_girocard-Halbjahreszahlen_2026.pdf" rel="noopener">girocard, figures for the first half of 2026</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-Lgsw"><span class="k">[Globalstar]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Globalstar" rel="noopener">Globalstar</a>, 2026.<span class="st opened">opened</span></li>
+<li id="r-min"><span class="k">[Government of India 2026]</span> Press Information Bureau, <a href="https://pib.gov.in/PressReleasePage.aspx?PRID=2357372" rel="noopener">Number of mobile towers and base stations</a>, 2026-11.<span class="st primary">primary</span></li>
 <li id="r-Lerr"><span class="k">[GPS error analysis]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Error_analysis_for_the_Global_Positioning_System" rel="noopener">Error analysis for the Global Positioning System</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-Lacc"><span class="k">[GPS.gov, accuracy]</span> GPS.gov, <a href="https://www.gps.gov/gps-accuracy" rel="noopener">GPS accuracy</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-Lctl"><span class="k">[GPS.gov, ground]</span> GPS.gov, <a href="https://www.gps.gov/control-segment" rel="noopener">Control segment</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-Lspace"><span class="k">[GPS.gov, satellites]</span> GPS.gov, <a href="https://www.gps.gov/space-segment" rel="noopener">Space segment</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-cgsma"><span class="k">[GSMA 2026]</span> GSMA, <a href="https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2026/02/The-Mobile-Economy-2026.pdf" rel="noopener">The Mobile Economy 2026</a>, 2026-02.<span class="st primary">primary</span></li>
+<li id="r-mafr"><span class="k">[GSMA Africa 2026]</span> GSMA, <a href="https://www.gsma.com/newsroom/press-release/mobile-technologies-contributed-240-billion-to-africas-economy-in-2025-as-the-continent-enters-a-new-phase-of-digital-transformation/" rel="noopener">The Mobile Economy Africa 2026, press release</a>, 2026-06-16.<span class="st opened">opened</span></li>
 <li id="r-Lhack"><span class="k">[Hackaday, Nov 2026]</span> Hackaday, <a href="https://hackaday.com/2026/11/23/how-modern-smartphones-talk-to-satellites/" rel="noopener">How modern smartphones talk to satellites</a>, 2026-11-23.<span class="st opened">opened</span></li>
 <li id="r-chw2"><span class="k">[heise 2024]</span> heise online, <a href="https://heise.de/-9797236" rel="noopener">German 5G networks: no more critical components from Huawei by 2029</a>, 2024-07.<span class="st opened">opened</span></li>
 <li id="r-b00h"><span class="k">[heise 2025]</span> heise online, <a href="https://heise.de/-10538989" rel="noopener">The billion-dollar game: 25 years of the UMTS auction</a>, 2025-08.<span class="st opened">opened</span></li>
+<li id="r-t700"><span class="k">[heise, July 2019]</span> heise online, <a href="https://heise.de/newsticker/meldung/Bundesnetzagentur-gibt-700-MHz-Band-fuer-Mobilfunk-frei-4464141.html" rel="noopener">Bundesnetzagentur gibt 700-MHz-Band für Mobilfunk frei</a>, 2019-07.<span class="st opened">opened</span></li>
 <li id="r-brspg"><span class="k">[heise, RSPG]</span> heise online, <a href="https://www.heise.de/en/news/EU-Frequency-Group-Upper-6-GHz-Band-Needed-for-6G-WLAN-Loses-Out-11082164.html" rel="noopener">EU Frequency Group: Upper 6 GHz Band Needed for 6G, WLAN Loses Out</a>, 2025-11.<span class="st opened">opened</span></li>
+<li id="r-nweb"><span class="k">[HTTP Archive 2025]</span> HTTP Archive, <a href="https://almanac.httparchive.org/en/2025/page-weight" rel="noopener">Web Almanac 2025, page weight</a>, 2025.<span class="st opened">opened</span></li>
 <li id="r-Lku"><span class="k">[Humphreys et al. 2023]</span> University of Texas at Austin, arXiv, <a href="https://arxiv.org/abs/2210.11578" rel="noopener">Signal structure of the Starlink Ku-band downlink</a>, 2022-10.<span class="st opened">opened</span></li>
 <li id="r-eiarc"><span class="k">[IARC 2011]</span> IARC, World Health Organization, <a href="https://www.iarc.who.int/wp-content/uploads/2018/07/pr208_E.pdf" rel="noopener">IARC classifies radiofrequency electromagnetic fields as possibly carcinogenic to humans, press release 208</a>, 2011-05.<span class="st primary">primary</span></li>
 <li id="r-aicnirp"><span class="k">[ICNIRP]</span> International Commission on Non-Ionizing Radiation Protection, <a href="https://www.icnirp.org/en/frequencies/radiofrequency/index.html" rel="noopener">Radiofrequency electromagnetic fields</a>, read 2026-12.<span class="st opened">opened</span></li>
+<li id="r-mimmo"><span class="k">[Immowelt]</span> Immowelt, <a href="https://www.immowelt.de/ratgeber/news/wie-ein-mobilfunkmast-dein-haus-mit-finanzieren-kann" rel="noopener">Rent for a mobile mast on one&#x27;s own ground</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-Linm"><span class="k">[Inmarsat]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Inmarsat" rel="noopener">Inmarsat</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-cins"><span class="k">[inside digital 2026]</span> inside digital, <a href="https://www.inside-digital.de/news/neue-zahlen-decken-auf-so-lief-der-netzausbau-von-telekom-vodafone-o2-wirklich" rel="noopener">So lief der Netzausbau von Telekom, Vodafone und O2 wirklich</a>, 2026-01.<span class="st opened">opened</span></li>
 <li id="r-csilv"><span class="k">[inside digital, New Year]</span> inside digital, <a href="https://www.inside-digital.de/news/vodafone-jubelt-noch-nie-dagewesen" rel="noopener">Vodafone jubelt: Noch nie dagewesen</a>, 2026-01.<span class="st opened">opened</span></li>
@@ -1475,15 +2043,20 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-edcx"><span class="k">[IT Brief 2026, DE-CIX]</span> IT Brief, <a href="https://itbrief.com.au/story/frankfurt-internet-exchange-hits-record-21-47-terabits" rel="noopener">Frankfurt internet exchange hits record 21.47 terabits</a>, 2026-10.<span class="st opened">opened</span></li>
 <li id="r-bitu"><span class="k">[ITU]</span> International Telecommunication Union, <a href="https://www.itu.int/en/about/Pages/default.aspx" rel="noopener">About ITU</a>, read 2026-12.<span class="st opened">opened</span></li>
 <li id="r-bwrc"><span class="k">[ITU, WRC-27]</span> International Telecommunication Union, <a href="https://www.itu.int/en/mediacentre/Pages/PR-2025-12-01-WRC27-Shanghai.aspx" rel="noopener">WRC-27 to take place in Shanghai</a>, 2025-12.<span class="st snippet">snippet</span></li>
+<li id="r-n6g"><span class="k">[ITU-R M.2160]</span> ITU, <a href="https://www.itu.int/dms_pubrec/itu-r/rec/m/R-REC-M.2160-0-202311-I!!PDF-E.pdf" rel="noopener">Framework and objectives for IMT-2030</a>, 2023-11.<span class="st snippet">snippet</span></li>
 <li id="r-afsl"><span class="k">[ITU-R P.525-5]</span> International Telecommunication Union, <a href="https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.525-5-202411-I!!PDF-E.pdf" rel="noopener">Calculation of free-space attenuation</a>, 2024-11.<span class="st primary">primary</span></li>
+<li id="r-m526"><span class="k">[ITU-R P.526]</span> ITU, <a href="https://www.itu.int/rec/R-REC-P.526/en" rel="noopener">Propagation by diffraction: knife edge and Bullington method</a>, 2019.<span class="st primary">primary</span></li>
 <li id="r-arain"><span class="k">[ITU-R P.838-3]</span> International Telecommunication Union, <a href="https://www.itu.int/dms_pubrec/itu-r/rec/p/R-REC-P.838-3-200503-I!!MSW-E.docx" rel="noopener">Specific attenuation model for rain for use in prediction methods</a>, 2005-03.<span class="st primary">primary</span></li>
 <li id="r-aband"><span class="k">[ITU-R V.431-8]</span> International Telecommunication Union, <a href="https://www.itu.int/dms_pubrec/itu-r/rec/v/R-REC-V.431-8-201508-I!!PDF-E.pdf" rel="noopener">Nomenclature of the frequency and wavelength bands used in telecommunications</a>, 2015-08.<span class="st primary">primary</span></li>
+<li id="r-n114"><span class="k">[ITU-T G.114]</span> ITU, <a href="https://www.itu.int/rec/T-REC-G.114" rel="noopener">One-way transmission time</a>, 2003.<span class="st snippet">snippet</span></li>
 <li id="r-apcm"><span class="k">[ITU-T G.711]</span> International Telecommunication Union, <a href="https://www.itu.int/rec/T-REC-G.711/en" rel="noopener">Pulse code modulation (PCM) of voice frequencies</a>, 1988-11.<span class="st primary">primary</span></li>
 <li id="r-cizmf"><span class="k">[IZMF 2020]</span> Informationszentrum Mobilfunk, <a href="https://www.braunschweig.de/digitalisierung-online-services/breitbandausbau/medien/IZMF_Broschuere_02_Infrastruktur-und-Technik_DStGB_A4_K4_300920.pdf" rel="noopener">Mobilfunk: Infrastruktur und Technik</a>, 2020-09.<span class="st opened">opened</span></li>
+<li id="r-npow"><span class="k">[Joshi et al. 2017]</span> IEEE Access, <a href="https://doaj.org/article/baa32ffc884841d6b183cad126ceffba" rel="noopener">Output power levels of 4G user equipment and implications on realistic RF EMF exposure assessments</a>, 2017.<span class="st snippet">snippet</span></li>
 <li id="r-ekari"><span class="k">[Karipidis et al. 2024]</span> Environment International, reported by Medical News Today, <a href="https://www.medicalnewstoday.com/articles/no-link-between-mobile-phones-and-brain-cancer-who-backed-study-says" rel="noopener">Review for the WHO on exposure to radiofrequency fields and cancer: 63 studies</a>, 2024-09.<span class="st opened">opened</span></li>
 <li id="r-cdfmg"><span class="k">[KBRA 2026]</span> Kroll Bond Rating Agency, <a href="https://www.kbra.com/publications/CdbQXjGR" rel="noopener">Rating of DFMG Holding GmbH (GD Towers)</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-Ltp"><span class="k">[KingOfSat]</span> KingOfSat, <a href="https://en.kingofsat.net/tp.php?tp=109" rel="noopener">Astra 1N (19.2°E) transponder 109</a>, 2026-05-15.<span class="st opened">opened</span></li>
 <li id="r-akit"><span class="k">[KIT 2011]</span> Karlsruhe Institute of Technology, <a href="https://www.kit.edu/kit/english/pi_2011_8434.php" rel="noopener">Press release 165/2011 on Heinrich Hertz</a>, 2011.<span class="st opened">opened</span></li>
+<li id="r-mkr"><span class="k">[Korean open data]</span> data.go.kr, <a href="https://www.data.go.kr/data/15172976/fileData.do" rel="noopener">Licensed radio stations for mobile networks by year</a>, 2026.<span class="st data">data</span></li>
 <li id="r-ckth"><span class="k">[KTH]</span> KTH Royal Institute of Technology, <a href="https://kth.se/social/files/5490752ff276543a07ce550a/Exercise+on+voce+and+data+service+dimensioning.pdf" rel="noopener">Exercise: dimensioning of data and voice capacity</a>, 2014.<span class="st opened">opened</span></li>
 <li id="r-chw"><span class="k">[Light Reading]</span> Light Reading, <a href="https://www.lightreading.com/5g/not-banning-huawei-just-got-hard-for-germany-to-explain" rel="noopener">Not banning Huawei just got hard for Germany to explain</a>, 2025.<span class="st opened">opened</span></li>
 <li id="r-awifi"><span class="k">[Liu et al. 2023]</span> arXiv 2309.15951, <a href="https://arxiv.org/pdf/2309.15951" rel="noopener">IEEE 802.11be Wi-Fi 7: Feature Summary and Performance Evaluation</a>, 2023-09.<span class="st opened">opened</span></li>
@@ -1492,9 +2065,12 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-Lamz"><span class="k">[MacRumors, April 2026]</span> MacRumors, <a href="https://www.macrumors.com/2026/04/14/apple-and-amazon-ink-satellite-deal-globalstar/" rel="noopener">Apple and Amazon ink satellite deal amid Globalstar takeover</a>, 2026-04-14.<span class="st opened">opened</span></li>
 <li id="r-emast"><span class="k">[Mast tables, Wikipedia and OSM]</span> Wikipedia (German), CC BY-SA; OpenStreetMap, ODbL, <a href="https://de.wikipedia.org/wiki/Sender_Ochsenkopf" rel="noopener">Transmitter tables of 65 larger German sites, mast heights from OpenStreetMap</a>, 2026-12.<span class="st data">data</span></li>
 <li id="r-ebtc"><span class="k">[MathWorks]</span> MathWorks, <a href="https://www.mathworks.com/help/bluetooth/gs/comparison-of-bluetooth-bredr-and-bluetooth-le.html" rel="noopener">Comparison of Bluetooth BR/EDR and Bluetooth LE specifications</a>, 2026.<span class="st snippet">snippet</span></li>
+<li id="r-mjp"><span class="k">[MCA 2025]</span> Business Network, on a study by MCA, <a href="https://businessnetwork.jp/article/32446/" rel="noopener">Base stations of the four Japanese operators, March 2025</a>, 2025.<span class="st opened">opened</span></li>
 <li id="r-Lmcd"><span class="k">[McDowell, 23 Dec 2026]</span> Jonathan&#x27;s Space Report, <a href="https://planet4589.org/space/stats/active.html" rel="noopener">Satellite and debris population</a>, 2026-12-23.<span class="st opened">opened</span></li>
 <li id="r-Lcon"><span class="k">[McDowell, 28 Dec 2026]</span> Jonathan&#x27;s Space Report, <a href="https://planet4589.org/space/con/conlist.html" rel="noopener">Enormous (mega) satellite constellations</a>, 2026-12-28.<span class="st opened">opened</span></li>
+<li id="r-mmess"><span class="k">[Measuring method 2025]</span> Bundesnetzagentur, <a href="https://data.bundesnetzagentur.de/Bundesnetzagentur/GIGA/DE/MobilfunkMonitoring/Messkonzept/20250702_Messverfahren-Mobilfunk-Monitoring.pdf" rel="noopener">Messverfahren Mobilfunk-Monitoring</a>, 2025-07-02.<span class="st primary">primary</span></li>
 <li id="r-cweek"><span class="k">[Measuring week 2026]</span> Bundesnetzagentur, <a href="https://bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260709_Messwoche.html" rel="noopener">Erste Ergebnisse der zweiten bundesweiten Mobilfunkmesswoche</a>, 2026-07-09.<span class="st primary">primary</span></li>
+<li id="r-nmlow"><span class="k">[Meta 2024]</span> Meta Engineering, <a href="https://engineering.fb.com/2024/06/13/web/mlow-metas-low-bitrate-audio-codec/" rel="noopener">MLow: Meta&#x27;s low bitrate audio codec</a>, 2024-06-13.<span class="st opened">opened</span></li>
 <li id="r-Lmet"><span class="k">[Meteosat]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Meteosat" rel="noopener">Meteosat</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-emwn"><span class="k">[Microwave News 2024]</span> Microwave News, <a href="https://microwavenews.com/news-tags/iarc" rel="noopener">IARC again asked to review RF cancer risk, just not right away</a>, 2024-04.<span class="st opened">opened</span></li>
 <li id="r-ccn"><span class="k">[MIIT via TelecomTV]</span> TelecomTV, <a href="https://www.telecomtv.com/content/5g/china-s-5g-scale-is-immense-54611/" rel="noopener">China&#x27;s 5G scale is immense</a>, 2026-01.<span class="st opened">opened</span></li>
@@ -1503,26 +2079,43 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-Ldtc"><span class="k">[Mobile World Live, Oct 2026]</span> Mobile World Live, <a href="https://www.mobileworldlive.com/starlink/spacex-targets-early-2028-for-own-d2d-service-launch/" rel="noopener">SpaceX targets early 2028 for own D2D service launch</a>, 2026-10.<span class="st snippet">snippet</span></li>
 <li id="r-cmon"><span class="k">[Mobilfunk-Monitoring 2026]</span> Bundesnetzagentur, Gigabit-Grundbuch, <a href="https://gigabitgrundbuch.bund.de/GIGA/DE/MobilfunkMonitoring/Downloads/start.html" rel="noopener">Auswertung Mobilfunk-Monitoring, table down to municipalities</a>, June 2026.<span class="st data">data</span></li>
 <li id="r-canb"><span class="k">[Monitoring by operator 2026]</span> Bundesnetzagentur, Gigabit-Grundbuch, <a href="https://gigabitgrundbuch.bund.de/GIGA/DE/Downloads_Suche/aktuell/Auswertung_Bund_anbieterspezifisch.pdf?__blob=publicationFile&amp;v=11" rel="noopener">Flächenversorgung nach Mobilfunknetzbetreiber</a>, June 2026.<span class="st primary">primary</span></li>
+<li id="r-mpar"><span class="k">[Monitoring parameters 2024]</span> Bundesnetzagentur, <a href="https://gigabitgrundbuch.bund.de/GIGA/DE/Downloads_Suche/archiv/2024/07/Parametervorgabe.pdf.pdf" rel="noopener">Parametervorgabe für das Mobilfunk-Monitoring</a>, 2024-07.<span class="st primary">primary</span></li>
+<li id="r-nnp"><span class="k">[netzpolitik.org 2026]</span> netzpolitik.org, <a href="https://netzpolitik.org/2026/bestandsdatenauskunft-2025-behoerden-fragen-oefter-als-jede-sekunde-wem-eine-telefonnummer-gehoert/" rel="noopener">Bestandsdatenauskunft 2025: Behörden fragen öfter als jede Sekunde, wem eine Telefonnummer gehört</a>, 2026.<span class="st opened">opened</span></li>
+<li id="r-mngmn"><span class="k">[NGMN 2023]</span> NGMN Alliance, <a href="https://www.corrierecomunicazioni.it/wp-content/uploads/2023/10/NGMN_Network_Engergy_Efficiency_Phase2.pdf" rel="noopener">Network Energy Efficiency, phase 2</a>, 2023-10.<span class="st primary">primary</span></li>
 <li id="r-ac"><span class="k">[NIST CODATA]</span> National Institute of Standards and Technology, <a href="https://physics.nist.gov/cgi-bin/cuu/Value?c" rel="noopener">Speed of light in vacuum (exact)</a>, 2022 adjustment.<span class="st opened">opened</span></li>
 <li id="r-aaes"><span class="k">[NIST FIPS 197]</span> National Institute of Standards and Technology, <a href="https://www.nist.gov/publications/advanced-encryption-standard-aes-0" rel="noopener">Advanced Encryption Standard (AES)</a>, updated 2023-05.<span class="st opened">opened</span></li>
 <li id="r-aiono"><span class="k">[NOAA SWPC]</span> NOAA Space Weather Prediction Center, <a href="https://www.spaceweather.gov/phenomena/ionosphere" rel="noopener">Ionosphere</a>, read 2026-12.<span class="st opened">opened</span></li>
+<li id="r-megg"><span class="k">[Nordkurier 2019]</span> Nordkurier, <a href="https://www.nordkurier.de/regional/ueckermuende/funksignale-aus-dem-eggesiner-gotteshaus-1185695" rel="noopener">Funksignale aus dem Eggesiner Gotteshaus</a>, 2019-10-13.<span class="st opened">opened</span></li>
 <li id="r-Ldopp"><span class="k">[Notre Dame study, Nov 2026]</span> University of Notre Dame, arXiv, <a href="https://arxiv.org/abs/2611.11065" rel="noopener">Analysis of the effect of Doppler on direct-to-cell</a>, 2026-11.<span class="st opened">opened</span></li>
+<li id="r-mokt3"><span class="k">[O2, Oktoberfest 2026]</span> O2 Telefónica, <a href="https://hilfe.o2online.de/o2-news-3/oktoberfest-2026-wir-bauen-ein-eigenes-mobilfunknetz-fuer-die-wiesn-673827" rel="noopener">Oktoberfest 2026: Wir bauen ein eigenes Mobilfunknetz für die Wiesn</a>, 2026-09.<span class="st opened">opened</span></li>
+<li id="r-mobl21"><span class="k">[Obligations of 2015]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2021/20211129_Versorgungsauflage.html" rel="noopener">Operators meet the coverage obligation of 2015</a>, 2021-11-29.<span class="st opened">opened</span></li>
+<li id="r-mobl23"><span class="k">[Obligations of 2019]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2023/20230113_Versorgungsauflage.html" rel="noopener">Reports of the operators on the obligations due at the end of 2022</a>, 2023-01-13.<span class="st opened">opened</span></li>
+<li id="r-muk"><span class="k">[Ofcom 2026]</span> Ofcom, <a href="https://www.ofcom.org.uk/siteassets/resources/documents/about-ofcom/foi/2026/march/numbers-of-4g-and-5g-masts-in-the-united-kingdom.pdf" rel="noopener">Numbers of 4G and 5G masts in the United Kingdom, July 2025</a>, 2026-03.<span class="st snippet">snippet</span></li>
 <li id="r-comd"><span class="k">[Omdia via TelecomTV 2026]</span> TelecomTV, <a href="https://www.telecomtv.com/content/the-future-of-ran/ran-market-stabilises-at-35bn-omdia-54878/" rel="noopener">RAN market stabilises at $35bn</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-cook"><span class="k">[Ookla 2026 via ISPreview]</span> ISPreview UK, <a href="https://www.ispreview.co.uk/index.php/2026/10/ookla-examine-performance-of-4g-calling-volte-and-5g-voice-vonr-mobile-tech.html" rel="noopener">Ookla examine performance of 4G calling (VoLTE) and 5G voice (VoNR)</a>, 2026-10.<span class="st opened">opened</span></li>
+<li id="r-nsa"><span class="k">[Ookla and Omdia 2026]</span> Ookla and Omdia, <a href="https://dplnews.com/wp-content/uploads/2026/02/ookla_omdia-5GSA_2026_a.pdf" rel="noopener">5G SA and 5G Advanced, 2026 report</a>, 2026-02.<span class="st opened">opened</span></li>
+<li id="r-nookla"><span class="k">[Ookla, first half of 2026]</span> Ookla, published by Deutsche Telekom, <a href="https://www.telekom.de/ueber-das-unternehmen/auszeichnungen/ookla-speedtest-awards-schnellstes-mobilfunknetz-2026" rel="noopener">Speedtest Awards Germany, Q1 and Q2 2026</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-Look"><span class="k">[Ookla, Q1 2026]</span> Broadband Breakfast on Ookla data, <a href="https://broadbandbreakfast.com/ookla-starlink-now-faster-than-wireline-in-one-third-of-european-markets/" rel="noopener">Starlink now faster than wireline in one third of European markets</a>, 2026-05.<span class="st opened">opened</span></li>
+<li id="r-mosm"><span class="k">[OpenStreetMap, own count]</span> OpenStreetMap contributors, ODbL, <a href="https://www.openstreetmap.org/copyright" rel="noopener">Masts, towers and antennas in Germany, read through the Overpass API and counted with 35_osm.py</a>, 2027-01-01.<span class="st own">own</span></li>
 <li id="r-aown"><span class="k">[own calculation]</span> Own calculation, <a href="" rel="noopener">Simple formulas named in the text, with the inputs given there</a>, 2026-12.<span class="st own">own</span></li>
 <li id="r-Lcalc"><span class="k">[own calculation]</span> This post, <a href="https://celestrak.org/NORAD/elements/" rel="noopener">Speeds, periods, delays, footprints, signal strengths and heights computed from textbook formulas and the CelesTrak elements (bin/radio_article/40_orbits.py)</a>, 2026-12-31.<span class="st own">own</span></li>
+<li id="r-mcn"><span class="k">[People&#x27;s Daily 2026]</span> People&#x27;s Daily Online, on the Ministry of Industry, <a href="https://en.people.cn/n3/2026/0128/c90000-20420169.html" rel="noopener">China&#x27;s 5G base stations at the end of 2025</a>, 2026-01-28.<span class="st opened">opened</span></li>
 <li id="r-bdca"><span class="k">[PTB, amplitude]</span> Physikalisch-Technische Bundesanstalt, <a href="https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-442/dissemination-of-legal-time/dcf77/dcf77-amplitude-modulation.html" rel="noopener">DCF77 amplitude modulation</a>, read 2026-12.<span class="st primary">primary</span></li>
 <li id="r-bdcf"><span class="k">[PTB, transmitter]</span> Physikalisch-Technische Bundesanstalt, <a href="https://www.ptb.de/cms/en/ptb/fachabteilungen/abt4/fb-44/ag-442/dissemination-of-legal-time/dcf77/dcf77-transmitting-facilities.html" rel="noopener">DCF77 transmitting facilities</a>, read 2026-12.<span class="st primary">primary</span></li>
 <li id="r-Lquil"><span class="k">[Quilty, April 2026]</span> Advanced Television, <a href="https://www.advanced-television.com/2026/04/13/analyst-spacex-making-340-satellites-per-month/" rel="noopener">Analyst: SpaceX making 340 satellites per month</a>, 2026-04-13.<span class="st snippet">snippet</span></li>
 <li id="r-albbc"><span class="k">[RadioToday 2026]</span> RadioToday, <a href="https://radiotoday.co.uk/2026/05/bbc-sets-june-date-for-radio-4-long-wave-closedown/" rel="noopener">BBC sets June date for Radio 4 Long Wave closedown</a>, 2026-05.<span class="st opened">opened</span></li>
 <li id="r-Lrtk"><span class="k">[Real-time kinematic]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Real-time_kinematic_positioning" rel="noopener">Real-time kinematic positioning</a>, 2026.<span class="st opened">opened</span></li>
+<li id="r-mres22"><span class="k">[Resilience paper 2022]</span> Bundesnetzagentur, <a href="https://www.bundestag.de/resource/blob/931104/7090e8f92cabac703f0ea9d53ea2b145/Strategiepapier-BNetzA.pdf" rel="noopener">Strategiepapier Resilienz der Telekommunikationsnetze</a>, 2022.<span class="st primary">primary</span></li>
+<li id="r-mres26"><span class="k">[Resilience paper 2026]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Resilienz/Strategiepapier_Resilienz26.pdf" rel="noopener">Strategiepapier Resilienz, version 1.9</a>, 2026-11.<span class="st primary">primary</span></li>
+<li id="r-nrfc"><span class="k">[RFC 6928]</span> IETF, <a href="https://www.rfc-editor.org/rfc/rfc6928" rel="noopener">Increasing TCP&#x27;s initial window</a>, 2013-04.<span class="st primary">primary</span></li>
+<li id="r-ncgn"><span class="k">[Richter et al. 2016]</span> arXiv 1605.05606, ACM IMC, <a href="https://arxiv.org/abs/1605.05606" rel="noopener">A multi-perspective analysis of carrier-grade NAT deployment</a>, 2016.<span class="st snippet">snippet</span></li>
 <li id="r-bqps"><span class="k">[Rohde &amp; Schwarz]</span> Rohde &amp; Schwarz, <a href="https://www.rohde-schwarz.com/uk/_56279-609411.html" rel="noopener">Safe, high resolution radio frequency security screening</a>, read 2026-12.<span class="st snippet">snippet</span></li>
 <li id="r-crwth"><span class="k">[RWTH Aachen 2015]</span> RWTH Aachen, ComNets, <a href="https://www.comnets.rwth-aachen.de/publications/abstracts/1335.html" rel="noopener">VoIP performance of LTE networks: VoLTE versus OTT (PhD thesis, abstract)</a>, 2015.<span class="st opened">opened</span></li>
 <li id="r-Lv3"><span class="k">[SatNews, Dec 2026]</span> SatNews, <a href="https://satnews.com/2026/12/22/spacex-targets-near-gigabit-starlink-speeds-in-2027-following-starship-v3-deployments/" rel="noopener">SpaceX targets near-gigabit Starlink speeds in 2027 following Starship V3 deployments</a>, 2026-12-22.<span class="st opened">opened</span></li>
 <li id="r-ashan"><span class="k">[Shannon 1948]</span> Bell System Technical Journal 27, <a href="https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf" rel="noopener">A Mathematical Theory of Communication</a>, 1948.<span class="st primary">primary</span></li>
 <li id="r-csrg"><span class="k">[Signals Research via RCR 2025]</span> RCR Wireless, <a href="https://rcrwireless.com/20250421/test-and-measurement/massive-mimo-radios-srg" rel="noopener">Massive MIMO radios benchmark in Seoul</a>, 2025-04.<span class="st snippet">snippet</span></li>
 <li id="r-csim"><span class="k">[SIM profiles Q3 2026]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Marktdaten/Mobilfunkteilnehmer/artikel.html" rel="noopener">Teilnehmerentwicklung im Mobilfunk</a>, 2026-Q3.<span class="st primary">primary</span></li>
+<li id="r-mcert"><span class="k">[Site certificate 018208]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/bnetzachart/Standort.vtl.aspx?fid=539407" rel="noopener">Standortbescheinigung, public data sheet of one site</a>, 2025-10-02.<span class="st primary">primary</span></li>
 <li id="r-cemf"><span class="k">[Site certificates 2025]</span> Bundesnetzagentur, <a href="https://www.bundesnetzagentur.de/DE/Fachthemen/Telekommunikation/Technik/EMF/Standortbescheinigung/_functions/statistiken_table.html" rel="noopener">Statistik zu standortbescheinigungspflichtigen Funkanlagenstandorten</a>, 2025-01-01.<span class="st primary">primary</span></li>
 <li id="r-Lsps"><span class="k">[SPS standard 2020]</span> US Department of Defense, <a href="https://www.gps.gov/sites/default/files/2025-07/2020-SPS-performance-standard.pdf" rel="noopener">GPS Standard Positioning Service performance standard, 5th edition</a>, 2020-04.<span class="st primary">primary</span></li>
 <li id="r-essk"><span class="k">[SSK 2008]</span> Strahlenschutzkommission, <a href="https://www.bundesumweltministerium.de/fileadmin/Daten_BMU/Download_PDF/Strahlenschutz/dmf_abschluss_ssk.pdf" rel="noopener">Deutsches Mobilfunk-Forschungsprogramm, final statement</a>, 2008.<span class="st snippet">snippet</span></li>
@@ -1534,8 +2127,16 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-etgc"><span class="k">[TeleGeography, Sept 2026]</span> TeleGeography, <a href="https://resources.telegeography.com/how-many-submarine-cables-are-there-anyway" rel="noopener">How many submarine cables are there, anyway?</a>, 2026-09.<span class="st primary">primary</span></li>
 <li id="r-etgs"><span class="k">[TeleGeography, testimony]</span> TeleGeography, written testimony to the US Congress, <a href="https://resources.telegeography.com/hubfs/Tim%20Stronge%20Written%20Congressional%20Testimony%20%7C%20TeleGeography.pdf" rel="noopener">Submarine cables: share of data, faults, repair</a>, 2025.<span class="st primary">primary</span></li>
 <li id="r-btel"><span class="k">[Telekom 2025]</span> Deutsche Telekom, <a href="https://report.telekom.com/annual-report-2025/management-report/the-economic-environment/major-regulatory-decisions.html" rel="noopener">Annual Report 2025: major regulatory decisions</a>, 2026.<span class="st primary">primary</span></li>
+<li id="r-nslice"><span class="k">[Telekom 2025]</span> Deutsche Telekom, <a href="https://www.telekom.com/en/newsroom/latest-updates/news/2025/9/dt-as-an-innovation-leader-from-5g-standalone-to-5g-advanced" rel="noopener">From 5G standalone to 5G Advanced</a>, 2025-09.<span class="st snippet">snippet</span></li>
+<li id="r-ntk"><span class="k">[Telekom product sheet 2026]</span> Deutsche Telekom, <a href="https://www.telekom.de/produktinformationsblatt/magentamobil-data-m-flex" rel="noopener">Produktinformationsblatt MagentaMobil Data M Flex</a>, 2026-05-12.<span class="st primary">primary</span></li>
+<li id="r-nfew"><span class="k">[Telekom to the Bundestag]</span> Deutsche Telekom, statement for a hearing, <a href="https://www.bundestag.de/resource/blob/908164/8124058f9c68d93c9e7292baf133537b/Stellungnahme-Thomas-Tschersich-Deutsche-Telekom-data.pdf" rel="noopener">Stellungnahme on the security of the networks</a>, 2022.<span class="st primary">primary</span></li>
 <li id="r-cbay"><span class="k">[Telekom, BayArena 2026]</span> Deutsche Telekom, <a href="https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/08/41-neue-antennen-fuer-die-bayarena" rel="noopener">41 neue Antennen für die BayArena</a>, 2026-08.<span class="st opened">opened</span></li>
+<li id="r-mflood"><span class="k">[Telekom, July 2021]</span> Deutsche Telekom, <a href="https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2021/07/hochwassergebiete-im-einsatz-fuer-menschen-und-netze" rel="noopener">Hochwassergebiete: Im Einsatz für Menschen und Netze</a>, 2021-07.<span class="st opened">opened</span></li>
+<li id="r-mtkmast"><span class="k">[Telekom, kinds of mast]</span> Deutsche Telekom, <a href="https://www.telekom.com/de/newsroom/aktuelles/news/2019/11/eine-reise-zu-den-unterschiedlichen-mobilfunk-masten" rel="noopener">Eine Reise zu den unterschiedlichen Mobilfunk-Masten</a>, 2019-11-12.<span class="st opened">opened</span></li>
 <li id="r-csil"><span class="k">[Telekom, New Year 2026]</span> Deutsche Telekom, <a href="https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/01/silvesterbilanz" rel="noopener">Silvesterbilanz: Mehr Daten und viele Telefonate</a>, 2026-01.<span class="st opened">opened</span></li>
+<li id="r-mokt2"><span class="k">[Telekom, Oct 2026]</span> Deutsche Telekom, <a href="https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/10/oktoberfest-daten-boom-im-telekomnetz" rel="noopener">Oktoberfest: Daten-Boom im Telekom-Netz</a>, 2026-10.<span class="st opened">opened</span></li>
+<li id="r-mokt"><span class="k">[Telekom, Oktoberfest 2026]</span> Deutsche Telekom, <a href="https://www.telekom.com/de/newsroom/aktuelles/medieninformationen/2026/09/oktoberfest-telekom-macht-festgelaende-fit-fuer-rekord-wiesn" rel="noopener">Telekom macht Festgelände fit für Rekord-Wiesn</a>, 2026-09.<span class="st opened">opened</span></li>
+<li id="r-nstore"><span class="k">[Telekom, traffic data]</span> Deutsche Telekom, <a href="https://www.telekom.com/de/ueber-uns/datenschutz-und-sicherheit/datenschutz/ihre-daten-bei-der-telekom/verkehrsdaten-telefon" rel="noopener">Verkehrsdaten: what is stored and for how long</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-bmux"><span class="k">[teltarif 2026]</span> teltarif.de, <a href="https://www.teltarif.de/arch/2026/kw52/s108893.html" rel="noopener">DAB+: 25 Millionen Hörer und 192 Standorte im Bundesmux</a>, 2026-12-25.<span class="st opened">opened</span></li>
 <li id="r-etv"><span class="k">[teltarif 2026, DVB-T2]</span> teltarif.de, study by Kantar, <a href="https://www.teltarif.de/arch/2026/kw52/s108880.html" rel="noopener">DVB-T2: Antennen-TV erreicht nur noch 6,5 Millionen Haushalte</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-eukw"><span class="k">[teltarif, FM]</span> teltarif.de, <a href="https://www.teltarif.de/radio/ukw/" rel="noopener">UKW-Radio: 100 Jahre alt und langsam etwas leiser</a>, 2026.<span class="st opened">opened</span></li>
@@ -1544,34 +2145,51 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-Lreg"><span class="k">[The Register, July 2025]</span> The Register, <a href="https://www.theregister.com/2025/07/16/starlink_network_update/" rel="noopener">Starlink network update: median latency, capacity, third-generation satellites</a>, 2025-07-16.<span class="st opened">opened</span></li>
 <li id="r-bttn"><span class="k">[The Things Network]</span> The Things Network, <a href="https://www.thethingsnetwork.org/docs/lorawan/regional-limitations-of-rf-use/" rel="noopener">Regional limitations of RF use in LoRaWAN</a>, read 2026-12.<span class="st opened">opened</span></li>
 <li id="r-Lthu"><span class="k">[Thuraya]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Thuraya" rel="noopener">Thuraya</a>, 2026.<span class="st opened">opened</span></li>
+<li id="r-mrent"><span class="k">[topagrar]</span> topagrar, <a href="https://www.topagrar.com/management-und-politik/news/leserfrage-welche-verguetung-fuer-mobilfunkstandort-9581753.html" rel="noopener">Welche Vergütung für Mobilfunkstandort?</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-Ltraf"><span class="k">[Traficom 2026]</span> Finnish Transport and Communications Agency, <a href="https://traficom.fi/en/news/interference-affecting-mobile-communications-and-satellite-navigation-services-continues-finland" rel="noopener">Interference affecting mobile communications and satellite navigation services continues in Finland</a>, 2026.<span class="st primary">primary</span></li>
 <li id="r-bdwd"><span class="k">[Transport ministry]</span> Bundesministerium für Verkehr, <a href="https://www.bmv.de/SharedDocs/DE/Artikel/LF/wetterradar_und_windenergieanlagen_in_deutschland.html" rel="noopener">Wetterradar und Windenergieanlagen in Deutschland</a>, read 2026-12.<span class="st snippet">snippet</span></li>
+<li id="r-tvch"><span class="k">[TV channel table]</span> stjarnhimlen.se, <a href="https://www.stjarnhimlen.se/tv/tv.html" rel="noopener">International Television Frequencies/Channels (MHz)</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-cuitm"><span class="k">[UiTM field trial]</span> Universiti Teknologi MARA, <a href="https://ir.uitm.edu.my/82397/1/82397.pdf" rel="noopener">VoLTE call setup time in connected and idle state</a>, n.d..<span class="st snippet">snippet</span></li>
 <li id="r-Lflights"><span class="k">[Ukrainska Pravda, Sept 2025]</span> Ukrainska Pravda, <a href="https://www.pravda.com.ua/eng/news/2025/09/7/7529725/" rel="noopener">Thousands of flights in Europe affected by Russian GPS jamming</a>, 2025-09-07.<span class="st opened">opened</span></li>
 <li id="r-cvt"><span class="k">[Vantage Towers 2026]</span> Vantage Towers AG, <a href="https://www.lobbyregister.bundestag.de/media/77/af/852880/VTAG-Gechaeftsbericht-31-Maerz-2026-final.pdf" rel="noopener">Geschäftsbericht to 31 March 2026</a>, 2026.<span class="st primary">primary</span></li>
+<li id="r-mvatm"><span class="k">[VATM 2023]</span> VATM, association of telecoms companies, <a href="https://www.vatm.de/wp-content/uploads/2023/02/2023-02-17_VATM-Position_Beschleunigung_Mobilfunkausbau.pdf" rel="noopener">Position on faster building of mobile networks</a>, 2023-02-17.<span class="st opened">opened</span></li>
+<li id="r-nvde"><span class="k">[VDE 2026]</span> VDE, <a href="https://www.vde.com/de/presse/pressemitteilungen/modernisierung-des-bahnfunks" rel="noopener">Modernisierung des Bahnfunks</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-Lthu4"><span class="k">[Via Satellite, Nov 2025]</span> Via Satellite, <a href="https://www.satellitetoday.com/connectivity/2025/11/05/space42s-thuraya-4-satellite-enters-service-now-available-to-global-customers" rel="noopener">Space42&#x27;s Thuraya-4 satellite enters service</a>, 2025-11-05.<span class="st opened">opened</span></li>
-<li id="r-ealm"><span class="k">[Web Almanac 2025]</span> HTTP Archive, <a href="https://almanac.httparchive.org/en/2025/page-weight" rel="noopener">Web Almanac 2025, page weight</a>, 2025.<span class="st primary">primary</span></li>
+<li id="r-nvf"><span class="k">[Vodafone product sheet 2026]</span> Vodafone, <a href="https://www.vodafone.de/media/downloads/pdf/VF-Mobil-XL-Juli-2026.pdf" rel="noopener">Produktinformationsblatt Vodafone Mobil XL</a>, 2026-07-16.<span class="st primary">primary</span></li>
+<li id="r-mflood2"><span class="k">[Vodafone, July 2021]</span> Vodafone, <a href="https://www.vodafone.de/featured/digital-life/fluthilfe-updates-alles-wichtige-im-newsticker/" rel="noopener">Fluthilfe: alles Wichtige im Newsticker</a>, 2021-07.<span class="st opened">opened</span></li>
 <li id="r-ewfa"><span class="k">[Wi-Fi Alliance]</span> Wi-Fi Alliance, <a href="https://www.wi-fi.org/discover-wi-fi/wi-fi-certified-7" rel="noopener">Discover Wi-Fi: Wi-Fi 6, Wi-Fi 7</a>, 2026.<span class="st primary">primary</span></li>
+<li id="r-mus"><span class="k">[WIA 2026]</span> Wireless Infrastructure Association, <a href="https://wia.org/?p=24099" rel="noopener">Wireless infrastructure by the numbers, end of 2025</a>, 2026.<span class="st opened">opened</span></li>
 <li id="r-cwik"><span class="k">[WIK 2025]</span> WIK, Diskussionsbeitrag 545, <a href="https://www.wik.org/fileadmin/user_upload/Unternehmen/Veroeffentlichungen/Diskus/2025/WIK_Diskussionsbeitrag_Nr_545.pdf" rel="noopener">Energy use of mobile networks in Germany</a>, 2025.<span class="st opened">opened</span></li>
+<li id="r-nanet"><span class="k">[Wikipedia, A-Netz]</span> Wikipedia (de), <a href="https://de.wikipedia.org/wiki/A-Netz" rel="noopener">A-Netz</a>, read 2027-01.<span class="st opened">opened</span></li>
+<li id="r-na51"><span class="k">[Wikipedia, A5/1]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/A5/1" rel="noopener">A5/1, the cipher of GSM, and how it was broken</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-eads"><span class="k">[Wikipedia, ADS-B]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Automatic_Dependent_Surveillance%E2%80%93Broadcast" rel="noopener">Automatic Dependent Surveillance-Broadcast</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-eair"><span class="k">[Wikipedia, airband]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Airband" rel="noopener">Airband</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-etag"><span class="k">[Wikipedia, AirTag]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/AirTag" rel="noopener">AirTag</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-caml"><span class="k">[Wikipedia, AML]</span> Wikipedia (de), <a href="https://de.wikipedia.org/wiki/Advanced_Mobile_Location" rel="noopener">Advanced Mobile Location</a>, read 2026-12.<span class="st opened">opened</span></li>
+<li id="r-namr"><span class="k">[Wikipedia, AMR-WB]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Adaptive_Multi-Rate_Wideband" rel="noopener">Adaptive Multi-Rate Wideband</a>, read 2027-01.<span class="st opened">opened</span></li>
+<li id="r-ard2"><span class="k">[Wikipedia, ARD 2]</span> Wikipedia (de), <a href="https://de.wikipedia.org/wiki/ARD_2" rel="noopener">ARD 2</a>, read 2027-01.<span class="st opened">opened</span></li>
+<li id="r-ccnet"><span class="k">[Wikipedia, C-Netz]</span> Wikipedia (de), <a href="https://de.wikipedia.org/wiki/C-Netz" rel="noopener">C-Netz</a>, read 2026-12.<span class="st opened">opened</span></li>
 <li id="r-erke"><span class="k">[Wikipedia, car keys]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Remote_keyless_system" rel="noopener">Remote keyless system</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-ccell"><span class="k">[Wikipedia, cellular network]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Cellular_network" rel="noopener">Cellular network</a>, read 2026-12.<span class="st opened">opened</span></li>
 <li id="r-ecsma"><span class="k">[Wikipedia, CSMA/CA]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Carrier-sense_multiple_access_with_collision_avoidance" rel="noopener">Carrier-sense multiple access with collision avoidance</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-edect"><span class="k">[Wikipedia, DECT]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/DECT" rel="noopener">DECT: frequencies and time slots</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-edon"><span class="k">[Wikipedia, Donebach]</span> Wikipedia (German), <a href="https://de.wikipedia.org/wiki/Sendemasten_Donebach" rel="noopener">Sendemasten Donebach</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-etvw"><span class="k">[Wikipedia, DVB-T2]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/DVB-T2" rel="noopener">DVB-T2, use by country</a>, 2026-12.<span class="st opened">opened</span></li>
+<li id="r-nevs"><span class="k">[Wikipedia, EVS]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Enhanced_Voice_Services" rel="noopener">Enhanced Voice Services</a>, read 2027-01.<span class="st opened">opened</span></li>
+<li id="r-nimsiw"><span class="k">[Wikipedia, IMSI catcher]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/IMSI-catcher" rel="noopener">IMSI-catcher</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-eiso"><span class="k">[Wikipedia, ISO 14443]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/ISO/IEC_14443" rel="noopener">ISO/IEC 14443, contactless cards</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-elang"><span class="k">[Wikipedia, Langenberg]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Langenberg_transmission_tower" rel="noopener">Langenberg transmission tower</a>, 2026-12.<span class="st opened">opened</span></li>
+<li id="r-mleaky"><span class="k">[Wikipedia, leaky feeder]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Leaky_feeder" rel="noopener">Leaky feeder</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-emar"><span class="k">[Wikipedia, MAREA]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/MAREA" rel="noopener">MAREA cable</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-esea"><span class="k">[Wikipedia, marine radio]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Marine_VHF_radio" rel="noopener">Marine VHF radio</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-emw"><span class="k">[Wikipedia, medium wave]</span> Wikipedia (German), <a href="https://de.wikipedia.org/wiki/Mittelwellenrundfunk" rel="noopener">Mittelwellenrundfunk</a>, 2026-12.<span class="st opened">opened</span></li>
+<li id="r-nmnp"><span class="k">[Wikipedia, number porting]</span> Wikipedia (de), <a href="https://de.wikipedia.org/wiki/Rufnummernmitnahme" rel="noopener">Rufnummernmitnahme</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-eopt"><span class="k">[Wikipedia, optical fibre]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Optical_fiber" rel="noopener">Optical fiber: refractive index, speed</a>, 2026-12.<span class="st opened">opened</span></li>
+<li id="r-nopt"><span class="k">[Wikipedia, Optus outage]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/2023_Optus_outage" rel="noopener">2023 Optus outage</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-erds"><span class="k">[Wikipedia, RDS]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Radio_Data_System" rel="noopener">Radio Data System</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-erfid"><span class="k">[Wikipedia, RFID]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Radio-frequency_identification" rel="noopener">Radio-frequency identification</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-evlf"><span class="k">[Wikipedia, Rhauderfehn]</span> Wikipedia (German), <a href="https://de.wikipedia.org/wiki/DHO38" rel="noopener">Marinefunksendestelle Rhauderfehn (DHO38)</a>, 2026-12.<span class="st opened">opened</span></li>
+<li id="r-nsmsw"><span class="k">[Wikipedia, SMS]</span> Wikipedia (de), <a href="https://de.wikipedia.org/wiki/Short_Message_Service" rel="noopener">Short Message Service</a>, read 2027-01.<span class="st opened">opened</span></li>
 <li id="r-euwb"><span class="k">[Wikipedia, UWB]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Ultra-wideband" rel="noopener">Ultra-wideband</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-evds"><span class="k">[Wikipedia, VDSL]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/VDSL" rel="noopener">VDSL: frequencies, rate and distance</a>, 2026-12.<span class="st opened">opened</span></li>
 <li id="r-ewf6"><span class="k">[Wikipedia, Wi-Fi 6]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Wi-Fi_6" rel="noopener">Wi-Fi 6: rates and OFDMA</a>, 2026-12.<span class="st opened">opened</span></li>
@@ -1612,6 +2230,11 @@ A small tag after a statement names its source, and a click leads to the entry h
 <li id="r-btet"><span class="k">[Wikipedia: TETRA]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Terrestrial_Trunked_Radio" rel="noopener">Terrestrial Trunked Radio</a>, read 2026-12.<span class="st opened">opened</span></li>
 <li id="r-anoise"><span class="k">[Wikipedia: thermal noise]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Johnson%E2%80%93Nyquist_noise" rel="noopener">Johnson-Nyquist noise</a>, read 2026-12.<span class="st opened">opened</span></li>
 <li id="r-avoice"><span class="k">[Wikipedia: voice frequency]</span> Wikipedia, <a href="https://en.wikipedia.org/wiki/Voice_frequency" rel="noopener">Voice frequency</a>, read 2026-12.<span class="st opened">opened</span></li>
+<li id="r-mwb"><span class="k">[World Bank, ITU]</span> World Bank, <a href="https://data.worldbank.org/indicator/IT.CEL.SETS.P2" rel="noopener">Population, fixed telephone lines and mobile subscriptions per 100 people</a>, 2026.<span class="st data">data</span></li>
+<li id="r-nrog"><span class="k">[Xona report via iPhone in Canada]</span> iPhone in Canada, quoting the report for the CRTC, <a href="https://www.iphoneincanada.ca/2024/07/05/2022-rogers-outage-14-hours-find-root-cause-crtc/" rel="noopener">2022 Rogers outage took 14 hours to find the root cause</a>, 2024-07-05.<span class="st opened">opened</span></li>
+<li id="r-nxu"><span class="k">[Xu et al. 2020]</span> ACM SIGCOMM, <a href="https://www.cs.princeton.edu/courses/archive/spring21/cos563/papers/5G_measurement.pdf" rel="noopener">Understanding operational 5G: a first measurement study on its coverage, performance and energy consumption</a>, 2020.<span class="st opened">opened</span></li>
+<li id="r-nzdf"><span class="k">[ZDFheute 2026]</span> ZDFheute, <a href="https://www.zdfheute.de/panorama/fehler-bahnfunk-ausfall-bahn-100.html" rel="noopener">Bundesweiter Zugausfall: Jetzt erklärt die Bahn die Gründe</a>, 2026-06.<span class="st opened">opened</span></li>
+<li id="r-n100g"><span class="k">[§ 100g StPO]</span> Bundesministerium der Justiz, <a href="https://www.gesetze-im-internet.de/stpo/__100g.html" rel="noopener">Strafprozeßordnung, § 100g: Erhebung von Verkehrsdaten</a>, read 2027-01.<span class="st primary">primary</span></li>
 </ol>
 
 
